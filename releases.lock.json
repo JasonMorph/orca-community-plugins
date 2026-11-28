@@ -8975,6 +8975,12 @@
     "repoId": 1475313283,
     "firstSeen": "2026-11-28T21:14:17.564Z"
   },
+  "yohangwak.agy-quota-mirror@0.1.3": {
+    "commit": "6e88947f86a9366254f8dbbcfbd9bce334c4b41a",
+    "contentHash": "b838f8966c4fa5932e277dc45ae3dbd4fcfe8bccfb171204ee92fb81f7c55d17",
+    "repoId": 1475313283,
+    "firstSeen": "2026-11-28T23:15:00.211Z"
+  },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
     "contentHash": "9251c46cf58586389b2fcce06e77139cb5068cd1a8b2fda164fb887c9e2587de",

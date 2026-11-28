@@ -83255,15 +83255,72 @@
       "ownerId": 8709587,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.2"
+        "url": "https://github.com/yohangwak/orca-agy-quota-mirror.git",
+        "ref": "v0.1.3"
       },
-      "description": "Unofficial. Shows Antigravity (agy) usage in Orca's status bar and a panel, mirrored from what agy already pipes to its status line command. Never runs agy and makes no network request. Not affiliated with Google.",
+      "description": "Shows Antigravity (agy) usage in Orca's status bar and a panel, mirrored from what agy already pipes to its status line command. Never runs agy and makes no network request. Not affiliated with Google.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "6e88947f86a9366254f8dbbcfbd9bce334c4b41a",
+          "contentHash": "b838f8966c4fa5932e277dc45ae3dbd4fcfe8bccfb171204ee92fb81f7c55d17",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Usage Meter for Antigravity (agy)",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Show agy usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG –"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/yohangwak.agy-quota-mirror/acd297ca7298c4ed.png",
+              "alt": "Orca's status bar showing AG 5h 39% · 7d 54%, with the hover text listing both usage pools and reset times",
+              "sha256": "acd297ca7298c4ed086d093c9b4eb1c9d37192727078aaf2c4d935aee2b6a922",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/yohangwak.agy-quota-mirror/741372fed3e5eb5d.png",
+                "alt": "The status bar item with its hover text open",
+                "sha256": "741372fed3e5eb5d5f0825dedf0e8798a31cc4a68d6d5f3aa757b8daf6ae3076",
+                "width": 1380,
+                "height": 862
+              },
+              {
+                "path": "assets/yohangwak.agy-quota-mirror/b86f00984b24d482.png",
+                "alt": "Orca window with the usage item in the bottom status bar",
+                "sha256": "b86f00984b24d4828753b116993166ef161f998928c35b360d4d8144b9661faf",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/yohangwak.agy-quota-mirror/d15eb4ffdb9fabdd.png",
+                "alt": "The Antigravity usage panel with 5-hour and weekly bars for both pools",
+                "sha256": "d15eb4ffdb9fabdd921c0b0cbbeca88519ee9a260e415227712cb7e72bc2ecb3",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/yohangwak/orca-agy-quota-mirror",
+          "updatedAt": "2026-11-29T08:02:44+09:00"
+        },
         {
           "version": "0.1.2",
           "commit": "15e1b3d7e4aa9699d373688093fc0db066d2c1c4",

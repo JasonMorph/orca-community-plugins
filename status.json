@@ -5491,7 +5491,7 @@
     },
     "yohangwak/orca-agy-quota-mirror": {
       "state": "listed",
-      "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.2",
+      "ref": "v0.1.3",
       "plugins": [
         "yohangwak.agy-quota-mirror"
       ]
