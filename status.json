@@ -1868,7 +1868,7 @@
     },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
-      "ref": "v0.4.0",
+      "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.0",
       "plugins": [
         "ghxxaqtv.agy-dart-monitor"
       ]
@@ -4908,7 +4908,7 @@
     },
     "tornadodai/orca-bot-office": {
       "state": "listed",
-      "ref": "refs/tags/tornadodai/orca-bot-office/0.17.0",
+      "ref": "v0.17.1",
       "plugins": [
         "tornadodai.bot-office"
       ]

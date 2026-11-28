@@ -7979,6 +7979,12 @@
     "repoId": 1469049764,
     "firstSeen": "2026-11-26T09:43:28.105Z"
   },
+  "tornadodai.bot-office@0.17.1": {
+    "commit": "d72d603783b0ad66d7fcd6e7fbd295d52bfd55d5",
+    "contentHash": "a3902d45a02d1f240c8890fff062b594e65f10fdf05444113d59b5e16279c5fe",
+    "repoId": 1469049764,
+    "firstSeen": "2026-11-28T18:17:55.135Z"
+  },
   "tornadodai.bot-office@0.2.0": {
     "commit": "59c1f33b8c6a1c4689ab4c966caed1d673fea4fb",
     "contentHash": "a544e60028642a8c5eb1a32b814eda364f87831b54d132f308011f636aaea547",

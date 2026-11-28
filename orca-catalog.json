@@ -28366,8 +28366,8 @@
       "ownerId": 362186617,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ghxxaqtv/agy-dart-monitor.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.0"
       },
       "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, estimated token cost, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
       "categories": [
@@ -73459,8 +73459,8 @@
       "ownerId": 59360883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/tornadodai/orca-bot-office/0.17.0"
+        "url": "https://github.com/TornadoDai/orca-bot-office.git",
+        "ref": "v0.17.1"
       },
       "description": "2.5D illustrated office tower + built-in Bot Talent Market (24 official templates, 1-click sanitized bundle sharing, upvotes & native hire), interactive decision replies, and SVG team analytics dashboard.",
       "categories": [
@@ -73469,6 +73469,104 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.17.1",
+          "commit": "d72d603783b0ad66d7fcd6e7fbd295d52bfd55d5",
+          "contentHash": "a3902d45a02d1f240c8890fff062b594e65f10fdf05444113d59b5e16279c5fe",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Bot Office",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Office"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Office: Open Office View"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Office: Refresh Status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Bot Office"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/tornadodai.bot-office/83eb5613cd869e7d.webp",
+              "alt": "Bot Office 2.5D illustrated office tower with official Orca mascots, idle slacking animations, and built-in Bot Talent Market store",
+              "sha256": "83eb5613cd869e7dedfe3d2205f572b2ed152c9cfe24f5392d95d9f02e567a5e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/tornadodai.bot-office/134622fb2415c66a.png",
+              "alt": "Bot Office icon",
+              "sha256": "134622fb2415c66a4f58be7a6de9931649602757850fd2420560a9aadb21d28c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/tornadodai.bot-office/bdccf3b93bf869eb.png",
+                "alt": "Bot Office illustrated 2.5D office tower alongside the flagship built-in Bot Talent Market with 24 official templates and community bots",
+                "sha256": "bdccf3b93bf869eb0ee8521a120bdb89817b6761c9391e865a82f7e365143072",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tornadodai.bot-office/a2a0f4ee5e140d08.png",
+                "alt": "1-Click Share My Bot modal with selectable schedules, skills, tools and auto-redacted memory alongside Light-theme Bot Resume Detail modal",
+                "sha256": "a2a0f4ee5e140d087c7376b05bfd65d5efb846ef18c206f10b871d2e51312c8b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tornadodai.bot-office/a526a474e7f0eecf.png",
+                "alt": "Categorized Dashboard with 12-panel switch drawer, 28-day usage heatmap, 24-hour peak usage chart, branch chat activity, automations and Orca memory diagnostics",
+                "sha256": "a526a474e7f0eecf58a86b673b5698352e590ea174a901b8d700fd2b1e2da946",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tornadodai.bot-office/f4fed28cde747e94.png",
+                "alt": "Native light theme showing interactive in-card decision reply modal and light analytics dashboard",
+                "sha256": "f4fed28cde747e94bfa390c7edd46cb5f3a4a4cab3c2f311be25a7cdcb130968",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/TornadoDai/orca-bot-office",
+          "updatedAt": "2026-11-29T02:09:52+08:00"
+        },
         {
           "version": "0.17.0",
           "commit": "4887f7073582b11ba85d3a938714ab48b7851316",
@@ -73839,90 +73937,6 @@
           "license": "MIT",
           "repository": "https://github.com/TornadoDai/orca-bot-office",
           "updatedAt": "2026-11-24T17:54:47+08:00"
-        },
-        {
-          "version": "0.14.0",
-          "commit": "279f9af7ccad38ecc802b761582d1448f585c4e9",
-          "contentHash": "68475006d5ed55c411623dcfa5568f04643a753a99b6a6a40e43f98bbe97b173",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Bot Office",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Bot Office"
-            },
-            {
-              "kind": "commands",
-              "name": "Bot Office: Open Office View"
-            },
-            {
-              "kind": "commands",
-              "name": "Bot Office: Refresh Status"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Bot Office"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "settings:own"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/tornadodai.bot-office/134622fb2415c66a.png",
-              "alt": "Bot Office icon",
-              "sha256": "134622fb2415c66a4f58be7a6de9931649602757850fd2420560a9aadb21d28c",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/tornadodai.bot-office/99a5eacc3db24c42.png",
-                "alt": "Bot Office illustrated 2.5D modern office tower with real-time circular wall clock, furnished executive briefing suite and categorized SVG analytics dashboard",
-                "sha256": "99a5eacc3db24c422d11cc63a1eedbea84a1cf0c27563e114838294e491040d4",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/tornadodai.bot-office/a526a474e7f0eecf.png",
-                "alt": "Categorized Dashboard with 12-panel switch drawer, 28-day usage heatmap, 24-hour peak usage chart, branch chat activity, automations and Orca memory diagnostics",
-                "sha256": "a526a474e7f0eecf58a86b673b5698352e590ea174a901b8d700fd2b1e2da946",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/tornadodai.bot-office/f4fed28cde747e94.png",
-                "alt": "Native light theme showing interactive in-card decision reply modal and light analytics dashboard",
-                "sha256": "f4fed28cde747e94bfa390c7edd46cb5f3a4a4cab3c2f311be25a7cdcb130968",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/TornadoDai/orca-bot-office",
-          "updatedAt": "2026-11-24T17:38:19+08:00"
         }
       ]
     },
