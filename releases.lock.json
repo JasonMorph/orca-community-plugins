@@ -305,6 +305,12 @@
     "repoId": 1451481681,
     "firstSeen": "2026-11-28T20:43:05.290Z"
   },
+  "addisflava.llm-router@1.3.53": {
+    "commit": "187b8bdd3711babf90493b64e985c971337942fc",
+    "contentHash": "448222822693f94a018421844be56af989ff83c6e26edf82f9da5ae4587a2e20",
+    "repoId": 1451481681,
+    "firstSeen": "2026-11-28T21:14:17.564Z"
+  },
   "adiityaastr.mint-chibi-responses@1.0.2": {
     "commit": "0c7ad8017e19164443842c0459be0b9a298b0842",
     "contentHash": "644e43350d7f7f7b7558b7e19cb1ad1b27b1d01bf42c89cf8e88215b0d3580bc",
@@ -8950,6 +8956,12 @@
     "contentHash": "14a6efc81a5c79f4595ea187a79913590fce97e692544b17b300401c2837846f",
     "repoId": 1475313283,
     "firstSeen": "2026-11-28T12:20:35.891Z"
+  },
+  "yohangwak.agy-quota-mirror@0.1.2": {
+    "commit": "15e1b3d7e4aa9699d373688093fc0db066d2c1c4",
+    "contentHash": "41e979a79c99ddba2381296a35cd09c6e0c1778f25f59e43bc84fdd6d326beba",
+    "repoId": 1475313283,
+    "firstSeen": "2026-11-28T21:14:17.564Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",

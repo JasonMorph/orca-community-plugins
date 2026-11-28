@@ -122,7 +122,7 @@
     },
     "addisflava/orca-llm-router": {
       "state": "listed",
-      "ref": "v1.3.52",
+      "ref": "v1.3.53",
       "plugins": [
         "addisflava.llm-router"
       ]
@@ -2093,7 +2093,7 @@
     },
     "hds-vdomingos/orca-github-explorer": {
       "state": "listed",
-      "ref": "v0.7.16",
+      "ref": "refs/tags/hds-vdomingos/orca-github-explorer/0.7.16",
       "plugins": [
         "hds-vdomingos.github-explorer"
       ]
@@ -3665,11 +3665,11 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "rejected",
-      "ref": "v0.2.3",
+      "ref": "v0.2.5",
       "reasons": [
         {
-          "category": "binary-files",
-          "detail": "bundles binary files (panel/assets/models/task_chair.glb, panel/assets/motion/f_sit_down.glb, panel/assets/motion/f_sit_look.glb, panel/assets/motion/f_sit_think.glb, panel/assets/motion/f_sit_wait.glb, …)"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
@@ -5484,7 +5484,7 @@
     },
     "yohangwak/orca-agy-quota-mirror": {
       "state": "listed",
-      "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.1",
+      "ref": "v0.1.2",
       "plugins": [
         "yohangwak.agy-quota-mirror"
       ]
