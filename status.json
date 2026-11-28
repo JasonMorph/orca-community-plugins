@@ -1159,7 +1159,7 @@
     },
     "devopsfortunato/orca-auto-compact": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.1.0",
       "plugins": [
         "devopsfortunato.auto-compact"
       ]
@@ -3671,13 +3671,13 @@
       ]
     },
     "ozzy-e/agent-headquarters": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.2.7",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "ozzy-e.agent-headquarters"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "palulabs/orca-tycoon": {

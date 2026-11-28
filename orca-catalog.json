@@ -17445,8 +17445,8 @@
       "ownerId": 57877156,
       "source": {
         "kind": "git",
-        "url": "https://github.com/devopsfortunato/orca-auto-compact.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.1.0"
       },
       "description": "Automatically compacts idle CLI agent terminal sessions when live context usage crosses a configurable threshold (default 200k) across all Orca harnesses.",
       "categories": [
@@ -53298,6 +53298,81 @@
           "license": "LicenseRef-Avari",
           "repository": "https://github.com/OstKost/avari-glow-orca-tweaks",
           "updatedAt": "2026-11-13T00:11:01+03:00"
+        }
+      ]
+    },
+    {
+      "id": "ozzy-e.agent-headquarters",
+      "ownerId": 137323615,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ozzy-e/agent-headquarters.git",
+        "ref": "v0.2.7"
+      },
+      "description": "See your live Orca agents, including those on paired servers, at work in twelve US tech hub offices.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.7",
+          "commit": "3a90c9c97000db5b0d063fd11350c814629b4e01",
+          "contentHash": "6b90da723f1d277be1bbb0a9b4e9662f15d9e9b7e3e99489002684967bab48b8",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Agent Headquarters",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Headquarters"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ozzy-e.agent-headquarters/9fb796f1cdef0c47.jpg",
+              "alt": "The New York office in Agent Headquarters: three agents at their desks and on a break, with a Christmas tree.",
+              "sha256": "9fb796f1cdef0c4762eefc9dd30461980d755a006f5841352061a0baaa29cb60",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ozzy-e.agent-headquarters/709107e4e900943f.png",
+              "alt": "Agent Headquarters icon",
+              "sha256": "709107e4e900943fdb99c75b0fdf3af1b8b3186d7d80b044c4cd01e78e5a7693",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5862e98d30037233.png",
+                "alt": "The Seattle office in Agent Headquarters, with example agents.",
+                "sha256": "5862e98d300372335d9d5440b214a781b0dbef934cd06221e85f3a48477168a9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/8bb4b4379b812f98.png",
+                "alt": "The Bay Area office in Agent Headquarters, with example agents.",
+                "sha256": "8bb4b4379b812f985fb5decc70cb89718df04b39e2740422b0d4a683e88349fe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5d178420fe9e962e.png",
+                "alt": "Agent Headquarters settings: hub picker, name tags, breaks, camera, local time of day and battery saver.",
+                "sha256": "5d178420fe9e962efacdb00d370938e491450c0b945922661da96c670a386048",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ozzy-e/agent-headquarters",
+          "updatedAt": "2026-11-28T16:26:19-05:00"
         }
       ]
     },

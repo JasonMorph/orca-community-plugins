@@ -5831,6 +5831,12 @@
     "repoId": 1455834986,
     "firstSeen": "2026-11-15T19:39:25.607Z"
   },
+  "ozzy-e.agent-headquarters@0.2.7": {
+    "commit": "3a90c9c97000db5b0d063fd11350c814629b4e01",
+    "contentHash": "6b90da723f1d277be1bbb0a9b4e9662f15d9e9b7e3e99489002684967bab48b8",
+    "repoId": 1475028507,
+    "firstSeen": "2026-11-28T22:14:35.168Z"
+  },
   "palulabs.office-tycoon@0.2.0": {
     "commit": "83f881082b61ff024e58f807e2c433c6543d7a2f",
     "contentHash": "34d7242f010d5d7417f0f1670fbff30dbe3547d3d3aa7b43c78e16d63dc1f6e6",
