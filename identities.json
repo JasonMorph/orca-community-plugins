@@ -2378,6 +2378,12 @@
     "repository": "ricardo-benicio/orca-docker-containers",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "ricardogranar.touch-bar": {
+    "repoId": 1475588471,
+    "ownerId": 113988168,
+    "repository": "ricardogranar/orca-touch-bar",
+    "firstSeen": "2026-11-28T15:14:47.036Z"
+  },
   "rickyking.agent-tasks": {
     "repoId": 1474683181,
     "ownerId": 2820809,

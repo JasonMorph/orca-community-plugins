@@ -6209,6 +6209,12 @@
     "repoId": 1464548715,
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "ricardogranar.touch-bar@0.1.2": {
+    "commit": "f137ea4f6a7f3235f6e1f7d7f80810503a01fbac",
+    "contentHash": "8f3ca1c3707933e55cee474dd3b5b631759305c2be9b1040a59b7311df695ae3",
+    "repoId": 1475588471,
+    "firstSeen": "2026-11-28T15:14:47.036Z"
+  },
   "rickyking.agent-tasks@0.6.2": {
     "commit": "d9cd023486d76e41971379e851d71373446a1b7c",
     "contentHash": "497ae6dc688537b5d10628152c1fd363df69ea30f8b7ddb250d0fb93b98b7639",
@@ -6406,6 +6412,12 @@
     "contentHash": "b9207e804c6d2f3ae508161d2c2bcbc8f7a1642ed67fd72b752f8057587f0b61",
     "repoId": 1475605572,
     "firstSeen": "2026-11-28T14:15:35.889Z"
+  },
+  "rsedano.spotify-cd@1.3.0": {
+    "commit": "718e70420f32a36f567808f67893c5c1af9acd8e",
+    "contentHash": "e885262d3a7ebf329c24961db00cf5e80275dcc6c0fa0559cf9de1e04d569d1c",
+    "repoId": 1475605572,
+    "firstSeen": "2026-11-28T15:14:47.036Z"
   },
   "ruchkung.textile@0.1.0": {
     "commit": "5e6607beafdb99f6859669276c7c2224ae1d2f71",

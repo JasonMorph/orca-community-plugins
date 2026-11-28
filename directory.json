@@ -1822,7 +1822,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 37,
+      "stars": 38,
       "stats": null
     },
     {
@@ -2121,6 +2121,11 @@
       "stats": null
     },
     {
+      "id": "ricardogranar.touch-bar",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "rickyking.agent-tasks",
       "stars": 0,
       "stats": null
@@ -2187,7 +2192,7 @@
     },
     {
       "id": "rsedano.spotify-cd",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
