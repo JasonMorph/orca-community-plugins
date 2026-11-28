@@ -28366,16 +28366,55 @@
       "ownerId": 362186617,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.2.1"
+        "url": "https://github.com/ghxxaqtv/agy-dart-monitor.git",
+        "ref": "v0.4.0"
       },
-      "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
+      "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, estimated token cost, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "0a0d527ec3ce60a3505ff0a071f9edce7756781c",
+          "contentHash": "830c0c49e982066b63c1058181cc84e21a402b9b4c5d4aff247a23bcdfa6be60",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "agy-dart Monitor for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "agy-dart Context"
+            },
+            {
+              "kind": "commands",
+              "name": "agy-dart: Refresh Context Monitor"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "agy-dart"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "updatedAt": "2026-11-29T00:52:39+08:00",
+          "license": "MIT",
+          "repository": "https://github.com/ghxxaqtv/agy-dart-monitor"
+        },
         {
           "version": "0.2.1",
           "commit": "7d1fd38769cd8512e023737c4171b6a6f9aee7de",
@@ -57173,8 +57212,8 @@
       "ownerId": 113988168,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ricardogranar/orca-touch-bar.git",
-        "ref": "v0.1.6"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ricardogranar/orca-touch-bar/0.1.6"
       },
       "description": "Orca on the MacBook Pro Touch Bar: one tap for a new worktree, agent or terminal, search and dictation, and a bar that follows the tab on screen and tells you which agents need you.",
       "categories": [
@@ -59698,8 +59737,8 @@
       "ownerId": 1515530,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rsedano/spotify-cd.git",
-        "ref": "v1.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rsedano/spotify-cd/1.4.0"
       },
       "description": "Your Spotify music as a CD spinning in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics and playback controls. Ask any agent to play a song, and the sound comes out of your Mac.",
       "categories": [
