@@ -9,8 +9,8 @@
       "ownerId": 127002122,
       "source": {
         "kind": "git",
-        "url": "https://github.com/111e111/orca-droid-usage.git",
-        "ref": "v1.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/111e111/orca-droid-usage/1.1.1"
       },
       "description": "Factory Droid quota usage in the Orca status bar. Click to refresh the five-hour, weekly and monthly windows.",
       "categories": [
@@ -57137,13 +57137,88 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ricardogranar/orca-touch-bar.git",
-        "ref": "v0.1.3"
+        "ref": "v0.1.4"
       },
       "description": "Orca on the MacBook Pro Touch Bar: one tap for a new worktree, agent or terminal, search and dictation, and a bar that follows the tab on screen and tells you which agents need you.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "307f287610eb7de6d38c8c17a939b891dec93efc",
+          "contentHash": "9b8d2c79b4456bc64ec634ef62cee213df8fa789ac08c5988260c261cdf14a21",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Touch Bar for Orca",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Touch Bar: Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Touch Bar: Rebuild and restart"
+            },
+            {
+              "kind": "commands",
+              "name": "Touch Bar: Create a signing identity (keeps the Accessibility permission across updates)"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Touch Bar"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ricardogranar.touch-bar/c6bf02d8b65bb923.jpg",
+              "alt": "A MacBook Pro keyboard with Orca on its Touch Bar, and on its screen the list of MacBook Pro models it works on",
+              "sha256": "c6bf02d8b65bb923caddc0d515f2cbe808c2eb72858b2a15fd6d1c5fbf81d0d2",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ricardogranar.touch-bar/a6a8dfdaadd051dc.png",
+              "alt": "Touch Bar for Orca icon",
+              "sha256": "a6a8dfdaadd051dcbfc66d18790801b22f1a8020bbbdfa345cea57ef64f19cce",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ricardogranar.touch-bar/386e1e5f8ac001f5.jpg",
+                "alt": "The Touch Bar asking whether an agent may run a command, with No and Yes buttons",
+                "sha256": "386e1e5f8ac001f5e8a38e80376ce6d7e53f873ead5241dc94827a4d547af87c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ricardogranar.touch-bar/51c2cf4f96540872.jpg",
+                "alt": "The Touch Bar listing four agents with what each one is doing",
+                "sha256": "51c2cf4f96540872abf057d1d82891903c104286dcbfcaeec6d2206f760196db",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ricardogranar.touch-bar/9645c66d997aa75b.jpg",
+                "alt": "The Touch Bar in a diff, with previous change and next change buttons",
+                "sha256": "9645c66d997aa75be5529e151fa29379a2364b42101bd355a69e56170a562d73",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ricardogranar.touch-bar/30a15fd4a0fca0ef.jpg",
+                "alt": "The Touch Bar while dictating: a red stop button with a timer",
+                "sha256": "30a15fd4a0fca0ef27af4ae2fc9b66a0199f4e622e1378bd3f9c8d7df9444c22",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ricardogranar/orca-touch-bar",
+          "updatedAt": "2026-11-28T16:47:48+01:00"
+        },
         {
           "version": "0.1.3",
           "commit": "5ea6df30bcb663fc9c0b1bf0cf395d57a34330ed",
@@ -82793,8 +82868,8 @@
       "ownerId": 8830451,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yoshhiide/orca-plugin-session-board/0.2.14"
+        "url": "https://github.com/yoshhiide/orca-plugin-session-board.git",
+        "ref": "v0.2.15"
       },
       "description": "Track Bot work and regular Orca sessions together in the sidebar.",
       "categories": [
@@ -82803,6 +82878,67 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.15",
+          "commit": "0751c109f9eedb2a4fdaff1f800e777c0c8a18de",
+          "contentHash": "30280e5e821ab373feee31af647fe20f8edb58363d4d66ceb03e57ba1af41738",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.277",
+          "name": "Session Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Session Board"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Session Board"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/yoshhiide.session-board/439d36b50f4f72c5.png",
+              "alt": "Session Board in dark mode, with Bot work, chats, and terminals grouped into Needs input, In progress, and Done.",
+              "sha256": "439d36b50f4f72c5aa436573e065b13bed99c970fb0895544f3d4b28f9d10f0d",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/yoshhiide.session-board/e575de549ff5d24e.png",
+                "alt": "List view of Bot work and regular sessions, grouped by status with Needs input first.",
+                "sha256": "e575de549ff5d24e9984b8f2a21f32de3c1d75da4e850423ba6360deab4ec000",
+                "width": 1283,
+                "height": 1350
+              },
+              {
+                "path": "assets/yoshhiide.session-board/a5d70c4df269572b.png",
+                "alt": "Board view in light mode, with three status columns and a Reply button on Bot Items.",
+                "sha256": "a5d70c4df269572bc12e78e0f05b8148406a94ab61f36e55dbb95b654ed2ae0f",
+                "width": 1829,
+                "height": 817
+              },
+              {
+                "path": "assets/yoshhiide.session-board/d169bab7d7e92f64.png",
+                "alt": "Bot Item details with a pending question, answer options, an Answer in Orca button, and the Activity conversation.",
+                "sha256": "d169bab7d7e92f64adde4e1f25e8b7b16088b7eda1fea12d7a220255d76b4ab5",
+                "width": 1280,
+                "height": 1370
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/yoshhiide/orca-plugin-session-board",
+          "updatedAt": "2026-11-29T01:08:02+09:00"
+        },
         {
           "version": "0.2.14",
           "commit": "a30bd51d067e150046169c82cac945ed6bc1b092",
@@ -83046,67 +83182,6 @@
           "license": "MIT",
           "repository": "https://github.com/yoshhiide/orca-plugin-session-board",
           "updatedAt": "2026-11-27T13:03:43+09:00"
-        },
-        {
-          "version": "0.2.10",
-          "commit": "dc347eec5e18ac0ffd2fff344036bb08a268155e",
-          "contentHash": "85cf337a6da2ff9e117634ca7c6c0162a2fb3750ca2e8ddb5f33601ae6b3b69b",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.277",
-          "name": "Session Board",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Session Board"
-            },
-            {
-              "kind": "commands",
-              "name": "Open Session Board"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            }
-          ],
-          "capabilities": [
-            "agent:read",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/yoshhiide.session-board/75b0db785d36f612.png",
-              "alt": "Session Board in dark mode, with Bot work, chats, and terminals grouped into Needs input, In progress, and Done.",
-              "sha256": "75b0db785d36f6121299e27485d4f2b7bae8f8aefc1285e76fb960900be8ce4c",
-              "width": 1590,
-              "height": 810
-            },
-            "screenshots": [
-              {
-                "path": "assets/yoshhiide.session-board/e575de549ff5d24e.png",
-                "alt": "List view of Bot work and regular sessions, grouped by status with Needs input first.",
-                "sha256": "e575de549ff5d24e9984b8f2a21f32de3c1d75da4e850423ba6360deab4ec000",
-                "width": 1283,
-                "height": 1350
-              },
-              {
-                "path": "assets/yoshhiide.session-board/a5d70c4df269572b.png",
-                "alt": "Board view in light mode, with three status columns and a Reply button on Bot Items.",
-                "sha256": "a5d70c4df269572bc12e78e0f05b8148406a94ab61f36e55dbb95b654ed2ae0f",
-                "width": 1829,
-                "height": 817
-              },
-              {
-                "path": "assets/yoshhiide.session-board/d169bab7d7e92f64.png",
-                "alt": "Bot Item details with a pending question, answer options, an Answer in Orca button, and the Activity conversation.",
-                "sha256": "d169bab7d7e92f64adde4e1f25e8b7b16088b7eda1fea12d7a220255d76b4ab5",
-                "width": 1280,
-                "height": 1370
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/yoshhiide/orca-plugin-session-board",
-          "updatedAt": "2026-11-27T12:02:07+09:00"
         }
       ]
     },

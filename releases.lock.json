@@ -6227,6 +6227,12 @@
     "repoId": 1475588471,
     "firstSeen": "2026-11-28T15:42:17.639Z"
   },
+  "ricardogranar.touch-bar@0.1.4": {
+    "commit": "307f287610eb7de6d38c8c17a939b891dec93efc",
+    "contentHash": "9b8d2c79b4456bc64ec634ef62cee213df8fa789ac08c5988260c261cdf14a21",
+    "repoId": 1475588471,
+    "firstSeen": "2026-11-28T16:16:07.586Z"
+  },
   "rickyking.agent-tasks@0.6.2": {
     "commit": "d9cd023486d76e41971379e851d71373446a1b7c",
     "contentHash": "497ae6dc688537b5d10628152c1fd363df69ea30f8b7ddb250d0fb93b98b7639",
@@ -8908,6 +8914,12 @@
     "contentHash": "59326695e3a3581504e7838090dbe6db2416ac5da34cc854294337651d7b8268",
     "repoId": 1473811939,
     "firstSeen": "2026-11-27T14:42:47.583Z"
+  },
+  "yoshhiide.session-board@0.2.15": {
+    "commit": "0751c109f9eedb2a4fdaff1f800e777c0c8a18de",
+    "contentHash": "30280e5e821ab373feee31af647fe20f8edb58363d4d66ceb03e57ba1af41738",
+    "repoId": 1473811939,
+    "firstSeen": "2026-11-28T16:16:07.586Z"
   },
   "yoshhiide.session-board@0.2.6": {
     "commit": "dc1e11254c2af9b5dca677cafc49134c162894ee",
