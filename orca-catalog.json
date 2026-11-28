@@ -5194,6 +5194,43 @@
       ]
     },
     {
+      "id": "antsht.phosphor-amber",
+      "ownerId": 5156432,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/antsht/phosphor-amber-orca.git",
+        "ref": "v1.0.0"
+      },
+      "description": "An Orca app and terminal theme inspired by 1980s amber-phosphor CRT displays.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "2589566216263d67c4f34e2bfae9f6eb1284a6bf",
+          "contentHash": "42ada4b15fc1631ccd0a5fb192815c529eeb04d2f8e29d9f7c1fefb856534461",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Phosphor Amber",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Phosphor Amber"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Phosphor Amber"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/antsht/phosphor-amber-orca",
+          "updatedAt": "2026-11-28T21:38:09+03:00"
+        }
+      ]
+    },
+    {
       "id": "antsht.phosphor-green",
       "ownerId": 5156432,
       "source": {
@@ -73459,8 +73496,8 @@
       "ownerId": 59360883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/TornadoDai/orca-bot-office.git",
-        "ref": "v0.17.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/tornadodai/orca-bot-office/0.17.1"
       },
       "description": "2.5D illustrated office tower + built-in Bot Talent Market (24 official templates, 1-click sanitized bundle sharing, upvotes & native hire), interactive decision replies, and SVG team analytics dashboard.",
       "categories": [

@@ -372,6 +372,13 @@
         "anthony-fp.agent-inbox"
       ]
     },
+    "antsht/phosphor-amber-orca": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "antsht.phosphor-amber"
+      ]
+    },
     "antsht/phosphor-green-orca": {
       "state": "listed",
       "ref": "refs/tags/antsht/phosphor-green-orca/1.0.0",
@@ -4908,7 +4915,7 @@
     },
     "tornadodai/orca-bot-office": {
       "state": "listed",
-      "ref": "v0.17.1",
+      "ref": "refs/tags/tornadodai/orca-bot-office/0.17.1",
       "plugins": [
         "tornadodai.bot-office"
       ]

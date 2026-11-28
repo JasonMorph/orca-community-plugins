@@ -245,6 +245,12 @@
     "repository": "anthony-fp/orca-agent-inbox",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "antsht.phosphor-amber": {
+    "repoId": 1475890578,
+    "ownerId": 5156432,
+    "repository": "antsht/phosphor-amber-orca",
+    "firstSeen": "2026-11-28T18:43:01.497Z"
+  },
   "antsht.phosphor-green": {
     "repoId": 1472904996,
     "ownerId": 5156432,
