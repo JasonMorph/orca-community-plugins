@@ -641,6 +641,12 @@
     "repoId": 1475890578,
     "firstSeen": "2026-11-28T18:43:01.497Z"
   },
+  "antsht.phosphor-amber@1.0.1": {
+    "commit": "73761e5156cae7b9270678bcafb982fd95f8a8cb",
+    "contentHash": "3adf203f1f8c8b0dd1a16a74ee78c8315264e10354a44bb764e7969c06e1a4a8",
+    "repoId": 1475890578,
+    "firstSeen": "2026-11-28T19:13:58.437Z"
+  },
   "antsht.phosphor-green@1.0.0": {
     "commit": "11b67958d2e5c5420d45ec116214df3e6d2dbb15",
     "contentHash": "2f75acd86870e17914955dfbb9a9393cfe01cf48c41efff68aab89212e6a7725",

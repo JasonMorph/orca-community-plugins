@@ -5199,7 +5199,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/antsht/phosphor-amber-orca.git",
-        "ref": "v1.0.0"
+        "ref": "v1.0.1"
       },
       "description": "An Orca app and terminal theme inspired by 1980s amber-phosphor CRT displays.",
       "categories": [
@@ -5207,6 +5207,27 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "73761e5156cae7b9270678bcafb982fd95f8a8cb",
+          "contentHash": "3adf203f1f8c8b0dd1a16a74ee78c8315264e10354a44bb764e7969c06e1a4a8",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Phosphor Amber",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Phosphor Amber"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Phosphor Amber"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/antsht/phosphor-amber-orca",
+          "updatedAt": "2026-11-28T21:45:37+03:00"
+        },
         {
           "version": "1.0.0",
           "commit": "2589566216263d67c4f34e2bfae9f6eb1284a6bf",
