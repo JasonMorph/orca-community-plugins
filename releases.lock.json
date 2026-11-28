@@ -5837,6 +5837,12 @@
     "repoId": 1475028507,
     "firstSeen": "2026-11-28T22:14:35.168Z"
   },
+  "ozzy-e.agent-headquarters@0.2.8": {
+    "commit": "d4c5bfaf5f6b4b4253c55be6a711875c8cecd0ae",
+    "contentHash": "861fd6c17c93bda446a9633fcefe351b5000b08b03af2ec25245dcf604cd757c",
+    "repoId": 1475028507,
+    "firstSeen": "2026-11-28T23:42:40.966Z"
+  },
   "palulabs.office-tycoon@0.2.0": {
     "commit": "83f881082b61ff024e58f807e2c433c6543d7a2f",
     "contentHash": "34d7242f010d5d7417f0f1670fbff30dbe3547d3d3aa7b43c78e16d63dc1f6e6",
@@ -6340,6 +6346,12 @@
     "contentHash": "2351f631516678f8d1dd3037577d04950f49d64f9e81402876367509f6386519",
     "repoId": 1474683181,
     "firstSeen": "2026-11-27T23:15:19.804Z"
+  },
+  "rickyking.agent-tasks@0.7.0": {
+    "commit": "07be700bedb681225fb4e5e71ed386c8738cd90a",
+    "contentHash": "54e869215916a55c060859101654b3a99d7bc23fbcdd9039c0e03da33e5c38bb",
+    "repoId": 1474683181,
+    "firstSeen": "2026-11-28T23:42:40.966Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",

@@ -53306,14 +53306,74 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.7"
+        "url": "https://github.com/ozzy-e/agent-headquarters.git",
+        "ref": "v0.2.8"
       },
-      "description": "See your live Orca agents, including those on paired servers, at work in twelve US tech hub offices.",
+      "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.8",
+          "commit": "d4c5bfaf5f6b4b4253c55be6a711875c8cecd0ae",
+          "contentHash": "861fd6c17c93bda446a9633fcefe351b5000b08b03af2ec25245dcf604cd757c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Agent Headquarters",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Headquarters"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ozzy-e.agent-headquarters/9fb796f1cdef0c47.jpg",
+              "alt": "The New York office in Agent Headquarters: three agents at their desks and on a break, with a Christmas tree.",
+              "sha256": "9fb796f1cdef0c4762eefc9dd30461980d755a006f5841352061a0baaa29cb60",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ozzy-e.agent-headquarters/709107e4e900943f.png",
+              "alt": "Agent Headquarters icon",
+              "sha256": "709107e4e900943fdb99c75b0fdf3af1b8b3186d7d80b044c4cd01e78e5a7693",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5862e98d30037233.png",
+                "alt": "The Seattle office in Agent Headquarters, with example agents.",
+                "sha256": "5862e98d300372335d9d5440b214a781b0dbef934cd06221e85f3a48477168a9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/8bb4b4379b812f98.png",
+                "alt": "The Bay Area office in Agent Headquarters, with example agents.",
+                "sha256": "8bb4b4379b812f985fb5decc70cb89718df04b39e2740422b0d4a683e88349fe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5d178420fe9e962e.png",
+                "alt": "Agent Headquarters settings: hub picker, name tags, breaks, camera, local time of day and battery saver.",
+                "sha256": "5d178420fe9e962efacdb00d370938e491450c0b945922661da96c670a386048",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ozzy-e/agent-headquarters",
+          "updatedAt": "2026-11-28T18:41:16-05:00"
+        },
         {
           "version": "0.2.7",
           "commit": "3a90c9c97000db5b0d063fd11350c814629b4e01",
@@ -57841,8 +57901,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rickyking/orca-tasks/0.6.6"
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "v0.7.0"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -57851,6 +57911,125 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.7.0",
+          "commit": "07be700bedb681225fb4e5e71ed386c8738cd90a",
+          "contentHash": "54e869215916a55c060859101654b3a99d7bc23fbcdd9039c0e03da33e5c38bb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Full Screen"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/6d144781a2a2e81a.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "6d144781a2a2e81a86f26f0f70ed14d8e130f5526316d05d03e15ff7e083c40e",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/1dc08ec17e4b9613.png",
+                "alt": "The list in a dark theme with a task open in the details pane: status, due, priority, project, tags, checklist and notes.",
+                "sha256": "1dc08ec17e4b961361280b161a6f0b66fd39280380a2bcd01f191ae0ed2a0c6b",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/967cf2683ef61f11.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "967cf2683ef61f117f92de9eab5fe9fd8dfe6ee35e5cd9473d8c27047641d301",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/d1a8a99781367642.png",
+                "alt": "The board in a dark theme.",
+                "sha256": "d1a8a99781367642b2b0b0dc7c35aaa6296e7f0736cf270f88dc762361f4326d",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-11-28T15:56:32-07:00"
+        },
         {
           "version": "0.6.6",
           "commit": "80c64ea8a514c84c29384fd75b0d6358eeacb16d",
@@ -83255,8 +83434,8 @@
       "ownerId": 8709587,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohangwak/orca-agy-quota-mirror.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.3"
       },
       "description": "Shows Antigravity (agy) usage in Orca's status bar and a panel, mirrored from what agy already pipes to its status line command. Never runs agy and makes no network request. Not affiliated with Google.",
       "categories": [
