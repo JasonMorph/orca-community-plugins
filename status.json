@@ -122,7 +122,7 @@
     },
     "addisflava/orca-llm-router": {
       "state": "listed",
-      "ref": "refs/tags/addisflava/orca-llm-router/1.3.49",
+      "ref": "v1.3.50",
       "plugins": [
         "addisflava.llm-router"
       ]
@@ -374,7 +374,7 @@
     },
     "antsht/phosphor-amber-orca": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "refs/tags/antsht/phosphor-amber-orca/1.0.1",
       "plugins": [
         "antsht.phosphor-amber"
       ]

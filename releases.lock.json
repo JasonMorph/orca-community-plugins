@@ -287,6 +287,12 @@
     "repoId": 1451481681,
     "firstSeen": "2026-11-28T16:42:16.250Z"
   },
+  "addisflava.llm-router@1.3.50": {
+    "commit": "92ebaeba2d662575a36cdc0c7f3ccbbcfd743a3f",
+    "contentHash": "aff38b854a131d6d5f3d80f17e70f32df15b56102cd23c5eee63b40995dca113",
+    "repoId": 1451481681,
+    "firstSeen": "2026-11-28T19:43:05.208Z"
+  },
   "adiityaastr.mint-chibi-responses@1.0.2": {
     "commit": "0c7ad8017e19164443842c0459be0b9a298b0842",
     "contentHash": "644e43350d7f7f7b7558b7e19cb1ad1b27b1d01bf42c89cf8e88215b0d3580bc",
