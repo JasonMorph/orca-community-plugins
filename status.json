@@ -3672,7 +3672,7 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "listed",
-      "ref": "v0.2.7",
+      "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.7",
       "plugins": [
         "ozzy-e.agent-headquarters"
       ],

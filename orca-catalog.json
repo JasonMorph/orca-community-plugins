@@ -53306,8 +53306,8 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ozzy-e/agent-headquarters.git",
-        "ref": "v0.2.7"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.7"
       },
       "description": "See your live Orca agents, including those on paired servers, at work in twelve US tech hub offices.",
       "categories": [
