@@ -5,6 +5,12 @@
     "repoId": 1475166706,
     "firstSeen": "2026-11-28T04:18:08.370Z"
   },
+  "111e111.droid-usage@1.1.1": {
+    "commit": "c3665826e39a9dc55cb03de20ed6560f8e2736eb",
+    "contentHash": "ffd982c2d3ec12ad7faf984f9aa8ac35e9b138915e26a17500013bbd0ad66fc8",
+    "repoId": 1475166706,
+    "firstSeen": "2026-11-28T15:42:17.639Z"
+  },
   "1am.agent-deck@0.1.2": {
     "commit": "208668047b563821484dc57309e6bbd89d88339c",
     "contentHash": "732c10824b585c9c5826f7e4d63a401c6d4b01c3228881094a958258c1a9031c",
@@ -6214,6 +6220,12 @@
     "contentHash": "8f3ca1c3707933e55cee474dd3b5b631759305c2be9b1040a59b7311df695ae3",
     "repoId": 1475588471,
     "firstSeen": "2026-11-28T15:14:47.036Z"
+  },
+  "ricardogranar.touch-bar@0.1.3": {
+    "commit": "5ea6df30bcb663fc9c0b1bf0cf395d57a34330ed",
+    "contentHash": "f376a7efa0cfe1f4c8fe7e6d890c1c80a7486c95f5352afc47d898d8c829b9b8",
+    "repoId": 1475588471,
+    "firstSeen": "2026-11-28T15:42:17.639Z"
   },
   "rickyking.agent-tasks@0.6.2": {
     "commit": "d9cd023486d76e41971379e851d71373446a1b7c",
