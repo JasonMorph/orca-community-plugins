@@ -2015,6 +2015,12 @@
     "repoId": 1473499544,
     "firstSeen": "2026-11-27T20:43:13.953Z"
   },
+  "devopsfortunato.auto-compact@0.1.0": {
+    "commit": "91e5fc9a12a0f004f14bb7715f3b1155a276771b",
+    "contentHash": "cc5a9aa2c407602d65525c15e65a0b05521a9d3c906115c0ff83de7be6f34c4f",
+    "repoId": 1476008552,
+    "firstSeen": "2026-11-28T21:42:37.329Z"
+  },
   "diegohonorio.painel-trabalho@0.3.0": {
     "commit": "37904fe3f0c41719f09185ed2f77728b62816903",
     "contentHash": "2b9733e9f8426f9a10403b29a250779fbf04987c709e628217385235c24f240d",
