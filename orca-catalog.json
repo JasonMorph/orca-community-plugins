@@ -2246,8 +2246,8 @@
       "ownerId": 13881665,
       "source": {
         "kind": "git",
-        "url": "https://github.com/addisflava/orca-llm-router.git",
-        "ref": "v1.3.49"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/addisflava/orca-llm-router/1.3.49"
       },
       "description": "Use all your subscriptions and API credits from any provider and coding plan on any agent in Orca, in one place, without leaving Orca. Features multi-key credential pools with smooth weighted rotation, priority tiers, routing different providers behind a single model name with seamless fallback, and",
       "categories": [
@@ -9665,8 +9665,8 @@
       "ownerId": 46677574,
       "source": {
         "kind": "git",
-        "url": "https://github.com/CarlosManuelDiaz/task-bridge.git",
-        "ref": "v0.3.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/carlosmanueldiaz/task-bridge/0.3.4"
       },
       "description": "Unified issue-to-worktree dispatcher for Linear, Jira, and Notion. Hydrates subtasks and Acceptance Criteria, auto-routes multi-repo workspaces via ticketPrefixes, reads CLAUDE.md/AGENTS.md guidelines, enforces Plan-First approval via tool hooks, monitors your In-Flight Fleet with Verify AC, In Revi",
       "categories": [
@@ -47512,8 +47512,8 @@
       "ownerId": 37824914,
       "source": {
         "kind": "git",
-        "url": "https://github.com/monarchmaisuriya/zinc-orca-theme.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/monarchmaisuriya/zinc-orca-theme/0.1.0"
       },
       "description": "Paseo's neutral Zinc dark palette adapted for Orca, with matching editor and terminal colors.",
       "categories": [
@@ -57174,13 +57174,88 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ricardogranar/orca-touch-bar.git",
-        "ref": "v0.1.4"
+        "ref": "v0.1.6"
       },
       "description": "Orca on the MacBook Pro Touch Bar: one tap for a new worktree, agent or terminal, search and dictation, and a bar that follows the tab on screen and tells you which agents need you.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.6",
+          "commit": "5d6c19bf7aa6d3437c723d81b26a196cd41a40ac",
+          "contentHash": "69b8e50cec961c41a058846213f94b7ad8dc9e59d747c20bb3e6b02614647bea",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Touch Bar for Orca",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Touch Bar: Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Touch Bar: Rebuild and restart"
+            },
+            {
+              "kind": "commands",
+              "name": "Touch Bar: Create a signing identity (keeps the Accessibility permission across updates)"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Touch Bar"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ricardogranar.touch-bar/c6bf02d8b65bb923.jpg",
+              "alt": "A MacBook Pro keyboard with Orca on its Touch Bar, and on its screen the list of MacBook Pro models it works on",
+              "sha256": "c6bf02d8b65bb923caddc0d515f2cbe808c2eb72858b2a15fd6d1c5fbf81d0d2",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ricardogranar.touch-bar/a6a8dfdaadd051dc.png",
+              "alt": "Touch Bar for Orca icon",
+              "sha256": "a6a8dfdaadd051dcbfc66d18790801b22f1a8020bbbdfa345cea57ef64f19cce",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ricardogranar.touch-bar/386e1e5f8ac001f5.jpg",
+                "alt": "The Touch Bar asking whether an agent may run a command, with No and Yes buttons",
+                "sha256": "386e1e5f8ac001f5e8a38e80376ce6d7e53f873ead5241dc94827a4d547af87c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ricardogranar.touch-bar/51c2cf4f96540872.jpg",
+                "alt": "The Touch Bar listing four agents with what each one is doing",
+                "sha256": "51c2cf4f96540872abf057d1d82891903c104286dcbfcaeec6d2206f760196db",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ricardogranar.touch-bar/9645c66d997aa75b.jpg",
+                "alt": "The Touch Bar in a diff, with previous change and next change buttons",
+                "sha256": "9645c66d997aa75be5529e151fa29379a2364b42101bd355a69e56170a562d73",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ricardogranar.touch-bar/30a15fd4a0fca0ef.jpg",
+                "alt": "The Touch Bar while dictating: a red stop button with a timer",
+                "sha256": "30a15fd4a0fca0ef27af4ae2fc9b66a0199f4e622e1378bd3f9c8d7df9444c22",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ricardogranar/orca-touch-bar",
+          "updatedAt": "2026-11-28T17:53:13+01:00"
+        },
         {
           "version": "0.1.4",
           "commit": "307f287610eb7de6d38c8c17a939b891dec93efc",
@@ -59623,15 +59698,110 @@
       "ownerId": 1515530,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rsedano/spotify-cd/1.3.0"
+        "url": "https://github.com/rsedano/spotify-cd.git",
+        "ref": "v1.4.0"
       },
-      "description": "Your Spotify music as a CD spinning in Orca's sidebar, with album art, song name, karaoke lyrics and playback controls. Ask any agent to play a song, and the sound comes out of your Mac.",
+      "description": "Your Spotify music as a CD spinning in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics and playback controls. Ask any agent to play a song, and the sound comes out of your Mac.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.4.0",
+          "commit": "1a088a94d29975174f1621f57678b3d4f6f7bf22",
+          "contentHash": "344d4f752daf36d5efc28c79bd5036d9708aadb36ebcf4d0f22fd08cf822d050",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "CD Player for Spotify",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "CD Player"
+            },
+            {
+              "kind": "commands",
+              "name": "CD Player for Spotify: Play or pause"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Spotify"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "spotify",
+              "detail": "http://127.0.0.1:39417/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rsedano.spotify-cd/3b057855c4a9ceea.jpg",
+              "alt": "A CD with album art spinning in the CD Player for Spotify panel, next to the headline Your music, spinning in Orca.",
+              "sha256": "3b057855c4a9ceea45fb3ef4b697645fb215d0070ad54394323143fe0bba7638",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rsedano.spotify-cd/4c9bd277b4c26f0a.png",
+              "alt": "CD Player for Spotify icon",
+              "sha256": "4c9bd277b4c26f0aef5dec0d9eaa0d2ea1562091beea56dd061588b2b73fba0b",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rsedano.spotify-cd/500611bb9d51d1b2.jpg",
+                "alt": "The panel playing a song: its name above a spinning CD printed with the album art, and previous, pause and next buttons.",
+                "sha256": "500611bb9d51d1b2f46bd4cb6b27566ab8f7f0ac8d4126ad45b3b080b65fc458",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/a5651076075fb734.jpg",
+                "alt": "Two panels with a glowing wave around the CD in the colors of each album cover.",
+                "sha256": "a5651076075fb7348d4bde21853064cfdcfd8ddb4d5a2d5bd7b9bc83adb1f653",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/7e23abab3190e872.jpg",
+                "alt": "The panel with lyrics under the CD; the line being sung fills in word by word in a color from the album art.",
+                "sha256": "7e23abab3190e87228652ff848868ebcbe8adee2a4aeb70ef9d8750a72abcb51",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/232827b347c89b6c.jpg",
+                "alt": "An agent prompt asking to play a song, the spotify_play tool answering, and the panel showing that song.",
+                "sha256": "232827b347c89b6c75356776caa800245d083d6bd3d9cbb1f69860b65ce44274",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/8adee31b24cf628d.jpg",
+                "alt": "Two panels: one playing on an iPhone with a Play on this Mac button, and one playing on this Mac.",
+                "sha256": "8adee31b24cf628da93ea09e2bb7ab14f25b8dac40e8a2bde904bdd4fd4c36f7",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/bbf1f61eefc8e279.jpg",
+                "alt": "The setup card in a light theme: create a Spotify app, add the redirect URI and paste the Client ID.",
+                "sha256": "bbf1f61eefc8e279b1d270d75b2f90c00ffba22dbcee94edce3ae95cab5e5891",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rsedano/spotify-cd",
+          "updatedAt": "2026-11-28T17:31:16+01:00"
+        },
         {
           "version": "1.3.0",
           "commit": "718e70420f32a36f567808f67893c5c1af9acd8e",

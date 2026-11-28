@@ -122,7 +122,7 @@
     },
     "addisflava/orca-llm-router": {
       "state": "listed",
-      "ref": "v1.3.49",
+      "ref": "refs/tags/addisflava/orca-llm-router/1.3.49",
       "plugins": [
         "addisflava.llm-router"
       ]
@@ -738,7 +738,7 @@
     },
     "carlosmanueldiaz/task-bridge": {
       "state": "listed",
-      "ref": "v0.3.4",
+      "ref": "refs/tags/carlosmanueldiaz/task-bridge/0.3.4",
       "plugins": [
         "carlosmanueldiaz.task-bridge"
       ]
@@ -1873,7 +1873,7 @@
         "ghxxaqtv.agy-dart-monitor"
       ],
       "update": {
-        "ref": "v0.3.1",
+        "ref": "v0.4.0",
         "reasons": [
           {
             "category": "under-review",
@@ -3273,7 +3273,7 @@
     },
     "monarchmaisuriya/zinc-orca-theme": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/monarchmaisuriya/zinc-orca-theme/0.1.0",
       "plugins": [
         "monarchmaisuriya.zinc"
       ]
@@ -3956,19 +3956,10 @@
     },
     "ricardogranar/orca-touch-bar": {
       "state": "listed",
-      "ref": "v0.1.4",
+      "ref": "v0.1.6",
       "plugins": [
         "ricardogranar.touch-bar"
-      ],
-      "update": {
-        "ref": "v0.1.5",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size"
-          }
-        ]
-      }
+      ]
     },
     "rickyking/orca-tasks": {
       "state": "listed",
@@ -4098,19 +4089,10 @@
     },
     "rsedano/spotify-cd": {
       "state": "listed",
-      "ref": "refs/tags/rsedano/spotify-cd/1.3.0",
+      "ref": "v1.4.0",
       "plugins": [
         "rsedano.spotify-cd"
-      ],
-      "update": {
-        "ref": "v1.4.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size"
-          }
-        ]
-      }
+      ]
     },
     "ruchkung/orca-textile": {
       "state": "listed",
