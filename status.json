@@ -122,7 +122,7 @@
     },
     "addisflava/orca-llm-router": {
       "state": "listed",
-      "ref": "v1.3.50",
+      "ref": "v1.3.51",
       "plugins": [
         "addisflava.llm-router"
       ]
