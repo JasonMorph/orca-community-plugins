@@ -2247,7 +2247,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/addisflava/orca-llm-router.git",
-        "ref": "v1.3.46"
+        "ref": "v1.3.49"
       },
       "description": "Use all your subscriptions and API credits from any provider and coding plan on any agent in Orca, in one place, without leaving Orca. Features multi-key credential pools with smooth weighted rotation, priority tiers, routing different providers behind a single model name with seamless fallback, and",
       "categories": [
@@ -2256,6 +2256,122 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.3.49",
+          "commit": "80f8907b8d2e7f6ed18ab44ade57c31319e966dd",
+          "contentHash": "0e57d157bf659282272d67101efa55549826bada5131535118bf788ef43777ee",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "LLM Router for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Orca LLM Router"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: gateway status"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: start sidecar"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: stop sidecar"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: restart sidecar"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: test providers"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "router:18080"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "agent:read",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/addisflava.llm-router/799ec8f03d513730.jpg",
+              "alt": "LLM Router for Orca cover with gateway overview and provider panels beside a short feature summary",
+              "sha256": "799ec8f03d513730144c8a83c8feebcd33ac34848521c48e56f2b20e0a02c387",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/addisflava.llm-router/c08a9eba6ad9af52.png",
+              "alt": "LLM Router for Orca icon",
+              "sha256": "c08a9eba6ad9af52a372810c5be0338212e4b6ee31d15744f05cbf35452efd41",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/addisflava.llm-router/db42611d50dc52bb.png",
+                "alt": "Orca LLM Router live overview dashboard showing active gateway, metrics, and agent endpoints",
+                "sha256": "db42611d50dc52bbd67b7e64a50296a54542dc3b5a834ed73dc46849343a157a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/b46aa5bf26d30e54.png",
+                "alt": "Orca LLM Router routing panel showing model aliases, fastest-first ranking, and live failover telemetry",
+                "sha256": "b46aa5bf26d30e540bc0cc29b173fc4e87b0d3520317426d3609e903aebc7534",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/92bfe430175dc036.png",
+                "alt": "Orca LLM Router live request log showing query filtering and automatic failover retries resolving to 200 OK",
+                "sha256": "92bfe430175dc036dd1394bd9a60a116af39af7f729b2bdc90c79b569fe87f7d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/3cd493af420187b3.png",
+                "alt": "Orca LLM Router providers panel showing multi-provider configuration, key pools, and model discovery",
+                "sha256": "3cd493af420187b38c92980099460cc2f4bd64cf3d06f1664b59876aac4b37e5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/2f8c0cc9fcc4e129.png",
+                "alt": "Interactive route target editor filtering 360+ models across providers with drag-and-drop order",
+                "sha256": "2f8c0cc9fcc4e1291f3fb6ae141c2dcfec8d5e51c10e60bb3c04e187d0e4b395",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/60f2ccbc766cc2cd.png",
+                "alt": "Orca LLM Router agents tab with one-click routing toggles for 45+ supported coding agents",
+                "sha256": "60f2ccbc766cc2cdec65f375902f7ad68c20471265d89cfa1d1d4bd0e86dfa17",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/addisflava/orca-llm-router",
+          "updatedAt": "2026-11-28T19:21:45+03:00"
+        },
         {
           "version": "1.3.46",
           "commit": "b203e8e6b7f89a8a00e72ac6c3510edb6faae99b",
@@ -2719,122 +2835,6 @@
           "license": "MIT",
           "repository": "https://github.com/addisflava/orca-llm-router",
           "updatedAt": "2026-11-27T06:40:49+03:00"
-        },
-        {
-          "version": "1.3.42",
-          "commit": "ac1db4aceb0cfec1e3d46888059ddeeb3fa48061",
-          "contentHash": "c9aa7ba87a93e7e50ae9ccaa481d8deb41c2188a1679d6d14415d83a167bda16",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "LLM Router for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Orca LLM Router"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: gateway status"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: start sidecar"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: stop sidecar"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: restart sidecar"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: test providers"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "router:18080"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "secrets:own",
-            "agent:read",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/addisflava.llm-router/799ec8f03d513730.jpg",
-              "alt": "LLM Router for Orca cover with gateway overview and provider panels beside a short feature summary",
-              "sha256": "799ec8f03d513730144c8a83c8feebcd33ac34848521c48e56f2b20e0a02c387",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/addisflava.llm-router/c08a9eba6ad9af52.png",
-              "alt": "LLM Router for Orca icon",
-              "sha256": "c08a9eba6ad9af52a372810c5be0338212e4b6ee31d15744f05cbf35452efd41",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/addisflava.llm-router/db42611d50dc52bb.png",
-                "alt": "Orca LLM Router live overview dashboard showing active gateway, metrics, and agent endpoints",
-                "sha256": "db42611d50dc52bbd67b7e64a50296a54542dc3b5a834ed73dc46849343a157a",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/b46aa5bf26d30e54.png",
-                "alt": "Orca LLM Router routing panel showing model aliases, fastest-first ranking, and live failover telemetry",
-                "sha256": "b46aa5bf26d30e540bc0cc29b173fc4e87b0d3520317426d3609e903aebc7534",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/92bfe430175dc036.png",
-                "alt": "Orca LLM Router live request log showing query filtering and automatic failover retries resolving to 200 OK",
-                "sha256": "92bfe430175dc036dd1394bd9a60a116af39af7f729b2bdc90c79b569fe87f7d",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/3cd493af420187b3.png",
-                "alt": "Orca LLM Router providers panel showing multi-provider configuration, key pools, and model discovery",
-                "sha256": "3cd493af420187b38c92980099460cc2f4bd64cf3d06f1664b59876aac4b37e5",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/2f8c0cc9fcc4e129.png",
-                "alt": "Interactive route target editor filtering 360+ models across providers with drag-and-drop order",
-                "sha256": "2f8c0cc9fcc4e1291f3fb6ae141c2dcfec8d5e51c10e60bb3c04e187d0e4b395",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/60f2ccbc766cc2cd.png",
-                "alt": "Orca LLM Router agents tab with one-click routing toggles for 45+ supported coding agents",
-                "sha256": "60f2ccbc766cc2cdec65f375902f7ad68c20471265d89cfa1d1d4bd0e86dfa17",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/addisflava/orca-llm-router",
-          "updatedAt": "2026-11-27T05:44:33+03:00"
         }
       ]
     },
@@ -9665,8 +9665,8 @@
       "ownerId": 46677574,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/carlosmanueldiaz/task-bridge/0.3.3"
+        "url": "https://github.com/CarlosManuelDiaz/task-bridge.git",
+        "ref": "v0.3.4"
       },
       "description": "Unified issue-to-worktree dispatcher for Linear, Jira, and Notion. Hydrates subtasks and Acceptance Criteria, auto-routes multi-repo workspaces via ticketPrefixes, reads CLAUDE.md/AGENTS.md guidelines, enforces Plan-First approval via tool hooks, monitors your In-Flight Fleet with Verify AC, In Revi",
       "categories": [
@@ -9676,6 +9676,112 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.3.4",
+          "commit": "19ca26f1db8a59ea68e47ab6c990117e6114ed8a",
+          "contentHash": "d75bc32f993c05af07d9399c446da1890598e862cd28e48c0cdfc134a56a3b62",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.256",
+          "name": "Task Bridge (Linear, Jira & Notion)",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Task Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Task Bridge: Sync Tickets (Linear, Jira & Notion)"
+            },
+            {
+              "kind": "commands",
+              "name": "Task Bridge: Move Active Workspace Ticket to In Review"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+Y",
+              "detail": "taskBridge.sync"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "No linked ticket"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/carlosmanueldiaz.task-bridge/3e703120b25c60c7.png",
+              "alt": "Task Bridge — Linear, Jira, and Notion to Orca worktrees with CLAUDE.md guidelines, Plan-First Lock, Fleet monitoring, and comment feedback.",
+              "sha256": "3e703120b25c60c7e4267eec9f91376b089c34481a83c9b81846b2e3d05bd88b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/carlosmanueldiaz.task-bridge/06ec5f4d32af93e4.png",
+              "alt": "Task Bridge (Linear, Jira & Notion) icon",
+              "sha256": "06ec5f4d32af93e449cf18eb053a6440e424b163fbee980a42674f7b5d169396",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/carlosmanueldiaz.task-bridge/cdca6c085e37561a.png",
+                "alt": "In-Flight Fleet monitoring, CLAUDE.md guidelines, custom branch profiles, Plan-First Execution Gate, and comment feedback loop in dark mode.",
+                "sha256": "cdca6c085e37561a93a89cc6e3e2c6c3f2cdadbd11f5f17569dd4605a213a6f4",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/carlosmanueldiaz.task-bridge/a61ff877500c5fef.png",
+                "alt": "English DEMO queue and workbench view in dark mode showing scope filters, parent/child issues, and sanitized agent prompt preview.",
+                "sha256": "a61ff877500c5feff045bd787d93799a1e4bb766cb0dacfe0b9a733cdd646fac",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/carlosmanueldiaz.task-bridge/2ce54c8c5c502006.png",
+                "alt": "Task Bridge Add & Connect provider setup, multi-repo prefix routing, Verify AC, Done/In Review transitions, and Fleet Clear Finished / Remove cleanup.",
+                "sha256": "2ce54c8c5c50200642559e9c09c2100917a346e2e6de601e0a14e77d8bcc57f8",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/carlosmanueldiaz.task-bridge/ff262d219a23b11b.png",
+                "alt": "English DEMO queue and workbench view in light mode showing scope filters, parent/child issues, and sanitized agent prompt preview.",
+                "sha256": "ff262d219a23b11b98a612bf35e07a45a820882aaf53bd8d4609322b34e4de63",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/CarlosManuelDiaz/task-bridge",
+          "updatedAt": "2026-11-28T17:34:24+01:00"
+        },
         {
           "version": "0.3.3",
           "commit": "de04939b5cffb6bdf5b08acd2cd6766b54af303c",
@@ -10099,112 +10205,6 @@
           "license": "MIT",
           "repository": "https://github.com/CarlosManuelDiaz/task-bridge",
           "updatedAt": "2026-11-16T13:35:33+01:00"
-        },
-        {
-          "version": "0.1.1",
-          "commit": "6dde9c05ce7c90d770eed7330cd3b94e0bd995a9",
-          "contentHash": "2cff30b0a6a00ea67292cb7002384ba99668e418659cd3943c461bbe31bcbaf7",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Task Bridge (Linear, Jira & Notion)",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Task Bridge"
-            },
-            {
-              "kind": "commands",
-              "name": "Task Bridge: Sync Tickets (Linear, Jira & Notion)"
-            },
-            {
-              "kind": "commands",
-              "name": "Task Bridge: Move Active Workspace Ticket to In Review"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.prompt.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+Y",
-              "detail": "taskBridge.sync"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "No linked ticket"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "secrets:own",
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "agent:launch",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/carlosmanueldiaz.task-bridge/3e703120b25c60c7.png",
-              "alt": "Task Bridge — Linear, Jira, and Notion to Orca worktrees with CLAUDE.md guidelines, Plan-First Lock, Fleet monitoring, and comment feedback.",
-              "sha256": "3e703120b25c60c7e4267eec9f91376b089c34481a83c9b81846b2e3d05bd88b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/carlosmanueldiaz.task-bridge/06ec5f4d32af93e4.png",
-              "alt": "Task Bridge (Linear, Jira & Notion) icon",
-              "sha256": "06ec5f4d32af93e449cf18eb053a6440e424b163fbee980a42674f7b5d169396",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/carlosmanueldiaz.task-bridge/cdca6c085e37561a.png",
-                "alt": "In-Flight Fleet monitoring, CLAUDE.md guidelines, custom branch profiles, Plan-First Execution Gate, and comment feedback loop in dark mode.",
-                "sha256": "cdca6c085e37561a93a89cc6e3e2c6c3f2cdadbd11f5f17569dd4605a213a6f4",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/carlosmanueldiaz.task-bridge/a61ff877500c5fef.png",
-                "alt": "English DEMO queue and workbench view in dark mode showing scope filters, parent/child issues, and sanitized agent prompt preview.",
-                "sha256": "a61ff877500c5feff045bd787d93799a1e4bb766cb0dacfe0b9a733cdd646fac",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/carlosmanueldiaz.task-bridge/2ce54c8c5c502006.png",
-                "alt": "Task Bridge Add & Connect provider setup, multi-repo prefix routing, Verify AC, Done/In Review transitions, and Fleet Clear Finished / Remove cleanup.",
-                "sha256": "2ce54c8c5c50200642559e9c09c2100917a346e2e6de601e0a14e77d8bcc57f8",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/carlosmanueldiaz.task-bridge/ff262d219a23b11b.png",
-                "alt": "English DEMO queue and workbench view in light mode showing scope filters, parent/child issues, and sanitized agent prompt preview.",
-                "sha256": "ff262d219a23b11b98a612bf35e07a45a820882aaf53bd8d4609322b34e4de63",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/CarlosManuelDiaz/task-bridge",
-          "updatedAt": "2026-11-15T15:25:51+01:00"
         }
       ]
     },
@@ -47508,6 +47508,43 @@
       ]
     },
     {
+      "id": "monarchmaisuriya.zinc",
+      "ownerId": 37824914,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/monarchmaisuriya/zinc-orca-theme.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Paseo's neutral Zinc dark palette adapted for Orca, with matching editor and terminal colors.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "a8967ad2c5e8a3040e6c3bcbd8668f57b4eee09c",
+          "contentHash": "16587b8c41c326136915e9a52c11bddd8be4af2245df1f0ecd424a87c2a1103a",
+          "execution": "data",
+          "minimumOrca": "1.4.281",
+          "name": "Zinc",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Zinc"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Zinc"
+            }
+          ],
+          "license": "Apache-2.0",
+          "repository": "https://github.com/monarchmaisuriya/zinc-orca-theme",
+          "updatedAt": "2026-11-28T21:42:02+05:30"
+        }
+      ]
+    },
+    {
       "id": "moseoh.git-history",
       "ownerId": 45132207,
       "source": {
@@ -82868,8 +82905,8 @@
       "ownerId": 8830451,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yoshhiide/orca-plugin-session-board.git",
-        "ref": "v0.2.15"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yoshhiide/orca-plugin-session-board/0.2.15"
       },
       "description": "Track Bot work and regular Orca sessions together in the sidebar.",
       "categories": [

@@ -122,19 +122,10 @@
     },
     "addisflava/orca-llm-router": {
       "state": "listed",
-      "ref": "v1.3.46",
+      "ref": "v1.3.49",
       "plugins": [
         "addisflava.llm-router"
-      ],
-      "update": {
-        "ref": "v1.3.48",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "adiityaastr/mint-chibi-coding": {
       "state": "listed",
@@ -747,7 +738,7 @@
     },
     "carlosmanueldiaz/task-bridge": {
       "state": "listed",
-      "ref": "refs/tags/carlosmanueldiaz/task-bridge/0.3.3",
+      "ref": "v0.3.4",
       "plugins": [
         "carlosmanueldiaz.task-bridge"
       ]
@@ -1880,7 +1871,16 @@
       "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.2.1",
       "plugins": [
         "ghxxaqtv.agy-dart-monitor"
-      ]
+      ],
+      "update": {
+        "ref": "v0.3.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "gino8080/orca-git-overview": {
       "state": "listed",
@@ -3271,6 +3271,13 @@
         "momokun7.3d-viewer"
       ]
     },
+    "monarchmaisuriya/zinc-orca-theme": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "monarchmaisuriya.zinc"
+      ]
+    },
     "mortik/orca-dev-server": {
       "state": "rejected",
       "ref": "v0.1.1",
@@ -3952,7 +3959,16 @@
       "ref": "v0.1.4",
       "plugins": [
         "ricardogranar.touch-bar"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.5",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "rickyking/orca-tasks": {
       "state": "listed",
@@ -4085,7 +4101,16 @@
       "ref": "refs/tags/rsedano/spotify-cd/1.3.0",
       "plugins": [
         "rsedano.spotify-cd"
-      ]
+      ],
+      "update": {
+        "ref": "v1.4.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "ruchkung/orca-textile": {
       "state": "listed",
@@ -5493,7 +5518,7 @@
     },
     "yoshhiide/orca-plugin-session-board": {
       "state": "listed",
-      "ref": "v0.2.15",
+      "ref": "refs/tags/yoshhiide/orca-plugin-session-board/0.2.15",
       "plugins": [
         "yoshhiide.session-board"
       ],
