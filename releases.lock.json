@@ -2399,6 +2399,12 @@
     "repoId": 1473911070,
     "firstSeen": "2026-11-27T07:42:51.937Z"
   },
+  "durumari-cloud.durumari-context@0.2.0": {
+    "commit": "81ba47780fbf79dae12012bd0e026f5362d889ea",
+    "contentHash": "237c9a81a92dd352989e70049cee7edcbd0e79e2e20f5d27e75c1dfa47633670",
+    "repoId": 1474342679,
+    "firstSeen": "2026-11-29T23:42:55.756Z"
+  },
   "dwenking.commit-file-tree@0.1.2": {
     "commit": "0b6c27486da863e797a338b53f802c42f70a0d00",
     "contentHash": "08b6ffd23501f03b8255c2320b30622454ea35af708283d75342bac6d13bba76",
@@ -4577,6 +4583,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-11-29T19:42:22.372Z"
   },
+  "lazy9sascha.p-999k@0.2.5": {
+    "commit": "ff7ee53feb71ee814b7af4130f3c1e96329bf3c2",
+    "contentHash": "7f2251d7348475efbfefdabecfcd4db9de4ce9bd73767cd3a49ef49c578da467",
+    "repoId": 1462856636,
+    "firstSeen": "2026-11-29T23:42:55.756Z"
+  },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",
     "contentHash": "ad39432b62b1eb7a49d346b59c53c0c0685d9c1cdd87c3c22b6b45a6762861c6",
@@ -4840,6 +4852,12 @@
     "contentHash": "1a5b2beeea445f3e90f038f3886b700454a8fd25de0e876ac37cac29b38cf3f1",
     "repoId": 1472777845,
     "firstSeen": "2026-11-26T10:17:39.403Z"
+  },
+  "marciusmcflay.antigravity-usage@0.1.0": {
+    "commit": "7b7b5c92adee59fe25d2b51a3a7f6700c6445a50",
+    "contentHash": "fd8522a53dd3faab0d03b82136b4037e79e961d0839a9bbe006b0cf65a2f3442",
+    "repoId": 1477155981,
+    "firstSeen": "2026-11-29T23:42:55.756Z"
   },
   "marco-calderon.nord-midnight-theme@1.3.0": {
     "commit": "883afdcafe829d499574b00d87b131335af90458",

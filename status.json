@@ -919,7 +919,7 @@
     },
     "clemencechee/orca-board": {
       "state": "rejected",
-      "ref": "v0.4.2",
+      "ref": "v0.4.3",
       "reasons": [
         {
           "category": "reserved-name",
@@ -1334,6 +1334,13 @@
       "ref": "refs/tags/dungnt95/orca-flexoki-theme/1.4.1",
       "plugins": [
         "dungnt95.flexoki-theme"
+      ]
+    },
+    "durumari-cloud/orca-durumari-context": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "durumari-cloud.durumari-context"
       ]
     },
     "dwenking/commit-file-tree": {
@@ -2847,7 +2854,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.4",
+      "ref": "v0.2.5",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3132,6 +3139,13 @@
         "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
       ]
     },
+    "marciusmcflay/antigravity-usage": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "marciusmcflay.antigravity-usage"
+      ]
+    },
     "marco-calderon/nord-midnight-orca-theme": {
       "state": "listed",
       "ref": "refs/tags/marco-calderon/nord-midnight-orca-theme/1.4.2",
@@ -3362,7 +3376,7 @@
     },
     "mnm-matin/threadex": {
       "state": "rejected",
-      "ref": "v0.20.1",
+      "ref": "v0.20.3",
       "reasons": [
         {
           "category": "under-review",

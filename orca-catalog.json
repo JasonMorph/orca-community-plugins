@@ -21139,6 +21139,42 @@
       ]
     },
     {
+      "id": "durumari-cloud.durumari-context",
+      "ownerId": 342318185,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/durumari-cloud/orca-durumari-context.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Browse and search your Durumari Context from the sidebar: clouds, spaces and documents. Sign in with your Durumari account in the browser.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "81ba47780fbf79dae12012bd0e026f5362d889ea",
+          "contentHash": "237c9a81a92dd352989e70049cee7edcbd0e79e2e20f5d27e75c1dfa47633670",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Durumari Context",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Durumari Context"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/durumari-cloud/orca-durumari-context",
+          "updatedAt": "2026-11-30T08:33:04+09:00"
+        }
+      ]
+    },
+    {
       "id": "dwenking.commit-file-tree",
       "ownerId": 53037214,
       "source": {
@@ -41272,8 +41308,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.4",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.2.5",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -41281,6 +41317,27 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.5",
+          "commit": "ff7ee53feb71ee814b7af4130f3c1e96329bf3c2",
+          "contentHash": "7f2251d7348475efbfefdabecfcd4db9de4ce9bd73767cd3a49ef49c578da467",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-11-30T08:23:58+09:00"
+        },
         {
           "version": "0.2.4",
           "commit": "5e16f6b36abc738699ef977d63489e7b252dfb2a",
@@ -44313,6 +44370,50 @@
           "license": "GPL-3.0",
           "repository": "https://github.com/marcelofrau/orca-markdown-themes",
           "updatedAt": "2026-11-26T08:06:44+01:00"
+        }
+      ]
+    },
+    {
+      "id": "marciusmcflay.antigravity-usage",
+      "ownerId": 2756956,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/MarciusMcflay/antigravity-usage.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Mostra a cota de uso do Antigravity no rodapé e em um painel lateral com grupos de modelos e tempo de reset.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "7b7b5c92adee59fe25d2b51a3a7f6700c6445a50",
+          "contentHash": "fd8522a53dd3faab0d03b82136b4037e79e961d0839a9bbe006b0cf65a2f3442",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Alternar painel de cota do Antigravity"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG —"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/MarciusMcflay/antigravity-usage",
+          "updatedAt": "2026-11-29T20:28:00-03:00"
         }
       ]
     },
