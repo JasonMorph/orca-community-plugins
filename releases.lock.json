@@ -8411,6 +8411,12 @@
     "repoId": 1447092122,
     "firstSeen": "2026-11-05T14:40:06.953Z"
   },
+  "vale-c.theme-studio@0.1.0": {
+    "commit": "4e3535395e35b0b07d9e63c7452c55fcdb5b5fc5",
+    "contentHash": "889d57457f2f2d3ff2d02b1e0c26dc704f9a0076c8fe2f3c156ac8f48bc48f68",
+    "repoId": 1476632905,
+    "firstSeen": "2026-11-29T13:14:58.717Z"
+  },
   "vale-c.tokyonight@1.0.0": {
     "commit": "3ccaf7f552a25f99250df4d0092744645982a7d4",
     "contentHash": "c9f63fde0b0d0326cb25d84401da6922e69ce7ee750c6a1eb26905d20c8177e4",
