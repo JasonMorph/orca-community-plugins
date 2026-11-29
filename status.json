@@ -1889,7 +1889,7 @@
     },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
-      "ref": "v0.4.1",
+      "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.1",
       "plugins": [
         "ghxxaqtv.agy-dart-monitor"
       ]
@@ -3204,6 +3204,16 @@
       "ref": "refs/tags/mike623/kanagawa-orca-theme/0.1.0",
       "plugins": [
         "mike623.kanagawa-theme"
+      ]
+    },
+    "mingi6292/orca-emulator-panel": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "licence",
+          "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+        }
       ]
     },
     "miragon/orca-modelers": {
