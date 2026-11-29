@@ -70698,6 +70698,42 @@
       ]
     },
     {
+      "id": "surferhalo.opencode-theme",
+      "ownerId": 11332464,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/surferHalo/OrcaOpencodeTheme.git",
+        "ref": "v0.1.0"
+      },
+      "description": "OpenCode TUI's New and Classic dark palettes for Orca, tuned for the native Agent Chat: amber bold, green inline code, cyan links and OpenCode diff colors.",
+      "categories": [
+        "themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
+          "contentHash": "c55d718f41ab59be3fa4ff11948258def2540c99c2a7109e42466523bb0de8a9",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "OpenCode Theme",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "OpenCode New Dark"
+            },
+            {
+              "kind": "themes",
+              "name": "OpenCode Classic Dark"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/surferHalo/OrcaOpencodeTheme",
+          "updatedAt": "2026-11-29T12:30:08+08:00"
+        }
+      ]
+    },
+    {
       "id": "syharipf.antigravity-rotator",
       "ownerId": 154748261,
       "source": {
@@ -83910,8 +83946,8 @@
       "ownerId": 8709587,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohangwak/orca-agy-quota-mirror.git",
-        "ref": "v0.1.7"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.7"
       },
       "description": "Shows Antigravity (agy) usage in Orca without running agy or using your Google login. It only reads what agy passes to its own documented status line. No network requests. Not affiliated with Google. Google hasn't said if it allows this, so risk may not be zero. For more detail, check the README.",
       "categories": [

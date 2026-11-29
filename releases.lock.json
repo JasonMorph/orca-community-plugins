@@ -7691,6 +7691,12 @@
     "repoId": 1448256207,
     "firstSeen": "2026-11-18T08:18:52.219Z"
   },
+  "surferhalo.opencode-theme@0.1.0": {
+    "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
+    "contentHash": "c55d718f41ab59be3fa4ff11948258def2540c99c2a7109e42466523bb0de8a9",
+    "repoId": 1476232486,
+    "firstSeen": "2026-11-29T06:24:36.059Z"
+  },
   "syharipf.antigravity-rotator@1.0.0": {
     "commit": "8f3e60b15cadd7e4d0cd116baf170aeb4964c0bb",
     "contentHash": "aa5fb1bd5bf18eabe8917e2ff6bb82f34e7562921ac1b7a1fcaf11ecec4f3c60",
