@@ -68265,8 +68265,8 @@
       "ownerId": 198209872,
       "source": {
         "kind": "git",
-        "url": "https://github.com/sjlee42/seasons.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sjlee42/seasons/0.1.3"
       },
       "description": "Four light themes, one for each season, with matching terminal palettes.",
       "categories": [
