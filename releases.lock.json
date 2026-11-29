@@ -2633,6 +2633,12 @@
     "repoId": 1459947554,
     "firstSeen": "2026-11-22T11:42:26.139Z"
   },
+  "erom.agent-network@0.3.1": {
+    "commit": "419b572638c51670e1408b70c24da29424d3a9de",
+    "contentHash": "0ea7086778fcc555874aaccbf9de55fadf14d69aad8fbacb12e00c126e275fa4",
+    "repoId": 1459947554,
+    "firstSeen": "2026-11-29T18:42:31.203Z"
+  },
   "erom.agent-profiles@2.0.6": {
     "commit": "ee2fec9e24f77fba99194598c7fe862b8523c10a",
     "contentHash": "c3641ac6ef1387b57cef1d23dcfb468d49baa6d30499afe7a30cb1e09267a47d",
