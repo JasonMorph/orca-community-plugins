@@ -26794,6 +26794,49 @@
       ]
     },
     {
+      "id": "fbqweasd.antigravity-usage",
+      "ownerId": 31226525,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Status-bar quota meter for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
+      "categories": [
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
+          "contentHash": "7608b9ed0e4d2cca6c1ebd0fcf8d535ca47f3e220baafb82d63e288a224909bf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.280",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Antigravity: Refresh usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Show quota details"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG ..."
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
+          "updatedAt": "2026-11-29T11:28:40+09:00"
+        }
+      ]
+    },
+    {
       "id": "feifeifeimoon.neo-brutalism",
       "ownerId": 26476500,
       "source": {
@@ -33623,8 +33666,8 @@
       "ownerId": 103128282,
       "source": {
         "kind": "git",
-        "url": "https://github.com/icaceresc/b-side.git",
-        "ref": "v2.5.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/icaceresc/b-side/2.5.1"
       },
       "description": "Your own music collection in Orca, on your PC or in your OneDrive: browse, search and play it with synced lyrics and three skins, or let any agent be your DJ. Windows only; plays through AIMP (free).",
       "categories": [
@@ -68153,6 +68196,113 @@
           "license": "MIT",
           "repository": "https://github.com/SimplyCreateCode/projects-sessions-sidebar",
           "updatedAt": "2026-11-21T21:02:39+01:00"
+        }
+      ]
+    },
+    {
+      "id": "sjlee42.seasons",
+      "ownerId": 198209872,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/sjlee42/seasons.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Four light themes, one for each season, drawn from film-still palettes, with matching terminal palettes.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "228c2979409b05e9910ae14f63c117d74e436540",
+          "contentHash": "68d0a78c1510f5e274ca1f227596b2c605586054ab80cceee163cff0aad21e27",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Seasons",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Seasons · Spring Meadow"
+            },
+            {
+              "kind": "themes",
+              "name": "Seasons · Summer Evening"
+            },
+            {
+              "kind": "themes",
+              "name": "Seasons · Autumn Field"
+            },
+            {
+              "kind": "themes",
+              "name": "Seasons · Winter Snowfield"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Spring Meadow"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Summer Evening"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Autumn Field"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Winter Snowfield"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/sjlee42.seasons/e131576b2b512739.jpg",
+              "alt": "Seasons cover: one Orca window sliced into Spring Meadow, Summer Evening, Autumn Field and Winter Snowfield, with each theme's accent colours",
+              "sha256": "e131576b2b512739c6f60bc4268b64c326194f4f621fb3d921f21148c8a0bc01",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/sjlee42.seasons/70b22a43cdf79784.jpg",
+                "alt": "Spring Meadow in Orca: TypeScript in the editor above a terminal with test and git output",
+                "sha256": "70b22a43cdf79784aef9edf926d0ab174ad3cede4540cd52da475d620aa0df9a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/sjlee42.seasons/c8e3539d4634cc0a.jpg",
+                "alt": "Summer Evening in Orca: TypeScript in the editor above a terminal with test and git output",
+                "sha256": "c8e3539d4634cc0acde62958a6631fc190f9b6d4ade5dac346bf9b84b8c83ba0",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/sjlee42.seasons/fccf6eb82402bf09.jpg",
+                "alt": "Autumn Field in Orca: TypeScript in the editor above a terminal with test and git output",
+                "sha256": "fccf6eb82402bf09e51e23dd48445aa68254f8c78e21472650f1059c67212b71",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/sjlee42.seasons/6712782c5196eed3.jpg",
+                "alt": "Winter Snowfield in Orca: TypeScript in the editor above a terminal with test and git output",
+                "sha256": "6712782c5196eed3a4b5c46ff73c7438dea5342abab8beed8b88b9efb9a35ff1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/sjlee42.seasons/c223cd2ac38597cd.png",
+                "alt": "The 16 terminal colours of each Seasons theme, normal and bright, beside a sample prompt",
+                "sha256": "c223cd2ac38597cda50187152208decc039d15acf33942f8cd1a3b80263c6b49",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/sjlee42/seasons",
+          "updatedAt": "2026-11-29T11:35:22+09:00"
         }
       ]
     },

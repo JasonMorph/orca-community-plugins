@@ -1692,6 +1692,13 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "fbqweasd/orca-antigravity-usage": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "fbqweasd.antigravity-usage"
+      ]
+    },
     "feifeifeimoon/orca-neo-brutalism": {
       "state": "listed",
       "ref": "refs/tags/feifeifeimoon/orca-neo-brutalism/1.0.0",
@@ -2267,7 +2274,7 @@
     },
     "icaceresc/b-side": {
       "state": "listed",
-      "ref": "v2.5.1",
+      "ref": "refs/tags/icaceresc/b-side/2.5.1",
       "plugins": [
         "icaceresc.b-side"
       ]
@@ -4535,6 +4542,13 @@
           "category": "under-review",
           "detail": "code"
         }
+      ]
+    },
+    "sjlee42/seasons": {
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "sjlee42.seasons"
       ]
     },
     "sks-other/orca-dsh-web": {

@@ -2891,6 +2891,12 @@
     "repoId": 1470289922,
     "firstSeen": "2026-11-24T15:17:26.118Z"
   },
+  "fbqweasd.antigravity-usage@0.1.0": {
+    "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
+    "contentHash": "7608b9ed0e4d2cca6c1ebd0fcf8d535ca47f3e220baafb82d63e288a224909bf",
+    "repoId": 1476184864,
+    "firstSeen": "2026-11-29T02:42:30.766Z"
+  },
   "feifeifeimoon.neo-brutalism@1.0.0": {
     "commit": "c504db1878ac0b35921b4283793ccd34cb01a44c",
     "contentHash": "8339cd797912cbb0cb55688e58354a2f756d23161caf1dce7e0d20b9b5e1f661",
@@ -7360,6 +7366,12 @@
     "contentHash": "ccc986cb1389d0863f60d069c469ceee6eb2b1b41ce8bfc23fbac2c7e24fdf55",
     "repoId": 1466911137,
     "firstSeen": "2026-11-21T20:15:38.162Z"
+  },
+  "sjlee42.seasons@0.1.1": {
+    "commit": "228c2979409b05e9910ae14f63c117d74e436540",
+    "contentHash": "68d0a78c1510f5e274ca1f227596b2c605586054ab80cceee163cff0aad21e27",
+    "repoId": 1476182109,
+    "firstSeen": "2026-11-29T02:42:30.766Z"
   },
   "sks-other.dsh-web@0.5.0": {
     "commit": "421d4ffdc681def6f6b60af5caec41328bedad83",
