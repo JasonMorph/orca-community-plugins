@@ -26798,8 +26798,8 @@
       "ownerId": 31226525,
       "source": {
         "kind": "git",
-        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.2.0"
       },
       "description": "Status-bar quota meter and usage panel for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
       "categories": [
@@ -33699,8 +33699,8 @@
       "ownerId": 103128282,
       "source": {
         "kind": "git",
-        "url": "https://github.com/icaceresc/b-side.git",
-        "ref": "v2.5.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/icaceresc/b-side/2.5.2"
       },
       "description": "Listen to and manage your own music collection from Orca while you build with agents. On your PC or in your OneDrive, with synced lyrics, three skins and a DJ any agent can drive; Windows only, it plays through AIMP (free).",
       "categories": [
@@ -83786,8 +83786,8 @@
       "ownerId": 8709587,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohangwak/orca-agy-quota-mirror.git",
-        "ref": "v0.1.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.5"
       },
       "description": "Shows Antigravity (agy) usage in Orca without running agy or using your Google login. It only reads what agy sends to its own documented status line. No network requests. Not affiliated with Google. Worried about account flags? See the README.",
       "categories": [

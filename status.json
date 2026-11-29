@@ -1694,7 +1694,7 @@
     },
     "fbqweasd/orca-antigravity-usage": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.2.0",
       "plugins": [
         "fbqweasd.antigravity-usage"
       ]
@@ -2274,7 +2274,7 @@
     },
     "icaceresc/b-side": {
       "state": "listed",
-      "ref": "v2.5.2",
+      "ref": "refs/tags/icaceresc/b-side/2.5.2",
       "plugins": [
         "icaceresc.b-side"
       ]
@@ -5516,7 +5516,7 @@
     },
     "yohangwak/orca-agy-quota-mirror": {
       "state": "listed",
-      "ref": "v0.1.5",
+      "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.5",
       "plugins": [
         "yohangwak.agy-quota-mirror"
       ]
