@@ -26799,13 +26799,46 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
-      "description": "Status-bar quota meter for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
+      "description": "Status-bar quota meter and usage panel for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
       "categories": [
+        "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "108784eab8783cc1d15ff93ad2a80802b90534a3",
+          "contentHash": "28f890ceacca08f75390292779be8dfe8693bde65f13418a44822d393b361f2c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.280",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Refresh usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Show quota details"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG ..."
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
+          "updatedAt": "2026-11-29T12:07:32+09:00"
+        },
         {
           "version": "0.1.0",
           "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
@@ -33666,15 +33699,111 @@
       "ownerId": 103128282,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/icaceresc/b-side/2.5.1"
+        "url": "https://github.com/icaceresc/b-side.git",
+        "ref": "v2.5.2"
       },
-      "description": "Your own music collection in Orca, on your PC or in your OneDrive: browse, search and play it with synced lyrics and three skins, or let any agent be your DJ. Windows only; plays through AIMP (free).",
+      "description": "Listen to and manage your own music collection from Orca while you build with agents. On your PC or in your OneDrive, with synced lyrics, three skins and a DJ any agent can drive; Windows only, it plays through AIMP (free).",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "2.5.2",
+          "commit": "d1356d23b7e1e30e9dfb560937b71ba7e600a4a8",
+          "contentHash": "a7790e4383f7b075e4dba11e58f70ae7b7e20b962bb851148820086d502ebc3d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "B-Side",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "B-Side"
+            },
+            {
+              "kind": "commands",
+              "name": "B-Side: Play or pause"
+            },
+            {
+              "kind": "commands",
+              "name": "B-Side: Next track"
+            },
+            {
+              "kind": "commands",
+              "name": "B-Side: Previous track"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "B-Side"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "b-side",
+              "detail": "http://127.0.0.1:47729/mcp"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/icaceresc.b-side/4496fa862e546bc7.webp",
+              "alt": "B-Side's three skins fanned out, Cassette, Vinyl and CD, each playing a demo track with synced lyrics, beside the words \"Your music library, in Orca's sidebar\"",
+              "sha256": "4496fa862e546bc7e329fb0d7567236ccce4555b7256ff64ff285d315d7da5e9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/icaceresc.b-side/542dd2d2b5615341.png",
+              "alt": "B-Side icon",
+              "sha256": "542dd2d2b5615341ef57b5f52660fd64274fbbba8138741512f39c8e0ca4fc7b",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/icaceresc.b-side/63ad9e8e8da413a2.webp",
+                "alt": "The panel dragged wide: a grid of demo albums beside Playing with synced lyrics",
+                "sha256": "63ad9e8e8da413a2f277ccbba3937d39dc05204f90c7c549682e028ec1e6e368",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/6ab97a50b6d4fdbc.webp",
+                "alt": "Three panels: a sign-in code to approve at microsoft.com/link, a connected OneDrive folder with 412 demo tracks, and the library playing a demo track",
+                "sha256": "6ab97a50b6d4fdbc5e996a11d41ccfc7e9f6d1d6a544d8d1b93256108da4aa4f",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/dbc352f647e7d457.webp",
+                "alt": "Search for \"rio\" finding the artist Ríos de Ámbar y Sal, the album Río Lento de Sal and its tracks, beside that album's page",
+                "sha256": "dbc352f647e7d45758464e13929b016d03562612b5aea02954046ac38ce2a3ac",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/1d5f305b92d0d5ee.webp",
+                "alt": "The same panel in three skins: CD on a deep black in the colours of its cover, Vinyl with serif lyrics and quiet gold, Cassette in pixel type and cyan",
+                "sha256": "1d5f305b92d0d5ee313ce1365c399800fd28e0a68cf372fe1508b365b004a0ed",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/6d0d6d85abfa1ef6.webp",
+                "alt": "The CD skin with three demo covers, each tinting the whole panel in its own colours, with the format of each track",
+                "sha256": "6d0d6d85abfa1ef68f60548374cc67e1aa8c785680a085f33194782d8df67ce2",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/icaceresc/b-side",
+          "updatedAt": "2026-11-28T23:53:34-03:00"
+        },
         {
           "version": "2.5.1",
           "commit": "ca486a45e0a782b1791a53f5524337baf05075f9",
@@ -34002,74 +34131,6 @@
           "license": "MIT",
           "repository": "https://github.com/icaceresc/b-side",
           "updatedAt": "2026-11-23T10:10:37-03:00"
-        },
-        {
-          "version": "2.4.0",
-          "commit": "311ea5cc6b02d5e91fe0531254f5deba0a12c6d1",
-          "contentHash": "c4c648837c3e7146c09cb4e70dc23ca0391638ae94b5a71f2ca8e15127a99adb",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "B-Side",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "B-Side"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "secrets:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/icaceresc.b-side/702c7546c1a83d83.webp",
-              "alt": "B-Side's three skins fanned out, Cassette, Vinyl and CD, each playing a demo track with synced lyrics, beside the words \"Your music library, in Orca's sidebar\"",
-              "sha256": "702c7546c1a83d83747ba0c6a3072af1f18f0f7563373373e7f3e4221266fd74",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/icaceresc.b-side/542dd2d2b5615341.png",
-              "alt": "B-Side icon",
-              "sha256": "542dd2d2b5615341ef57b5f52660fd64274fbbba8138741512f39c8e0ca4fc7b",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/icaceresc.b-side/1c3c4e49aee5c5c6.webp",
-                "alt": "The panel dragged wide: a grid of demo albums beside Playing with synced lyrics",
-                "sha256": "1c3c4e49aee5c5c635e4b0c60b3c4541ffacee168e64d22fdc1377cd298b3968",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/icaceresc.b-side/29f2dfd099f2d5e1.webp",
-                "alt": "Search for \"rio\" finding the artist Ríos de Ámbar y Sal, the album Río Lento de Sal and its tracks, beside that album's page",
-                "sha256": "29f2dfd099f2d5e1e2e42410a717a281ef695fa658b9b3326d34b9033cdf21da",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/icaceresc.b-side/33b8cde92753cd84.webp",
-                "alt": "The same panel in three skins: CD in the colours of its cover, Vinyl with serif lyrics and old gold, Cassette in pixel type and cyan",
-                "sha256": "33b8cde92753cd84e97b2597dd04011cb3d671ecaf6c2c0fbfaf9805ac2e0d4b",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/icaceresc.b-side/73129bc39a951956.webp",
-                "alt": "The CD skin with three demo covers, each tinting the whole panel in its own colours, with the format of each track",
-                "sha256": "73129bc39a951956c775dec1859eefa0083a25ae1542e48abc98e2b82010da72",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/icaceresc/b-side",
-          "updatedAt": "2026-11-23T08:59:12-03:00"
         }
       ]
     },
@@ -68204,8 +68265,8 @@
       "ownerId": 198209872,
       "source": {
         "kind": "git",
-        "url": "https://github.com/sjlee42/seasons.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sjlee42/seasons/0.1.1"
       },
       "description": "Four light themes, one for each season, drawn from film-still palettes, with matching terminal palettes.",
       "categories": [
@@ -83725,15 +83786,72 @@
       "ownerId": 8709587,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.3"
+        "url": "https://github.com/yohangwak/orca-agy-quota-mirror.git",
+        "ref": "v0.1.5"
       },
-      "description": "Shows Antigravity (agy) usage in Orca's status bar and a panel, mirrored from what agy already pipes to its status line command. Never runs agy and makes no network request. Not affiliated with Google.",
+      "description": "Shows Antigravity (agy) usage in Orca without running agy or using your Google login. It only reads what agy sends to its own documented status line. No network requests. Not affiliated with Google. Worried about account flags? See the README.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.5",
+          "commit": "928b83e8603f0d42e380228fc46f831d4ca99050",
+          "contentHash": "0228e3183bcf9398fae73b6bee140dba9bb4d13517d422c8cd6930876ad30247",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Usage Meter for Antigravity (agy)",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Show agy usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG –"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/yohangwak.agy-quota-mirror/acd297ca7298c4ed.png",
+              "alt": "Orca's status bar showing AG 5h 39% · 7d 54%, with the hover text listing both usage pools and reset times",
+              "sha256": "acd297ca7298c4ed086d093c9b4eb1c9d37192727078aaf2c4d935aee2b6a922",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/yohangwak.agy-quota-mirror/741372fed3e5eb5d.png",
+                "alt": "The status bar item with its hover text open",
+                "sha256": "741372fed3e5eb5d5f0825dedf0e8798a31cc4a68d6d5f3aa757b8daf6ae3076",
+                "width": 1380,
+                "height": 862
+              },
+              {
+                "path": "assets/yohangwak.agy-quota-mirror/b86f00984b24d482.png",
+                "alt": "Orca window with the usage item in the bottom status bar",
+                "sha256": "b86f00984b24d4828753b116993166ef161f998928c35b360d4d8144b9661faf",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/yohangwak.agy-quota-mirror/d15eb4ffdb9fabdd.png",
+                "alt": "The Antigravity usage panel with 5-hour and weekly bars for both pools",
+                "sha256": "d15eb4ffdb9fabdd921c0b0cbbeca88519ee9a260e415227712cb7e72bc2ecb3",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/yohangwak/orca-agy-quota-mirror",
+          "updatedAt": "2026-11-29T12:26:53+09:00"
+        },
         {
           "version": "0.1.3",
           "commit": "6e88947f86a9366254f8dbbcfbd9bce334c4b41a",

@@ -2897,6 +2897,12 @@
     "repoId": 1476184864,
     "firstSeen": "2026-11-29T02:42:30.766Z"
   },
+  "fbqweasd.antigravity-usage@0.2.0": {
+    "commit": "108784eab8783cc1d15ff93ad2a80802b90534a3",
+    "contentHash": "28f890ceacca08f75390292779be8dfe8693bde65f13418a44822d393b361f2c",
+    "repoId": 1476184864,
+    "firstSeen": "2026-11-29T03:27:02.393Z"
+  },
   "feifeifeimoon.neo-brutalism@1.0.0": {
     "commit": "c504db1878ac0b35921b4283793ccd34cb01a44c",
     "contentHash": "8339cd797912cbb0cb55688e58354a2f756d23161caf1dce7e0d20b9b5e1f661",
@@ -3844,6 +3850,12 @@
     "contentHash": "371c2dcf3ce68cba7475f0ce8620e5d3ef79d6428fa9878dfda935ce7d64420a",
     "repoId": 1465869478,
     "firstSeen": "2026-11-29T02:22:22.103Z"
+  },
+  "icaceresc.b-side@2.5.2": {
+    "commit": "d1356d23b7e1e30e9dfb560937b71ba7e600a4a8",
+    "contentHash": "a7790e4383f7b075e4dba11e58f70ae7b7e20b962bb851148820086d502ebc3d",
+    "repoId": 1465869478,
+    "firstSeen": "2026-11-29T03:27:02.393Z"
   },
   "icaceresc.pixtuoid-office@3.0.0": {
     "commit": "d62550a1c7ebb3f04fd4b62f34394002d02e475d",
@@ -9028,6 +9040,12 @@
     "contentHash": "b838f8966c4fa5932e277dc45ae3dbd4fcfe8bccfb171204ee92fb81f7c55d17",
     "repoId": 1475313283,
     "firstSeen": "2026-11-28T23:15:00.211Z"
+  },
+  "yohangwak.agy-quota-mirror@0.1.5": {
+    "commit": "928b83e8603f0d42e380228fc46f831d4ca99050",
+    "contentHash": "0228e3183bcf9398fae73b6bee140dba9bb4d13517d422c8cd6930876ad30247",
+    "repoId": 1475313283,
+    "firstSeen": "2026-11-29T03:27:02.393Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
