@@ -317,6 +317,12 @@
     "repoId": 1451481681,
     "firstSeen": "2026-11-29T12:21:03.491Z"
   },
+  "addisflava.llm-router@1.3.55": {
+    "commit": "4b8cc902589f8ae1789ec1f0a061fd17fa3e2c51",
+    "contentHash": "66489af38b0cf01d5f6aa60440b11cf17b6b0eefe2448918b7d40ed07d855a7e",
+    "repoId": 1451481681,
+    "firstSeen": "2026-11-29T12:42:24.759Z"
+  },
   "adiityaastr.mint-chibi-responses@1.0.2": {
     "commit": "0c7ad8017e19164443842c0459be0b9a298b0842",
     "contentHash": "644e43350d7f7f7b7558b7e19cb1ad1b27b1d01bf42c89cf8e88215b0d3580bc",
@@ -2458,6 +2464,12 @@
     "contentHash": "2248f3e75f6dec8a94d4781b477cad08a29174d6eaff5342dcfd52e848b79d7f",
     "repoId": 1448741097,
     "firstSeen": "2026-11-28T10:15:39.352Z"
+  },
+  "ebbop.italiano@1.4.282": {
+    "commit": "438abb82262c0f1d8719b76b64ca5f94657602d7",
+    "contentHash": "aa1730a924f700ef713ec7a14265d69b9961a08b8f9738e057f0c96a85d73e71",
+    "repoId": 1448741097,
+    "firstSeen": "2026-11-29T12:42:24.759Z"
   },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
@@ -5758,6 +5770,12 @@
     "contentHash": "473a932d07a1fb81d903a371241e4748223c4ea13da3549420550edd84eb2506",
     "repoId": 1473995815,
     "firstSeen": "2026-11-27T05:42:46.146Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.282": {
+    "commit": "c76a991fe4a2b3aff463e55e8918f4533f7088f2",
+    "contentHash": "efcd6477965ef2e9878cb4a7d7ed36240182e781144d055ad5dd938cccb64f8e",
+    "repoId": 1473995815,
+    "firstSeen": "2026-11-29T12:42:24.759Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",

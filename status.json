@@ -122,7 +122,7 @@
     },
     "addisflava/orca-llm-router": {
       "state": "listed",
-      "ref": "v1.3.54",
+      "ref": "v1.3.55",
       "plugins": [
         "addisflava.llm-router"
       ]
@@ -1323,12 +1323,9 @@
     },
     "ebbop/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/ebbop/orca-italiano/1.4.281",
+      "ref": "v1.4.282",
       "plugins": [
         "ebbop.italiano"
-      ],
-      "notes": [
-        "contributes.languagePacks \"it\" (locales/it.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -2120,7 +2117,7 @@
     },
     "hds-vdomingos/orca-github-explorer": {
       "state": "listed",
-      "ref": "v0.8.0",
+      "ref": "refs/tags/hds-vdomingos/orca-github-explorer/0.8.0",
       "plugins": [
         "hds-vdomingos.github-explorer"
       ]
@@ -3674,19 +3671,13 @@
     },
     "olegoliyar-cmd/orca-ukrainian": {
       "state": "listed",
-      "ref": "refs/tags/olegoliyar-cmd/orca-ukrainian/1.4.278",
+      "ref": "v1.4.282",
       "plugins": [
         "olegoliyar-cmd.oliyar-uk"
       ],
-      "update": {
-        "ref": "v1.4.282",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size"
-          }
-        ]
-      }
+      "notes": [
+        "contributes.languagePacks \"uk\" (uk.json): 2383 protected strings are ignored; Orca always shows its own text for security dialogs"
+      ]
     },
     "omar227/orca-peon-ping": {
       "state": "listed",

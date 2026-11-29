@@ -2247,7 +2247,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/addisflava/orca-llm-router.git",
-        "ref": "v1.3.54"
+        "ref": "v1.3.55"
       },
       "description": "Use all your subscriptions and API credits from any provider and coding plan on any agent in Orca, in one place, without leaving Orca. Features multi-key credential pools with smooth weighted rotation, priority tiers, routing different providers behind a single model name with seamless fallback, and",
       "categories": [
@@ -2256,6 +2256,122 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.3.55",
+          "commit": "4b8cc902589f8ae1789ec1f0a061fd17fa3e2c51",
+          "contentHash": "66489af38b0cf01d5f6aa60440b11cf17b6b0eefe2448918b7d40ed07d855a7e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "LLM Router for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Orca LLM Router"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: gateway status"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: start sidecar"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: stop sidecar"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: restart sidecar"
+            },
+            {
+              "kind": "commands",
+              "name": "Orca LLM Router: test providers"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "router:18080"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "agent:read",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/addisflava.llm-router/799ec8f03d513730.jpg",
+              "alt": "LLM Router for Orca cover with gateway overview and provider panels beside a short feature summary",
+              "sha256": "799ec8f03d513730144c8a83c8feebcd33ac34848521c48e56f2b20e0a02c387",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/addisflava.llm-router/c08a9eba6ad9af52.png",
+              "alt": "LLM Router for Orca icon",
+              "sha256": "c08a9eba6ad9af52a372810c5be0338212e4b6ee31d15744f05cbf35452efd41",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/addisflava.llm-router/db42611d50dc52bb.png",
+                "alt": "Orca LLM Router live overview dashboard showing active gateway, metrics, and agent endpoints",
+                "sha256": "db42611d50dc52bbd67b7e64a50296a54542dc3b5a834ed73dc46849343a157a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/b46aa5bf26d30e54.png",
+                "alt": "Orca LLM Router routing panel showing model aliases, fastest-first ranking, and live failover telemetry",
+                "sha256": "b46aa5bf26d30e540bc0cc29b173fc4e87b0d3520317426d3609e903aebc7534",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/92bfe430175dc036.png",
+                "alt": "Orca LLM Router live request log showing query filtering and automatic failover retries resolving to 200 OK",
+                "sha256": "92bfe430175dc036dd1394bd9a60a116af39af7f729b2bdc90c79b569fe87f7d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/3cd493af420187b3.png",
+                "alt": "Orca LLM Router providers panel showing multi-provider configuration, key pools, and model discovery",
+                "sha256": "3cd493af420187b38c92980099460cc2f4bd64cf3d06f1664b59876aac4b37e5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/2f8c0cc9fcc4e129.png",
+                "alt": "Interactive route target editor filtering 360+ models across providers with drag-and-drop order",
+                "sha256": "2f8c0cc9fcc4e1291f3fb6ae141c2dcfec8d5e51c10e60bb3c04e187d0e4b395",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/addisflava.llm-router/60f2ccbc766cc2cd.png",
+                "alt": "Orca LLM Router agents tab with one-click routing toggles for 45+ supported coding agents",
+                "sha256": "60f2ccbc766cc2cdec65f375902f7ad68c20471265d89cfa1d1d4bd0e86dfa17",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/addisflava/orca-llm-router",
+          "updatedAt": "2026-11-29T15:40:57+03:00"
+        },
         {
           "version": "1.3.54",
           "commit": "c28d5f51b1105d8304088b1f46f90ed72f27ab60",
@@ -2719,122 +2835,6 @@
           "license": "MIT",
           "repository": "https://github.com/addisflava/orca-llm-router",
           "updatedAt": "2026-11-28T22:59:04+03:00"
-        },
-        {
-          "version": "1.3.50",
-          "commit": "92ebaeba2d662575a36cdc0c7f3ccbbcfd743a3f",
-          "contentHash": "aff38b854a131d6d5f3d80f17e70f32df15b56102cd23c5eee63b40995dca113",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "LLM Router for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Orca LLM Router"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: gateway status"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: start sidecar"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: stop sidecar"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: restart sidecar"
-            },
-            {
-              "kind": "commands",
-              "name": "Orca LLM Router: test providers"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "router:18080"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "secrets:own",
-            "agent:read",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/addisflava.llm-router/799ec8f03d513730.jpg",
-              "alt": "LLM Router for Orca cover with gateway overview and provider panels beside a short feature summary",
-              "sha256": "799ec8f03d513730144c8a83c8feebcd33ac34848521c48e56f2b20e0a02c387",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/addisflava.llm-router/c08a9eba6ad9af52.png",
-              "alt": "LLM Router for Orca icon",
-              "sha256": "c08a9eba6ad9af52a372810c5be0338212e4b6ee31d15744f05cbf35452efd41",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/addisflava.llm-router/db42611d50dc52bb.png",
-                "alt": "Orca LLM Router live overview dashboard showing active gateway, metrics, and agent endpoints",
-                "sha256": "db42611d50dc52bbd67b7e64a50296a54542dc3b5a834ed73dc46849343a157a",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/b46aa5bf26d30e54.png",
-                "alt": "Orca LLM Router routing panel showing model aliases, fastest-first ranking, and live failover telemetry",
-                "sha256": "b46aa5bf26d30e540bc0cc29b173fc4e87b0d3520317426d3609e903aebc7534",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/92bfe430175dc036.png",
-                "alt": "Orca LLM Router live request log showing query filtering and automatic failover retries resolving to 200 OK",
-                "sha256": "92bfe430175dc036dd1394bd9a60a116af39af7f729b2bdc90c79b569fe87f7d",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/3cd493af420187b3.png",
-                "alt": "Orca LLM Router providers panel showing multi-provider configuration, key pools, and model discovery",
-                "sha256": "3cd493af420187b38c92980099460cc2f4bd64cf3d06f1664b59876aac4b37e5",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/2f8c0cc9fcc4e129.png",
-                "alt": "Interactive route target editor filtering 360+ models across providers with drag-and-drop order",
-                "sha256": "2f8c0cc9fcc4e1291f3fb6ae141c2dcfec8d5e51c10e60bb3c04e187d0e4b395",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/addisflava.llm-router/60f2ccbc766cc2cd.png",
-                "alt": "Orca LLM Router agents tab with one-click routing toggles for 45+ supported coding agents",
-                "sha256": "60f2ccbc766cc2cdec65f375902f7ad68c20471265d89cfa1d1d4bd0e86dfa17",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/addisflava/orca-llm-router",
-          "updatedAt": "2026-11-28T22:16:38+03:00"
         }
       ]
     },
@@ -21520,14 +21520,47 @@
       "ownerId": 205441686,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ebbop/orca-italiano/1.4.281"
+        "url": "https://github.com/Ebbop/orca-italiano.git",
+        "ref": "v1.4.282"
       },
-      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.477 testi su 23.477 (100%), allineato a Orca 1.4.281. Pacchetto della community, non ufficiale.",
+      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.746 testi su 23.746 (100%), allineato a Orca 1.4.282. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.282",
+          "commit": "438abb82262c0f1d8719b76b64ca5f94657602d7",
+          "contentHash": "aa1730a924f700ef713ec7a14265d69b9961a08b8f9738e057f0c96a85d73e71",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
+              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
+              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
+              "width": 3200,
+              "height": 2000
+            },
+            "icon": {
+              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
+              "alt": "Italiano icon",
+              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Ebbop/orca-italiano",
+          "updatedAt": "2026-11-29T13:33:48+01:00"
+        },
         {
           "version": "1.4.281",
           "commit": "2c412cc4cded904c252c35b5cfffc8b30271da4c",
@@ -21659,39 +21692,6 @@
           "license": "MIT",
           "repository": "https://github.com/Ebbop/orca-italiano",
           "updatedAt": "2026-11-26T12:38:52+01:00"
-        },
-        {
-          "version": "1.4.274",
-          "commit": "f45fc223af229bc6b89b12484ee6c9b14e124fb4",
-          "contentHash": "35b294991fb3c81f53e1fa45a559547712122c572632cdce7ec773006bb7c3b1",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/fbb66b598ea7767a.png",
-              "alt": "Illustrazione di una finestra in stile Orca con le impostazioni in italiano e la lingua Italiano selezionata.",
-              "sha256": "fbb66b598ea7767a99a6bc3c99d15814a53854b2128c22b1902e101016b0a938",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-11-25T11:37:51+01:00"
         }
       ]
     },
@@ -31780,8 +31780,8 @@
       "ownerId": 156004750,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hds-vdomingos/orca-github-explorer.git",
-        "ref": "v0.8.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hds-vdomingos/orca-github-explorer/0.8.0"
       },
       "description": "Run GitHub Actions, review and merge pull requests, and manage issues from the Orca sidebar for your focused worktree.",
       "categories": [
@@ -52183,14 +52183,31 @@
       "ownerId": 273304767,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/olegoliyar-cmd/orca-ukrainian/1.4.278"
+        "url": "https://github.com/olegoliyar-cmd/orca-ukrainian.git",
+        "ref": "v1.4.282"
       },
-      "description": "Інтерфейс Orca українською: повний переклад рядків Orca 1.4.278 (21 785 ключів, покриття за формулою Orca 100 %). Автор: Олег Оліяр (github.com/olegoliyar-cmd).",
+      "description": "Інтерфейс Orca українською: повний переклад рядків Orca 1.4.282 (26 125 ключів).",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.282",
+          "commit": "c76a991fe4a2b3aff463e55e8918f4533f7088f2",
+          "contentHash": "efcd6477965ef2e9878cb4a7d7ed36240182e781144d055ad5dd938cccb64f8e",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Українська",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "uk"
+            }
+          ],
+          "updatedAt": "2026-11-29T12:11:25Z",
+          "license": "MIT",
+          "repository": "https://github.com/olegoliyar-cmd/orca-ukrainian"
+        },
         {
           "version": "1.4.278",
           "commit": "d4cdb18595d04fd414f69391a679beb241968886",
