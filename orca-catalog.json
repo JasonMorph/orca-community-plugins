@@ -41187,8 +41187,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.3",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.2.4",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -41196,6 +41196,27 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.4",
+          "commit": "5e16f6b36abc738699ef977d63489e7b252dfb2a",
+          "contentHash": "11a6e3535498a2776cc5bf773814de5d0806ad952d515d026a03197544ffc94d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-11-30T04:16:55+09:00"
+        },
         {
           "version": "0.2.3",
           "commit": "3468a8e23efe3b2c9ae0377dae9e14cdb3353da4",
@@ -53921,14 +53942,74 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.9"
+        "url": "https://github.com/ozzy-e/agent-headquarters.git",
+        "ref": "v0.2.10"
       },
       "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.10",
+          "commit": "9f7e2e1404ce45958c16982d969ba1aaf1cbf94e",
+          "contentHash": "f2fd3452e544ba55d705d4d2861f5f330d3afd4f921d8921039563e5926b39ff",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Agent Headquarters",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Headquarters"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ozzy-e.agent-headquarters/9fb796f1cdef0c47.jpg",
+              "alt": "The New York office in Agent Headquarters: three agents at their desks and on a break, with a Christmas tree.",
+              "sha256": "9fb796f1cdef0c4762eefc9dd30461980d755a006f5841352061a0baaa29cb60",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ozzy-e.agent-headquarters/709107e4e900943f.png",
+              "alt": "Agent Headquarters icon",
+              "sha256": "709107e4e900943fdb99c75b0fdf3af1b8b3186d7d80b044c4cd01e78e5a7693",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5862e98d30037233.png",
+                "alt": "The Seattle office in Agent Headquarters, with example agents.",
+                "sha256": "5862e98d300372335d9d5440b214a781b0dbef934cd06221e85f3a48477168a9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/8bb4b4379b812f98.png",
+                "alt": "The Bay Area office in Agent Headquarters, with example agents.",
+                "sha256": "8bb4b4379b812f985fb5decc70cb89718df04b39e2740422b0d4a683e88349fe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5d178420fe9e962e.png",
+                "alt": "Agent Headquarters settings: hub picker, name tags, breaks, camera, local time of day and battery saver.",
+                "sha256": "5d178420fe9e962efacdb00d370938e491450c0b945922661da96c670a386048",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ozzy-e/agent-headquarters",
+          "updatedAt": "2026-11-29T14:26:59-05:00"
+        },
         {
           "version": "0.2.9",
           "commit": "2da672788a94ad0f71e25cc1bc918e40a59422ae",

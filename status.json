@@ -2830,12 +2830,9 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.3",
+      "ref": "v0.2.4",
       "plugins": [
         "lazy9sascha.p-999k"
-      ],
-      "notes": [
-        "p-999k: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "lazyjerry/orca-forrrk": {
@@ -3763,7 +3760,7 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "listed",
-      "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.9",
+      "ref": "v0.2.10",
       "plugins": [
         "ozzy-e.agent-headquarters"
       ]

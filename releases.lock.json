@@ -4565,6 +4565,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-11-27T02:22:17.757Z"
   },
+  "lazy9sascha.p-999k@0.2.4": {
+    "commit": "5e16f6b36abc738699ef977d63489e7b252dfb2a",
+    "contentHash": "11a6e3535498a2776cc5bf773814de5d0806ad952d515d026a03197544ffc94d",
+    "repoId": 1462856636,
+    "firstSeen": "2026-11-29T19:42:22.372Z"
+  },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",
     "contentHash": "ad39432b62b1eb7a49d346b59c53c0c0685d9c1cdd87c3c22b6b45a6762861c6",
@@ -5986,6 +5992,12 @@
     "contentHash": "30387822d924f70909a905457ebd1e672e7470342757b135802dd0f9052119c4",
     "repoId": 1455834986,
     "firstSeen": "2026-11-15T19:39:25.607Z"
+  },
+  "ozzy-e.agent-headquarters@0.2.10": {
+    "commit": "9f7e2e1404ce45958c16982d969ba1aaf1cbf94e",
+    "contentHash": "f2fd3452e544ba55d705d4d2861f5f330d3afd4f921d8921039563e5926b39ff",
+    "repoId": 1475028507,
+    "firstSeen": "2026-11-29T19:42:22.372Z"
   },
   "ozzy-e.agent-headquarters@0.2.7": {
     "commit": "3a90c9c97000db5b0d063fd11350c814629b4e01",
