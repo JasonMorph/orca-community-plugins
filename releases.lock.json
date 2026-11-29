@@ -3149,6 +3149,12 @@
     "repoId": 1448822326,
     "firstSeen": "2026-11-06T23:12:04.996Z"
   },
+  "gentilfp.post-it@0.1.0": {
+    "commit": "a4c0a61e0b2a85d446141cac787e509199ca44e7",
+    "contentHash": "5723d0fe04df2a08c36a6e02ce9d91a90c7e4c467a304daf810ca0c075c60b55",
+    "repoId": 1474671837,
+    "firstSeen": "2026-11-29T21:14:38.178Z"
+  },
   "gentilfp.snakai@0.1.2": {
     "commit": "30bddbd7c0e8337b38f38102675c01673ec1e5d2",
     "contentHash": "cacaf751af14a448b1345e67af4d9e05eb08e7e55ee3c6660cabec11ed6b7246",

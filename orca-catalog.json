@@ -28523,6 +28523,91 @@
       ]
     },
     {
+      "id": "gentilfp.post-it",
+      "ownerId": 356881,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/gentilfp/orca-post-it.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Colorful, local-first sticky notes for Orca. Capture now. Delegate later.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "a4c0a61e0b2a85d446141cac787e509199ca44e7",
+          "contentHash": "5723d0fe04df2a08c36a6e02ce9d91a90c7e4c467a304daf810ca0c075c60b55",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Post-it",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Post-it"
+            },
+            {
+              "kind": "commands",
+              "name": "Post-it: Open Post-it"
+            },
+            {
+              "kind": "commands",
+              "name": "Post-it: New note"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+N",
+              "detail": "postit.newNote"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "notifications:show",
+            "history:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/gentilfp.post-it/db77efea23d34edd.png",
+              "alt": "Post-it icon",
+              "sha256": "db77efea23d34edd7abd6fd0951e0ab06142a6db3af54f8b924a10bcfb97b860",
+              "width": 128,
+              "height": 128
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/gentilfp/orca-post-it",
+          "updatedAt": "2026-11-29T19:25:46+01:00"
+        }
+      ]
+    },
+    {
       "id": "gentilfp.snakai",
       "ownerId": 356881,
       "source": {

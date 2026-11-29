@@ -1886,6 +1886,13 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "gentilfp/orca-post-it": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "gentilfp.post-it"
+      ]
+    },
     "gentilfp/orca-snakai": {
       "state": "listed",
       "ref": "refs/tags/gentilfp/orca-snakai/0.1.2",
@@ -2434,7 +2441,7 @@
     },
     "jacob-huang/orca-voice-alerts": {
       "state": "rejected",
-      "ref": "v0.5.4",
+      "ref": "v0.5.5",
       "reasons": [
         {
           "category": "under-review",
