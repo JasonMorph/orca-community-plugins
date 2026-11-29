@@ -2267,7 +2267,7 @@
     },
     "icaceresc/b-side": {
       "state": "listed",
-      "ref": "refs/tags/icaceresc/b-side/2.4.2",
+      "ref": "v2.5.0",
       "plugins": [
         "icaceresc.b-side"
       ]
@@ -2630,14 +2630,14 @@
     },
     "karazum/orca-fizz-syntax": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/karazum/orca-fizz-syntax/0.1.0",
       "plugins": [
         "karazum.fizz-syntax"
       ]
     },
     "karazum/orca-make-syntax": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/karazum/orca-make-syntax/0.1.0",
       "plugins": [
         "karazum.make-syntax"
       ]
