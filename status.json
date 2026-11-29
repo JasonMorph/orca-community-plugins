@@ -10,7 +10,7 @@
     },
     "1am/orca-agent-deck": {
       "state": "rejected",
-      "ref": "v0.4.1",
+      "ref": "v1.0.0",
       "reasons": [
         {
           "category": "under-review",
@@ -2728,7 +2728,7 @@
     },
     "ki-re/orca-agy-accounts-usage": {
       "state": "rejected",
-      "ref": "v0.1.1",
+      "ref": "v0.1.3",
       "reasons": [
         {
           "category": "under-review",
@@ -3763,7 +3763,7 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "listed",
-      "ref": "v0.2.9",
+      "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.9",
       "plugins": [
         "ozzy-e.agent-headquarters"
       ]
@@ -3942,7 +3942,7 @@
     },
     "psaren/orca-magpie-monitor": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/psaren/orca-magpie-monitor/0.1.0",
       "plugins": [
         "psaren.magpie-monitor"
       ]
@@ -4205,7 +4205,7 @@
     },
     "rsedano/spotify-cd": {
       "state": "listed",
-      "ref": "v2.2.1",
+      "ref": "refs/tags/rsedano/spotify-cd/2.2.1",
       "plugins": [
         "rsedano.spotify-cd"
       ]

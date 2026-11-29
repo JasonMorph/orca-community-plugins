@@ -53817,8 +53817,8 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ozzy-e/agent-headquarters.git",
-        "ref": "v0.2.9"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.9"
       },
       "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [
@@ -56792,8 +56792,8 @@
       "ownerId": 18643034,
       "source": {
         "kind": "git",
-        "url": "https://github.com/psaren/orca-magpie-monitor.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/psaren/orca-magpie-monitor/0.1.0"
       },
       "description": "在 Orca 底部状态栏与侧边栏同时展示 Magpie 的订阅配额（5h/7d 窗口）与 API 余额（DeepSeek、Kimi、OpenAI 等）。",
       "categories": [
@@ -60983,8 +60983,8 @@
       "ownerId": 1515530,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rsedano/spotify-cd.git",
-        "ref": "v2.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rsedano/spotify-cd/2.2.1"
       },
       "description": "Your Spotify music as a vinyl record on a turntable in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics, your recent artists as records, playback controls and a device menu for Spotify Connect, Bluetooth and AirPlay. Ask any agent to play a song, and",
       "categories": [
