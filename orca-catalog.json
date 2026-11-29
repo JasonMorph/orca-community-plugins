@@ -24573,8 +24573,8 @@
       "ownerId": 209480577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/everlightlabs/orca-plugin-multica/0.2.0"
+        "url": "https://github.com/everlightlabs/orca-plugin-multica.git",
+        "ref": "v0.4.0"
       },
       "description": "Browse, filter, and update Multica work items, and launch Orca worktrees and agents directly from tickets.",
       "categories": [
@@ -24582,6 +24582,40 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "5d9594611178afa6d217cca2b7748f8ab0309a1c",
+          "contentHash": "fadc129e275a87a6ecb788c1cb2a6044e5b9ca92285cd13306de3b7a09f16b04",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Multica",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Multica"
+            },
+            {
+              "kind": "commands",
+              "name": "Multica: Refresh Work Items"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Multica"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:launch",
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/everlightlabs/orca-plugin-multica",
+          "updatedAt": "2026-11-29T09:29:47-08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "c269bcdea924bc092f93583218117804de49e597",
@@ -48627,8 +48661,8 @@
       "ownerId": 7292153,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mrksoftware/orca-pod.git",
-        "ref": "v0.3.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mrksoftware/orca-pod/0.3.3"
       },
       "description": "Agent queue: dictate or type a task, Pod hands it to an agent (new worktree, folder or bot) and shows at a glance what is queued, running, waiting for you or done. English, Italian, Spanish.",
       "categories": [

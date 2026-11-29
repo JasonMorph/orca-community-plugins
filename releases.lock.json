@@ -2783,6 +2783,12 @@
     "repoId": 1473516069,
     "firstSeen": "2026-11-28T02:21:04.377Z"
   },
+  "everlightlabs.multica@0.4.0": {
+    "commit": "5d9594611178afa6d217cca2b7748f8ab0309a1c",
+    "contentHash": "fadc129e275a87a6ecb788c1cb2a6044e5b9ca92285cd13306de3b7a09f16b04",
+    "repoId": 1473516069,
+    "firstSeen": "2026-11-29T17:42:53.254Z"
+  },
   "evgarct.doop-canvas@0.1.1": {
     "commit": "5a5d8558003df8136faf21c8b1bc169b30421a6a",
     "contentHash": "8764fccf27c6e63a5b586b4a308b4deabb25ae23efe49051b75e164ca80c6bbe",

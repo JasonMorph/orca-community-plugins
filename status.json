@@ -1586,7 +1586,7 @@
     },
     "everlightlabs/orca-plugin-multica": {
       "state": "listed",
-      "ref": "refs/tags/everlightlabs/orca-plugin-multica/0.2.0",
+      "ref": "v0.4.0",
       "plugins": [
         "everlightlabs.multica"
       ]
@@ -3440,7 +3440,7 @@
     },
     "mrksoftware/orca-pod": {
       "state": "listed",
-      "ref": "v0.3.3",
+      "ref": "refs/tags/mrksoftware/orca-pod/0.3.3",
       "plugins": [
         "mrksoftware.pod"
       ]
