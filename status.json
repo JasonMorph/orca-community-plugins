@@ -2628,6 +2628,20 @@
         "juanpe.pit-wall"
       ]
     },
+    "karazum/orca-fizz-syntax": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "karazum.fizz-syntax"
+      ]
+    },
+    "karazum/orca-make-syntax": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "karazum.make-syntax"
+      ]
+    },
     "kawamura0807/orca-asana-tasks": {
       "state": "listed",
       "ref": "refs/tags/kawamura0807/orca-asana-tasks/0.2.1",
@@ -3672,7 +3686,7 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "listed",
-      "ref": "v0.2.8",
+      "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.8",
       "plugins": [
         "ozzy-e.agent-headquarters"
       ]
@@ -3965,7 +3979,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v0.7.0",
+      "ref": "refs/tags/rickyking/orca-tasks/0.7.0",
       "plugins": [
         "rickyking.agent-tasks"
       ]

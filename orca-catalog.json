@@ -38253,6 +38253,88 @@
       ]
     },
     {
+      "id": "karazum.fizz-syntax",
+      "ownerId": 36571184,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/karazum/orca-fizz-syntax.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Syntax highlighting for Fizz migration files (.fizz) from Buffalo's pop, with embedded SQL in sql(...) calls.",
+      "categories": [
+        "languages"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
+          "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Fizz",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Fizz",
+              "detail": ".fizz"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "SQL (embedded in Fizz)"
+            }
+          ],
+          "fileTypes": [
+            "fizz"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/karazum/orca-fizz-syntax",
+          "updatedAt": "2026-11-29T01:10:26+01:00"
+        }
+      ]
+    },
+    {
+      "id": "karazum.make-syntax",
+      "ownerId": 36571184,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/karazum/orca-make-syntax.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Syntax highlighting for GNU Makefiles (Makefile, GNUmakefile, *.mk, *.make, *.mak), with shell highlighting in recipes.",
+      "categories": [
+        "languages"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "16550c4d0495dc638f18fc3fa6af750f82973535",
+          "contentHash": "9b9e329e152663af049de71eba22293928cfe977b0580bfa29f0bcb40cff0e37",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Make",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Makefile",
+              "detail": ".mk, .make, .mak, Makefile, GNUmakefile"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Shell (embedded in Make)"
+            }
+          ],
+          "fileTypes": [
+            "mk",
+            "make",
+            "mak"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/karazum/orca-make-syntax",
+          "updatedAt": "2026-11-13T13:30:44+01:00"
+        }
+      ]
+    },
+    {
       "id": "kawamura0807.asana-tasks",
       "ownerId": 110145678,
       "source": {
@@ -53306,8 +53388,8 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ozzy-e/agent-headquarters.git",
-        "ref": "v0.2.8"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.8"
       },
       "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [
@@ -57901,8 +57983,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v0.7.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/0.7.0"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [

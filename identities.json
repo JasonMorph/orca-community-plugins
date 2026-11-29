@@ -1640,6 +1640,18 @@
     "repository": "Juanpe/orca-pit-wall",
     "firstSeen": "2026-11-23T12:45:46.245Z"
   },
+  "karazum.fizz-syntax": {
+    "repoId": 1455895675,
+    "ownerId": 36571184,
+    "repository": "karazum/orca-fizz-syntax",
+    "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
+  "karazum.make-syntax": {
+    "repoId": 1456562062,
+    "ownerId": 36571184,
+    "repository": "karazum/orca-make-syntax",
+    "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
   "kawamura0807.asana-tasks": {
     "repoId": 1460044809,
     "ownerId": 110145678,

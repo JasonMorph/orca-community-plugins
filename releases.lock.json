@@ -4253,6 +4253,18 @@
     "repoId": 1468725454,
     "firstSeen": "2026-11-25T13:18:00.813Z"
   },
+  "karazum.fizz-syntax@0.1.0": {
+    "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
+    "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
+    "repoId": 1455895675,
+    "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
+  "karazum.make-syntax@0.1.0": {
+    "commit": "16550c4d0495dc638f18fc3fa6af750f82973535",
+    "contentHash": "9b9e329e152663af049de71eba22293928cfe977b0580bfa29f0bcb40cff0e37",
+    "repoId": 1456562062,
+    "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
