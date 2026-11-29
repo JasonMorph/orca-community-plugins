@@ -41187,8 +41187,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.2.4",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.4",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -53942,8 +53942,8 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ozzy-e/agent-headquarters.git",
-        "ref": "v0.2.10"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.10"
       },
       "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [

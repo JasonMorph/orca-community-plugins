@@ -2830,7 +2830,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.2.4",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.4",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3760,7 +3760,7 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "listed",
-      "ref": "v0.2.10",
+      "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.10",
       "plugins": [
         "ozzy-e.agent-headquarters"
       ]
