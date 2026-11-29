@@ -1326,6 +1326,9 @@
       "ref": "refs/tags/ebbop/orca-italiano/1.4.281",
       "plugins": [
         "ebbop.italiano"
+      ],
+      "notes": [
+        "contributes.languagePacks \"it\" (locales/it.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -1577,6 +1580,16 @@
       "ref": "refs/tags/everlightlabs/orca-plugin-multica/0.2.0",
       "plugins": [
         "everlightlabs.multica"
+      ]
+    },
+    "evgarct/orca-doop-canvas": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "fabiopbarbieri/azure-boards-orca-plugin": {
@@ -5151,6 +5164,9 @@
       "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.7.0",
       "plugins": [
         "vann-dev.indonesian"
+      ],
+      "notes": [
+        "contributes.languagePacks \"id\" (locales/id.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "vann-dev/orca-palenight-theme": {
@@ -5508,7 +5524,7 @@
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 1621 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 1622 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/xclas721-theme": {
