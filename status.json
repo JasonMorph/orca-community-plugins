@@ -479,7 +479,7 @@
     },
     "aywengo/orca-mlx-plugin": {
       "state": "listed",
-      "ref": "refs/tags/aywengo/orca-mlx-plugin/1.2.0",
+      "ref": "v1.3.0",
       "plugins": [
         "aywengo.omlx"
       ]
@@ -1589,13 +1589,10 @@
       ]
     },
     "evgarct/orca-doop-canvas": {
-      "state": "rejected",
-      "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "evgarct.doop-canvas"
       ]
     },
     "fabiopbarbieri/azure-boards-orca-plugin": {
@@ -2221,7 +2218,7 @@
     },
     "hlhr202/orca-carbon-indigo": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/hlhr202/orca-carbon-indigo/1.0.0",
       "plugins": [
         "hlhr202.carbon-indigo"
       ]
@@ -3234,7 +3231,7 @@
     },
     "mingi6292/orca-emulator-panel": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/mingi6292/orca-emulator-panel/0.3.0",
       "plugins": [
         "mingi6292.emulator-panel"
       ]
@@ -5592,7 +5589,7 @@
     },
     "yohaneowo/pstack-orca-sync": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.1",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
       ]

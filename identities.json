@@ -1004,6 +1004,12 @@
     "repository": "everlightlabs/orca-plugin-multica",
     "firstSeen": "2026-11-26T18:19:21.715Z"
   },
+  "evgarct.doop-canvas": {
+    "repoId": 1476467008,
+    "ownerId": 2476006,
+    "repository": "evgarct/orca-doop-canvas",
+    "firstSeen": "2026-11-29T14:15:56.642Z"
+  },
   "fabiopbarbieri.azure-boards": {
     "repoId": 1465232057,
     "ownerId": 49872514,

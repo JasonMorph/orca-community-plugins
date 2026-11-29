@@ -5852,14 +5852,87 @@
       "ownerId": 800531,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/aywengo/orca-mlx-plugin/1.2.0"
+        "url": "https://github.com/aywengo/orca-mlx-plugin.git",
+        "ref": "v1.3.0"
       },
       "description": "Manage one or more oMLX servers from Orca’s sidebar: named connections with per-server API keys in encrypted secrets, load and unload models, watch memory and live requests, edit base settings, and restart without leaving your workspace.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "1.3.0",
+          "commit": "234344ffc21c2c7dd95a4036b2a2874c066536da",
+          "contentHash": "1f5f8d77df3fca096880c3853985ad83fe72d65d1cbc32a991bdb9719f279dd1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "oMLX",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "oMLX"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "oMLX"
+            }
+          ],
+          "capabilities": [
+            "secrets:own",
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/aywengo.omlx/2e5cf5c2c1f3e26b.png",
+              "alt": "oMLX open in Orca’s sidebar beside the editor, with memory and loaded models under the folded connection",
+              "sha256": "2e5cf5c2c1f3e26b9dd3744242b97031c673ab0755dcb391821428da7c830704",
+              "width": 800,
+              "height": 2008
+            },
+            "icon": {
+              "path": "assets/aywengo.omlx/3bb536a94fe30f0e.png",
+              "alt": "oMLX icon",
+              "sha256": "3bb536a94fe30f0e90e95deef5318c629c88485d00561ea983eb298dc43a4977",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/aywengo.omlx/c065a51e13e8b0e5.png",
+                "alt": "oMLX Models tab listing MLX models with load state and size",
+                "sha256": "c065a51e13e8b0e5c5e2f510d054257a0c214438aaaf491d81ac78ad066b7445",
+                "width": 1280,
+                "height": 2585
+              },
+              {
+                "path": "assets/aywengo.omlx/2b7ff74892eb62b2.png",
+                "alt": "oMLX memory meter, loaded model, and catalog mix under the folded connection",
+                "sha256": "2b7ff74892eb62b2f45d5f30907fb6f43d2824434fa326a43db10eee9f3ffb4a",
+                "width": 1280,
+                "height": 1817
+              },
+              {
+                "path": "assets/aywengo.omlx/ca60c9df259f9c69.png",
+                "alt": "oMLX Running tab showing a loaded model and an active generation request",
+                "sha256": "ca60c9df259f9c6961c66729e01229e6eca1f5e425de1e24da56d41ca1f5de94",
+                "width": 1280,
+                "height": 2672
+              },
+              {
+                "path": "assets/aywengo.omlx/8bacb76b5060526a.png",
+                "alt": "oMLX Settings tab with host, port, and log level under Server",
+                "sha256": "8bacb76b5060526a21bb883b8cb6feda261c0b79a3e776e8ada2ea6dc84dc14f",
+                "width": 1280,
+                "height": 1443
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/aywengo/orca-mlx-plugin",
+          "updatedAt": "2026-11-29T14:57:07+01:00"
+        },
         {
           "version": "1.2.0",
           "commit": "3a66e5a04620b547972ace50a706e262b12b603a",
@@ -6074,41 +6147,6 @@
           "license": "MIT",
           "repository": "https://github.com/aywengo/orca-mlx-plugin",
           "updatedAt": "2026-11-17T20:11:12+01:00"
-        },
-        {
-          "version": "1.1.2",
-          "commit": "5404abb776bd25d94d3c0551f6ad00545463c133",
-          "contentHash": "05b56b1e026ca529accef8bc4cb1494acd04ad1def378b10bcc40838756baa96",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "oMLX",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "oMLX"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "oMLX"
-            }
-          ],
-          "capabilities": [
-            "secrets:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/aywengo.omlx/3bb536a94fe30f0e.png",
-              "alt": "oMLX icon",
-              "sha256": "3bb536a94fe30f0e90e95deef5318c629c88485d00561ea983eb298dc43a4977",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/aywengo/orca-mlx-plugin",
-          "updatedAt": "2026-11-17T16:56:07+01:00"
         }
       ]
     },
@@ -25002,6 +25040,119 @@
       ]
     },
     {
+      "id": "evgarct.doop-canvas",
+      "ownerId": 2476006,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/evgarct/orca-doop-canvas.git",
+        "ref": "v0.1.1"
+      },
+      "description": "AI-native HTML/CSS design canvas for every Orca project (Doop Cloud or Self-hosted). Open live in right split and auto-connect Codex, Claude Code & Antigravity.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "5a5d8558003df8136faf21c8b1bc169b30421a6a",
+          "contentHash": "8764fccf27c6e63a5b586b4a308b4deabb25ae23efe49051b75e164ca80c6bbe",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Doop Design",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Doop Design"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Open Project Canvas in Right Split"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Create Canvas for Current Project"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Connect Codex, Claude Code & Antigravity"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Doop"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "doop",
+              "detail": "node -e Promise.all([import('node:os'),import('node:path'),import('node:url')]).then(([{homedir},{join},{pathToFileURL}])=>import(pathToFileURL(join(homedir(),…"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evgarct.doop-canvas/ec625908f8682f48.png",
+              "alt": "Doop Design for Orca showing the right-sidebar panel alongside a live multiplayer Doop canvas with mobile app screens and active AI agent cursors",
+              "sha256": "ec625908f8682f4853584d3c915d7269b7f51e81b0dd4ff3b6333838eb13c33e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/evgarct.doop-canvas/529bac80571a2364.png",
+              "alt": "Doop Design icon",
+              "sha256": "529bac80571a2364179f499d8275d6899811f3e6980244fddd0d9306337e3b6e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/evgarct.doop-canvas/05b11e36a9cbe22d.png",
+                "alt": "Orca workspace in dark mode with Claude Code designing live on a project's Doop canvas in the right split",
+                "sha256": "05b11e36a9cbe22d7696af11055a3f527a510af38979f88abd405ddcfa70b9ff",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/65da2b226bc702b4.png",
+                "alt": "Orca workspace in light mode with Codex editing frames on the linked Doop canvas beside code",
+                "sha256": "65da2b226bc702b4fa149cec9390ef1aa867afd2f5faa2d79710c9714cdeb185",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/36b87ec34b5b82d1.png",
+                "alt": "Three-step overview of Doop in Orca: one-click connect, real HTML/CSS frames with design tokens, and multiplayer MCP sync for agents",
+                "sha256": "36b87ec34b5b82d1c28a0ceccbf190a0b78f5f7d780370f2fca865bb4a614f89",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evgarct/orca-doop-canvas",
+          "updatedAt": "2026-11-29T15:02:13+01:00"
+        }
+      ]
+    },
+    {
       "id": "fabiopbarbieri.azure-boards",
       "ownerId": 49872514,
       "source": {
@@ -32602,8 +32753,8 @@
       "ownerId": 2355528,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hlhr202/Orca-Carbon-Indigo.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hlhr202/orca-carbon-indigo/1.0.0"
       },
       "description": "Carbon Indigo dark and light application, syntax, and terminal themes inspired by OpenChamber's OpenCode palette.",
       "categories": [
@@ -45869,8 +46020,8 @@
       "ownerId": 45776453,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mingi6292/orca-emulator-panel.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mingi6292/orca-emulator-panel/0.3.0"
       },
       "description": "사이드바에서 Android 에뮬레이터를 켜고 끄는 패널 (Windows 전용). Android SDK와 AVD가 필요하다.",
       "categories": [
@@ -84401,8 +84552,8 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.1"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
