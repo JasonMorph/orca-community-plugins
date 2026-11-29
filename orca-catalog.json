@@ -13567,8 +13567,8 @@
       "ownerId": 5411281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/cnzgray/orca-mattpocock-workflow.git",
-        "ref": "v0.7.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.7.0"
       },
       "description": "Matt Pocock workflow panel: ticket triage, backlog overview, environment checks, one-click prompt copy, and Orca worktree creation.",
       "categories": [
@@ -28587,8 +28587,8 @@
       "ownerId": 362186617,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.0"
+        "url": "https://github.com/ghxxaqtv/agy-dart-monitor.git",
+        "ref": "v0.4.1"
       },
       "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, estimated token cost, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
       "categories": [
@@ -28597,6 +28597,45 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.1",
+          "commit": "0bd415709c336340c98602088ab44dae8fc8f585",
+          "contentHash": "3c996d6cf6974216a1a4182a4107f54c8b5357761ebd309d4de4ccd4ff58c687",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "agy-dart Monitor for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "agy-dart Context"
+            },
+            {
+              "kind": "commands",
+              "name": "agy-dart: Refresh Context Monitor"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "agy-dart"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
+          "updatedAt": "2026-11-29T16:42:43+08:00"
+        },
         {
           "version": "0.4.0",
           "commit": "0a0d527ec3ce60a3505ff0a071f9edce7756781c",
