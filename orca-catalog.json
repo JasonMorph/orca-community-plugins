@@ -57621,6 +57621,72 @@
       ]
     },
     {
+      "id": "renhaha6.magpie-quotas",
+      "ownerId": 186306011,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/renhaha6/magpie-orca-quotas.git",
+        "ref": "v0.1.0"
+      },
+      "description": "在 Orca 底部状态栏与侧边栏中实时显示 Magpie 配置的 AI 订阅配额与重置时间（支持本机与 Tailscale/局域网远程访问）。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "dddb9cd501c256f6f124735a7edfce3efff8a60d",
+          "contentHash": "5af16af5eb69352861b5a58aefde1f140fa48da2e0a9abd616b040f2fe02d444",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Magpie Quotas",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magpie Quotas"
+            },
+            {
+              "kind": "commands",
+              "name": "Magpie: 刷新配额"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Magpie ..."
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-1"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-2"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-3"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-4"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-5"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/renhaha6/magpie-orca-quotas",
+          "updatedAt": "2026-11-29T14:25:32+08:00"
+        }
+      ]
+    },
+    {
       "id": "rgarciade.containers",
       "ownerId": 10086855,
       "source": {
@@ -70702,8 +70768,8 @@
       "ownerId": 11332464,
       "source": {
         "kind": "git",
-        "url": "https://github.com/surferHalo/OrcaOpencodeTheme.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/surferhalo/orcaopencodetheme/0.1.0"
       },
       "description": "OpenCode TUI's New and Classic dark palettes for Orca, tuned for the native Agent Chat: amber bold, green inline code, cyan links and OpenCode diff colors.",
       "categories": [

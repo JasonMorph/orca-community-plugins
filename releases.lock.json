@@ -6323,6 +6323,12 @@
     "repoId": 1455430426,
     "firstSeen": "2026-11-18T02:19:51.529Z"
   },
+  "renhaha6.magpie-quotas@0.1.0": {
+    "commit": "dddb9cd501c256f6f124735a7edfce3efff8a60d",
+    "contentHash": "5af16af5eb69352861b5a58aefde1f140fa48da2e0a9abd616b040f2fe02d444",
+    "repoId": 1476326328,
+    "firstSeen": "2026-11-29T06:44:54.454Z"
+  },
   "rgarciade.containers@0.1.1": {
     "commit": "b378065f81db7cc1998147bdc1ef89fa5e92c29f",
     "contentHash": "e1bfb9ec3d1d098f3633f5f0cb3333c1c92c39bdad2c250a1935ed7799ffe9e1",

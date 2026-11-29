@@ -3963,6 +3963,13 @@
         "renanluiz.limits-tracker"
       ]
     },
+    "renhaha6/magpie-orca-quotas": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "renhaha6.magpie-quotas"
+      ]
+    },
     "rgarciade/orca-containers": {
       "state": "listed",
       "ref": "refs/tags/rgarciade/orca-containers/0.2.0",
@@ -4743,7 +4750,7 @@
     },
     "surferhalo/orcaopencodetheme": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/surferhalo/orcaopencodetheme/0.1.0",
       "plugins": [
         "surferhalo.opencode-theme"
       ]
