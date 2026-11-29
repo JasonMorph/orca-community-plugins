@@ -71,397 +71,6 @@
       ]
     },
     {
-      "id": "1am.agent-deck",
-      "ownerId": 959323,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/1am/orca-agent-deck/0.3.2"
-      },
-      "description": "See at a glance which Orca agent needs you. Each pane gets a Stream Deck key that shows its state and focuses the pane when pressed.",
-      "categories": [
-        "panels",
-        "commands",
-        "integrations",
-        "keybindings"
-      ],
-      "releases": [
-        {
-          "version": "0.3.2",
-          "commit": "69cf8dfb507c73de59aa587ff6c69eba2e0dff4c",
-          "contentHash": "97f4d3004a6ae3dc654a507149c493103087c0e373b3d33497f406b61666400d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Agent Deck for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Deck"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Open panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Show status"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Record events"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Uninstall"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Alt+K",
-              "detail": "deck.map"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Agent Deck"
-            }
-          ],
-          "capabilities": [
-            "agent:read",
-            "workspace:write"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/1am.agent-deck/b07fbe48c19bafb5.png",
-              "alt": "A Stream Deck showing Orca agent panes as colored keys: working, done, idle and empty",
-              "sha256": "b07fbe48c19bafb54ee1a71075d662e54158f015e5c17501610c96a3f630e0cd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
-              "alt": "Agent Deck for Orca icon",
-              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/1am.agent-deck/1e88ece0ccdbc3af.png",
-                "alt": "A 5x3 Stream Deck grid of Orca pane keys with status icons",
-                "sha256": "1e88ece0ccdbc3afe5f9fb72db863ec73165c5b178fdcd86ebf28e801c4ed6e5",
-                "width": 1920,
-                "height": 1200
-              },
-              {
-                "path": "assets/1am.agent-deck/fee60629c40d439f.jpg",
-                "alt": "A Stream Deck in front of a laptop, its keys lit with agent status colors and one key counting 1 agent that needs you",
-                "sha256": "fee60629c40d439f2fb315ac3201c50a5b3ae3f19f4c8de4eabb9ad1dffb7494",
-                "width": 1920,
-                "height": 1656
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/1am/orca-agent-deck",
-          "updatedAt": "2026-11-22T15:53:39+01:00"
-        },
-        {
-          "version": "0.3.1",
-          "commit": "514c60a75f9eb04310940d0a0e12bb903ceb95ef",
-          "contentHash": "dac9d2a4b7284ae22c8b73bba1810f6b2945b3057704ae8287b181016e4e8734",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Agent Deck for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Deck"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Open panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Show status"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Record events"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Uninstall"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Alt+K",
-              "detail": "deck.map"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Agent Deck"
-            }
-          ],
-          "capabilities": [
-            "agent:read",
-            "workspace:write"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/1am.agent-deck/b07fbe48c19bafb5.png",
-              "alt": "A Stream Deck showing Orca agent panes as colored keys: working, done, idle and empty",
-              "sha256": "b07fbe48c19bafb54ee1a71075d662e54158f015e5c17501610c96a3f630e0cd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
-              "alt": "Agent Deck for Orca icon",
-              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/1am.agent-deck/1e88ece0ccdbc3af.png",
-                "alt": "A 5x3 Stream Deck grid of Orca pane keys with status icons",
-                "sha256": "1e88ece0ccdbc3afe5f9fb72db863ec73165c5b178fdcd86ebf28e801c4ed6e5",
-                "width": 1920,
-                "height": 1200
-              },
-              {
-                "path": "assets/1am.agent-deck/fee60629c40d439f.jpg",
-                "alt": "A Stream Deck in front of a laptop, its keys lit with agent status colors and one key counting 1 agent that needs you",
-                "sha256": "fee60629c40d439f2fb315ac3201c50a5b3ae3f19f4c8de4eabb9ad1dffb7494",
-                "width": 1920,
-                "height": 1656
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/1am/orca-agent-deck",
-          "updatedAt": "2026-11-16T22:04:54+01:00"
-        },
-        {
-          "version": "0.3.0",
-          "commit": "7636b4c86d6195489f105311174dc576ce3f410b",
-          "contentHash": "6d5c8c73e139fe414c40770b9561010606ffe84b4617b6c98b46e98fc0275817",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Agent Deck for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Deck"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Open panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Show status"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Record events"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Uninstall"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Alt+K",
-              "detail": "deck.map"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Agent Deck"
-            }
-          ],
-          "capabilities": [
-            "agent:read",
-            "workspace:write"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/1am.agent-deck/b07fbe48c19bafb5.png",
-              "alt": "A Stream Deck showing Orca agent panes as colored keys: working, done, idle and empty",
-              "sha256": "b07fbe48c19bafb54ee1a71075d662e54158f015e5c17501610c96a3f630e0cd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
-              "alt": "Agent Deck for Orca icon",
-              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/1am.agent-deck/1e88ece0ccdbc3af.png",
-                "alt": "A 5x3 Stream Deck grid of Orca pane keys with status icons",
-                "sha256": "1e88ece0ccdbc3afe5f9fb72db863ec73165c5b178fdcd86ebf28e801c4ed6e5",
-                "width": 1920,
-                "height": 1200
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/1am/orca-agent-deck",
-          "updatedAt": "2026-11-14T15:45:22+01:00"
-        },
-        {
-          "version": "0.2.2",
-          "commit": "38c0afa8d66d36ebea2569dd6a77bf3256df331d",
-          "contentHash": "d7a6479deafe350d280885692757e4ecfdd7a845032ebc1abdc7e8e4cca97769",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.245",
-          "name": "Agent Deck for Orca",
-          "contributes": [
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Map pane to key"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Unmap pane"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Show status"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            }
-          ],
-          "capabilities": [
-            "agent:read",
-            "workspace:read",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/1am.agent-deck/b07fbe48c19bafb5.png",
-              "alt": "A Stream Deck showing Orca agent panes as colored keys: working, done, idle and empty",
-              "sha256": "b07fbe48c19bafb54ee1a71075d662e54158f015e5c17501610c96a3f630e0cd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
-              "alt": "Agent Deck for Orca icon",
-              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/1am.agent-deck/1e88ece0ccdbc3af.png",
-                "alt": "A 5x3 Stream Deck grid of Orca pane keys with status icons",
-                "sha256": "1e88ece0ccdbc3afe5f9fb72db863ec73165c5b178fdcd86ebf28e801c4ed6e5",
-                "width": 1920,
-                "height": 1200
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/1am/orca-agent-deck",
-          "updatedAt": "2026-11-12T22:09:45+01:00"
-        },
-        {
-          "version": "0.2.1",
-          "commit": "e3ad47183285c7d675a9a1a9e53c6ccff8fdd476",
-          "contentHash": "3a5baba0cc94a399b9a03d21bbb616225ba687e562e42520814932b56986e69d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.245",
-          "name": "Agent Deck for Orca",
-          "contributes": [
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Map pane to key"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Unmap pane"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Deck: Show status"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            }
-          ],
-          "capabilities": [
-            "agent:read",
-            "workspace:read",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/1am.agent-deck/b07fbe48c19bafb5.png",
-              "alt": "A Stream Deck showing Orca agent panes as colored keys: working, done, idle and empty",
-              "sha256": "b07fbe48c19bafb54ee1a71075d662e54158f015e5c17501610c96a3f630e0cd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
-              "alt": "Agent Deck for Orca icon",
-              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/1am.agent-deck/1e88ece0ccdbc3af.png",
-                "alt": "A 5x3 Stream Deck grid of Orca pane keys with status icons",
-                "sha256": "1e88ece0ccdbc3afe5f9fb72db863ec73165c5b178fdcd86ebf28e801c4ed6e5",
-                "width": 1920,
-                "height": 1200
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/1am/orca-agent-deck",
-          "updatedAt": "2026-11-11T07:02:27+01:00"
-        }
-      ]
-    },
-    {
       "id": "2589195970.jumplens",
       "ownerId": 25520960,
       "source": {
@@ -5853,13 +5462,86 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/aywengo/orca-mlx-plugin.git",
-        "ref": "v1.3.0"
+        "ref": "v1.3.1"
       },
       "description": "Manage one or more oMLX servers from Orca’s sidebar: named connections with per-server API keys in encrypted secrets, load and unload models, watch memory and live requests, edit base settings, and restart without leaving your workspace.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "1.3.1",
+          "commit": "0138abd3c17d5543c1bb25a0e0222f0768544457",
+          "contentHash": "548e123891939e85bd5ccb237ed57f158cfe4881e1c8eb287e0369ff83febc29",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "oMLX",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "oMLX"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "oMLX"
+            }
+          ],
+          "capabilities": [
+            "secrets:own",
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/aywengo.omlx/2e5cf5c2c1f3e26b.png",
+              "alt": "oMLX open in Orca’s sidebar beside the editor, with memory and loaded models under the folded connection",
+              "sha256": "2e5cf5c2c1f3e26b9dd3744242b97031c673ab0755dcb391821428da7c830704",
+              "width": 800,
+              "height": 2008
+            },
+            "icon": {
+              "path": "assets/aywengo.omlx/3bb536a94fe30f0e.png",
+              "alt": "oMLX icon",
+              "sha256": "3bb536a94fe30f0e90e95deef5318c629c88485d00561ea983eb298dc43a4977",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/aywengo.omlx/c065a51e13e8b0e5.png",
+                "alt": "oMLX Models tab listing MLX models with load state and size",
+                "sha256": "c065a51e13e8b0e5c5e2f510d054257a0c214438aaaf491d81ac78ad066b7445",
+                "width": 1280,
+                "height": 2585
+              },
+              {
+                "path": "assets/aywengo.omlx/2b7ff74892eb62b2.png",
+                "alt": "oMLX memory meter, loaded model, and catalog mix under the folded connection",
+                "sha256": "2b7ff74892eb62b2f45d5f30907fb6f43d2824434fa326a43db10eee9f3ffb4a",
+                "width": 1280,
+                "height": 1817
+              },
+              {
+                "path": "assets/aywengo.omlx/ca60c9df259f9c69.png",
+                "alt": "oMLX Running tab showing a loaded model and an active generation request",
+                "sha256": "ca60c9df259f9c6961c66729e01229e6eca1f5e425de1e24da56d41ca1f5de94",
+                "width": 1280,
+                "height": 2672
+              },
+              {
+                "path": "assets/aywengo.omlx/8bacb76b5060526a.png",
+                "alt": "oMLX Settings tab with host, port, and log level under Server",
+                "sha256": "8bacb76b5060526a21bb883b8cb6feda261c0b79a3e776e8ada2ea6dc84dc14f",
+                "width": 1280,
+                "height": 1443
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/aywengo/orca-mlx-plugin",
+          "updatedAt": "2026-11-29T15:40:08+01:00"
+        },
         {
           "version": "1.3.0",
           "commit": "234344ffc21c2c7dd95a4036b2a2874c066536da",
@@ -6112,41 +5794,6 @@
           "license": "MIT",
           "repository": "https://github.com/aywengo/orca-mlx-plugin",
           "updatedAt": "2026-11-18T19:08:20+01:00"
-        },
-        {
-          "version": "1.1.3",
-          "commit": "ddd29cf3e14e3431e8c18a28db6dd2c513106b3a",
-          "contentHash": "e18ac11e18fb927181704e1cdfb7a034166a02d658c2b070144309f739ac674f",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "oMLX",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "oMLX"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "oMLX"
-            }
-          ],
-          "capabilities": [
-            "secrets:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/aywengo.omlx/3bb536a94fe30f0e.png",
-              "alt": "oMLX icon",
-              "sha256": "3bb536a94fe30f0e90e95deef5318c629c88485d00561ea983eb298dc43a4977",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/aywengo/orca-mlx-plugin",
-          "updatedAt": "2026-11-17T20:11:12+01:00"
         }
       ]
     },
@@ -25045,7 +24692,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/evgarct/orca-doop-canvas.git",
-        "ref": "v0.1.1"
+        "ref": "v0.1.2"
       },
       "description": "AI-native HTML/CSS design canvas for every Orca project (Doop Cloud or Self-hosted). Open live in right split and auto-connect Codex, Claude Code & Antigravity.",
       "categories": [
@@ -25054,6 +24701,102 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "07741aaad193fc986263f387d6df97effc8db88c",
+          "contentHash": "13bfb3b33e69a14df64765331d872d41fd8047731de1d4f958341945c0fe80e2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Doop Design",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Doop Design"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Open Project Canvas in Right Split"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Create Canvas for Current Project"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Connect Codex, Claude Code & Antigravity"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Doop"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "doop",
+              "detail": "node -e Promise.all([import('node:os'),import('node:path'),import('node:url')]).then(([{homedir},{join},{pathToFileURL}])=>import(pathToFileURL(join(homedir(),…"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evgarct.doop-canvas/ec625908f8682f48.png",
+              "alt": "Doop Design for Orca showing the right-sidebar panel alongside a live multiplayer Doop canvas with mobile app screens and active AI agent cursors",
+              "sha256": "ec625908f8682f4853584d3c915d7269b7f51e81b0dd4ff3b6333838eb13c33e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/evgarct.doop-canvas/529bac80571a2364.png",
+              "alt": "Doop Design icon",
+              "sha256": "529bac80571a2364179f499d8275d6899811f3e6980244fddd0d9306337e3b6e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/evgarct.doop-canvas/05b11e36a9cbe22d.png",
+                "alt": "Orca workspace in dark mode with Claude Code designing live on a project's Doop canvas in the right split",
+                "sha256": "05b11e36a9cbe22d7696af11055a3f527a510af38979f88abd405ddcfa70b9ff",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/65da2b226bc702b4.png",
+                "alt": "Orca workspace in light mode with Codex editing frames on the linked Doop canvas beside code",
+                "sha256": "65da2b226bc702b4fa149cec9390ef1aa867afd2f5faa2d79710c9714cdeb185",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/36b87ec34b5b82d1.png",
+                "alt": "Three-step overview of Doop in Orca: one-click connect, real HTML/CSS frames with design tokens, and multiplayer MCP sync for agents",
+                "sha256": "36b87ec34b5b82d1c28a0ceccbf190a0b78f5f7d780370f2fca865bb4a614f89",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evgarct/orca-doop-canvas",
+          "updatedAt": "2026-11-29T15:27:04+01:00"
+        },
         {
           "version": "0.1.1",
           "commit": "5a5d8558003df8136faf21c8b1bc169b30421a6a",
@@ -61079,15 +60822,110 @@
       "ownerId": 1515530,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rsedano/spotify-cd/1.4.0"
+        "url": "https://github.com/rsedano/spotify-cd.git",
+        "ref": "v1.8.0"
       },
-      "description": "Your Spotify music as a CD spinning in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics and playback controls. Ask any agent to play a song, and the sound comes out of your Mac.",
+      "description": "Your Spotify music as a vinyl record on a turntable in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics and playback controls. Ask any agent to play a song, and the sound comes out of your Mac.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.8.0",
+          "commit": "5d381a98a234c239c45b47f04bbdf24545f57432",
+          "contentHash": "b36444ae57e27f5913795ad1cd41585360f75a0e603fb3717f3050d778e71833",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Turntable for Spotify",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Turntable"
+            },
+            {
+              "kind": "commands",
+              "name": "Turntable for Spotify: Play or pause"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Spotify"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "spotify",
+              "detail": "http://127.0.0.1:39417/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rsedano.spotify-cd/a961d5cdb85713ab.jpg",
+              "alt": "A vinyl record with album art on its label, spinning on a turntable in the Turntable for Spotify panel, next to the headline Your music, spinning in Orca.",
+              "sha256": "a961d5cdb85713abe28f984121abf6fcf7a6c5e4d28504259261d6e7f03f6e89",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rsedano.spotify-cd/47851a0e37c68706.png",
+              "alt": "Turntable for Spotify icon",
+              "sha256": "47851a0e37c6870611874cda818ca525c16f913b0d92da2d653222fce0f711e3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rsedano.spotify-cd/82e3d45fd58dcfd7.jpg",
+                "alt": "The panel playing a song: its name above a turntable playing a record with the album art on its label, and previous, pause and next buttons.",
+                "sha256": "82e3d45fd58dcfd70fc9b3ca3ed781c8f23d10bd012fc2ad84adff85c2ab806e",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/bf3606664534f512.jpg",
+                "alt": "Two panels with a glowing wave around the record in the colors of each album cover.",
+                "sha256": "bf3606664534f5129d0ac35cefc2ecc7a808c6aeffb45735d84eb681b69ab9d8",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/10f75d6ab4305cf6.jpg",
+                "alt": "The panel with lyrics under the turntable; the line being sung fills in word by word in a color from the album art.",
+                "sha256": "10f75d6ab4305cf68764d5de5d0a9ae7ad8e5bc42f1dc73b94d6da9ff7148385",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/0971158f68206bcc.jpg",
+                "alt": "An agent prompt asking to play a song, the spotify_play tool answering, and the panel showing that song.",
+                "sha256": "0971158f68206bcc8382050af175ea9c4baa094a3bc34241791bd94018a03569",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/ded497af6e55d3fa.jpg",
+                "alt": "Two panels: one with its device menu open, listing this Mac, an iPhone, a speaker and a TV, and one playing on this Mac.",
+                "sha256": "ded497af6e55d3fa56df306fdd85c136d3257c1060f1519e2a2d6ef19f46865a",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/9edaf357d741f3c2.jpg",
+                "alt": "The setup card in a light theme: create a Spotify app, add the redirect URI and paste the Client ID.",
+                "sha256": "9edaf357d741f3c273115fabd11c70bc409f6365e789fdef793fafe616ced5dc",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rsedano/spotify-cd",
+          "updatedAt": "2026-11-29T15:43:03+01:00"
+        },
         {
           "version": "1.4.0",
           "commit": "1a088a94d29975174f1621f57678b3d4f6f7bf22",

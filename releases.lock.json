@@ -863,6 +863,12 @@
     "repoId": 1460622659,
     "firstSeen": "2026-11-29T14:15:56.642Z"
   },
+  "aywengo.omlx@1.3.1": {
+    "commit": "0138abd3c17d5543c1bb25a0e0222f0768544457",
+    "contentHash": "548e123891939e85bd5ccb237ed57f158cfe4881e1c8eb287e0369ff83febc29",
+    "repoId": 1460622659,
+    "firstSeen": "2026-11-29T14:43:02.696Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
@@ -2782,6 +2788,12 @@
     "contentHash": "8764fccf27c6e63a5b586b4a308b4deabb25ae23efe49051b75e164ca80c6bbe",
     "repoId": 1476467008,
     "firstSeen": "2026-11-29T14:15:56.642Z"
+  },
+  "evgarct.doop-canvas@0.1.2": {
+    "commit": "07741aaad193fc986263f387d6df97effc8db88c",
+    "contentHash": "13bfb3b33e69a14df64765331d872d41fd8047731de1d4f958341945c0fe80e2",
+    "repoId": 1476467008,
+    "firstSeen": "2026-11-29T14:43:02.696Z"
   },
   "fabiopbarbieri.azure-boards@0.1.1": {
     "commit": "78517b513919656074dda3c755b204aafbc91409",
@@ -6670,6 +6682,12 @@
     "contentHash": "344d4f752daf36d5efc28c79bd5036d9708aadb36ebcf4d0f22fd08cf822d050",
     "repoId": 1475605572,
     "firstSeen": "2026-11-28T17:13:30.519Z"
+  },
+  "rsedano.spotify-cd@1.8.0": {
+    "commit": "5d381a98a234c239c45b47f04bbdf24545f57432",
+    "contentHash": "b36444ae57e27f5913795ad1cd41585360f75a0e603fb3717f3050d778e71833",
+    "repoId": 1475605572,
+    "firstSeen": "2026-11-29T14:43:02.696Z"
   },
   "ruchkung.textile@0.1.0": {
     "commit": "5e6607beafdb99f6859669276c7c2224ae1d2f71",

@@ -9,10 +9,73 @@
       ]
     },
     "1am/orca-agent-deck": {
-      "state": "listed",
-      "ref": "refs/tags/1am/orca-agent-deck/0.3.2",
-      "plugins": [
-        "1am.agent-deck"
+      "state": "rejected",
+      "ref": "v0.4.0",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[0].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[0].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[1].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[1].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[2].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[2].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[3].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[3].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[4].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[0].releases[4].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[1].releases[0].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[1].releases[0].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[1].releases[1].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[1].releases[1].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[1].releases[2].images.cover: sha256 does not match orca-plugin/images/cover.png"
+        },
+        {
+          "category": "validation",
+          "detail": "/orca-catalog.json: plugins[1].releases[2].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+        }
       ]
     },
     "2589195970/jumplens": {
@@ -479,7 +542,7 @@
     },
     "aywengo/orca-mlx-plugin": {
       "state": "listed",
-      "ref": "v1.3.0",
+      "ref": "v1.3.1",
       "plugins": [
         "aywengo.omlx"
       ]
@@ -1590,7 +1653,7 @@
     },
     "evgarct/orca-doop-canvas": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "v0.1.2",
       "plugins": [
         "evgarct.doop-canvas"
       ]
@@ -4178,7 +4241,7 @@
     },
     "rsedano/spotify-cd": {
       "state": "listed",
-      "ref": "refs/tags/rsedano/spotify-cd/1.4.0",
+      "ref": "v1.8.0",
       "plugins": [
         "rsedano.spotify-cd"
       ]
