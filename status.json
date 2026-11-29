@@ -10,71 +10,11 @@
     },
     "1am/orca-agent-deck": {
       "state": "rejected",
-      "ref": "v0.4.0",
+      "ref": "v0.4.1",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[0].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[0].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[1].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[1].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[2].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[2].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[3].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[3].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[4].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[0].releases[4].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[1].releases[0].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[1].releases[0].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[1].releases[1].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[1].releases[1].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[1].releases[2].images.cover: sha256 does not match orca-plugin/images/cover.png"
-        },
-        {
-          "category": "validation",
-          "detail": "/orca-catalog.json: plugins[1].releases[2].images.screenshots[0]: sha256 does not match orca-plugin/images/deck.png"
+          "category": "under-review",
+          "detail": "code, size"
         }
       ]
     },
@@ -1900,6 +1840,13 @@
       "ref": "refs/tags/gabrielvidal1/ask-form-orca/1.0.0",
       "plugins": [
         "gabrielvidal1.ask-form"
+      ]
+    },
+    "gaket/orca-quota-dashboard": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "gaket.quota-dashboard"
       ]
     },
     "gaoshang212/orca-csharp": {
@@ -4244,7 +4191,16 @@
       "ref": "v2.0.1",
       "plugins": [
         "rsedano.spotify-cd"
-      ]
+      ],
+      "update": {
+        "ref": "v2.2.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "ruchkung/orca-textile": {
       "state": "listed",
@@ -5556,7 +5512,7 @@
     },
     "wqliang/orca-wecom-bridge": {
       "state": "listed",
-      "ref": "refs/tags/wqliang/orca-wecom-bridge/1.0.0",
+      "ref": "v1.1.0",
       "plugins": [
         "wqliang.wecom-bridge"
       ],

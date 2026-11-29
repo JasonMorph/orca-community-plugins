@@ -3101,6 +3101,12 @@
     "repoId": 1464413195,
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "gaket.quota-dashboard@0.2.0": {
+    "commit": "e0bea0b20398f777fb7c033a856249af63d57878",
+    "contentHash": "40ce96acb0824a76e472c1d62e3aaab46bcfbfb8f8338cf521a6bb636c45a29a",
+    "repoId": 1476772594,
+    "firstSeen": "2026-11-29T15:42:16.842Z"
+  },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
     "contentHash": "c2d540ac060b2569e01505903c4ebcc55bc313af155b5c437c7eef63977ebf10",
@@ -8998,6 +9004,12 @@
     "contentHash": "337e1c78c72ee17881c5bbc733de95cf34dea3810756190f870edbdeda1632ad",
     "repoId": 1474603832,
     "firstSeen": "2026-11-27T16:43:00.686Z"
+  },
+  "wqliang.wecom-bridge@1.1.0": {
+    "commit": "3634a256c6e3eeec5fd0dd608a21f0e88dc3907c",
+    "contentHash": "bf535eaf8fd0bfd3755d950cf17df2310b2a0a119684642fc6d36c95ced0cc5a",
+    "repoId": 1474603832,
+    "firstSeen": "2026-11-29T15:42:16.842Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",

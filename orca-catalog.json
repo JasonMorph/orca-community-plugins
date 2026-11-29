@@ -27983,6 +27983,41 @@
       ]
     },
     {
+      "id": "gaket.quota-dashboard",
+      "ownerId": 4466100,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Gaket/orca-quota-dashboard.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Read local quota, import snapshots, or refresh an explicitly configured private SSH quota feed. The worker runs with your OS access.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "e0bea0b20398f777fb7c033a856249af63d57878",
+          "contentHash": "40ce96acb0824a76e472c1d62e3aaab46bcfbfb8f8338cf521a6bb636c45a29a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.272",
+          "name": "Quota Dashboard",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quota Dashboard"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Gaket/orca-quota-dashboard",
+          "updatedAt": "2026-11-29T15:32:34Z"
+        }
+      ]
+    },
+    {
       "id": "gaoshang212.csharp",
       "ownerId": 7921785,
       "source": {
@@ -81402,8 +81437,8 @@
       "ownerId": 6831968,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/wqliang/orca-wecom-bridge/1.0.0"
+        "url": "https://github.com/wqliang/orca-wecom-bridge.git",
+        "ref": "v1.1.0"
       },
       "description": "企业微信智能机器人（API 长连接）× Orca worktree 双向桥：运行结果推送到企微，企微消息注入 agent 终端",
       "categories": [
@@ -81412,6 +81447,62 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "3634a256c6e3eeec5fd0dd608a21f0e88dc3907c",
+          "contentHash": "bf535eaf8fd0bfd3755d950cf17df2310b2a0a119684642fc6d36c95ced0cc5a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "WeCom Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "WeCom Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "WeCom Bridge: Show Status"
+            },
+            {
+              "kind": "commands",
+              "name": "WeCom Bridge: Connect"
+            },
+            {
+              "kind": "commands",
+              "name": "WeCom Bridge: Disconnect"
+            },
+            {
+              "kind": "commands",
+              "name": "WeCom Bridge: Dispatch Text To Terminal"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "license": "Apache-2.0",
+          "repository": "https://github.com/wqliang/orca-wecom-bridge",
+          "updatedAt": "2026-11-29T23:33:50+08:00"
+        },
         {
           "version": "1.0.0",
           "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",
