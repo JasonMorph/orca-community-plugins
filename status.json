@@ -1586,7 +1586,7 @@
     },
     "everlightlabs/orca-plugin-multica": {
       "state": "listed",
-      "ref": "v0.4.0",
+      "ref": "refs/tags/everlightlabs/orca-plugin-multica/0.4.0",
       "plugins": [
         "everlightlabs.multica"
       ]

@@ -24573,8 +24573,8 @@
       "ownerId": 209480577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/everlightlabs/orca-plugin-multica.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/everlightlabs/orca-plugin-multica/0.4.0"
       },
       "description": "Browse, filter, and update Multica work items, and launch Orca worktrees and agents directly from tickets.",
       "categories": [
