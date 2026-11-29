@@ -33738,8 +33738,8 @@
       "ownerId": 103128282,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/icaceresc/b-side/2.5.2"
+        "url": "https://github.com/icaceresc/b-side.git",
+        "ref": "v2.6.0"
       },
       "description": "Listen to and manage your own music collection from Orca while you build with agents. On your PC or in your OneDrive, with synced lyrics, three skins and a DJ any agent can drive; Windows only, it plays through AIMP (free).",
       "categories": [
@@ -33747,6 +33747,102 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "2.6.0",
+          "commit": "aa2a1d15cf109ad3f1adb12a98aafdff62e5c187",
+          "contentHash": "68b0a63291b43f9949c95df2661054f04e2cd3a53afa9f95e6ad582945b84474",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "B-Side",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "B-Side"
+            },
+            {
+              "kind": "commands",
+              "name": "B-Side: Play or pause"
+            },
+            {
+              "kind": "commands",
+              "name": "B-Side: Next track"
+            },
+            {
+              "kind": "commands",
+              "name": "B-Side: Previous track"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "B-Side"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "b-side",
+              "detail": "http://127.0.0.1:47729/mcp"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/icaceresc.b-side/4496fa862e546bc7.webp",
+              "alt": "B-Side's three skins fanned out, Cassette, Vinyl and CD, each playing a demo track with synced lyrics, beside the words \"Your music library, in Orca's sidebar\"",
+              "sha256": "4496fa862e546bc7e329fb0d7567236ccce4555b7256ff64ff285d315d7da5e9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/icaceresc.b-side/542dd2d2b5615341.png",
+              "alt": "B-Side icon",
+              "sha256": "542dd2d2b5615341ef57b5f52660fd64274fbbba8138741512f39c8e0ca4fc7b",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/icaceresc.b-side/63ad9e8e8da413a2.webp",
+                "alt": "The panel dragged wide: a grid of demo albums beside Playing with synced lyrics",
+                "sha256": "63ad9e8e8da413a2f277ccbba3937d39dc05204f90c7c549682e028ec1e6e368",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/6ab97a50b6d4fdbc.webp",
+                "alt": "Three panels: a sign-in code to approve at microsoft.com/link, a connected OneDrive folder with 412 demo tracks, and the library playing a demo track",
+                "sha256": "6ab97a50b6d4fdbc5e996a11d41ccfc7e9f6d1d6a544d8d1b93256108da4aa4f",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/dbc352f647e7d457.webp",
+                "alt": "Search for \"rio\" finding the artist Ríos de Ámbar y Sal, the album Río Lento de Sal and its tracks, beside that album's page",
+                "sha256": "dbc352f647e7d45758464e13929b016d03562612b5aea02954046ac38ce2a3ac",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/1d5f305b92d0d5ee.webp",
+                "alt": "The same panel in three skins: CD on a deep black in the colours of its cover, Vinyl with serif lyrics and quiet gold, Cassette in pixel type and cyan",
+                "sha256": "1d5f305b92d0d5ee313ce1365c399800fd28e0a68cf372fe1508b365b004a0ed",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/icaceresc.b-side/6d0d6d85abfa1ef6.webp",
+                "alt": "The CD skin with three demo covers, each tinting the whole panel in its own colours, with the format of each track",
+                "sha256": "6d0d6d85abfa1ef68f60548374cc67e1aa8c785680a085f33194782d8df67ce2",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/icaceresc/b-side",
+          "updatedAt": "2026-11-29T08:16:43-03:00"
+        },
         {
           "version": "2.5.2",
           "commit": "d1356d23b7e1e30e9dfb560937b71ba7e600a4a8",
@@ -34102,74 +34198,6 @@
           "license": "MIT",
           "repository": "https://github.com/icaceresc/b-side",
           "updatedAt": "2026-11-23T10:48:12-03:00"
-        },
-        {
-          "version": "2.4.1",
-          "commit": "eb4bc14b85e53a764263bfc45821ce06dc5c7754",
-          "contentHash": "0124b40feb58ac3f86622126314a67d9499aeda28d29ae79626a46b8209661fb",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "B-Side",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "B-Side"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "secrets:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/icaceresc.b-side/702c7546c1a83d83.webp",
-              "alt": "B-Side's three skins fanned out, Cassette, Vinyl and CD, each playing a demo track with synced lyrics, beside the words \"Your music library, in Orca's sidebar\"",
-              "sha256": "702c7546c1a83d83747ba0c6a3072af1f18f0f7563373373e7f3e4221266fd74",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/icaceresc.b-side/542dd2d2b5615341.png",
-              "alt": "B-Side icon",
-              "sha256": "542dd2d2b5615341ef57b5f52660fd64274fbbba8138741512f39c8e0ca4fc7b",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/icaceresc.b-side/1c3c4e49aee5c5c6.webp",
-                "alt": "The panel dragged wide: a grid of demo albums beside Playing with synced lyrics",
-                "sha256": "1c3c4e49aee5c5c635e4b0c60b3c4541ffacee168e64d22fdc1377cd298b3968",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/icaceresc.b-side/29f2dfd099f2d5e1.webp",
-                "alt": "Search for \"rio\" finding the artist Ríos de Ámbar y Sal, the album Río Lento de Sal and its tracks, beside that album's page",
-                "sha256": "29f2dfd099f2d5e1e2e42410a717a281ef695fa658b9b3326d34b9033cdf21da",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/icaceresc.b-side/33b8cde92753cd84.webp",
-                "alt": "The same panel in three skins: CD in the colours of its cover, Vinyl with serif lyrics and old gold, Cassette in pixel type and cyan",
-                "sha256": "33b8cde92753cd84e97b2597dd04011cb3d671ecaf6c2c0fbfaf9805ac2e0d4b",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/icaceresc.b-side/73129bc39a951956.webp",
-                "alt": "The CD skin with three demo covers, each tinting the whole panel in its own colours, with the format of each track",
-                "sha256": "73129bc39a951956c775dec1859eefa0083a25ae1542e48abc98e2b82010da72",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/icaceresc/b-side",
-          "updatedAt": "2026-11-23T10:10:37-03:00"
         }
       ]
     },

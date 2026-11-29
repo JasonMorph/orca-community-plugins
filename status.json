@@ -2123,7 +2123,16 @@
       "ref": "refs/tags/hds-vdomingos/orca-github-explorer/0.7.16",
       "plugins": [
         "hds-vdomingos.github-explorer"
-      ]
+      ],
+      "update": {
+        "ref": "v0.8.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "heath0xff/stillwater": {
       "state": "listed",
@@ -2307,7 +2316,7 @@
     },
     "icaceresc/b-side": {
       "state": "listed",
-      "ref": "refs/tags/icaceresc/b-side/2.5.2",
+      "ref": "v2.6.0",
       "plugins": [
         "icaceresc.b-side"
       ]

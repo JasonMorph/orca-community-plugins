@@ -3869,6 +3869,12 @@
     "repoId": 1465869478,
     "firstSeen": "2026-11-29T03:27:02.393Z"
   },
+  "icaceresc.b-side@2.6.0": {
+    "commit": "aa2a1d15cf109ad3f1adb12a98aafdff62e5c187",
+    "contentHash": "68b0a63291b43f9949c95df2661054f04e2cd3a53afa9f95e6ad582945b84474",
+    "repoId": 1465869478,
+    "firstSeen": "2026-11-29T11:42:20.876Z"
+  },
   "icaceresc.pixtuoid-office@3.0.0": {
     "commit": "d62550a1c7ebb3f04fd4b62f34394002d02e475d",
     "contentHash": "4643d9bdc66c285475a1837ee7cf55329c007412c7698306b1af35d4d3b2c17b",
