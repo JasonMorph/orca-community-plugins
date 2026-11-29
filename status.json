@@ -4546,7 +4546,7 @@
     },
     "sjlee42/seasons": {
       "state": "listed",
-      "ref": "refs/tags/sjlee42/seasons/0.1.1",
+      "ref": "v0.1.3",
       "plugins": [
         "sjlee42.seasons"
       ]

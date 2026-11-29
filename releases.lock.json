@@ -7385,6 +7385,12 @@
     "repoId": 1476182109,
     "firstSeen": "2026-11-29T02:42:30.766Z"
   },
+  "sjlee42.seasons@0.1.3": {
+    "commit": "50afe4e078a71e5df27a35ea5106c67a8c0bf3f0",
+    "contentHash": "717f6971e30368e251e9a90213ebef6b00bff2b3bb4cc15b1b453e7993686953",
+    "repoId": 1476182109,
+    "firstSeen": "2026-11-29T04:19:06.114Z"
+  },
   "sks-other.dsh-web@0.5.0": {
     "commit": "421d4ffdc681def6f6b60af5caec41328bedad83",
     "contentHash": "20dc1a7bb0e1cd1e943ac56529e1248f9ae9df485c71f27a902265993730619a",

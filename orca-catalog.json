@@ -68265,15 +68265,106 @@
       "ownerId": 198209872,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/sjlee42/seasons/0.1.1"
+        "url": "https://github.com/sjlee42/seasons.git",
+        "ref": "v0.1.3"
       },
-      "description": "Four light themes, one for each season, drawn from film-still palettes, with matching terminal palettes.",
+      "description": "Four light themes, one for each season, with matching terminal palettes.",
       "categories": [
         "themes",
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "50afe4e078a71e5df27a35ea5106c67a8c0bf3f0",
+          "contentHash": "717f6971e30368e251e9a90213ebef6b00bff2b3bb4cc15b1b453e7993686953",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Seasons",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Seasons · Spring Meadow"
+            },
+            {
+              "kind": "themes",
+              "name": "Seasons · Summer Evening"
+            },
+            {
+              "kind": "themes",
+              "name": "Seasons · Autumn Field"
+            },
+            {
+              "kind": "themes",
+              "name": "Seasons · Winter Snowfield"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Spring Meadow"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Summer Evening"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Autumn Field"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Seasons · Winter Snowfield"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/sjlee42.seasons/2fe1e6824e2905e9.jpg",
+              "alt": "Seasons cover: the name seasons and five color swatches per theme above one Orca window cut into four diagonal bands, one band per theme",
+              "sha256": "2fe1e6824e2905e969126f61f8d34d7693477bf44673de2327fb817641682ea6",
+              "width": 2560,
+              "height": 1600
+            },
+            "screenshots": [
+              {
+                "path": "assets/sjlee42.seasons/275b4a15d1c492b2.jpg",
+                "alt": "Spring Meadow in Orca, pale sky background with green highlights: a TypeScript file in the editor above a terminal with test results and git output",
+                "sha256": "275b4a15d1c492b20c7c300853ac462a92e50a1c1a05d5e77ce92899b6273aec",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sjlee42.seasons/0b213cc14f754f5e.jpg",
+                "alt": "Summer Evening in Orca, warm beige background with blue highlights: a TypeScript file in the editor above a terminal with test results and git output",
+                "sha256": "0b213cc14f754f5e7eb120d742ccd979cb770471c2cfd6f32766267fccce0834",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sjlee42.seasons/1339426ea7f78f43.jpg",
+                "alt": "Autumn Field in Orca, parchment background with orange highlights: a TypeScript file in the editor above a terminal with test results and git output",
+                "sha256": "1339426ea7f78f433c1f148c12f39a24b12c41849f24e452e19d8bfbbe7365b2",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sjlee42.seasons/dcb4ae22bf4e90df.jpg",
+                "alt": "Winter Snowfield in Orca, snow white background with dark red highlights: a TypeScript file in the editor above a terminal with test results and git output",
+                "sha256": "dcb4ae22bf4e90dfb776f795166987ed3838c31563bd40d0ca55ec0e7dc6bcfd",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sjlee42.seasons/a73d7324812267e8.jpg",
+                "alt": "The 16 terminal colors of each Seasons theme, normal above bright, on that theme's background with a sample prompt line",
+                "sha256": "a73d7324812267e8f89fa48b58a0f1ebe7288cda58919a53966c6720038dc14e",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/sjlee42/seasons",
+          "updatedAt": "2026-11-29T12:56:55+09:00"
+        },
         {
           "version": "0.1.1",
           "commit": "228c2979409b05e9910ae14f63c117d74e436540",
