@@ -28527,8 +28527,8 @@
       "ownerId": 356881,
       "source": {
         "kind": "git",
-        "url": "https://github.com/gentilfp/orca-post-it.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/gentilfp/orca-post-it/0.1.0"
       },
       "description": "Colorful, local-first sticky notes for Orca. Capture now. Delegate later.",
       "categories": [

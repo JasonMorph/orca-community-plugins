@@ -1888,7 +1888,7 @@
     },
     "gentilfp/orca-post-it": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/gentilfp/orca-post-it/0.1.0",
       "plugins": [
         "gentilfp.post-it"
       ]
