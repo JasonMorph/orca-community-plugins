@@ -1852,7 +1852,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 38,
+      "stars": 39,
       "stats": null
     },
     {
@@ -2883,11 +2883,6 @@
     },
     {
       "id": "yohaneowo.pstack-orca-sync",
-      "stars": 0,
-      "stats": null
-    },
-    {
-      "id": "yohangwak.agy-quota-mirror",
       "stars": 0,
       "stats": null
     },

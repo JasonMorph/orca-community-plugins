@@ -3965,7 +3965,7 @@
     },
     "renhaha6/magpie-orca-quotas": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "renhaha6.magpie-quotas"
       ]
@@ -5532,13 +5532,6 @@
       "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.0",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
-      ]
-    },
-    "yohangwak/orca-agy-quota-mirror": {
-      "state": "listed",
-      "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.7",
-      "plugins": [
-        "yohangwak.agy-quota-mirror"
       ]
     },
     "yoshhiide/orca-plugin-codex-session-inspector": {
