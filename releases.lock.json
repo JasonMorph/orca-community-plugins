@@ -1673,6 +1673,12 @@
     "repoId": 1457826992,
     "firstSeen": "2026-11-27T02:22:17.757Z"
   },
+  "cnzgray.mattpocock-workflow@0.7.0": {
+    "commit": "628d54c8f9f591b9c0f92bb05f263d8b659812fd",
+    "contentHash": "09062025bf4234731252099787fd185e7bccd55125437836967570066f6ec51f",
+    "repoId": 1457826992,
+    "firstSeen": "2026-11-29T08:20:10.300Z"
+  },
   "coffeepy.swampling@0.2.0": {
     "commit": "cde83e6c58d199075e161f20181a7676a62a811e",
     "contentHash": "49ecce892eadce7a0872e5182b886bd93303ec831f0d6de29967eeff36266763",
