@@ -5104,7 +5104,7 @@
     },
     "vann-dev/orca-indonesian-plugin": {
       "state": "listed",
-      "ref": "v0.7.0",
+      "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.7.0",
       "plugins": [
         "vann-dev.indonesian"
       ]
@@ -5522,7 +5522,7 @@
     },
     "yohangwak/orca-agy-quota-mirror": {
       "state": "listed",
-      "ref": "refs/tags/yohangwak/orca-agy-quota-mirror/0.1.5",
+      "ref": "v0.1.7",
       "plugins": [
         "yohangwak.agy-quota-mirror"
       ]
