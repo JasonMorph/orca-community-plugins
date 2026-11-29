@@ -4859,6 +4859,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-11-28T09:16:37.653Z"
   },
+  "matteoeusebi.italiano@1.4.282": {
+    "commit": "2c1c61f106b2709b68cf6211119ab7bc0d1125c3",
+    "contentHash": "7e3f34c9e25d774a58d7d3e434603fbee32e5120dbc6d068135e83f9397b4e21",
+    "repoId": 1455231145,
+    "firstSeen": "2026-11-29T07:43:26.590Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",

@@ -2166,6 +2166,26 @@
         "hexmyn.service-pack-sky"
       ]
     },
+    "heyangguang/orca-quota-guard": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
+    "heyangguang/orca-token-meter": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "heyfey/vaporview-orca": {
       "state": "listed",
       "ref": "refs/tags/heyfey/vaporview-orca/0.1.1",
@@ -3092,7 +3112,7 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.281",
+      "ref": "v1.4.282",
       "plugins": [
         "matteoeusebi.italiano"
       ]
@@ -3965,7 +3985,7 @@
     },
     "renhaha6/magpie-orca-quotas": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/renhaha6/magpie-orca-quotas/0.1.1",
       "plugins": [
         "renhaha6.magpie-quotas"
       ]
