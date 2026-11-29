@@ -6689,6 +6689,12 @@
     "repoId": 1475605572,
     "firstSeen": "2026-11-29T14:43:02.696Z"
   },
+  "rsedano.spotify-cd@2.0.1": {
+    "commit": "0e5fddbf1866b519782cecb1dcc0e4095aa91511",
+    "contentHash": "7f22a74a8e6ddeab1873444158804d889e6988e106eb4f4795c0f588f3a69322",
+    "repoId": 1475605572,
+    "firstSeen": "2026-11-29T15:14:40.631Z"
+  },
   "ruchkung.textile@0.1.0": {
     "commit": "5e6607beafdb99f6859669276c7c2224ae1d2f71",
     "contentHash": "5ee1fa616a17d29540d4c402f82b2e56db0b9effb0fc87548f05dae349b80958",
