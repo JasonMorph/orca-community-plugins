@@ -8375,6 +8375,12 @@
     "repoId": 1467371231,
     "firstSeen": "2026-11-24T13:43:17.940Z"
   },
+  "vann-dev.indonesian@0.7.0": {
+    "commit": "7962daf3ab56369c6a78f0ce3f526e784e92fae4",
+    "contentHash": "0c6c5896131049d8689afd33a74d647ca01087af28be00085b7d29e78b07e8b0",
+    "repoId": 1467371231,
+    "firstSeen": "2026-11-29T05:16:37.775Z"
+  },
   "vann-dev.palenight-theme@0.1.0": {
     "commit": "29d9e1f5ed5adce8601e4a457dca92e19f45a0a5",
     "contentHash": "fd2fd5010b83515ac827e14ee3cdf8cc7e70758815f105c161e7ff87b73896ff",

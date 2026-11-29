@@ -76752,14 +76752,47 @@
       "ownerId": 82990248,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.4.0"
+        "url": "https://github.com/Vann-Dev/orca-indonesian-plugin.git",
+        "ref": "v0.7.0"
       },
       "description": "Antarmuka Orca dalam bahasa Indonesia.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "0.7.0",
+          "commit": "7962daf3ab56369c6a78f0ce3f526e784e92fae4",
+          "contentHash": "0c6c5896131049d8689afd33a74d647ca01087af28be00085b7d29e78b07e8b0",
+          "execution": "data",
+          "minimumOrca": "1.4.269",
+          "name": "Bahasa Indonesia",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "id"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/vann-dev.indonesian/d4e54ae1f6401c8a.png",
+              "alt": "Jendela bergaya Orca dengan pengaturan tampilan dalam bahasa Indonesia dan pilihan Bahasa Indonesia.",
+              "sha256": "d4e54ae1f6401c8a61669be4a02f26f61dfbddf2cc569104574304ddcd5c96d5",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/vann-dev.indonesian/4cb75d61253160b3.png",
+              "alt": "Bahasa Indonesia icon",
+              "sha256": "4cb75d61253160b3e8da0ea1df44fd9b9021b9dd140a1c0a2e797d9008fb805b",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Vann-Dev/orca-indonesian-plugin",
+          "updatedAt": "2026-11-29T12:15:03+07:00"
+        },
         {
           "version": "0.4.0",
           "commit": "ebb3066af57049172211c844c733c58cb91c234a",

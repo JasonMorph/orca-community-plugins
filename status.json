@@ -5104,12 +5104,9 @@
     },
     "vann-dev/orca-indonesian-plugin": {
       "state": "listed",
-      "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.4.0",
+      "ref": "v0.7.0",
       "plugins": [
         "vann-dev.indonesian"
-      ],
-      "notes": [
-        "contributes.languagePacks \"id\" (locales/id.json): 26 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "vann-dev/orca-palenight-theme": {
