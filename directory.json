@@ -1867,7 +1867,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 40,
+      "stars": 41,
       "stats": null
     },
     {
@@ -2106,6 +2106,11 @@
       "stats": null
     },
     {
+      "id": "psaren.magpie-monitor",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "qobyn.s-git",
       "stars": 0,
       "stats": null
@@ -2247,7 +2252,7 @@
     },
     {
       "id": "rsedano.spotify-cd",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {

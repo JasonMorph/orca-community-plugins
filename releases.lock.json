@@ -5981,6 +5981,12 @@
     "repoId": 1475028507,
     "firstSeen": "2026-11-28T23:42:40.966Z"
   },
+  "ozzy-e.agent-headquarters@0.2.9": {
+    "commit": "2da672788a94ad0f71e25cc1bc918e40a59422ae",
+    "contentHash": "831dad6321d64da79ec3357a56b9d61d88470489b2d5aa34ed33d53537e3047e",
+    "repoId": 1475028507,
+    "firstSeen": "2026-11-29T16:16:22.669Z"
+  },
   "palulabs.office-tycoon@0.2.0": {
     "commit": "83f881082b61ff024e58f807e2c433c6543d7a2f",
     "contentHash": "34d7242f010d5d7417f0f1670fbff30dbe3547d3d3aa7b43c78e16d63dc1f6e6",
@@ -6310,6 +6316,12 @@
     "contentHash": "f548cbf5aa21d8665fad91b4b243c8c29bdeae022e350d5f4e9da2e5c2fc6d13",
     "repoId": 1452048659,
     "firstSeen": "2026-11-10T03:16:23.010Z"
+  },
+  "psaren.magpie-monitor@0.1.0": {
+    "commit": "6e3de29c0a9bb6c65d44554e45abd2182f6c6a69",
+    "contentHash": "1b35e5d95217fcfc586f6f7e21f16dc47abed37cdd0c5d54e0afaca9e8a50138",
+    "repoId": 1476798083,
+    "firstSeen": "2026-11-29T16:16:22.669Z"
   },
   "qobyn.s-git@0.0.7": {
     "commit": "e7e00ae69c9b93a7b17d5fcaefdf71d7dfc1866b",
@@ -6700,6 +6712,12 @@
     "contentHash": "7f22a74a8e6ddeab1873444158804d889e6988e106eb4f4795c0f588f3a69322",
     "repoId": 1475605572,
     "firstSeen": "2026-11-29T15:14:40.631Z"
+  },
+  "rsedano.spotify-cd@2.2.1": {
+    "commit": "6e2b779c1e10cc417fbde5413ac5e939d7af0e4c",
+    "contentHash": "bdf39fcc4772d5f946313d6c81d84828f3f92cec4c91459b376f94fb609529a8",
+    "repoId": 1475605572,
+    "firstSeen": "2026-11-29T16:16:22.669Z"
   },
   "ruchkung.textile@0.1.0": {
     "commit": "5e6607beafdb99f6859669276c7c2224ae1d2f71",
