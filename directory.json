@@ -293,7 +293,7 @@
     },
     {
       "id": "addisflava.llm-router",
-      "stars": 8,
+      "stars": null,
       "stats": null
     },
     {
@@ -1325,6 +1325,11 @@
       "stats": null
     },
     {
+      "id": "hlhr202.carbon-indigo",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "hmdrams-dev.alias",
       "stars": 0,
       "stats": null
@@ -1772,6 +1777,11 @@
     },
     {
       "id": "mike623.kanagawa-theme",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "mingi6292.emulator-panel",
       "stars": 0,
       "stats": null
     },

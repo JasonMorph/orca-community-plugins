@@ -1376,6 +1376,12 @@
     "repository": "hilbana/orca-plugin",
     "firstSeen": "2026-11-09T18:40:05.940Z"
   },
+  "hlhr202.carbon-indigo": {
+    "repoId": 1476651777,
+    "ownerId": 2355528,
+    "repository": "hlhr202/Orca-Carbon-Indigo",
+    "firstSeen": "2026-11-29T13:43:05.904Z"
+  },
   "hmdrams-dev.alias": {
     "repoId": 1464976261,
     "ownerId": 116369056,
@@ -1939,6 +1945,12 @@
     "ownerId": 14008281,
     "repository": "mike623/kanagawa-orca-theme",
     "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "mingi6292.emulator-panel": {
+    "repoId": 1476425577,
+    "ownerId": 45776453,
+    "repository": "mingi6292/orca-emulator-panel",
+    "firstSeen": "2026-11-29T13:43:05.904Z"
   },
   "miragon.bpmn-modeler": {
     "repoId": 1446885777,

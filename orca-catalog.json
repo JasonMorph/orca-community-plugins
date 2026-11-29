@@ -32598,6 +32598,90 @@
       ]
     },
     {
+      "id": "hlhr202.carbon-indigo",
+      "ownerId": 2355528,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hlhr202/Orca-Carbon-Indigo.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Carbon Indigo dark and light application, syntax, and terminal themes inspired by OpenChamber's OpenCode palette.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "e27ac33251b61b569c2b2613a164814339e2f718",
+          "contentHash": "a136b7675bbf7af0b6af57a2e4532d5fc24253552c1831283a900b4d33ee04fe",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Carbon Indigo",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Carbon Indigo Dark"
+            },
+            {
+              "kind": "themes",
+              "name": "Carbon Indigo Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Carbon Indigo Dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Carbon Indigo Light"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hlhr202.carbon-indigo/2c37efee8364c921.png",
+              "alt": "Carbon Indigo Dark theme in Orca showing the workspace sidebar, agent chat, syntax-highlighted code block, diagram, and file explorer",
+              "sha256": "2c37efee8364c9216535c94140cd0c8fd1a0eb948325341cd705702da709cd59",
+              "width": 1920,
+              "height": 1080
+            },
+            "screenshots": [
+              {
+                "path": "assets/hlhr202.carbon-indigo/a51fcccc640da046.png",
+                "alt": "Carbon Indigo Dark on Orca code editor with TypeScript syntax highlighting and file tree",
+                "sha256": "a51fcccc640da04670632eece4a6455a1d52530a70532922df30a3a80312cf8e",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.carbon-indigo/622dfb6d16b2554d.png",
+                "alt": "Carbon Indigo Dark terminal palette with git status and diff output",
+                "sha256": "622dfb6d16b2554d29ab383b585497c27b930dac2eddea75cbddec761fa7adb8",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.carbon-indigo/b1801596a232692e.png",
+                "alt": "Carbon Indigo Light on Orca Agent Chat with inline code, code block, and diagram",
+                "sha256": "b1801596a232692ee74967a3b657b2ff6ade025a79c00d5a3f02dc8b7b5c880b",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.carbon-indigo/57eff5c0ed111685.png",
+                "alt": "Carbon Indigo Light on Orca code editor with TypeScript syntax highlighting and file tree",
+                "sha256": "57eff5c0ed11168537b97dd1c61d0ebafb1720cec6a809700ef0d2432a05cefe",
+                "width": 1920,
+                "height": 1080
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hlhr202/Orca-Carbon-Indigo",
+          "updatedAt": "2026-11-29T05:37:27-08:00"
+        }
+      ]
+    },
+    {
       "id": "hmdrams-dev.alias",
       "ownerId": 116369056,
       "source": {
@@ -45777,6 +45861,41 @@
           "license": "MIT",
           "repository": "https://github.com/mike623/kanagawa-orca-theme",
           "updatedAt": "2026-11-17T01:00:28Z"
+        }
+      ]
+    },
+    {
+      "id": "mingi6292.emulator-panel",
+      "ownerId": 45776453,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mingi6292/orca-emulator-panel.git",
+        "ref": "v0.3.0"
+      },
+      "description": "사이드바에서 Android 에뮬레이터를 켜고 끄는 패널 (Windows 전용). Android SDK와 AVD가 필요하다.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
+          "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "에뮬레이터",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "에뮬레이터"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/mingi6292/orca-emulator-panel",
+          "updatedAt": "2026-11-29T22:29:39+09:00"
         }
       ]
     },
@@ -76998,8 +77117,8 @@
       "ownerId": 21361479,
       "source": {
         "kind": "git",
-        "url": "https://github.com/vale-c/orca-theme-studio.git",
-        "ref": "v0.1.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/vale-c/orca-theme-studio/theme-studio/0.1.0",
         "path": "plugin"
       },
       "description": "Make an Orca theme inside Orca: pick a few colors, preview them live, fix contrast problems and export a theme plugin ready to publish.",
@@ -84282,14 +84401,43 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.0"
+        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
+        "ref": "v0.1.1"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "c4d300900c0dfd98b6fff455aafcc73316663906",
+          "contentHash": "3bf7ab07ef21f4973e5794a27635be800582e15ff08447ba95df47e065cdaa5c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "pstack for Orca (Upstream Sync)",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Install or update skills for my agents"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Show where skills are installed"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Remove skills from my agents"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pstack Sync"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/yohaneowo/pstack-orca-sync",
+          "updatedAt": "2026-11-29T13:34:29Z"
+        },
         {
           "version": "0.1.0",
           "commit": "c80a8f8d095c10b2f46782f37a70687b1567aed9",

@@ -3671,6 +3671,12 @@
     "repoId": 1451666508,
     "firstSeen": "2026-11-10T07:39:33.466Z"
   },
+  "hlhr202.carbon-indigo@1.0.0": {
+    "commit": "e27ac33251b61b569c2b2613a164814339e2f718",
+    "contentHash": "a136b7675bbf7af0b6af57a2e4532d5fc24253552c1831283a900b4d33ee04fe",
+    "repoId": 1476651777,
+    "firstSeen": "2026-11-29T13:43:05.904Z"
+  },
   "hmdrams-dev.alias@0.1.0": {
     "commit": "5259366675b215e4529428ff0da79735381e8ae6",
     "contentHash": "4c0d3082071df8ff3e22e27ff51118f3b93f11d26d63771d29e114e3a637c33b",
@@ -5044,6 +5050,12 @@
     "contentHash": "f3ce98bc45d71425bdcd4b667d51f62e62c30ada6ae4d4797613648d410e9ba8",
     "repoId": 1460746101,
     "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "mingi6292.emulator-panel@0.3.0": {
+    "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
+    "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",
+    "repoId": 1476425577,
+    "firstSeen": "2026-11-29T13:43:05.904Z"
   },
   "miragon.bpmn-modeler@0.1.1": {
     "commit": "dd61650e7e6e78574fcc2dd3e3649e4be46b2c0d",
@@ -9106,6 +9118,12 @@
     "contentHash": "fde5d5f766783b46459ba8e2fc7f44c99a3aa5b908317f1f2dbb1f4d29673fe7",
     "repoId": 1470983035,
     "firstSeen": "2026-11-24T23:43:36.297Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.1": {
+    "commit": "c4d300900c0dfd98b6fff455aafcc73316663906",
+    "contentHash": "3bf7ab07ef21f4973e5794a27635be800582e15ff08447ba95df47e065cdaa5c",
+    "repoId": 1470983035,
+    "firstSeen": "2026-11-29T13:43:05.904Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",
