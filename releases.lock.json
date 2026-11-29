@@ -311,6 +311,12 @@
     "repoId": 1451481681,
     "firstSeen": "2026-11-28T21:14:17.564Z"
   },
+  "addisflava.llm-router@1.3.54": {
+    "commit": "c28d5f51b1105d8304088b1f46f90ed72f27ab60",
+    "contentHash": "056a9c9b70c1f07393d7c842b2913ba79403c5c46e7949e7bea5373ef08ca60c",
+    "repoId": 1451481681,
+    "firstSeen": "2026-11-29T12:21:03.491Z"
+  },
   "adiityaastr.mint-chibi-responses@1.0.2": {
     "commit": "0c7ad8017e19164443842c0459be0b9a298b0842",
     "contentHash": "644e43350d7f7f7b7558b7e19cb1ad1b27b1d01bf42c89cf8e88215b0d3580bc",
@@ -3598,6 +3604,12 @@
     "contentHash": "b1d2fb87412e61e40f93d20deeffda0a27c402d8af3aec0af8ba6371da421fa4",
     "repoId": 1475560025,
     "firstSeen": "2026-11-28T20:43:05.290Z"
+  },
+  "hds-vdomingos.github-explorer@0.8.0": {
+    "commit": "cebdedd104264e0738bb46d45e3df19596fc4f3c",
+    "contentHash": "4bbf93c9d2999bbfe814699733223b404bd4ebe579a8c94b3822fbcdf3e80fd9",
+    "repoId": 1475560025,
+    "firstSeen": "2026-11-29T12:21:03.491Z"
   },
   "heath0xff.stillwater@1.1.0": {
     "commit": "cd9716183669139d52ce94296da29c06811aaba6",
