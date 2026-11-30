@@ -42386,8 +42386,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.0",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",

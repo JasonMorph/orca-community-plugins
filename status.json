@@ -2744,7 +2744,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.0",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3163,6 +3163,16 @@
       "ref": "refs/tags/mingi6292/orca-emulator-panel/0.3.0",
       "plugins": [
         "mingi6292.emulator-panel"
+      ]
+    },
+    "minjae9010/weekly-project-budget": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "miragon/orca-modelers": {
