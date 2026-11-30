@@ -7061,6 +7061,12 @@
     "repoId": 1474683181,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "rickyking.agent-tasks@0.8.0": {
+    "commit": "46cf5d6a39775ad81794196b81b8e3f94d67510b",
+    "contentHash": "621d50e3ee4465ea43e87ff7adae155be236bd99cc5cc90d351156b8fe5d8ac5",
+    "repoId": 1474683181,
+    "firstSeen": "2026-11-30T22:43:27.879Z"
+  },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",
     "contentHash": "f553a02e5819ea6560dee024e109b95e0e98b530cd56f192b5fcbb829ce7bbe8",

@@ -4203,7 +4203,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/0.7.1",
+      "ref": "v0.8.0",
       "plugins": [
         "rickyking.agent-tasks"
       ]
