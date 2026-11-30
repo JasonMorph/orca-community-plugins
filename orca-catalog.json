@@ -15099,8 +15099,8 @@
       "ownerId": 99609885,
       "source": {
         "kind": "git",
-        "url": "https://github.com/cryptosecco/orca-regia-plugin.git",
-        "ref": "v0.9.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.1"
       },
       "description": "A control room for your Orca bots: what waits on you, the queue, who works on what and how work flows from bots to pull requests. An optional state file adds context window use. Read-only, unless you pick a bot to receive the answers you click. Paired Orca servers stay off until you turn them on.",
       "categories": [
@@ -60620,8 +60620,8 @@
       "ownerId": 68423627,
       "source": {
         "kind": "git",
-        "url": "https://github.com/quddlr9015/ai-token-ranking.git",
-        "ref": "v1.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/quddlr9015/ai-token-ranking/1.5.0"
       },
       "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
       "categories": [

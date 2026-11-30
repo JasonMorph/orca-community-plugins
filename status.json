@@ -985,7 +985,7 @@
     },
     "cryptosecco/orca-regia-plugin": {
       "state": "listed",
-      "ref": "v0.9.1",
+      "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.1",
       "plugins": [
         "cryptosecco.regia"
       ]
@@ -4015,7 +4015,7 @@
     },
     "quddlr9015/ai-token-ranking": {
       "state": "listed",
-      "ref": "v1.5.0",
+      "ref": "refs/tags/quddlr9015/ai-token-ranking/1.5.0",
       "plugins": [
         "quddlr9015.ai-token-ranking"
       ]
@@ -5109,6 +5109,16 @@
       "ref": "refs/tags/turingfx/omp-stats/0.3.0",
       "plugins": [
         "turingfx.omp-usage"
+      ]
+    },
+    "unisol1020/orca-t3code-theme": {
+      "state": "rejected",
+      "ref": "v1.0.3",
+      "reasons": [
+        {
+          "category": "licence",
+          "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+        }
       ]
     },
     "unitea1992/orca-extensions": {
