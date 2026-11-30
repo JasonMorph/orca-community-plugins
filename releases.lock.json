@@ -5279,6 +5279,12 @@
     "repoId": 1476425577,
     "firstSeen": "2026-11-30T02:43:50.018Z"
   },
+  "mingi6292.emulator-panel@0.4.5": {
+    "commit": "079f6de4f61ce4fada7ed23ff588cf2809ce8b1a",
+    "contentHash": "6c4482a75166e8a1b83fe02270df875d9f6f103b24a04e48d3f73953d8438374",
+    "repoId": 1476425577,
+    "firstSeen": "2026-11-30T03:22:38.103Z"
+  },
   "miragon.bpmn-modeler@0.1.1": {
     "commit": "dd61650e7e6e78574fcc2dd3e3649e4be46b2c0d",
     "contentHash": "9e436527636391e46b313bfce9452853acadeec3300be2a5461bafcd66f0d641",
@@ -5987,6 +5993,12 @@
     "repoId": 1468436092,
     "firstSeen": "2026-11-26T04:18:55.888Z"
   },
+  "oddieradhie.jenkins@1.0.4": {
+    "commit": "62995abf0429865544878f947c49099880fdd7d0",
+    "contentHash": "9b170fa34fdaa8df0f5f449b7c71fd57c916b1d97c75e309d7623a05a6a47cca",
+    "repoId": 1468436092,
+    "firstSeen": "2026-11-30T03:22:38.103Z"
+  },
   "oddieradhie.kerjan@1.1.0": {
     "commit": "057269649270e9d0e5d89d1ada6bd24511a5b505",
     "contentHash": "a3f64516977750755189581f64d44f94e6781bbcdc10eab3992cfa574b295012",
@@ -6538,6 +6550,12 @@
     "contentHash": "1b35e5d95217fcfc586f6f7e21f16dc47abed37cdd0c5d54e0afaca9e8a50138",
     "repoId": 1476798083,
     "firstSeen": "2026-11-29T16:16:22.669Z"
+  },
+  "psaren.magpie-monitor@0.1.1": {
+    "commit": "1dcd5fe36a6a82f587129deeb84711d3eb227784",
+    "contentHash": "b5660ab0280c3ad90fefee44d7563585bdbd30d5f2488f999929a654710ff24d",
+    "repoId": 1476798083,
+    "firstSeen": "2026-11-30T03:22:38.103Z"
   },
   "qobyn.s-git@0.0.7": {
     "commit": "e7e00ae69c9b93a7b17d5fcaefdf71d7dfc1866b",
@@ -7288,6 +7306,12 @@
     "contentHash": "bacf58b98e24b3799870ca26b730f0c5b07450ab0799b6cc07cc3bb1c27e9a33",
     "repoId": 1441331902,
     "firstSeen": "2026-11-24T12:24:15.899Z"
+  },
+  "schowave.asciidoc-diagrams@1.3.3": {
+    "commit": "8a359091b7ba4e8676f6a33730c0d6d708e213e7",
+    "contentHash": "beaf6f63cdaf5f72e21b870f67abfe4b2efa3e67c15e8a608ff3eec4a4458738",
+    "repoId": 1441331902,
+    "firstSeen": "2026-11-30T03:22:38.103Z"
   },
   "seanrobertwright.orchon@0.1.0": {
     "commit": "edbfe82acec90ed611d2b51fde1bdad9bc6608ce",
@@ -8692,6 +8716,12 @@
     "contentHash": "4a3ef3922a9f5578713b6c72b9c7c637d06bc67a5fc36aa07847c76cfd383237",
     "repoId": 1443018543,
     "firstSeen": "2026-11-28T07:16:10.264Z"
+  },
+  "valaciel.doc-stats@1.2.0": {
+    "commit": "3c6184cffe4abb572ef9bf5693f28c2651e9e80f",
+    "contentHash": "4866a1e728861f6668e1ddc33f3f92de368bc5d0f8598eabb017d2e7efd79402",
+    "repoId": 1477268685,
+    "firstSeen": "2026-11-30T03:22:38.103Z"
   },
   "vale-c.arc-blueberry@1.0.0": {
     "commit": "020f6a8c18ed37e93fc66255041ff23b06d0aba2",

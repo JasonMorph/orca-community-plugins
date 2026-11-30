@@ -1451,7 +1451,7 @@
     },
     {
       "id": "ivanha-dev.openproject",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {
@@ -2823,6 +2823,11 @@
     {
       "id": "uttam-gelot.todos",
       "stars": 3,
+      "stats": null
+    },
+    {
+      "id": "valaciel.doc-stats",
+      "stars": 0,
       "stats": null
     },
     {

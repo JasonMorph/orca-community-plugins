@@ -47700,13 +47700,33 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/mingi6292/orca-emulator-panel.git",
-        "ref": "v0.4.2"
+        "ref": "v0.4.5"
       },
       "description": "사이드바에서 Android 에뮬레이터를 켜고 끄는 패널 (Windows 전용). Android SDK와 AVD가 필요하다.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.5",
+          "commit": "079f6de4f61ce4fada7ed23ff588cf2809ce8b1a",
+          "contentHash": "6c4482a75166e8a1b83fe02270df875d9f6f103b24a04e48d3f73953d8438374",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "에뮬레이터",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "에뮬레이터"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/mingi6292/orca-emulator-panel",
+          "updatedAt": "2026-11-30T12:03:30+09:00"
+        },
         {
           "version": "0.4.2",
           "commit": "759451e627131b9c2507dc2b2b4a7e51a1c10ab5",
@@ -54010,8 +54030,8 @@
       "ownerId": 8626156,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/oddieradhie/orca-jenkins/1.0.2"
+        "url": "https://github.com/oddieradhie/orca-jenkins.git",
+        "ref": "v1.0.4"
       },
       "description": "Jenkins CI/CD monitoring sidebar panel, status bar counter, build queue, console log viewer, and build triggers for Orca.",
       "categories": [
@@ -54019,6 +54039,47 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.0.4",
+          "commit": "62995abf0429865544878f947c49099880fdd7d0",
+          "contentHash": "9b170fa34fdaa8df0f5f449b7c71fd57c916b1d97c75e309d7623a05a6a47cca",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Jenkins",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Jenkins"
+            },
+            {
+              "kind": "commands",
+              "name": "Jenkins: Refresh Builds"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Jenkins"
+            }
+          ],
+          "capabilities": [
+            "secrets:own",
+            "settings:own",
+            "storage:own",
+            "workspace:read",
+            "notifications:show"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/oddieradhie.jenkins/58d1d382a831b79a.png",
+              "alt": "Jenkins icon",
+              "sha256": "58d1d382a831b79a5b2eb1a1079157345a79aad881261303307559507f59e411",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/oddieradhie/orca-jenkins",
+          "updatedAt": "2026-11-30T10:21:14+07:00"
+        },
         {
           "version": "1.0.2",
           "commit": "6ef59ee07647f424d11ff41a41f3154a2e5cd746",
@@ -58960,8 +59021,8 @@
       "ownerId": 18643034,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/psaren/orca-magpie-monitor/0.1.0"
+        "url": "https://github.com/psaren/orca-magpie-monitor.git",
+        "ref": "v0.1.1"
       },
       "description": "在 Orca 底部状态栏与侧边栏同时展示 Magpie 的订阅配额（5h/7d 窗口）与 API 余额（DeepSeek、Kimi、OpenAI 等）。",
       "categories": [
@@ -58969,6 +59030,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "1dcd5fe36a6a82f587129deeb84711d3eb227784",
+          "contentHash": "b5660ab0280c3ad90fefee44d7563585bdbd30d5f2488f999929a654710ff24d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Magpie Monitor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magpie Monitor"
+            },
+            {
+              "kind": "commands",
+              "name": "Magpie Monitor: 刷新配额与余额"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Magpie ..."
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-1"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-2"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-3"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-4"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "slot-5"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/psaren/orca-magpie-monitor",
+          "updatedAt": "2026-11-30T10:57:58+08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "6e3de29c0a9bb6c65d44554e45abd2182f6c6a69",
@@ -65729,12 +65840,72 @@
       "ownerId": 3199330,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/schowave/orca-asciidoc-diagrams/1.3.2"
+        "url": "https://github.com/schowave/orca-asciidoc-diagrams.git",
+        "ref": "v1.3.3"
       },
       "description": "Live preview for AsciiDoc files with inline PlantUML, Mermaid and Graphviz diagrams, highlighted code and math. Renders fully offline: no server, no Java.",
       "categories": [],
       "releases": [
+        {
+          "version": "1.3.3",
+          "commit": "8a359091b7ba4e8676f6a33730c0d6d708e213e7",
+          "contentHash": "beaf6f63cdaf5f72e21b870f67abfe4b2efa3e67c15e8a608ff3eec4a4458738",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.246",
+          "name": "AsciiDoc Preview – PlantUML, Mermaid & Graphviz",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Preview",
+              "detail": ".adoc, .asciidoc, .asc"
+            }
+          ],
+          "fileTypes": [
+            "adoc",
+            "asciidoc",
+            "asc"
+          ],
+          "editorFileTypes": [
+            "adoc",
+            "asciidoc",
+            "asc"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/schowave.asciidoc-diagrams/e6d912e0e6521f26.jpg",
+              "alt": "The plugin name and formats next to a rendered C4 context diagram",
+              "sha256": "e6d912e0e6521f26e026c1c89efe345c0aff0798bb8e90149cfb22d04c3d3c7e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/schowave.asciidoc-diagrams/a7250fb91f413a05.png",
+              "alt": "AsciiDoc Preview – PlantUML, Mermaid & Graphviz icon",
+              "sha256": "a7250fb91f413a05516471026ad9bf40192d19bef32d0fd51331bb1860e7ce11",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/schowave.asciidoc-diagrams/fd5bee4f7704ad2f.png",
+                "alt": "Architecture document with a PlantUML sequence diagram and a Mermaid state diagram in a light theme",
+                "sha256": "fd5bee4f7704ad2fe4f8167d07c7f8ceb33a46c81eea948bc80b5691c3ec2792",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/schowave.asciidoc-diagrams/ccb442aac523bb5f.png",
+                "alt": "Dark theme: a Graphviz event diagram, highlighted TypeScript and a KaTeX formula",
+                "sha256": "ccb442aac523bb5f2ffa7cae59f29878900b0ecc7675b26870c7b3def8379ec6",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/schowave/orca-asciidoc-diagrams",
+          "updatedAt": "2026-11-30T03:15:58Z"
+        },
         {
           "version": "1.3.2",
           "commit": "ed9c8e22c3c5a14890e88828e56294f35a4cf018",
@@ -65974,66 +66145,6 @@
           "license": "MIT",
           "repository": "https://github.com/schowave/orca-asciidoc-diagrams",
           "updatedAt": "2026-11-12T22:43:29Z"
-        },
-        {
-          "version": "1.2.1",
-          "commit": "7de4d87f97e9f258322ce1d0d4dd1f4a42417054",
-          "contentHash": "3d7999741fe9b5edf23b1781049cd6647f605886f83eecfe15a1bf23ae864d6b",
-          "execution": "sandboxed-ui",
-          "minimumOrca": "1.4.246",
-          "name": "AsciiDoc Preview – PlantUML, Mermaid & Graphviz",
-          "contributes": [
-            {
-              "kind": "customEditors",
-              "name": "Preview",
-              "detail": ".adoc, .asciidoc, .asc"
-            }
-          ],
-          "fileTypes": [
-            "adoc",
-            "asciidoc",
-            "asc"
-          ],
-          "editorFileTypes": [
-            "adoc",
-            "asciidoc",
-            "asc"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/schowave.asciidoc-diagrams/9a828b4b65631452.png",
-              "alt": "AsciiDoc document with a C4 context diagram rendered next to its table of contents",
-              "sha256": "9a828b4b65631452db1d42d5c6f6b463e12a4e001c826158884e30319706ca6b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/schowave.asciidoc-diagrams/a7250fb91f413a05.png",
-              "alt": "AsciiDoc Preview – PlantUML, Mermaid & Graphviz icon",
-              "sha256": "a7250fb91f413a05516471026ad9bf40192d19bef32d0fd51331bb1860e7ce11",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/schowave.asciidoc-diagrams/4c22cf2df2326632.png",
-                "alt": "Architecture document with PlantUML C4, sequence and Mermaid diagrams in a light theme",
-                "sha256": "4c22cf2df232663299aaa722368112d37de2b2192716bc55c88ce559f8e8f8be",
-                "width": 2560,
-                "height": 1600
-              },
-              {
-                "path": "assets/schowave.asciidoc-diagrams/0753e500d72b7ebd.png",
-                "alt": "Dark theme: a Graphviz event diagram, highlighted TypeScript and a KaTeX formula",
-                "sha256": "0753e500d72b7ebddcada6f214a9dd66ddf9a1972cea98994058e9c5fa2e9dc6",
-                "width": 2560,
-                "height": 1600
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/schowave/orca-asciidoc-diagrams",
-          "updatedAt": "2026-11-12T22:12:17Z"
         }
       ]
     },
@@ -79468,6 +79579,79 @@
           "license": "MIT",
           "repository": "https://github.com/uttam-gelot/orca-todos",
           "updatedAt": "2026-11-16T11:11:47+05:30"
+        }
+      ]
+    },
+    {
+      "id": "valaciel.doc-stats",
+      "ownerId": 310323370,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Valaciel/orca-plugins.git",
+        "ref": "v1.2.0",
+        "path": "plugins/doc-stats"
+      },
+      "description": "Displays prose word counts and code line counts in the bottom-right status bar with a structured Document & Code Stats panel.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "3c6184cffe4abb572ef9bf5693f28c2651e9e80f",
+          "contentHash": "4866a1e728861f6668e1ddc33f3f92de368bc5d0f8598eabb017d2e7efd79402",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Document & Code Stats",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Document & Code Stats"
+            },
+            {
+              "kind": "commands",
+              "name": "Document & Code Stats: Toggle Right Sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "doc-stats"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/valaciel.doc-stats/ff860f7737aba1f6.png",
+              "alt": "Document & Code Stats showing Markdown word counts and sidebar panel in Orca",
+              "sha256": "ff860f7737aba1f683e13bdf15746b9a5e60210721eaa22dea912b36b6bedb11",
+              "width": 2560,
+              "height": 1380
+            },
+            "screenshots": [
+              {
+                "path": "assets/valaciel.doc-stats/a00ed7ed83f3e084.png",
+                "alt": "Document & Code Stats showing code line breakdown and token estimate for a JavaScript file",
+                "sha256": "a00ed7ed83f3e084dc29d369495dc4f8c84638a387e6de8c25e8b9b7c3161254",
+                "width": 2560,
+                "height": 1380
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Valaciel/orca-plugins",
+          "updatedAt": "2026-11-30T03:04:01Z"
         }
       ]
     },
