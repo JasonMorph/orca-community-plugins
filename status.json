@@ -4741,7 +4741,7 @@
     },
     "sleet1k/orca-quota-panel": {
       "state": "listed",
-      "ref": "v1.3.0",
+      "ref": "refs/tags/sleet1k/orca-quota-panel/1.3.0",
       "plugins": [
         "sleet1k.quota-panel"
       ]

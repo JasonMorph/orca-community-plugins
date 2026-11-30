@@ -74823,8 +74823,8 @@
       "ownerId": 171479338,
       "source": {
         "kind": "git",
-        "url": "https://github.com/sleet1k/orca-quota-panel.git",
-        "ref": "v1.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sleet1k/orca-quota-panel/1.3.0"
       },
       "description": "Monitor both free-tier OpenRouter daily limits (RPD, live RPM/RPH pace, 00:00 UTC reset in local time) and paid USD balance, live spend burn rate, runway, and 30-day model/provider analytics. Interface in English, Russian and Chinese.",
       "categories": [
