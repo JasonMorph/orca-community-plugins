@@ -423,6 +423,16 @@
         "arthurlaucs.agent-ansi-palettes"
       ]
     },
+    "arvinho2020/bot-todo-md": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "asterysk/orca-flightdeck": {
       "state": "listed",
       "ref": "refs/tags/asterysk/orca-flightdeck/0.6.0",
@@ -1288,7 +1298,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.8",
+        "ref": "v0.5.9",
         "reasons": [
           {
             "category": "under-review",
@@ -3219,7 +3229,7 @@
     },
     "mel0day/account-failover": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/mel0day/account-failover/1.0.0",
       "plugins": [
         "mel0day.account-failover"
       ]
@@ -3900,7 +3910,7 @@
     },
     "pharosdigital/orca-files": {
       "state": "rejected",
-      "ref": "v1.4.1",
+      "ref": "v1.7.0",
       "reasons": [
         {
           "category": "under-review",
@@ -5130,7 +5140,7 @@
     },
     "unisol1020/orca-t3code-theme": {
       "state": "listed",
-      "ref": "v1.0.6",
+      "ref": "refs/tags/unisol1020/orca-t3code-theme/1.0.6",
       "plugins": [
         "unisol1020.t3code-theme"
       ]
@@ -5168,7 +5178,7 @@
     },
     "vaclavgreif/orca-live-agents": {
       "state": "rejected",
-      "ref": "v0.1.9",
+      "ref": "v0.1.10",
       "reasons": [
         {
           "category": "licence",

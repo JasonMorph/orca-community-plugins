@@ -48336,8 +48336,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mel0day/account-failover.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mel0day/account-failover/1.0.0"
       },
       "description": "Automatic zero-polling subscription account failover on 5-hour and weekly quota limits across Antigravity, Claude, Codex, OpenCode, and Devin.",
       "categories": [
@@ -80945,8 +80945,8 @@
       "ownerId": 66306912,
       "source": {
         "kind": "git",
-        "url": "https://github.com/unisol1020/orca-t3code-theme.git",
-        "ref": "v1.0.6"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/unisol1020/orca-t3code-theme/1.0.6"
       },
       "description": "T3 Code's stock look for Orca: pure-black dark and zinc light app themes, Pierre code colors, and matching terminal palettes.",
       "categories": [
