@@ -5568,8 +5568,8 @@
       "ownerId": 73999996,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ArvinHo2020/bot-todo-md.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/arvinho2020/bot-todo-md/0.1.1"
       },
       "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
       "categories": [
@@ -25735,7 +25735,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/evgarct/orca-doop-canvas.git",
-        "ref": "v0.1.3"
+        "ref": "v0.1.4"
       },
       "description": "AI-native HTML/CSS design canvas for every Orca project (Doop Cloud or Self-hosted). Open live in right split and auto-connect Codex, Claude Code & Antigravity.",
       "categories": [
@@ -25744,6 +25744,102 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "47a04daf34daef806f01bf374a0030ade00f93f8",
+          "contentHash": "1c4a3794f7181ef469e8270ef024a6070ccf01ae138b8e6e8147f61d57a53250",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Doop Design",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Doop Design"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Open Project Canvas in Right Split"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Create Canvas for Current Project"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Connect Codex, Claude Code & Antigravity"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Doop"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "doop",
+              "detail": "node -e Promise.all([import('node:os'),import('node:path'),import('node:url')]).then(([{homedir},{join},{pathToFileURL}])=>import(pathToFileURL(join(homedir(),…"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evgarct.doop-canvas/ec625908f8682f48.png",
+              "alt": "Doop Design for Orca showing the right-sidebar panel alongside a live multiplayer Doop canvas with mobile app screens and active AI agent cursors",
+              "sha256": "ec625908f8682f4853584d3c915d7269b7f51e81b0dd4ff3b6333838eb13c33e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/evgarct.doop-canvas/529bac80571a2364.png",
+              "alt": "Doop Design icon",
+              "sha256": "529bac80571a2364179f499d8275d6899811f3e6980244fddd0d9306337e3b6e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/evgarct.doop-canvas/02faaaca679fa4ed.png",
+                "alt": "Orca workspace in dark mode with Claude Code designing live on a project's Doop canvas in the right split",
+                "sha256": "02faaaca679fa4ed464a93d3827c332332c91a331d1a8eed65aa2ced5780c0e6",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/25aa702c215bd835.png",
+                "alt": "Orca workspace in light mode with Codex editing frames on the linked Doop canvas beside code",
+                "sha256": "25aa702c215bd835f94a8945d9889a5da28b6343675358c5042ce5096a46948b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/6e202eb663b48be4.png",
+                "alt": "Three-step overview of Doop in Orca: one-click connect, real HTML/CSS frames with design tokens, and multiplayer MCP sync for agents",
+                "sha256": "6e202eb663b48be4f3112162b94a96c47009c853dcecbb1a82e21ec6703ae9c2",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evgarct/orca-doop-canvas",
+          "updatedAt": "2026-11-30T17:23:53+01:00"
+        },
         {
           "version": "0.1.3",
           "commit": "ca672831e6dbc66fa1043db075f832cce924e07a",
@@ -26292,6 +26388,43 @@
           "license": "MIT",
           "repository": "https://github.com/fabiopbarbieri/azure-boards-orca-plugin",
           "updatedAt": "2026-11-20T06:48:14-03:00"
+        }
+      ]
+    },
+    {
+      "id": "facundomalgieri.oceanic-custom",
+      "ownerId": 25178381,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/FacundoMalgieri/oceanic-orca.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Oceanic-inspired dark theme with cyan accents. Same palette as the Oceanic Custom VS Code / Cursor and Warp themes.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "2f3ffdeface49c7e6ea18b1db53cc73ca7d63d11",
+          "contentHash": "be598d9399e5eee7ff1f5de0a6e3c7a7211ff0d820cb50d23fff19424309859a",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Oceanic Custom",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Oceanic Custom"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Oceanic Custom"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/FacundoMalgieri/oceanic-orca",
+          "updatedAt": "2026-11-30T13:29:53-03:00"
         }
       ]
     },
@@ -27831,8 +27964,8 @@
       "ownerId": 758190,
       "source": {
         "kind": "git",
-        "url": "https://github.com/favasconcelos/ftools-orca-pod.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/favasconcelos/ftools-orca-pod/1.1.0"
       },
       "description": "A right-sidebar dashboard of every running agent: see what needs you, what is running and what is done, and jump to it in one click.",
       "categories": [
@@ -32146,8 +32279,8 @@
       "ownerId": 3341820,
       "source": {
         "kind": "git",
-        "url": "https://github.com/gusainhimanshu/orca-control-room-plugin.git",
-        "ref": "v0.12.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/gusainhimanshu/orca-control-room-plugin/0.12.1"
       },
       "description": "Control room: who hands work to whom, what waits on you (decision gates answered after a confirm), every agent by product, each product's pull requests and CI, pings of the sites you list, and a full-page Dashboard of keys.",
       "categories": [
@@ -57793,14 +57926,82 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ozzy-e/agent-headquarters/0.2.10"
+        "url": "https://github.com/ozzy-e/agent-headquarters.git",
+        "ref": "v0.4.0"
       },
       "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [
-        "panels"
+        "panels",
+        "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "265c316d0af029e30de96dee3399f6fa291b0974",
+          "contentHash": "aa7c8e8630cb374c3bf0639fc14f0197213179cbfea2e0f53d4ea4a6934e687f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Headquarters",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Headquarters"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "notifications:show",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ozzy-e.agent-headquarters/7ac4ac3bf18d170a.jpg",
+              "alt": "The New York office in Agent Headquarters: two agents working at their desks, one waiting for you and one on a break, with a Christmas tree.",
+              "sha256": "7ac4ac3bf18d170a74bff886903c8ff02e9d802be5a59e7685613133b82e4aaf",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ozzy-e.agent-headquarters/709107e4e900943f.png",
+              "alt": "Agent Headquarters icon",
+              "sha256": "709107e4e900943fdb99c75b0fdf3af1b8b3186d7d80b044c4cd01e78e5a7693",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ozzy-e.agent-headquarters/98b112b0feb62e3d.png",
+                "alt": "The Seattle office in Agent Headquarters, with example agents.",
+                "sha256": "98b112b0feb62e3db65f7069145a9f0f1d2fe70406af2a3b360476b2083a81cb",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/3df30305ae17655a.png",
+                "alt": "The Bay Area office in Agent Headquarters, with example agents.",
+                "sha256": "3df30305ae17655a0cc52cb8f4f6ade6cf1aa3b757e80a2380314f5e7a678e38",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/ozzy-e.agent-headquarters/5cbc707b66989550.png",
+                "alt": "Agent Headquarters settings: camera, lighting, skyline, local time of day, weather, Christmas tree, activity ticker, desktop notifications and battery saver.",
+                "sha256": "5cbc707b6698955084feb2f2bc99123fb071c4d35b273018a489d8f7be999d84",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ozzy-e/agent-headquarters",
+          "updatedAt": "2026-11-30T11:02:28-05:00"
+        },
         {
           "version": "0.2.10",
           "commit": "9f7e2e1404ce45958c16982d969ba1aaf1cbf94e",
@@ -59098,8 +59299,8 @@
       "ownerId": 361849047,
       "source": {
         "kind": "git",
-        "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
-        "ref": "v0.5.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.2"
       },
       "description": "All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export.",
       "categories": [

@@ -2951,6 +2951,12 @@
     "repoId": 1476467008,
     "firstSeen": "2026-11-30T16:20:16.972Z"
   },
+  "evgarct.doop-canvas@0.1.4": {
+    "commit": "47a04daf34daef806f01bf374a0030ade00f93f8",
+    "contentHash": "1c4a3794f7181ef469e8270ef024a6070ccf01ae138b8e6e8147f61d57a53250",
+    "repoId": 1476467008,
+    "firstSeen": "2026-11-30T16:44:15.444Z"
+  },
   "fabiopbarbieri.azure-boards@0.1.1": {
     "commit": "78517b513919656074dda3c755b204aafbc91409",
     "contentHash": "5d540cf76768a9f0e7af2e3c6ef206c70df0d6c7ced052938c1d75771f3743cc",
@@ -2974,6 +2980,12 @@
     "contentHash": "d0b9e1264d2c6e57d6e5c1cd997cc7ac40512c9d4d5a6849522e33c19ce77761",
     "repoId": 1451998579,
     "firstSeen": "2026-11-10T00:33:17.505Z"
+  },
+  "facundomalgieri.oceanic-custom@1.0.0": {
+    "commit": "2f3ffdeface49c7e6ea18b1db53cc73ca7d63d11",
+    "contentHash": "be598d9399e5eee7ff1f5de0a6e3c7a7211ff0d820cb50d23fff19424309859a",
+    "repoId": 1478125152,
+    "firstSeen": "2026-11-30T16:44:15.444Z"
   },
   "faisalmuhammad.assets-library@1.0.0": {
     "commit": "337264e30595fb3dee1f01227d8eb8594d5ec9ac",
@@ -6406,6 +6418,12 @@
     "contentHash": "831dad6321d64da79ec3357a56b9d61d88470489b2d5aa34ed33d53537e3047e",
     "repoId": 1475028507,
     "firstSeen": "2026-11-29T16:16:22.669Z"
+  },
+  "ozzy-e.agent-headquarters@0.4.0": {
+    "commit": "265c316d0af029e30de96dee3399f6fa291b0974",
+    "contentHash": "aa7c8e8630cb374c3bf0639fc14f0197213179cbfea2e0f53d4ea4a6934e687f",
+    "repoId": 1475028507,
+    "firstSeen": "2026-11-30T16:44:15.444Z"
   },
   "palulabs.office-tycoon@0.2.0": {
     "commit": "83f881082b61ff024e58f807e2c433c6543d7a2f",
