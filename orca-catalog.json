@@ -44300,8 +44300,8 @@
       "ownerId": 98141404,
       "source": {
         "kind": "git",
-        "url": "https://github.com/LielinaH/orca-pixel-office.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lielinah/orca-pixel-office/0.1.1"
       },
       "description": "A pixel-art office where every Orca agent is a character and every project gets a room, with account badges and a usage limits board.",
       "categories": [
@@ -54610,8 +54610,8 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/noppu-labs/orca-phpantom.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/noppu-labs/orca-phpantom/0.4.0"
       },
       "description": "Syntax highlighting, context and quick fixes on hover, completion and errors as you type, and go to definition for PHP and Blade. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [
@@ -59565,8 +59565,8 @@
       "ownerId": 879675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/plozmun/orca-redmine.git",
-        "ref": "v0.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/plozmun/orca-redmine/0.3.2"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
       "categories": [
@@ -60409,8 +60409,8 @@
       "ownerId": 68423627,
       "source": {
         "kind": "git",
-        "url": "https://github.com/quddlr9015/ai-token-ranking.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/quddlr9015/ai-token-ranking/1.0.0"
       },
       "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
       "categories": [
