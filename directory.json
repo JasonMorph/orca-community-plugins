@@ -1350,6 +1350,11 @@
       "stats": null
     },
     {
+      "id": "heycqing.agy-usage-local",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "heyfey.vaporview",
       "stars": 0,
       "stats": null
@@ -2037,7 +2042,7 @@
     },
     {
       "id": "noppu-labs.phpantom",
-      "stars": null,
+      "stars": 1,
       "stats": null
     },
     {

@@ -33293,6 +33293,50 @@
       ]
     },
     {
+      "id": "heycqing.agy-usage-local",
+      "ownerId": 19289180,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/heycqing/orca-agy-usage.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Local lightweight Antigravity CLI (agy) quota monitor in the Orca status bar.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "d221415e7015c2eea7b9d8b522c15ed8803026dd",
+          "contentHash": "b85d16a39706d10dbe6b1dd3335a4912680d2b8f40c488836785477654146d4a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "AGY Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AGY Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "AGY Usage: Refresh Quota"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AGY --"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/heycqing/orca-agy-usage",
+          "updatedAt": "2026-11-30T14:57:55+08:00"
+        }
+      ]
+    },
+    {
       "id": "heyfey.vaporview",
       "ownerId": 19587790,
       "source": {
@@ -33615,8 +33659,8 @@
       "ownerId": 2355528,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hlhr202/orca-argocd.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hlhr202/orca-argocd/1.0.0"
       },
       "description": "Manage Argo CD applications, resource trees, logs, watches, and all 13 official Argo CD services directly from Orca.",
       "categories": [
@@ -48060,8 +48104,8 @@
       "ownerId": 45776453,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mingi6292/orca-emulator-panel.git",
-        "ref": "v0.4.6"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mingi6292/orca-emulator-panel/0.4.6"
       },
       "description": "사이드바에서 Android 에뮬레이터를 켜고 끄는 패널 (Windows 전용). Android SDK와 AVD가 필요하다.",
       "categories": [
@@ -54293,8 +54337,8 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.2"
+        "url": "https://github.com/noppu-labs/orca-phpantom.git",
+        "ref": "v0.3.3"
       },
       "description": "Errors as you type, completion, go to definition and quick fixes for PHP. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [
@@ -54302,6 +54346,139 @@
         "languages"
       ],
       "releases": [
+        {
+          "version": "0.3.3",
+          "commit": "9a645d10245d2f778ed6564862259e31f66ac51f",
+          "contentHash": "9c74f913e38fd28f832da53e6b1105032b409067254d078ec1d8360b64affa52",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "PHP, Laravel, Symfony, WP",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "PHPantom: Show status"
+            },
+            {
+              "kind": "commands",
+              "name": "PHPantom: Restart language servers"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Blade",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML tags (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "CSS (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JavaScript (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JSON (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "SQL (in Blade)"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".php, .module, .install, .theme, .profile, .inc, .engine"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "PHPantom"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "editorFileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/noppu-labs.phpantom/1268874510b50dbe.png",
+              "alt": "PHP Support: a Laravel controller in the editor, with a hover showing a model scope's description and return type",
+              "sha256": "1268874510b50dbe7a41626508c4b553e7a66e8391141fdb750f07fad8d1952f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/noppu-labs.phpantom/12315c8ed83f15ec.png",
+              "alt": "PHP, Laravel, Symfony, WP icon",
+              "sha256": "12315c8ed83f15ec62bb161f0060c416db55c099616ef98e2d561e574a5f35a1",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/noppu-labs.phpantom/4555d39d47db0588.png",
+                "alt": "Completion list after $product-> in a Laravel controller, listing the Product model's properties with their types",
+                "sha256": "4555d39d47db0588a2e3a2f9e3d06f378ebaa5d9a33776d9a04360ed02f49c87",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/202807932f9e16af.png",
+                "alt": "Hover over a call to the available() scope, showing its description and its return type, Builder<Product>",
+                "sha256": "202807932f9e16af3ac83fbd3ba0e0c24cdb2346d9ecd584e0da0fc4d59f4fc9",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/a060eafb9e02aaa5.png",
+                "alt": "Peek view opened from a Blade template, showing the formattedPrice() method of the Product model",
+                "sha256": "a060eafb9e02aaa5db2e0a2f8b3cbf52b5cf2785276fc19d6dbde34b6e80207c",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/1bae91e982fec5ea.png",
+                "alt": "A PHP class with a misspelled method and an unknown class underlined, and parameter names shown as inlay hints",
+                "sha256": "1bae91e982fec5eaad876f3a9ee3f1ab592d0a9b5cfd6eb8b0df767ed382565b",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/noppu-labs/orca-phpantom",
+          "updatedAt": "2026-11-30T14:02:26+08:00"
+        },
         {
           "version": "0.3.2",
           "commit": "198bb5e1ce902ae07d1f19ae29131baf99ae02e6",

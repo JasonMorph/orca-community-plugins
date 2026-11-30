@@ -2168,6 +2168,13 @@
         }
       ]
     },
+    "heycqing/orca-agy-usage": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "heycqing.agy-usage-local"
+      ]
+    },
     "heyfey/vaporview-orca": {
       "state": "listed",
       "ref": "refs/tags/heyfey/vaporview-orca/0.1.1",
@@ -2184,7 +2191,7 @@
     },
     "hlhr202/orca-argocd": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/hlhr202/orca-argocd/1.0.0",
       "plugins": [
         "hlhr202.argocd"
       ]
@@ -3194,7 +3201,7 @@
     },
     "mingi6292/orca-emulator-panel": {
       "state": "listed",
-      "ref": "v0.4.6",
+      "ref": "refs/tags/mingi6292/orca-emulator-panel/0.4.6",
       "plugins": [
         "mingi6292.emulator-panel"
       ]
@@ -3617,19 +3624,10 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.2",
+      "ref": "v0.3.3",
       "plugins": [
         "noppu-labs.phpantom"
-      ],
-      "update": {
-        "ref": "v0.3.3",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "noripi10/orca-expo-themes": {
       "state": "listed",
@@ -4291,11 +4289,11 @@
     },
     "sathiyaseelank-dot/orca-pen-dev": {
       "state": "rejected",
-      "ref": "v0.1.2",
+      "ref": "v0.1.3",
       "reasons": [
         {
-          "category": "licence",
-          "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+          "category": "under-review",
+          "detail": "code"
         }
       ]
     },
