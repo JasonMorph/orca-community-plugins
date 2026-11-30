@@ -168,7 +168,7 @@
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2172 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2168 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "albuquerquesz/orca-github-dark-theme": {
@@ -985,7 +985,7 @@
     },
     "cryptosecco/orca-regia-plugin": {
       "state": "listed",
-      "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.8.5",
+      "ref": "v0.9.0",
       "plugins": [
         "cryptosecco.regia"
       ]
@@ -3585,7 +3585,7 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.1.0",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
       ],
@@ -3739,7 +3739,7 @@
         "olegoliyar-cmd.oliyar-uk"
       ],
       "notes": [
-        "contributes.languagePacks \"uk\" (uk.json): 2381 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"uk\" (uk.json): 2377 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "omar227/orca-peon-ping": {
@@ -3881,6 +3881,16 @@
         "peterurban.graphite"
       ]
     },
+    "pharosdigital/orca-files": {
+      "state": "rejected",
+      "ref": "v1.4.1",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
+      ]
+    },
     "pidack/orca-trace-viewer": {
       "state": "listed",
       "ref": "refs/tags/pidack/orca-trace-viewer/0.1.1",
@@ -4005,19 +4015,13 @@
     },
     "quddlr9015/ai-token-ranking": {
       "state": "listed",
-      "ref": "v1.1.2",
+      "ref": "v1.3.0",
       "plugins": [
         "quddlr9015.ai-token-ranking"
       ],
-      "update": {
-        "ref": "v1.3.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
     },
     "quocnt85/orca-better-tasks": {
       "state": "listed",

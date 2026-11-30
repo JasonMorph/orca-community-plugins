@@ -15052,8 +15052,8 @@
       "ownerId": 99609885,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.8.5"
+        "url": "https://github.com/cryptosecco/orca-regia-plugin.git",
+        "ref": "v0.9.0"
       },
       "description": "A control room for your Orca bots: what is waiting on you, the queue by priority, who is working on what, and how work flows between bots, workers and pull requests. Read-only, unless you pick a bot in the Queue's Send choices to menu: then a click on an option of a question sends your choice to tha",
       "categories": [
@@ -15062,6 +15062,115 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.9.0",
+          "commit": "231744174dd4e10ef3c71fc6d39a2ce5f52eb112",
+          "contentHash": "e7b0ae85ce98df450b3a6d5130d5a2b3fbfcc427572e0c7c7d25322e8e7182a5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Regia",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Regia"
+            },
+            {
+              "kind": "commands",
+              "name": "Regia: show the panel"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Regia"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "settings:own",
+            "workspace:write",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/cryptosecco.regia/364f638510226381.webp",
+              "alt": "The Regia panel: a diagram with you at the top, the bot that holds the queue, five other bots, the agents they started and the pull requests",
+              "sha256": "364f638510226381bf90969957360a387b770920ddff37a41abb989c27019a52",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/cryptosecco.regia/20bdd70b5fdbce4c.png",
+              "alt": "Regia icon",
+              "sha256": "20bdd70b5fdbce4ce21561a0be0c4a01a54fd07440894c927f0583c3f7c32b31",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/cryptosecco.regia/364f638510226381.webp",
+                "alt": "The Overview: who hands work to whom, with amber lines where something waits on you",
+                "sha256": "364f638510226381bf90969957360a387b770920ddff37a41abb989c27019a52",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cryptosecco.regia/86884b5caf93d147.webp",
+                "alt": "The Queue: three decisions to take now with their options, and every open item in lanes by project",
+                "sha256": "86884b5caf93d1470c4074ce735aa96bf74625fcb9f53d90cd33c7bc3161eb20",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cryptosecco.regia/193e38272b7e1df0.webp",
+                "alt": "The Office: a map with one room per project and one avatar per bot and agent, at a desk when working, with a question mark when waiting on you",
+                "sha256": "193e38272b7e1df0053d148ec0a805ff396e9b62250f3f1c10d3a33da11809cf",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cryptosecco.regia/054e24de9a9fdc1f.webp",
+                "alt": "The Overview in the light theme",
+                "sha256": "054e24de9a9fdc1fe7f9a7c541a912f6e288a951b34d63d6e89ac4d4f8fee0dc",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cryptosecco.regia/848976a93d9d0af9.webp",
+                "alt": "The Queue in the light theme",
+                "sha256": "848976a93d9d0af996f13082d7efca1e4a58979f84a6507b9b052203d60f720b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cryptosecco.regia/369e76cab8180cd5.webp",
+                "alt": "The Office in the light theme",
+                "sha256": "369e76cab8180cd513a1a3b6a0bd44c099133b0d4c6a35d5f1e2f8d84a1b8323",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/cryptosecco/orca-regia-plugin",
+          "updatedAt": "2026-11-30T11:47:56+01:00"
+        },
         {
           "version": "0.8.5",
           "commit": "0afc1e0a5e984a6cc9627547ada556688f0eb8c3",
@@ -15497,115 +15606,6 @@
           "license": "MIT",
           "repository": "https://github.com/cryptosecco/orca-regia-plugin",
           "updatedAt": "2026-11-24T15:27:16+01:00"
-        },
-        {
-          "version": "0.8.1",
-          "commit": "015067888d5dd244a3f6fdd154c5da4939e75bb7",
-          "contentHash": "59334e770fe3e32f29aa4486d9629106979a9070ebef0cce6c88d438d30f7219",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Regia",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Regia"
-            },
-            {
-              "kind": "commands",
-              "name": "Regia: show the panel"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Regia"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "storage:own",
-            "settings:own",
-            "workspace:write",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/cryptosecco.regia/e8cdab668a54a0ec.webp",
-              "alt": "The Regia panel: a diagram with you at the top, the bot that holds the queue, five other bots, the agents they started and the pull requests",
-              "sha256": "e8cdab668a54a0ec105d63eaa92b0fa4ea9bf5ccae04e71ee9d91fb60256f5b4",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/cryptosecco.regia/20bdd70b5fdbce4c.png",
-              "alt": "Regia icon",
-              "sha256": "20bdd70b5fdbce4ce21561a0be0c4a01a54fd07440894c927f0583c3f7c32b31",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/cryptosecco.regia/e8cdab668a54a0ec.webp",
-                "alt": "The Overview: who hands work to whom, with amber lines where something waits on you",
-                "sha256": "e8cdab668a54a0ec105d63eaa92b0fa4ea9bf5ccae04e71ee9d91fb60256f5b4",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/cryptosecco.regia/b45cd9135bea1604.webp",
-                "alt": "The Queue: three decisions to take now with their options, and every open item in lanes by project",
-                "sha256": "b45cd9135bea1604bfc88ad9d199828c764bbfd77428469143202b3a682bd3e9",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/cryptosecco.regia/d8659a0054597698.webp",
-                "alt": "The Office: every agent grouped by project, working, waiting on you or idle",
-                "sha256": "d8659a005459769805380620aefbed8ceff77b387ab550c61a200436f32e5c7b",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/cryptosecco.regia/7cc6cadac75c4482.webp",
-                "alt": "The Overview in the light theme",
-                "sha256": "7cc6cadac75c4482a20a922fd292a6f7dfefbf763c8fa08305930e35e1ff612c",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/cryptosecco.regia/23dddf2ea61d0523.webp",
-                "alt": "The Queue in the light theme",
-                "sha256": "23dddf2ea61d0523c96c5ed4303a5646c87ac51fc288d4f9eefbc2b4342212a9",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/cryptosecco.regia/1124b96e02d134f5.webp",
-                "alt": "The Office in the light theme",
-                "sha256": "1124b96e02d134f5027951c0b635bf3f2553ca89672575bf7118f9d5e055291d",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/cryptosecco/orca-regia-plugin",
-          "updatedAt": "2026-11-21T20:50:01+01:00"
         }
       ]
     },
@@ -53723,8 +53723,8 @@
       "ownerId": 55199882,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.1.0"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call. Reads Claude Code and Codex transcripts on this machine; sends nothing anywhere.",
       "categories": [
@@ -60538,7 +60538,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/quddlr9015/ai-token-ranking.git",
-        "ref": "v1.1.2"
+        "ref": "v1.3.0"
       },
       "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
       "categories": [
@@ -60546,6 +60546,82 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.3.0",
+          "commit": "8b65c2d4d4779129bf42d9ae10558848df1cb98f",
+          "contentHash": "23d870750418148420e38c0350db1d7bfb7e0a9c71e8f6bc0bf558c77603a277",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "AI Token Ranking",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AI Token Ranking"
+            },
+            {
+              "kind": "commands",
+              "name": "AI Token Ranking: Refresh usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "…"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/quddlr9015.ai-token-ranking/77ff786826acc1f0.png",
+              "alt": "AI Token Ranking: usage by AI and a world map of usage by country",
+              "sha256": "77ff786826acc1f0b75f79144b2e369698f49c6c99aa391d881316bcdcdd218f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/quddlr9015.ai-token-ranking/a57f599c1471f6bf.png",
+              "alt": "AI Token Ranking icon",
+              "sha256": "a57f599c1471f6bf7d62fe1e3fde2950bd2f8fce3490a58670a27d79f75ea408",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/3b6afc86f928f0f8.png",
+                "alt": "Usage tab with cost, a 30-day chart by AI, the AI mix and top models",
+                "sha256": "3b6afc86f928f0f8a57d42f089418174d694004b46faaa3e6a53fcfeee2d5bc2",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/3f5ee5bdbf1bf0f2.png",
+                "alt": "South Korea's leaderboard with AI and country menus, a podium, rank changes and the gap to the person above",
+                "sha256": "3f5ee5bdbf1bf0f252f8802e03e90c210dce2a45c14b890cf445dc3158938275",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/49732be7fc29bdc1.png",
+                "alt": "World map coloured by each country's top AI, with the country ranking",
+                "sha256": "49732be7fc29bdc1e331b18b44bc9bfbb1a8ffa2789e758cf130511c431399df",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/65a040c2781bc2de.png",
+                "alt": "Settings in Korean with a profile picture choice and a language menu",
+                "sha256": "65a040c2781bc2de797c6b322ed9ceedeee267ae588be62d56daaa2982547194",
+                "width": 1920,
+                "height": 1200
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/quddlr9015/ai-token-ranking",
+          "updatedAt": "2026-11-30T19:35:33+09:00"
+        },
         {
           "version": "1.1.2",
           "commit": "589e8136e0e69c59dfa9d01df6b172d26370011a",
