@@ -882,8 +882,8 @@
       "ownerId": 11632382,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/acture/bot-context-sync/0.0.1"
+        "url": "https://github.com/Acture/bot-context-sync.git",
+        "ref": "v0.0.2"
       },
       "description": "Keeps a shared Git repository of bot context in sync across your computers, mounts each bot's role folder, marks every bot folder with the device it runs on, and offers a small MCP server for reading and writing that context.",
       "categories": [
@@ -891,6 +891,53 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.0.2",
+          "commit": "43e68021e68ddb38d4f5110d124c8170930bfa8f",
+          "contentHash": "439c36cbe383cae1447179dbefed544c5e018fd4b01449d7a5e3ac3c04a49e15",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Bot Context Sync",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Sync"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Sync Now"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Repair Shared Links & .host"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Remove Stale Shared Links"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sync"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "bot-context-sync",
+              "detail": "node ./src/mcp-server.mjs"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Acture/bot-context-sync",
+          "updatedAt": "2026-11-30T20:23:19+08:00"
+        },
         {
           "version": "0.0.1",
           "commit": "ffe941ae13ead696478f7ce3ae29501e7a3ae22d",
@@ -3579,8 +3626,8 @@
       "ownerId": 40687041,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aliuda/orca-bot-items-board.git",
-        "ref": "v0.1.7"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aliuda/orca-bot-items-board/0.1.7"
       },
       "description": "Live right-sidebar workbench for Orca bots' Items: track open & needs-you items, inspect details, and act via secure per-bot webhook automation.",
       "categories": [
@@ -60573,8 +60620,8 @@
       "ownerId": 68423627,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/quddlr9015/ai-token-ranking/1.3.0"
+        "url": "https://github.com/quddlr9015/ai-token-ranking.git",
+        "ref": "v1.4.0"
       },
       "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
       "categories": [
@@ -60582,6 +60629,82 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.4.0",
+          "commit": "c6d78f2a748f1ee25ac7019a4764f948777bdafc",
+          "contentHash": "1e7c89c6f957deb4a711aadb8e0091a81b61f386546246559b7b0626a45de63f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "AI Token Ranking",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AI Token Ranking"
+            },
+            {
+              "kind": "commands",
+              "name": "AI Token Ranking: Refresh usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "…"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/quddlr9015.ai-token-ranking/77ff786826acc1f0.png",
+              "alt": "AI Token Ranking: usage by AI and a world map of usage by country",
+              "sha256": "77ff786826acc1f0b75f79144b2e369698f49c6c99aa391d881316bcdcdd218f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/quddlr9015.ai-token-ranking/a57f599c1471f6bf.png",
+              "alt": "AI Token Ranking icon",
+              "sha256": "a57f599c1471f6bf7d62fe1e3fde2950bd2f8fce3490a58670a27d79f75ea408",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/3b6afc86f928f0f8.png",
+                "alt": "Usage tab with cost, a 30-day chart by AI, the AI mix and top models",
+                "sha256": "3b6afc86f928f0f8a57d42f089418174d694004b46faaa3e6a53fcfeee2d5bc2",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/3f5ee5bdbf1bf0f2.png",
+                "alt": "South Korea's leaderboard with AI and country menus, a podium, rank changes and the gap to the person above",
+                "sha256": "3f5ee5bdbf1bf0f252f8802e03e90c210dce2a45c14b890cf445dc3158938275",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/49732be7fc29bdc1.png",
+                "alt": "World map coloured by each country's top AI, with the country ranking",
+                "sha256": "49732be7fc29bdc1e331b18b44bc9bfbb1a8ffa2789e758cf130511c431399df",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/65a040c2781bc2de.png",
+                "alt": "Settings in Korean with a profile picture choice and a language menu",
+                "sha256": "65a040c2781bc2de797c6b322ed9ceedeee267ae588be62d56daaa2982547194",
+                "width": 1920,
+                "height": 1200
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/quddlr9015/ai-token-ranking",
+          "updatedAt": "2026-11-30T21:30:53+09:00"
+        },
         {
           "version": "1.3.0",
           "commit": "8b65c2d4d4779129bf42d9ae10558848df1cb98f",
