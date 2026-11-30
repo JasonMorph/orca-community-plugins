@@ -5568,8 +5568,8 @@
       "ownerId": 73999996,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ArvinHo2020/bot-todo-md.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/arvinho2020/bot-todo-md/0.1.0"
       },
       "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
       "categories": [

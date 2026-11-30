@@ -425,7 +425,7 @@
     },
     "arvinho2020/bot-todo-md": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/arvinho2020/bot-todo-md/0.1.0",
       "plugins": [
         "arvinho2020.bot-todo-md"
       ]
@@ -1716,7 +1716,16 @@
       "ref": "v1.0.0",
       "plugins": [
         "favasconcelos.pod"
-      ]
+      ],
+      "update": {
+        "ref": "v1.1.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "fbqweasd/orca-antigravity-usage": {
       "state": "listed",
@@ -3626,7 +3635,7 @@
     },
     "ngoohebi/orca-auto-handoff": {
       "state": "rejected",
-      "ref": "v0.6.0",
+      "ref": "v0.8.1",
       "reasons": [
         {
           "category": "under-review",
