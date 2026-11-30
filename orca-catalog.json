@@ -5564,6 +5564,54 @@
       ]
     },
     {
+      "id": "arvinho2020.bot-todo-md",
+      "ownerId": 73999996,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ArvinHo2020/bot-todo-md.git",
+        "ref": "v0.1.0"
+      },
+      "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
+      "categories": [
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "ead7e1f7fad92207b12817a88f841c07a974c9b8",
+          "contentHash": "cecbd943f4763ac6646e3d5d1582e7cdc498462e3e957af086eb457dcca6744d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Todo Markdown",
+          "contributes": [
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Todo",
+              "detail": ".todo.md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Bot todo list (.todo.md)",
+              "detail": ".todo.md"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ArvinHo2020/bot-todo-md",
+          "updatedAt": "2026-11-30T22:39:48+08:00"
+        }
+      ]
+    },
+    {
       "id": "asterysk.flightdeck",
       "ownerId": 18931813,
       "source": {
@@ -27646,6 +27694,113 @@
           "license": "MIT",
           "repository": "https://github.com/fang2hou/orca-gruvbox-material-theme",
           "updatedAt": "2026-11-24T23:45:39+09:00"
+        }
+      ]
+    },
+    {
+      "id": "favasconcelos.pod",
+      "ownerId": 758190,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/favasconcelos/ftools-orca-pod.git",
+        "ref": "v1.0.0"
+      },
+      "description": "A right-sidebar dashboard of every running agent: see what needs you, what is running and what is done, and jump to it in one click.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "6ab1bebd9b0bc8bc1ed2c7d5f4f75030beb29127",
+          "contentHash": "9b1700d9a2a24678cd3e6f864ebd57aefe8aff33e637b4827207a9990b13951a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Pod",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pod"
+            },
+            {
+              "kind": "commands",
+              "name": "Toggle right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/favasconcelos.pod/ddedf8a58cef2099.png",
+              "alt": "The Pod panel in Orca's right sidebar, listing agents grouped as Needs you, Running and Done, next to the ftools mark and the name pod.",
+              "sha256": "ddedf8a58cef20998e0f5e06232e3612c5cf7b1c957e80b7823572b4ee06bc63",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/favasconcelos.pod/2338e14c8093cdab.png",
+              "alt": "Pod icon",
+              "sha256": "2338e14c8093cdabcadb48bc7fbc8e2eea4bd453683471f5d33b26dc7c2cd1e3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/favasconcelos.pod/33d0c2f95739c7f8.png",
+                "alt": "The Pod panel with seven agents grouped as Needs you, Running and Done, each cluster under its project name.",
+                "sha256": "33d0c2f95739c7f80a3f6696a2e2bec294e45f9201e183f6baf0b494ac1f7932",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/64e6d414621d27f9.png",
+                "alt": "The Pod panel on the Needs you tab, showing one blocked and one waiting agent.",
+                "sha256": "64e6d414621d27f9fccedf536d7d3d56d58638acb973bc233bd33d73fbf157bf",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/4f7448817065fb9c.png",
+                "alt": "The Pod panel in Orca's light theme with all agents listed.",
+                "sha256": "4f7448817065fb9c298683c20b0a9248a94146b9094df86b1e0079d51691491c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/736b135b739a8bbd.png",
+                "alt": "The Pod panel on the Running tab, showing three working agents grouped by project.",
+                "sha256": "736b135b739a8bbdd548e1d17a9120694d5afeee192bee6b869936d3c7460d9b",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/favasconcelos/ftools-orca-pod",
+          "updatedAt": "2026-11-30T15:43:09+01:00"
         }
       ]
     },

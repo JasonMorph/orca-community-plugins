@@ -424,13 +424,10 @@
       ]
     },
     "arvinho2020/bot-todo-md": {
-      "state": "rejected",
-      "ref": null,
-      "reasons": [
-        {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
-        }
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "arvinho2020.bot-todo-md"
       ]
     },
     "asterysk/orca-flightdeck": {
@@ -1712,6 +1709,13 @@
           "category": "under-review",
           "detail": "code"
         }
+      ]
+    },
+    "favasconcelos/ftools-orca-pod": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "favasconcelos.pod"
       ]
     },
     "fbqweasd/orca-antigravity-usage": {
