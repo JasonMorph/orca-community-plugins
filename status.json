@@ -1562,7 +1562,7 @@
     },
     "etheranl/reviewdock": {
       "state": "rejected",
-      "ref": "v1.0.0",
+      "ref": "v1.0.1",
       "reasons": [
         {
           "category": "under-review",
@@ -2256,6 +2256,16 @@
       "ref": "refs/tags/hlhr202/orca-carbon-indigo/1.0.0",
       "plugins": [
         "hlhr202.carbon-indigo"
+      ]
+    },
+    "hlhr202/orca-kubernetes": {
+      "state": "rejected",
+      "ref": "v1.0.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
       ]
     },
     "hmdrams-dev/orca-plugin-alias": {
@@ -3643,7 +3653,7 @@
     },
     "ngoohebi/orca-auto-handoff": {
       "state": "rejected",
-      "ref": "v0.9.1",
+      "ref": "v0.11.0",
       "reasons": [
         {
           "category": "under-review",
