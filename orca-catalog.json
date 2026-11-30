@@ -13952,8 +13952,8 @@
       "ownerId": 276100142,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/computerhof/orca-merge-review/0.5.0"
+        "url": "https://github.com/Computerhof/orca-merge-review.git",
+        "ref": "v0.5.1"
       },
       "description": "Review branches and agent workspaces before you merge, predict conflicts, merge, resolve conflicts block by block in a wide tab, and hand reviews or conflicts to agents.",
       "categories": [
@@ -13963,6 +13963,105 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.5.1",
+          "commit": "e60e4c6bffb21c7de66978647fae0d9ac6c4cab7",
+          "contentHash": "5661f23b03b6129473454acfd6d5c7a6e9cf12c64076bd4e565691a633acd707",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Merge & Review",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Merge & Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Merge & Review: Übersicht öffnen"
+            },
+            {
+              "kind": "commands",
+              "name": "Merge & Review: Nächsten Konflikt öffnen"
+            },
+            {
+              "kind": "commands",
+              "name": "Merge & Review: Mit Base vergleichen"
+            },
+            {
+              "kind": "commands",
+              "name": "Merge & Review: Merge abschließen"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+M",
+              "detail": "mergeReview.open"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+J",
+              "detail": "mergeReview.nextConflict"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Merge & Review",
+              "detail": ".mergereview"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Merge"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "notifications:show",
+            "storage:own",
+            "settings:own",
+            "automation:read",
+            "automation:write",
+            "history:read"
+          ],
+          "fileTypes": [
+            "mergereview"
+          ],
+          "editorFileTypes": [
+            "mergereview"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Computerhof/orca-merge-review",
+          "updatedAt": "2026-11-30T11:08:07+01:00"
+        },
         {
           "version": "0.5.0",
           "commit": "d6f85e875e77061cbb0220b98b4d8e65820da946",
@@ -14358,105 +14457,6 @@
           "license": "MIT",
           "repository": "https://github.com/Computerhof/orca-merge-review",
           "updatedAt": "2026-11-24T15:59:59+01:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "777b7ccffaaee193a3975e033f9bfd350a51340e",
-          "contentHash": "ff9d4fc7bc35d819781688a97a58b2062b8887b50d19d26bd44d7e0d8c1e53f2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Merge & Review",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Merge & Review"
-            },
-            {
-              "kind": "commands",
-              "name": "Merge & Review: Übersicht öffnen"
-            },
-            {
-              "kind": "commands",
-              "name": "Merge & Review: Nächsten Konflikt öffnen"
-            },
-            {
-              "kind": "commands",
-              "name": "Merge & Review: Mit Base vergleichen"
-            },
-            {
-              "kind": "commands",
-              "name": "Merge & Review: Merge abschließen"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.after"
-            },
-            {
-              "kind": "hooks",
-              "name": "editor.save.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.prompt.before"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Alt+M",
-              "detail": "mergeReview.open"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Alt+J",
-              "detail": "mergeReview.nextConflict"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Merge & Review",
-              "detail": ".mergereview"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Merge"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "notifications:show",
-            "storage:own",
-            "settings:own",
-            "automation:read",
-            "automation:write",
-            "history:read"
-          ],
-          "fileTypes": [
-            "mergereview"
-          ],
-          "editorFileTypes": [
-            "mergereview"
-          ],
-          "updatedAt": "2026-11-24T14:54:39+01:00",
-          "license": "MIT",
-          "repository": "https://github.com/Computerhof/orca-merge-review"
         }
       ]
     },
@@ -40483,6 +40483,53 @@
       ]
     },
     {
+      "id": "k22pr.arctic-night-theme",
+      "ownerId": 12038868,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/k22pr/arctic-night-theme.git",
+        "ref": "v1.0.7",
+        "path": "orca"
+      },
+      "description": "A minimal dark theme with cool blue accents, inspired by the Arctic night sky",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.7",
+          "commit": "323feaeb9bb4caa739941e245427a37d1dadda5a",
+          "contentHash": "63f8a769971124fc1d2b4cbc88e7c892543f8fe67d6896f30a9888a2cca08472",
+          "execution": "data",
+          "minimumOrca": "1.4.260",
+          "name": "Arctic Night Theme",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Arctic Night"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Arctic Night"
+            }
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/k22pr.arctic-night-theme/651085e90d38308f.png",
+              "alt": "Arctic Night Theme icon",
+              "sha256": "651085e90d38308f979cdaeeea0e174c70791a5829be6f3d79f47b46e4b57a9d",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/k22pr/arctic-night-theme",
+          "updatedAt": "2026-11-30T19:14:58+09:00"
+        }
+      ]
+    },
+    {
       "id": "karazum.fizz-syntax",
       "ownerId": 36571184,
       "source": {
@@ -60409,8 +60456,8 @@
       "ownerId": 68423627,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/quddlr9015/ai-token-ranking/1.0.0"
+        "url": "https://github.com/quddlr9015/ai-token-ranking.git",
+        "ref": "v1.1.2"
       },
       "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
       "categories": [
@@ -60418,6 +60465,75 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.1.2",
+          "commit": "589e8136e0e69c59dfa9d01df6b172d26370011a",
+          "contentHash": "56a220c6f2a7dd3ac3c4f583e15c59d2d58f7513419ffe7eafb88fd7612d98d6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "AI Token Ranking",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AI Token Ranking"
+            },
+            {
+              "kind": "commands",
+              "name": "AI Token Ranking: Refresh usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "…"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/quddlr9015.ai-token-ranking/65e7ce05a267a917.png",
+              "alt": "AI Token Ranking: usage by AI and a world map of usage by country",
+              "sha256": "65e7ce05a267a917b24dd5f49d8b2cdb940e21df87d6fc9d07590d7a8b798a9a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/quddlr9015.ai-token-ranking/a57f599c1471f6bf.png",
+              "alt": "AI Token Ranking icon",
+              "sha256": "a57f599c1471f6bf7d62fe1e3fde2950bd2f8fce3490a58670a27d79f75ea408",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/4ea34a72bcbab66b.png",
+                "alt": "Usage tab with cost, a 30-day chart by AI, the AI mix and top models",
+                "sha256": "4ea34a72bcbab66b92da5782444d2acef7af3cb2c5c5180da7eca74a289c60ba",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/3aaa14c07fff92e6.png",
+                "alt": "Leaderboard with a podium, country flags, rank changes and the gap to the person above",
+                "sha256": "3aaa14c07fff92e6b0b521f24b0ffb2bc78c83be68a389d838c3ce94453435fe",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/36d1f51a13e30116.png",
+                "alt": "World map coloured by each country's top AI, with the country ranking",
+                "sha256": "36d1f51a13e301167ef52cb86c1e3524f52dc39447f4e12f60e0e46a4a9402f6",
+                "width": 1920,
+                "height": 1200
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/quddlr9015/ai-token-ranking",
+          "updatedAt": "2026-11-30T19:02:53+09:00"
+        },
         {
           "version": "1.0.0",
           "commit": "2f00c08e60fd2728945ff09098c6b2bba630598f",

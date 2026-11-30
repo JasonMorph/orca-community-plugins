@@ -1841,6 +1841,12 @@
     "repoId": 1468933815,
     "firstSeen": "2026-11-25T14:54:35.766Z"
   },
+  "computerhof.merge-review@0.5.1": {
+    "commit": "e60e4c6bffb21c7de66978647fae0d9ac6c4cab7",
+    "contentHash": "5661f23b03b6129473454acfd6d5c7a6e9cf12c64076bd4e565691a633acd707",
+    "repoId": 1468933815,
+    "firstSeen": "2026-11-30T10:19:13.744Z"
+  },
   "cplog.github-trending@1.2.0": {
     "commit": "acb413ab058adfe3de20128e13abb21914e4f538",
     "contentHash": "54eedeb580b3845a6cd59f91edafba39e5c8eea52b3275f439f4ad8d2a1c436c",
@@ -4547,6 +4553,12 @@
     "repoId": 1468725454,
     "firstSeen": "2026-11-25T13:18:00.813Z"
   },
+  "k22pr.arctic-night-theme@1.0.7": {
+    "commit": "323feaeb9bb4caa739941e245427a37d1dadda5a",
+    "contentHash": "63f8a769971124fc1d2b4cbc88e7c892543f8fe67d6896f30a9888a2cca08472",
+    "repoId": 201760770,
+    "firstSeen": "2026-11-30T10:19:13.744Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -6688,6 +6700,12 @@
     "contentHash": "8e9aae8256e879a6f8820091a622304ce8e814a0a39050d08c63f70f12813044",
     "repoId": 1477619710,
     "firstSeen": "2026-11-30T09:23:16.057Z"
+  },
+  "quddlr9015.ai-token-ranking@1.1.2": {
+    "commit": "589e8136e0e69c59dfa9d01df6b172d26370011a",
+    "contentHash": "56a220c6f2a7dd3ac3c4f583e15c59d2d58f7513419ffe7eafb88fd7612d98d6",
+    "repoId": 1477619710,
+    "firstSeen": "2026-11-30T10:19:13.744Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
