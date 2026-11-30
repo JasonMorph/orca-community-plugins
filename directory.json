@@ -1978,7 +1978,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 44,
+      "stars": 45,
       "stats": null
     },
     {
@@ -2019,6 +2019,11 @@
     {
       "id": "net-runners-com.tube",
       "stars": null,
+      "stats": null
+    },
+    {
+      "id": "ngoclinh93qt.bot-metrics",
+      "stars": 0,
       "stats": null
     },
     {
@@ -2238,7 +2243,7 @@
     },
     {
       "id": "quddlr9015.ai-token-ranking",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {

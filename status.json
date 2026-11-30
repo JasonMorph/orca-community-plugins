@@ -938,7 +938,7 @@
     },
     "computerhof/orca-merge-review": {
       "state": "listed",
-      "ref": "v0.5.1",
+      "ref": "refs/tags/computerhof/orca-merge-review/0.5.1",
       "plugins": [
         "computerhof.merge-review"
       ]
@@ -1278,7 +1278,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.7",
+        "ref": "v0.5.8",
         "reasons": [
           {
             "category": "under-review",
@@ -2659,7 +2659,7 @@
     },
     "k22pr/arctic-night-theme": {
       "state": "listed",
-      "ref": "v1.0.7",
+      "ref": "refs/tags/k22pr/arctic-night-theme/arctic-night-theme/1.0.7",
       "plugins": [
         "k22pr.arctic-night-theme"
       ]
@@ -3583,6 +3583,16 @@
         ]
       }
     },
+    "ngoclinh93qt/orca-bot-metrics": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "ngoclinh93qt.bot-metrics"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
     "ngoohebi/orca-auto-handoff": {
       "state": "rejected",
       "ref": "v0.6.0",
@@ -3999,9 +4009,15 @@
       "plugins": [
         "quddlr9015.ai-token-ranking"
       ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
-      ]
+      "update": {
+        "ref": "v1.3.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "quocnt85/orca-better-tasks": {
       "state": "listed",

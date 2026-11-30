@@ -13952,8 +13952,8 @@
       "ownerId": 276100142,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Computerhof/orca-merge-review.git",
-        "ref": "v0.5.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/computerhof/orca-merge-review/0.5.1"
       },
       "description": "Review branches and agent workspaces before you merge, predict conflicts, merge, resolve conflicts block by block in a wide tab, and hand reviews or conflicts to agents.",
       "categories": [
@@ -40487,8 +40487,8 @@
       "ownerId": 12038868,
       "source": {
         "kind": "git",
-        "url": "https://github.com/k22pr/arctic-night-theme.git",
-        "ref": "v1.0.7",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/k22pr/arctic-night-theme/arctic-night-theme/1.0.7",
         "path": "orca"
       },
       "description": "A minimal dark theme with cool blue accents, inspired by the Arctic night sky",
@@ -53715,6 +53715,87 @@
           "license": "MIT",
           "repository": "https://github.com/net-runners-com/tube",
           "updatedAt": "2026-11-24T14:32:37+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ngoclinh93qt.bot-metrics",
+      "ownerId": 55199882,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
+        "ref": "v0.1.0"
+      },
+      "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call. Reads Claude Code and Codex transcripts on this machine; sends nothing anywhere.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
+          "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Metrics",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Metrics"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ngoclinh93qt.bot-metrics/ba07d25710774532.jpg",
+              "alt": "Bot Metrics: a dark console showing 2.03B bot tokens in 7 days, 96% of them re-reading context, with a token timeline and a table of where the tokens went.",
+              "sha256": "ba07d25710774532e49125f70c55dd820eb4d054e4ff05e01db1695f83a44124",
+              "width": 1920,
+              "height": 1200
+            },
+            "screenshots": [
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/0601fea16197ad88.jpg",
+                "alt": "Usage view: tokens, calls, re-read share, start-up context and runs that found no work, with a timeline and top bots, models and runs.",
+                "sha256": "0601fea16197ad8867803aa4a73829860a0e8a7d61c585d0af092f2c1f5d254b",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/2b92d01b250cc56c.jpg",
+                "alt": "Optimize view: saving ideas ranked by tokens saved, each with how hard it is, the steps to take and the bots and stations that pay for it.",
+                "sha256": "2b92d01b250cc56c3041c35ca7a30df5cda8cddcf8f4186659bed18320060eac",
+                "width": 2400,
+                "height": 1980
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/71d6baa6c2e1af63.jpg",
+                "alt": "Canvas view: pipeline stages with their issues and PRs, the moves between them, bots at the stage they work in, and a timeline of every run.",
+                "sha256": "71d6baa6c2e1af634d2941d7a413072d624994d3c9786ecd2bc5c40bf17734b2",
+                "width": 2400,
+                "height": 1650
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/64a227c3ba867b27.jpg",
+                "alt": "Where tokens go: every category of context with the commands, files and lists inside it and how many times each was paid for.",
+                "sha256": "64a227c3ba867b275a689ba66b3e31772ad1c8936d754d51531df807de071e92",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/875f5a019c9facd9.jpg",
+                "alt": "Run replay: one run shown call by call, each bar the context that call re-read, coloured by what it held.",
+                "sha256": "875f5a019c9facd915000202997d8d0193fbd254d86b0a7f8d8e2689d795b1e4",
+                "width": 2400,
+                "height": 1860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ngoclinh93qt/orca-bot-metrics",
+          "updatedAt": "2026-11-30T17:39:10+07:00"
         }
       ]
     },
