@@ -1593,7 +1593,7 @@
     },
     "evgarct/orca-doop-canvas": {
       "state": "listed",
-      "ref": "v0.1.4",
+      "ref": "refs/tags/evgarct/orca-doop-canvas/0.1.4",
       "plugins": [
         "evgarct.doop-canvas"
       ]
@@ -1620,7 +1620,7 @@
     },
     "facundomalgieri/oceanic-orca": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/facundomalgieri/oceanic-orca/1.0.0",
       "plugins": [
         "facundomalgieri.oceanic-custom"
       ]
@@ -3844,7 +3844,7 @@
     },
     "ozzy-e/agent-headquarters": {
       "state": "listed",
-      "ref": "v0.4.0",
+      "ref": "refs/tags/ozzy-e/agent-headquarters/0.4.0",
       "plugins": [
         "ozzy-e.agent-headquarters"
       ]

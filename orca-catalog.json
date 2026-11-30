@@ -25734,8 +25734,8 @@
       "ownerId": 2476006,
       "source": {
         "kind": "git",
-        "url": "https://github.com/evgarct/orca-doop-canvas.git",
-        "ref": "v0.1.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/evgarct/orca-doop-canvas/0.1.4"
       },
       "description": "AI-native HTML/CSS design canvas for every Orca project (Doop Cloud or Self-hosted). Open live in right split and auto-connect Codex, Claude Code & Antigravity.",
       "categories": [
@@ -26396,8 +26396,8 @@
       "ownerId": 25178381,
       "source": {
         "kind": "git",
-        "url": "https://github.com/FacundoMalgieri/oceanic-orca.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/facundomalgieri/oceanic-orca/1.0.0"
       },
       "description": "Oceanic-inspired dark theme with cyan accents. Same palette as the Oceanic Custom VS Code / Cursor and Warp themes.",
       "categories": [
@@ -57926,8 +57926,8 @@
       "ownerId": 137323615,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ozzy-e/agent-headquarters.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ozzy-e/agent-headquarters/0.4.0"
       },
       "description": "Your Orca agents at work in a 3D office. Every workspace becomes a person at a desk in one of twelve US tech hubs — New York, the Bay Area, Seattle, Austin and more — living its status: working agents type away, blocked ones sit waiting, finished ones take a break on the couch. Agents on your deskto",
       "categories": [
