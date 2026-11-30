@@ -785,6 +785,12 @@
     "repoId": 1477986734,
     "firstSeen": "2026-11-30T16:20:16.972Z"
   },
+  "arvinho2020.bot-todo-md@0.2.0": {
+    "commit": "85ca9f8bbc6751c8c1c15ed15961619419398cdd",
+    "contentHash": "31b80f09f5123fd1105971af79075434327aa24051887b0e72a405ddc604623a",
+    "repoId": 1477986734,
+    "firstSeen": "2026-11-30T18:22:17.520Z"
+  },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
     "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
@@ -3119,6 +3125,12 @@
     "repoId": 1477978795,
     "firstSeen": "2026-11-30T16:20:16.972Z"
   },
+  "favasconcelos.pod@1.1.1": {
+    "commit": "5f0d0d47f67c1064d0a926f7b7f488317a3a36d1",
+    "contentHash": "ad394770e8623f9bf6687d377c25a9a0ff65bf491fe0c982afa45a931611b52c",
+    "repoId": 1477978795,
+    "firstSeen": "2026-11-30T18:22:17.520Z"
+  },
   "fbqweasd.antigravity-usage@0.1.0": {
     "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
     "contentHash": "7608b9ed0e4d2cca6c1ebd0fcf8d535ca47f3e220baafb82d63e288a224909bf",
@@ -3940,6 +3952,12 @@
     "contentHash": "a136b7675bbf7af0b6af57a2e4532d5fc24253552c1831283a900b4d33ee04fe",
     "repoId": 1476651777,
     "firstSeen": "2026-11-29T13:43:05.904Z"
+  },
+  "hlhr202.kubernetes@1.0.0": {
+    "commit": "04f293133e6239d1b992628d0d1a82c2e7fc73cb",
+    "contentHash": "10236d007cffd1db422acf89ca5b5443ed93baa4edde0484e9a1cb70bfed60e6",
+    "repoId": 1478213043,
+    "firstSeen": "2026-11-30T18:22:17.520Z"
   },
   "hmdrams-dev.alias@0.1.0": {
     "commit": "5259366675b215e4529428ff0da79735381e8ae6",

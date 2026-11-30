@@ -5568,14 +5568,47 @@
       "ownerId": 73999996,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/arvinho2020/bot-todo-md/0.1.1"
+        "url": "https://github.com/ArvinHo2020/bot-todo-md.git",
+        "ref": "v0.2.0"
       },
-      "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
+      "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, sync read-only Zentao bugs by ZT-number, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
       "categories": [
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "85ca9f8bbc6751c8c1c15ed15961619419398cdd",
+          "contentHash": "31b80f09f5123fd1105971af79075434327aa24051887b0e72a405ddc604623a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Todo Markdown",
+          "contributes": [
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Todo",
+              "detail": ".todo.md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Bot todo list (.todo.md)",
+              "detail": ".todo.md"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ArvinHo2020/bot-todo-md",
+          "updatedAt": "2026-12-01T01:54:37+08:00"
+        },
         {
           "version": "0.1.1",
           "commit": "f96cbd43c0d740ea277f8e334cc7203d557d93bc",
@@ -27964,8 +27997,8 @@
       "ownerId": 758190,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/favasconcelos/ftools-orca-pod/1.1.0"
+        "url": "https://github.com/favasconcelos/ftools-orca-pod.git",
+        "ref": "v1.1.1"
       },
       "description": "A right-sidebar dashboard of every running agent: see what needs you, what is running and what is done, and jump to it in one click.",
       "categories": [
@@ -27974,6 +28007,101 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.1.1",
+          "commit": "5f0d0d47f67c1064d0a926f7b7f488317a3a36d1",
+          "contentHash": "ad394770e8623f9bf6687d377c25a9a0ff65bf491fe0c982afa45a931611b52c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Pod",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pod"
+            },
+            {
+              "kind": "commands",
+              "name": "Toggle right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "settings:own",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/favasconcelos.pod/ddedf8a58cef2099.png",
+              "alt": "The Pod panel in Orca's right sidebar, listing agents grouped as Needs you, Running and Done, next to the ftools mark and the name pod.",
+              "sha256": "ddedf8a58cef20998e0f5e06232e3612c5cf7b1c957e80b7823572b4ee06bc63",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/favasconcelos.pod/2338e14c8093cdab.png",
+              "alt": "Pod icon",
+              "sha256": "2338e14c8093cdabcadb48bc7fbc8e2eea4bd453683471f5d33b26dc7c2cd1e3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/favasconcelos.pod/33d0c2f95739c7f8.png",
+                "alt": "The Pod panel with seven agents grouped as Needs you, Running and Done, each cluster under its project name.",
+                "sha256": "33d0c2f95739c7f80a3f6696a2e2bec294e45f9201e183f6baf0b494ac1f7932",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/64e6d414621d27f9.png",
+                "alt": "The Pod panel on the Needs you tab, showing one blocked and one waiting agent.",
+                "sha256": "64e6d414621d27f9fccedf536d7d3d56d58638acb973bc233bd33d73fbf157bf",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/4f7448817065fb9c.png",
+                "alt": "The Pod panel in Orca's light theme with all agents listed.",
+                "sha256": "4f7448817065fb9c298683c20b0a9248a94146b9094df86b1e0079d51691491c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/736b135b739a8bbd.png",
+                "alt": "The Pod panel on the Running tab, showing three working agents grouped by project.",
+                "sha256": "736b135b739a8bbdd548e1d17a9120694d5afeee192bee6b869936d3c7460d9b",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/favasconcelos/ftools-orca-pod",
+          "updatedAt": "2026-11-30T18:47:36+01:00"
+        },
         {
           "version": "1.1.0",
           "commit": "d6d9b82a48801c7c77bfa686b3d763f6e35434c0",
@@ -34639,6 +34767,107 @@
           "license": "MIT",
           "repository": "https://github.com/hlhr202/Orca-Carbon-Indigo",
           "updatedAt": "2026-11-29T05:37:27-08:00"
+        }
+      ]
+    },
+    {
+      "id": "hlhr202.kubernetes",
+      "ownerId": 2355528,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hlhr202/orca-kubernetes.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Explore Kubernetes clusters, workloads, manifests, logs, events, container terminals, port forwards, and Helm repositories/releases directly from Orca.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "04f293133e6239d1b992628d0d1a82c2e7fc73cb",
+          "contentHash": "10236d007cffd1db422acf89ca5b5443ed93baa4edde0484e9a1cb70bfed60e6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Kubernetes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Kubernetes"
+            },
+            {
+              "kind": "commands",
+              "name": "Kubernetes: Refresh Explorer"
+            },
+            {
+              "kind": "commands",
+              "name": "Kubernetes: Switch Context"
+            },
+            {
+              "kind": "commands",
+              "name": "Kubernetes: Toggle Read-Only Mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Kubernetes: Clear Query Cache"
+            },
+            {
+              "kind": "commands",
+              "name": "Kubernetes: Show Port Forward Sessions"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Kubernetes"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hlhr202.kubernetes/13f969513cd14e54.png",
+              "alt": "Orca Kubernetes dark theme showing the VS Code 1.4.1 Clusters and Helm Repos explorer tree alongside the syntax-highlighted YAML manifest inspector",
+              "sha256": "13f969513cd14e540415cbd1531bd664fb6390a2894ec75dcd9b4f48b14973e6",
+              "width": 1920,
+              "height": 1080
+            },
+            "screenshots": [
+              {
+                "path": "assets/hlhr202.kubernetes/13f969513cd14e54.png",
+                "alt": "Orca Kubernetes dark theme showing expanded Clusters and Helm Repos resource trees with syntax-highlighted Deployment YAML",
+                "sha256": "13f969513cd14e540415cbd1531bd664fb6390a2894ec75dcd9b4f48b14973e6",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.kubernetes/b7ea1c7f7d156a8f.png",
+                "alt": "Orca Kubernetes dark theme showing expanded Pod Status/IP leaves and live streaming container logs",
+                "sha256": "b7ea1c7f7d156a8f674b77d87ce9ee2e07f50c4e62d71323f4b073fb4d260c05",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.kubernetes/c7c35be26a9b983f.png",
+                "alt": "Orca Kubernetes light theme showing Clusters and Helm Repos trees alongside structured Deployment Describe sections",
+                "sha256": "c7c35be26a9b983fbd8f3ba6774fc66210ada376a23a905490898891f642f766",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.kubernetes/a6295c0a1e07ea99.png",
+                "alt": "Orca Kubernetes light theme showing side-by-side LCS YAML hunk diff between live Deployment and editing draft",
+                "sha256": "a6295c0a1e07ea997b3371c9f1daa561cf6b9a7f5f3f3a76f46b253efab89b5b",
+                "width": 1920,
+                "height": 1080
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hlhr202/orca-kubernetes",
+          "updatedAt": "2026-11-30T09:36:39-08:00"
         }
       ]
     },
