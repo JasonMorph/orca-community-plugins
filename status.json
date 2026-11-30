@@ -297,6 +297,13 @@
         "aminechr54.agent-split"
       ]
     },
+    "ancletoceo/orca-ancleto": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "ancletoceo.ancleto-sdd"
+      ]
+    },
     "and3r817/orca-codegraph": {
       "state": "listed",
       "ref": "refs/tags/and3r817/orca-codegraph/0.1.0",
@@ -1254,7 +1261,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.6",
+        "ref": "v0.5.7",
         "reasons": [
           {
             "category": "under-review",
@@ -3160,7 +3167,7 @@
     },
     "mingi6292/orca-emulator-panel": {
       "state": "listed",
-      "ref": "v0.4.5",
+      "ref": "refs/tags/mingi6292/orca-emulator-panel/0.4.5",
       "plugins": [
         "mingi6292.emulator-panel"
       ]
@@ -3610,7 +3617,7 @@
     },
     "oddieradhie/orca-jenkins": {
       "state": "listed",
-      "ref": "v1.0.4",
+      "ref": "refs/tags/oddieradhie/orca-jenkins/1.0.4",
       "plugins": [
         "oddieradhie.jenkins"
       ]
@@ -3865,7 +3872,7 @@
     },
     "psaren/orca-magpie-monitor": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/psaren/orca-magpie-monitor/0.1.1",
       "plugins": [
         "psaren.magpie-monitor"
       ]
@@ -4275,7 +4282,7 @@
     },
     "schowave/orca-asciidoc-diagrams": {
       "state": "listed",
-      "ref": "v1.3.3",
+      "ref": "refs/tags/schowave/orca-asciidoc-diagrams/1.3.3",
       "plugins": [
         "schowave.asciidoc-diagrams"
       ]
@@ -5027,7 +5034,7 @@
     },
     "valaciel/orca-plugins": {
       "state": "listed",
-      "ref": "v1.2.0",
+      "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.0",
       "plugins": [
         "valaciel.doc-stats"
       ]

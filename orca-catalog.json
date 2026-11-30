@@ -4210,6 +4210,107 @@
       ]
     },
     {
+      "id": "ancletoceo.ancleto-sdd",
+      "ownerId": 73726076,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/AncletoCEO/orca-ancleto.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Ancleto (@ancleto/spec) en Orca: panel de changes/specs, comandos SDD y memoria.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "010299e59aebede213a449da06181169b81568d9",
+          "contentHash": "b0b9074c5a5595715f8f41a0cbcef2b1e0dfda3f95f1ad38bc7e4ae0234dfbdb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.253",
+          "name": "Ancleto SDD",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Ancleto"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: inicializar proyecto"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: estado de memoria"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: technical seed"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: reparar memoria"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: validar specs"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: abrir board"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Ancleto board",
+              "detail": ".ancleto"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Ancleto board",
+              "detail": ".ancleto"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "terminal:read",
+            "notifications:show",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "ancleto"
+          ],
+          "editorFileTypes": [
+            "ancleto"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/ancletoceo.ancleto-sdd/061f69dfa8e22961.png",
+              "alt": "Ancleto SDD icon",
+              "sha256": "061f69dfa8e229613acc0711ba731ad21185b7fbefe12fe83b243806eae704f5",
+              "width": 128,
+              "height": 128
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/AncletoCEO/orca-ancleto",
+          "updatedAt": "2026-11-30T00:32:45-03:00"
+        }
+      ]
+    },
+    {
       "id": "and3r817.codegraph",
       "ownerId": 29005602,
       "source": {
@@ -47699,8 +47800,8 @@
       "ownerId": 45776453,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mingi6292/orca-emulator-panel.git",
-        "ref": "v0.4.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mingi6292/orca-emulator-panel/0.4.5"
       },
       "description": "사이드바에서 Android 에뮬레이터를 켜고 끄는 패널 (Windows 전용). Android SDK와 AVD가 필요하다.",
       "categories": [
@@ -54030,8 +54131,8 @@
       "ownerId": 8626156,
       "source": {
         "kind": "git",
-        "url": "https://github.com/oddieradhie/orca-jenkins.git",
-        "ref": "v1.0.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/oddieradhie/orca-jenkins/1.0.4"
       },
       "description": "Jenkins CI/CD monitoring sidebar panel, status bar counter, build queue, console log viewer, and build triggers for Orca.",
       "categories": [
@@ -59021,8 +59122,8 @@
       "ownerId": 18643034,
       "source": {
         "kind": "git",
-        "url": "https://github.com/psaren/orca-magpie-monitor.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/psaren/orca-magpie-monitor/0.1.1"
       },
       "description": "在 Orca 底部状态栏与侧边栏同时展示 Magpie 的订阅配额（5h/7d 窗口）与 API 余额（DeepSeek、Kimi、OpenAI 等）。",
       "categories": [
@@ -65840,8 +65941,8 @@
       "ownerId": 3199330,
       "source": {
         "kind": "git",
-        "url": "https://github.com/schowave/orca-asciidoc-diagrams.git",
-        "ref": "v1.3.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/schowave/orca-asciidoc-diagrams/1.3.3"
       },
       "description": "Live preview for AsciiDoc files with inline PlantUML, Mermaid and Graphviz diagrams, highlighted code and math. Renders fully offline: no server, no Java.",
       "categories": [],
@@ -79587,8 +79688,8 @@
       "ownerId": 310323370,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Valaciel/orca-plugins.git",
-        "ref": "v1.2.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.0",
         "path": "plugins/doc-stats"
       },
       "description": "Displays prose word counts and code line counts in the bottom-right status bar with a structured Document & Code Stats panel.",
