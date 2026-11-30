@@ -119,6 +119,12 @@
     "repoId": 1472186671,
     "firstSeen": "2026-11-25T19:43:15.568Z"
   },
+  "acture.bot-context-sync@0.0.1": {
+    "commit": "ffe941ae13ead696478f7ce3ae29501e7a3ae22d",
+    "contentHash": "2b4e1a3311c9e85564436c2bd4dcfa5b5b5ff783ab3b9b290b67dabd9ac5e5e4",
+    "repoId": 1477476915,
+    "firstSeen": "2026-11-30T07:22:43.783Z"
+  },
   "actus7.autocomplete@0.3.1": {
     "commit": "e820e45a05c9ca5725f4bd6a661841d865c396e4",
     "contentHash": "315cd11684b97ea5aba3895c9b2def8a33c446fa90d32549dcaa905ecd290bb3",
@@ -3245,6 +3251,12 @@
     "repoId": 1474671837,
     "firstSeen": "2026-11-29T21:14:38.178Z"
   },
+  "gentilfp.post-it@0.1.1": {
+    "commit": "4117fd142e87d6b7eaef26a146c2f50a054ee18b",
+    "contentHash": "29dc6d559fe2e45b01852841522e93f6d57408b1fd53218a30e498e63f816087",
+    "repoId": 1474671837,
+    "firstSeen": "2026-11-30T07:22:43.783Z"
+  },
   "gentilfp.snakai@0.1.2": {
     "commit": "30bddbd7c0e8337b38f38102675c01673ec1e5d2",
     "contentHash": "cacaf751af14a448b1345e67af4d9e05eb08e7e55ee3c6660cabec11ed6b7246",
@@ -5170,6 +5182,12 @@
     "contentHash": "7e3f34c9e25d774a58d7d3e434603fbee32e5120dbc6d068135e83f9397b4e21",
     "repoId": 1455231145,
     "firstSeen": "2026-11-29T07:43:26.590Z"
+  },
+  "matteoeusebi.italiano@1.4.283": {
+    "commit": "a88f16c6492c73fd0f75f818fd9598f2a542ab7e",
+    "contentHash": "950dd643157b0c7de20ea2491d9aefbc6579f6378712453d82be6776ead1394d",
+    "repoId": 1455231145,
+    "firstSeen": "2026-11-30T07:22:43.783Z"
   },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",

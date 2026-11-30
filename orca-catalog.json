@@ -878,6 +878,69 @@
       ]
     },
     {
+      "id": "acture.bot-context-sync",
+      "ownerId": 11632382,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Acture/bot-context-sync.git",
+        "ref": "v0.0.1"
+      },
+      "description": "Keeps a shared Git repository of bot context in sync across your computers, mounts each bot's role folder, marks every bot folder with the device it runs on, and offers a small MCP server for reading and writing that context.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.0.1",
+          "commit": "ffe941ae13ead696478f7ce3ae29501e7a3ae22d",
+          "contentHash": "2b4e1a3311c9e85564436c2bd4dcfa5b5b5ff783ab3b9b290b67dabd9ac5e5e4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Bot Context Sync",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Sync"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Sync Now"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Repair Shared Links & .host"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Remove Stale Shared Links"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sync"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "bot-context-sync",
+              "detail": "node ./src/mcp-server.mjs"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Acture/bot-context-sync",
+          "updatedAt": "2026-11-30T14:59:56+08:00"
+        }
+      ]
+    },
+    {
       "id": "actus7.autocomplete",
       "ownerId": 24607590,
       "source": {
@@ -29276,8 +29339,8 @@
       "ownerId": 356881,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/gentilfp/orca-post-it/0.1.0"
+        "url": "https://github.com/gentilfp/orca-post-it.git",
+        "ref": "v0.1.1"
       },
       "description": "Colorful, local-first sticky notes for Orca. Capture now. Delegate later.",
       "categories": [
@@ -29287,6 +29350,80 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "4117fd142e87d6b7eaef26a146c2f50a054ee18b",
+          "contentHash": "29dc6d559fe2e45b01852841522e93f6d57408b1fd53218a30e498e63f816087",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Post-it",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Post-it"
+            },
+            {
+              "kind": "commands",
+              "name": "Post-it: Open Post-it"
+            },
+            {
+              "kind": "commands",
+              "name": "Post-it: New note"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+N",
+              "detail": "postit.newNote"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "notifications:show",
+            "history:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/gentilfp.post-it/3943158f08c27f67.png",
+              "alt": "Post-it sidebar panel in Orca showing colorful pinned and project-linked sticky notes",
+              "sha256": "3943158f08c27f679001700fa34648b3394eb2bafbb0ecbc49cfc001e3e9eddf",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/gentilfp.post-it/db77efea23d34edd.png",
+              "alt": "Post-it icon",
+              "sha256": "db77efea23d34edd7abd6fd0951e0ab06142a6db3af54f8b924a10bcfb97b860",
+              "width": 128,
+              "height": 128
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/gentilfp/orca-post-it",
+          "updatedAt": "2026-11-30T08:22:22+01:00"
+        },
         {
           "version": "0.1.0",
           "commit": "a4c0a61e0b2a85d446141cac787e509199ca44e7",
@@ -33297,8 +33434,8 @@
       "ownerId": 19289180,
       "source": {
         "kind": "git",
-        "url": "https://github.com/heycqing/orca-agy-usage.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/heycqing/orca-agy-usage/0.1.0"
       },
       "description": "Local lightweight Antigravity CLI (agy) quota monitor in the Orca status bar.",
       "categories": [
@@ -46774,14 +46911,47 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.282"
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "v1.4.283"
       },
-      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.282. Pacchetto della community, non ufficiale.",
+      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.283. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.283",
+          "commit": "a88f16c6492c73fd0f75f818fd9598f2a542ab7e",
+          "contentHash": "950dd643157b0c7de20ea2491d9aefbc6579f6378712453d82be6776ead1394d",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
+              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
+              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
+              "alt": "Italiano icon",
+              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/matteoeusebi/orca-italiano",
+          "updatedAt": "2026-11-30T08:17:16+01:00"
+        },
         {
           "version": "1.4.282",
           "commit": "2c1c61f106b2709b68cf6211119ab7bc0d1125c3",
@@ -46913,39 +47083,6 @@
           "license": "MIT",
           "repository": "https://github.com/matteoeusebi/orca-italiano",
           "updatedAt": "2026-11-26T08:18:10+01:00"
-        },
-        {
-          "version": "1.4.274",
-          "commit": "a3e8a9201cb565a50cc3bb4bbba5c06b61749fdc",
-          "contentHash": "c3394a1894bb7ce1e902373d4f872e30114ceaead0e9631c5160903fc3423ddf",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-11-25T08:17:10+01:00"
         }
       ]
     },
@@ -54337,8 +54474,8 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/noppu-labs/orca-phpantom.git",
-        "ref": "v0.3.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.3"
       },
       "description": "Errors as you type, completion, go to definition and quick fixes for PHP. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [

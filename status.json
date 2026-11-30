@@ -67,6 +67,13 @@
         "ablause.github-pull-requests"
       ]
     },
+    "acture/bot-context-sync": {
+      "state": "listed",
+      "ref": "v0.0.1",
+      "plugins": [
+        "acture.bot-context-sync"
+      ]
+    },
     "actus7/orca-autocomplete": {
       "state": "listed",
       "ref": "refs/tags/actus7/orca-autocomplete/0.4.0",
@@ -1864,7 +1871,7 @@
     },
     "gentilfp/orca-post-it": {
       "state": "listed",
-      "ref": "refs/tags/gentilfp/orca-post-it/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "gentilfp.post-it"
       ]
@@ -2170,7 +2177,7 @@
     },
     "heycqing/orca-agy-usage": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/heycqing/orca-agy-usage/0.1.0",
       "plugins": [
         "heycqing.agy-usage-local"
       ]
@@ -3034,6 +3041,16 @@
         "manomilano.mascots"
       ]
     },
+    "maolouis/orca-plugin-doubao": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "binary-files",
+          "detail": "bundles binary files (assets/doubao-acp-shim.exe)"
+        }
+      ]
+    },
     "marcelofrau/orca-atlassian": {
       "state": "rejected",
       "ref": "v0.3.0",
@@ -3105,7 +3122,7 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.282",
+      "ref": "v1.4.283",
       "plugins": [
         "matteoeusebi.italiano"
       ]
@@ -3624,7 +3641,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "v0.3.3",
+      "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.3",
       "plugins": [
         "noppu-labs.phpantom"
       ]
