@@ -1949,6 +1949,12 @@
     "repoId": 1466873134,
     "firstSeen": "2026-11-30T11:17:45.154Z"
   },
+  "cryptosecco.regia@0.9.1": {
+    "commit": "f812cb054e4f1646a9eddb8f0dc8c3df0a54626e",
+    "contentHash": "6750fbde302dbc50c997dc956fd91a59bb746751868e508bf2f960a52bb90fbe",
+    "repoId": 1466873134,
+    "firstSeen": "2026-11-30T13:19:19.181Z"
+  },
   "csavur.simple-todo@0.1.0": {
     "commit": "67c24295b2d458a5ce92ff8b4b24f4f2e63dd850",
     "contentHash": "9fbd348446f6d21b304fde02350c991003f43c238211299e3314d9b48836bec5",
@@ -6748,6 +6754,12 @@
     "contentHash": "1e7c89c6f957deb4a711aadb8e0091a81b61f386546246559b7b0626a45de63f",
     "repoId": 1477619710,
     "firstSeen": "2026-11-30T12:45:35.425Z"
+  },
+  "quddlr9015.ai-token-ranking@1.5.0": {
+    "commit": "db717763eb3cc7965424a9f9d56eeadc14239554",
+    "contentHash": "09916f17596f16cd1a7eec6242243a98fc32da04f2244daabb1d869646ec016f",
+    "repoId": 1477619710,
+    "firstSeen": "2026-11-30T13:19:19.181Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",

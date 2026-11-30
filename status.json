@@ -69,7 +69,7 @@
     },
     "acture/bot-context-sync": {
       "state": "listed",
-      "ref": "v0.0.2",
+      "ref": "refs/tags/acture/bot-context-sync/0.0.2",
       "plugins": [
         "acture.bot-context-sync"
       ]
@@ -985,7 +985,7 @@
     },
     "cryptosecco/orca-regia-plugin": {
       "state": "listed",
-      "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.0",
+      "ref": "v0.9.1",
       "plugins": [
         "cryptosecco.regia"
       ]
@@ -4015,12 +4015,9 @@
     },
     "quddlr9015/ai-token-ranking": {
       "state": "listed",
-      "ref": "v1.4.0",
+      "ref": "v1.5.0",
       "plugins": [
         "quddlr9015.ai-token-ranking"
-      ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "quocnt85/orca-better-tasks": {
