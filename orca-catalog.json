@@ -20825,8 +20825,8 @@
       "ownerId": 63706182,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Dos2Locos/openspec-pulse.git",
-        "ref": "v0.2.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dos2locos/openspec-pulse/0.2.2"
       },
       "description": "Track OpenSpec changes, tasks, specs and shared stores in Orca's sidebar and board. Review agent commands and local Claude/Codex usage, in English, Spanish or Simplified Chinese.",
       "categories": [
@@ -41597,8 +41597,8 @@
       "ownerId": 86983117,
       "source": {
         "kind": "git",
-        "url": "https://github.com/juansarnaude/OrcaJ.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/juansarnaude/orcaj/0.5.0"
       },
       "description": "Code navigation for Java, Vue and JS/TS, Java semantic coloring and same-version Git commit review, with One Dark and IDEA palettes.",
       "categories": [

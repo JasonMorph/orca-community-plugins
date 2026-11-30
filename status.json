@@ -1256,7 +1256,7 @@
     },
     "dos2locos/openspec-pulse": {
       "state": "listed",
-      "ref": "v0.2.2",
+      "ref": "refs/tags/dos2locos/openspec-pulse/0.2.2",
       "plugins": [
         "dos2locos.openspec-pulse"
       ]
@@ -2704,7 +2704,7 @@
     },
     "juansarnaude/orcaj": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/juansarnaude/orcaj/0.5.0",
       "plugins": [
         "juansarnaude.orcaj"
       ]
