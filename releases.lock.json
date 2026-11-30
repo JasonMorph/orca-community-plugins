@@ -527,6 +527,12 @@
     "repoId": 1473185739,
     "firstSeen": "2026-11-28T05:42:33.750Z"
   },
+  "aliuda.bot-items-board@0.1.7": {
+    "commit": "cff47ccbc349e9be33656ae766d1b65b92b41984",
+    "contentHash": "e54433b42f538e14c3d18321d4b7933ff8b5f5f914d17ac7f0e71861752c83b3",
+    "repoId": 1473185739,
+    "firstSeen": "2026-11-30T12:24:04.222Z"
+  },
   "aliuda.lark-bot-bridge@0.1.0": {
     "commit": "c29bc64958fc92cc7ef99b60efca2c20d2d4bf6a",
     "contentHash": "e1ce16ac1d0aceec96c4cc85313f37c9638a9125e2c37192426ff12304a20e6d",

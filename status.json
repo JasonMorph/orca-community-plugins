@@ -237,7 +237,7 @@
     },
     "aliuda/orca-bot-items-board": {
       "state": "listed",
-      "ref": "refs/tags/aliuda/orca-bot-items-board/0.1.6",
+      "ref": "v0.1.7",
       "plugins": [
         "aliuda.bot-items-board"
       ]
@@ -1888,7 +1888,7 @@
     },
     "geq1fan/orca-chat-reclaim": {
       "state": "rejected",
-      "ref": "v0.1.8",
+      "ref": "v0.2.0",
       "reasons": [
         {
           "category": "under-review",
@@ -3377,7 +3377,7 @@
     },
     "moilolon/orca-obsidian-notes": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.1",
       "plugins": [
         "moilolon.notes"
       ]

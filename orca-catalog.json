@@ -3579,8 +3579,8 @@
       "ownerId": 40687041,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/aliuda/orca-bot-items-board/0.1.6"
+        "url": "https://github.com/aliuda/orca-bot-items-board.git",
+        "ref": "v0.1.7"
       },
       "description": "Live right-sidebar workbench for Orca bots' Items: track open & needs-you items, inspect details, and act via secure per-bot webhook automation.",
       "categories": [
@@ -3588,6 +3588,41 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.7",
+          "commit": "cff47ccbc349e9be33656ae766d1b65b92b41984",
+          "contentHash": "e54433b42f538e14c3d18321d4b7933ff8b5f5f914d17ac7f0e71861752c83b3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bot Items Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Items"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Items: Refresh"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Items: Open Board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Items: –"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aliuda/orca-bot-items-board",
+          "updatedAt": "2026-11-30T19:48:27+08:00"
+        },
         {
           "version": "0.1.6",
           "commit": "ba0cbc639321b5a084a00d4541ec6f99a82a491d",
@@ -3727,41 +3762,6 @@
           "license": "MIT",
           "repository": "https://github.com/aliuda/orca-bot-items-board",
           "updatedAt": "2026-11-28T12:10:44+08:00"
-        },
-        {
-          "version": "0.1.1",
-          "commit": "3f2aeb5d450a3f8fdae00e224cb4904b97437030",
-          "contentHash": "2cab26ca2b89ca2e8a05b1d22e783cc4d4e7a048b1fa32b606d4084e0ed02120",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Bot Items Board",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Bot Items"
-            },
-            {
-              "kind": "commands",
-              "name": "Bot Items: Refresh"
-            },
-            {
-              "kind": "commands",
-              "name": "Bot Items: Open Board"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Items: –"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own",
-            "storage:own",
-            "notifications:show"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/aliuda/orca-bot-items-board",
-          "updatedAt": "2026-11-28T10:07:13+08:00"
         }
       ]
     },
@@ -50425,8 +50425,8 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.1"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
