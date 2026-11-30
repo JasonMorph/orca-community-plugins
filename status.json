@@ -622,6 +622,16 @@
         "boxcompute.vm"
       ]
     },
+    "brayanibp/orca-agy-quota": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "brezzashen/brezzaorca": {
       "state": "listed",
       "ref": "refs/tags/brezzashen/brezzaorca/0.1.4",
@@ -3068,7 +3078,7 @@
     },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
-      "ref": "v0.3.2",
+      "ref": "v0.3.3",
       "reasons": [
         {
           "category": "under-review",
@@ -3205,6 +3215,13 @@
       "ref": "refs/tags/mcxinyu/adb-helper-orca-plugin/0.4.0",
       "plugins": [
         "mcxinyu.adb-helper"
+      ]
+    },
+    "mel0day/account-failover": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "mel0day.account-failover"
       ]
     },
     "mercs600/orca-cezar-monitor": {
@@ -5112,13 +5129,10 @@
       ]
     },
     "unisol1020/orca-t3code-theme": {
-      "state": "rejected",
-      "ref": "v1.0.3",
-      "reasons": [
-        {
-          "category": "licence",
-          "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
-        }
+      "state": "listed",
+      "ref": "v1.0.6",
+      "plugins": [
+        "unisol1020.t3code-theme"
       ]
     },
     "unitea1992/orca-extensions": {

@@ -48332,6 +48332,80 @@
       ]
     },
     {
+      "id": "mel0day.account-failover",
+      "ownerId": 3293883,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Mel0day/account-failover.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Automatic zero-polling subscription account failover on 5-hour and weekly quota limits across Antigravity, Claude, Codex, OpenCode, and Devin.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "9684ed9472af7d70b0de77c51c8cff66ff2fe701",
+          "contentHash": "16cacafa1fc56cdfd8b8a6952757970f3dd271ff369ee9ffa0ab1a9f71f05e0f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Account Failover",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Account Failover"
+            },
+            {
+              "kind": "commands",
+              "name": "Account Failover: Rotate Active Account"
+            },
+            {
+              "kind": "commands",
+              "name": "Account Failover: Show Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Account Failover: Clear All Cooldowns"
+            },
+            {
+              "kind": "commands",
+              "name": "Account Failover: Toggle Auto-Failover"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Failover"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read",
+            "terminal:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/mel0day.account-failover/ba9fdde6501f86aa.png",
+              "alt": "Account Failover icon",
+              "sha256": "ba9fdde6501f86aaca9798ed5baaaeef1a9b047eb33be22bd65988ae0d1dbbb3",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Mel0day/account-failover",
+          "updatedAt": "2026-11-30T08:57:36-05:00"
+        }
+      ]
+    },
+    {
       "id": "michelvelzr.ork-dbclient",
       "ownerId": 131314046,
       "source": {
@@ -80863,6 +80937,51 @@
           "license": "MIT",
           "repository": "https://github.com/turingfx/omp-stats",
           "updatedAt": "2026-11-09T20:47:57+08:00"
+        }
+      ]
+    },
+    {
+      "id": "unisol1020.t3code-theme",
+      "ownerId": 66306912,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/unisol1020/orca-t3code-theme.git",
+        "ref": "v1.0.6"
+      },
+      "description": "T3 Code's stock look for Orca: pure-black dark and zinc light app themes, Pierre code colors, and matching terminal palettes.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.6",
+          "commit": "caee91fe0d7167c4d53d94091039f8ba8656ca6f",
+          "contentHash": "4fe897a5b1197bde85b354968234ae723d17bcc32a5536a9a8732c839c9f52d3",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "T3 Code",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "T3 Code Dark"
+            },
+            {
+              "kind": "themes",
+              "name": "T3 Code Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "T3 Code Dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "T3 Code Light"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/unisol1020/orca-t3code-theme",
+          "updatedAt": "2026-11-30T14:58:46+01:00"
         }
       ]
     },

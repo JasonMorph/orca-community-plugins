@@ -2066,6 +2066,12 @@
     "repository": "mcxinyu/adb-helper-orca-plugin",
     "firstSeen": "2026-11-23T10:43:26.872Z"
   },
+  "mel0day.account-failover": {
+    "repoId": 1477932974,
+    "ownerId": 3293883,
+    "repository": "Mel0day/account-failover",
+    "firstSeen": "2026-11-30T14:19:20.793Z"
+  },
   "michelvelzr.ork-dbclient": {
     "repoId": 1448636810,
     "ownerId": 131314046,
@@ -3259,6 +3265,12 @@
     "ownerId": 250263194,
     "repository": "turingfx/omp-stats",
     "firstSeen": "2026-11-09T13:16:10.415Z"
+  },
+  "unisol1020.t3code-theme": {
+    "repoId": 1477886297,
+    "ownerId": 66306912,
+    "repository": "unisol1020/orca-t3code-theme",
+    "firstSeen": "2026-11-30T14:19:20.793Z"
   },
   "unitea1992.gate-inbox": {
     "repoId": 1452619421,
