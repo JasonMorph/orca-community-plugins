@@ -1256,12 +1256,9 @@
     },
     "dos2locos/openspec-pulse": {
       "state": "listed",
-      "ref": "refs/tags/dos2locos/openspec-pulse/0.2.1",
+      "ref": "v0.2.2",
       "plugins": [
         "dos2locos.openspec-pulse"
-      ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "dr-xjx/orca-session-progress": {
@@ -2705,6 +2702,13 @@
         "juanpe.pit-wall"
       ]
     },
+    "juansarnaude/orcaj": {
+      "state": "listed",
+      "ref": "v0.5.0",
+      "plugins": [
+        "juansarnaude.orcaj"
+      ]
+    },
     "k22pr/arctic-night-theme": {
       "state": "listed",
       "ref": "refs/tags/k22pr/arctic-night-theme/arctic-night-theme/1.0.7",
@@ -2938,7 +2942,16 @@
       "ref": "refs/tags/lifegood-acc/3d-modeler/0.13.0",
       "plugins": [
         "lifegood-acc.3d-modeler"
-      ]
+      ],
+      "update": {
+        "ref": "v0.13.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code, size"
+          }
+        ]
+      }
     },
     "lifegood-acc/model-viewer-3d": {
       "state": "listed",
@@ -2946,16 +2959,31 @@
       "plugins": [
         "lifegood-acc.model-viewer-3d"
       ],
-      "notes": [
-        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
-      ]
+      "update": {
+        "ref": "v0.37.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "lifegood-acc/step-viewer-3d": {
       "state": "listed",
       "ref": "refs/tags/lifegood-acc/step-viewer-3d/0.35.0",
       "plugins": [
         "lifegood-acc.step-viewer-3d"
-      ]
+      ],
+      "update": {
+        "ref": "v0.35.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "lilykos/orca-design": {
       "state": "listed",
@@ -3291,7 +3319,7 @@
     },
     "michelvelzr/ork-dbclient": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/michelvelzr/ork-dbclient/0.3.0",
       "plugins": [
         "michelvelzr.ork-dbclient"
       ]

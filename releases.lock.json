@@ -2441,6 +2441,12 @@
     "repoId": 1474159820,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "dos2locos.openspec-pulse@0.2.2": {
+    "commit": "ca4573f94eb3f0fa70d442b6ce7fd4104aa8b2c4",
+    "contentHash": "23ca55069657584d140d6c596068a845de829ba951099ff0e7eb14d6ff83e7c1",
+    "repoId": 1474159820,
+    "firstSeen": "2026-11-30T21:18:06.569Z"
+  },
   "dr-xjx.session-progress@0.1.0": {
     "commit": "c40c5912d9ba58e4983ba663810035361e8f359d",
     "contentHash": "eaa087f21f66b3f31e7ead180dd43a4a74c8d2d06226c61194c5930946e8fc73",
@@ -4654,6 +4660,12 @@
     "contentHash": "7235c83f64e9963e615fd7c145be6a64d7e489f0f688322a861b9ed370294d1a",
     "repoId": 1468725454,
     "firstSeen": "2026-11-25T13:18:00.813Z"
+  },
+  "juansarnaude.orcaj@0.5.0": {
+    "commit": "daa25a4685b47cf9114ba6e7e1dc5467b45091be",
+    "contentHash": "17d96afff6fe3f26535166951c9d0572fb921711e92b5d56a0a6e3436aabefc6",
+    "repoId": 1473252385,
+    "firstSeen": "2026-11-30T21:18:06.569Z"
   },
   "k22pr.arctic-night-theme@1.0.7": {
     "commit": "323feaeb9bb4caa739941e245427a37d1dadda5a",

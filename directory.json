@@ -1650,6 +1650,11 @@
       "stats": null
     },
     {
+      "id": "juansarnaude.orcaj",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "k22pr.arctic-night-theme",
       "stars": 0,
       "stats": null
@@ -1763,17 +1768,17 @@
     },
     {
       "id": "lifegood-acc.3d-modeler",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
       "id": "lifegood-acc.model-viewer-3d",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
       "id": "lifegood-acc.step-viewer-3d",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
