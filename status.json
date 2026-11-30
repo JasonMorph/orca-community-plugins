@@ -299,7 +299,7 @@
     },
     "ancletoceo/orca-ancleto": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/ancletoceo/orca-ancleto/0.1.0",
       "plugins": [
         "ancletoceo.ancleto-sdd"
       ]
@@ -3507,7 +3507,7 @@
         "ngxuancam.backlog-tasks"
       ],
       "update": {
-        "ref": "v0.3.16",
+        "ref": "v0.3.17",
         "reasons": [
           {
             "category": "under-review",
@@ -3590,7 +3590,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.1",
+      "ref": "v0.3.2",
       "plugins": [
         "noppu-labs.phpantom"
       ]
@@ -5471,6 +5471,16 @@
       "ref": "refs/tags/xiaoclovemoney/idea-new-ui-themes/1.1.5",
       "plugins": [
         "xiaoclovemoney.idea-new-ui-themes"
+      ]
+    },
+    "xirothedev/orca-discord-presence": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "xuan666-lab/orca-latest-artifacts": {
