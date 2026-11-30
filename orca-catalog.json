@@ -15052,8 +15052,8 @@
       "ownerId": 99609885,
       "source": {
         "kind": "git",
-        "url": "https://github.com/cryptosecco/orca-regia-plugin.git",
-        "ref": "v0.9.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.0"
       },
       "description": "A control room for your Orca bots: what is waiting on you, the queue by priority, who is working on what, and how work flows between bots, workers and pull requests. Read-only, unless you pick a bot in the Queue's Send choices to menu: then a click on an option of a question sends your choice to tha",
       "categories": [
@@ -50425,14 +50425,50 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.0"
+        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
+        "ref": "v0.3.1"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "e16bb9797f5b2ddfefa529582e4a7eff4630ba5f",
+          "contentHash": "740d509c451f1e7a752334379550dbf7f9d25fc15025b1450acbff603654ba39",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Obsidian Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Obsidian"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/moilolon.notes/11fb2c4a096df931.png",
+              "alt": "The plugin name beside a sidebar panel showing a note with its tags, colored section bands, an image and the notes that link to it",
+              "sha256": "11fb2c4a096df9311a0f1a089ac25269f3d0bfda89bfd4360d436c771ddf878c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/moilolon.notes/8aae2eeb9c970605.png",
+              "alt": "Obsidian Notes icon",
+              "sha256": "8aae2eeb9c9706057f644c62d0255168ed2c04d96a16461c594114e10bb0bced",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/moilolon/orca-obsidian-notes",
+          "updatedAt": "2026-11-30T12:42:51+01:00"
+        },
         {
           "version": "0.3.0",
           "commit": "627bb330460607cc59acfbc17d822ac36339ce1a",
@@ -60537,8 +60573,8 @@
       "ownerId": 68423627,
       "source": {
         "kind": "git",
-        "url": "https://github.com/quddlr9015/ai-token-ranking.git",
-        "ref": "v1.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/quddlr9015/ai-token-ranking/1.3.0"
       },
       "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
       "categories": [

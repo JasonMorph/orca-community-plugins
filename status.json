@@ -985,7 +985,7 @@
     },
     "cryptosecco/orca-regia-plugin": {
       "state": "listed",
-      "ref": "v0.9.0",
+      "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.0",
       "plugins": [
         "cryptosecco.regia"
       ]
@@ -3377,7 +3377,7 @@
     },
     "moilolon/orca-obsidian-notes": {
       "state": "listed",
-      "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.0",
+      "ref": "v0.3.1",
       "plugins": [
         "moilolon.notes"
       ]
@@ -4015,7 +4015,7 @@
     },
     "quddlr9015/ai-token-ranking": {
       "state": "listed",
-      "ref": "v1.3.0",
+      "ref": "refs/tags/quddlr9015/ai-token-ranking/1.3.0",
       "plugins": [
         "quddlr9015.ai-token-ranking"
       ],
