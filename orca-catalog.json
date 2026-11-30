@@ -11447,8 +11447,8 @@
       "ownerId": 75719217,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/chantawatthanyaphattharin/pixel-base/0.2.1"
+        "url": "https://github.com/chantawatthanyaphattharin/pixel-base.git",
+        "ref": "v0.2.2"
       },
       "description": "An isometric pixel-art virtual office for your AI agents. Every agent running in Orca becomes a little office worker: it sits at a desk while it works, raises a ? when it waits for you, shouts ! when it is blocked and wanders to the lounge when it is idle. Click a character to see its profile, focus",
       "categories": [
@@ -11456,6 +11456,69 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "1096b16bfb28f68f700dfa4ad1f2fe4e865164e5",
+          "contentHash": "61f72b67aa9651080381968f36633edb18d5f0e7bdf049564278a3fa530337a8",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Pixel Base",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pixel Base"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "history:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/chantawatthanyaphattharin.pixel-base/afdf6ef39b63f4f5.png",
+              "alt": "An isometric pixel-art office with five rooms and small characters working at desks",
+              "sha256": "afdf6ef39b63f4f546d9e8d7995f4fca0951ee93834c232a726b57cdbfc059b2",
+              "width": 1300,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/chantawatthanyaphattharin.pixel-base/86ea9883c7f46816.png",
+              "alt": "Pixel Base icon",
+              "sha256": "86ea9883c7f468166e9aefa61ab172f42b8cd6a2e5e750d6eebdf2771c7b5ff2",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/chantawatthanyaphattharin.pixel-base/afdf6ef39b63f4f5.png",
+                "alt": "The Pixel Base office with simulated agents at their desks",
+                "sha256": "afdf6ef39b63f4f546d9e8d7995f4fca0951ee93834c232a726b57cdbfc059b2",
+                "width": 1300,
+                "height": 800
+              },
+              {
+                "path": "assets/chantawatthanyaphattharin.pixel-base/941b169bce642fec.png",
+                "alt": "A selected character with its profile card open",
+                "sha256": "941b169bce642fecc2a7e4a8151894b2b0f01fde990c07e81f5fcda232f0492c",
+                "width": 1300,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/chantawatthanyaphattharin/pixel-base",
+          "updatedAt": "2026-11-30T12:21:56+07:00"
+        },
         {
           "version": "0.2.1",
           "commit": "254a1e332b9f17f97e7d8ca332a03bf1331c19b9",
@@ -16921,16 +16984,99 @@
       "ownerId": 229688200,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ddoobyddooby/orca-retro-theme/1.0.0"
+        "url": "https://github.com/Ddoobyddooby/orca-retro-theme.git",
+        "ref": "v1.1.0"
       },
-      "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a black retro terminal and pixel-art file icons. Includes an app theme, a terminal theme and an icon theme.",
+      "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a teal night variant, a classic blue-editor variant, a black retro terminal and pixel-art file icons.",
       "categories": [
         "themes",
         "terminal-themes",
         "icons"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "dd1d070d92e347ff7b844c73fb4731bdfa552c19",
+          "contentHash": "0ced32863d9488dc84291a8bcd32ee7f207aedf9dc2cc3948f07f1d22426ea6f",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Retro 98",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Retro 98"
+            },
+            {
+              "kind": "themes",
+              "name": "Retro 98 Night"
+            },
+            {
+              "kind": "themes",
+              "name": "Retro 98 Blue Editor"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Retro 98 Console"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Retro 98 Console (Light slot)"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Retro 98 Icons"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ddoobyddooby.retro-98-theme/49fe4a6fb05cb484.png",
+              "alt": "Retro 98 Night in Orca: dark panels with a teal highlight, a black editor and color-coded pixel folder icons",
+              "sha256": "49fe4a6fb05cb484804af7e80726f0553210ecd594db7b1636e5ce5018078dd9",
+              "width": 1280,
+              "height": 640
+            },
+            "icon": {
+              "path": "assets/ddoobyddooby.retro-98-theme/74f9ca1cf8b3bf76.png",
+              "alt": "Retro 98 icon",
+              "sha256": "74f9ca1cf8b3bf76415e1f857a478fafea3659f75d93dbe45a1476108936de2f",
+              "width": 128,
+              "height": 128
+            },
+            "screenshots": [
+              {
+                "path": "assets/ddoobyddooby.retro-98-theme/3a42ee1e00dd4f26.png",
+                "alt": "Orca with the Retro 98 Night app theme, black editor with bright syntax colors and pixel file icons",
+                "sha256": "3a42ee1e00dd4f26a9956d2fcb697853b2cc84a3deed9ced39ba733350f02ed3",
+                "width": 1902,
+                "height": 951
+              },
+              {
+                "path": "assets/ddoobyddooby.retro-98-theme/9a4a73ab064497ba.png",
+                "alt": "Orca with the Retro 98 Blue Editor theme, deep blue editor with yellow keywords",
+                "sha256": "9a4a73ab064497ba894855fe25d3c627fda6e030f428bbb6629d933080df6e5a",
+                "width": 1902,
+                "height": 977
+              },
+              {
+                "path": "assets/ddoobyddooby.retro-98-theme/62a89d2db5cec559.png",
+                "alt": "Orca with the light Retro 98 app theme, icon theme and terminal theme",
+                "sha256": "62a89d2db5cec559bb88622fda08991f6ffc2a02c5edb089caab7630900094e2",
+                "width": 1906,
+                "height": 986
+              },
+              {
+                "path": "assets/ddoobyddooby.retro-98-theme/f4a1088969333a9a.png",
+                "alt": "File explorer showing Retro 98 pixel folder and file icons",
+                "sha256": "f4a1088969333a9a1d600469688aa2c92d5d8ba019e1a7c28f3c6de84ae614d2",
+                "width": 1287,
+                "height": 1578
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Ddoobyddooby/orca-retro-theme",
+          "updatedAt": "2026-11-30T14:30:52+09:00"
+        },
         {
           "version": "1.0.0",
           "commit": "f2606d7affef4422c1083ed237aab3eec1583ed0",
@@ -79836,8 +79982,8 @@
       "ownerId": 310323370,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Valaciel/orca-plugins.git",
-        "ref": "v1.2.4",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.4",
         "path": "plugins/doc-stats"
       },
       "description": "Displays prose word counts and code line counts in the bottom-right status bar with a structured Document & Code Stats panel.",

@@ -796,7 +796,7 @@
     },
     "chantawatthanyaphattharin/pixel-base": {
       "state": "listed",
-      "ref": "refs/tags/chantawatthanyaphattharin/pixel-base/0.2.1",
+      "ref": "v0.2.2",
       "plugins": [
         "chantawatthanyaphattharin.pixel-base"
       ]
@@ -1088,7 +1088,7 @@
     },
     "ddoobyddooby/orca-retro-theme": {
       "state": "listed",
-      "ref": "refs/tags/ddoobyddooby/orca-retro-theme/1.0.0",
+      "ref": "v1.1.0",
       "plugins": [
         "ddoobyddooby.retro-98-theme"
       ]
@@ -1211,6 +1211,16 @@
       "ref": "refs/tags/dom8509/pi-workflow-status/0.2.2",
       "plugins": [
         "dom8509.pi-workflow-status"
+      ]
+    },
+    "domuk-k/orca-workflow": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "reserved-name",
+          "detail": "name \"Orca Workflow\" starts with the word \"Orca\", which is reserved for official plugins: rename it, e.g. \"<Name> for Orca\" (a pun such as \"Orcatopia\" is fine)"
+        }
       ]
     },
     "donghyun-git/petting-friends": {
@@ -5044,7 +5054,7 @@
     },
     "valaciel/orca-plugins": {
       "state": "listed",
-      "ref": "v1.2.4",
+      "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.4",
       "plugins": [
         "valaciel.doc-stats"
       ]

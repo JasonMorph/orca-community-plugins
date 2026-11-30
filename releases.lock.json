@@ -1499,6 +1499,12 @@
     "repoId": 1472122569,
     "firstSeen": "2026-11-29T23:55:18.769Z"
   },
+  "chantawatthanyaphattharin.pixel-base@0.2.2": {
+    "commit": "1096b16bfb28f68f700dfa4ad1f2fe4e865164e5",
+    "contentHash": "61f72b67aa9651080381968f36633edb18d5f0e7bdf049564278a3fa530337a8",
+    "repoId": 1472122569,
+    "firstSeen": "2026-11-30T05:43:07.956Z"
+  },
   "chilango74.agent-preflight@0.1.0": {
     "commit": "7317ee4f7b651a05acbea47d11960c9f69621f62",
     "contentHash": "a9e0dd9f9bd1520136cc5986be6c62ee1abb486124259738bd224c895639d32a",
@@ -2068,6 +2074,12 @@
     "contentHash": "3e261603ef1a545973cb434197b5c46687a00a7fbd8fb420fdb09797038da677",
     "repoId": 1469879192,
     "firstSeen": "2026-11-29T23:55:18.769Z"
+  },
+  "ddoobyddooby.retro-98-theme@1.1.0": {
+    "commit": "dd1d070d92e347ff7b844c73fb4731bdfa552c19",
+    "contentHash": "0ced32863d9488dc84291a8bcd32ee7f207aedf9dc2cc3948f07f1d22426ea6f",
+    "repoId": 1469879192,
+    "firstSeen": "2026-11-30T05:43:07.956Z"
   },
   "decadance-dance.plane@0.2.1": {
     "commit": "a925a25b89cab5be36cabab709eb1ba9ca500209",
