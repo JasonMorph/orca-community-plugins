@@ -13504,8 +13504,8 @@
       "ownerId": 5411281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/cnzgray/orca-mattpocock-workflow.git",
-        "ref": "v0.7.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.7.1"
       },
       "description": "Matt Pocock workflow panel: ticket triage, backlog overview, environment checks, one-click prompt copy, and Orca worktree creation.",
       "categories": [
@@ -42487,8 +42487,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.1",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.1",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -79836,8 +79836,8 @@
       "ownerId": 310323370,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.0",
+        "url": "https://github.com/Valaciel/orca-plugins.git",
+        "ref": "v1.2.4",
         "path": "plugins/doc-stats"
       },
       "description": "Displays prose word counts and code line counts in the bottom-right status bar with a structured Document & Code Stats panel.",
@@ -79847,6 +79847,68 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.2.4",
+          "commit": "f4bca35b00b094c32decc4b9370425febc7105a0",
+          "contentHash": "a5d13dd62bd09362367be261a9735b93ac80c9b97eae78f2be0415052d70477c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Document & Code Stats",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Document & Code Stats"
+            },
+            {
+              "kind": "commands",
+              "name": "Document & Code Stats: Toggle Right Sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "doc-stats"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/valaciel.doc-stats/258c6a2a786a9c31.png",
+              "alt": "Document & Code Stats showing Markdown word counts and sidebar panel in Orca",
+              "sha256": "258c6a2a786a9c316c1e2c9c43db0bf3204518c7434df26f981323a13c4540a1",
+              "width": 2560,
+              "height": 1380
+            },
+            "screenshots": [
+              {
+                "path": "assets/valaciel.doc-stats/a00ed7ed83f3e084.png",
+                "alt": "Document & Code Stats showing code line breakdown and token estimate for a JavaScript file",
+                "sha256": "a00ed7ed83f3e084dc29d369495dc4f8c84638a387e6de8c25e8b9b7c3161254",
+                "width": 2560,
+                "height": 1380
+              },
+              {
+                "path": "assets/valaciel.doc-stats/ff860f7737aba1f6.png",
+                "alt": "Document & Code Stats showing Prose & Reading breakdown and token estimate for a Markdown file",
+                "sha256": "ff860f7737aba1f683e13bdf15746b9a5e60210721eaa22dea912b36b6bedb11",
+                "width": 2560,
+                "height": 1380
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Valaciel/orca-plugins",
+          "updatedAt": "2026-11-30T04:52:25Z"
+        },
         {
           "version": "1.2.0",
           "commit": "3c6184cffe4abb572ef9bf5693f28c2651e9e80f",

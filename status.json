@@ -904,7 +904,7 @@
     },
     "cnzgray/orca-mattpocock-workflow": {
       "state": "listed",
-      "ref": "v0.7.1",
+      "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.7.1",
       "plugins": [
         "cnzgray.mattpocock-workflow"
       ]
@@ -2761,7 +2761,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.1",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -5044,7 +5044,7 @@
     },
     "valaciel/orca-plugins": {
       "state": "listed",
-      "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.0",
+      "ref": "v1.2.4",
       "plugins": [
         "valaciel.doc-stats"
       ]

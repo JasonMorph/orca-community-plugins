@@ -8747,6 +8747,12 @@
     "repoId": 1477268685,
     "firstSeen": "2026-11-30T03:22:38.103Z"
   },
+  "valaciel.doc-stats@1.2.4": {
+    "commit": "f4bca35b00b094c32decc4b9370425febc7105a0",
+    "contentHash": "a5d13dd62bd09362367be261a9735b93ac80c9b97eae78f2be0415052d70477c",
+    "repoId": 1477268685,
+    "firstSeen": "2026-11-30T05:20:12.726Z"
+  },
   "vale-c.arc-blueberry@1.0.0": {
     "commit": "020f6a8c18ed37e93fc66255041ff23b06d0aba2",
     "contentHash": "a8ecff2a439db9c78e25cacb298b38cbb1f6f36a2a615d9bacd220e4bba381e6",
