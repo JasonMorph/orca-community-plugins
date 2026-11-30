@@ -49369,14 +49369,51 @@
       "ownerId": 131314046,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/michelvelzr/ork-dbclient/0.2.0"
+        "url": "https://github.com/MichelVelzr/ork-dbclient.git",
+        "ref": "v0.3.0"
       },
       "description": "Explore and query PostgreSQL, MySQL, MariaDB, Percona, Microsoft SQL Server, SQLite and Redis from an Orca sidebar panel.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "d086bef1ffe3d13c66067b86748affc8be661e4f",
+          "contentHash": "81132466638757f8655e6493e56233682d483b7774b1d517e75633b1ea4b87d0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Ork DBclient",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Database Client"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/michelvelzr.ork-dbclient/6dd0ede09225f4da.png",
+              "alt": "Ork DBclient panel showing saved database connections, a SQL editor and a results table.",
+              "sha256": "6dd0ede09225f4daa3deb9c50fc782419297ed2fab3c58d9fd7b0d5ee78603a3",
+              "width": 1920,
+              "height": 1017
+            },
+            "icon": {
+              "path": "assets/michelvelzr.ork-dbclient/97bcf44b2fe22b22.png",
+              "alt": "Ork DBclient icon",
+              "sha256": "97bcf44b2fe22b2226d1cae3da2d620cb80ba8d71a0f793cf465000883024d2c",
+              "width": 128,
+              "height": 128
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/MichelVelzr/ork-dbclient",
+          "updatedAt": "2026-11-30T15:20:08-05:00"
+        },
         {
           "version": "0.2.0",
           "commit": "698d23587be307a9aa7cc9714d55f2fc4c623d2e",
