@@ -287,6 +287,12 @@
     "repository": "ArthurLauCS/agent-ansi-palettes",
     "firstSeen": "2026-11-06T06:24:23.168Z"
   },
+  "asterysk.flightdeck": {
+    "repoId": 1469797885,
+    "ownerId": 18931813,
+    "repository": "asterysk/Orca-Flightdeck",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "atherrehan.vapi": {
     "repoId": 1469824571,
     "ownerId": 45193628,
@@ -808,6 +814,12 @@
     "ownerId": 78803763,
     "repository": "Donghyun-git/petting-friends",
     "firstSeen": "2026-11-18T12:20:25.794Z"
+  },
+  "dos2locos.openspec-pulse": {
+    "repoId": 1474159820,
+    "ownerId": 63706182,
+    "repository": "Dos2Locos/openspec-pulse",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "dr-xjx.session-progress": {
     "repoId": 1461364184,
@@ -1412,6 +1424,12 @@
     "repository": "HMDRAMS-DEV/orca-plugin-alias",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "hseunghwan.coordinator-board": {
+    "repoId": 1471120733,
+    "ownerId": 47944635,
+    "repository": "hseunghwan/orca-coordinator-board",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "hsnils.github-notifications": {
     "repoId": 1462169986,
     "ownerId": 26026366,
@@ -1435,6 +1453,12 @@
     "ownerId": 142094173,
     "repository": "HusrevKorpe/orca-turkce",
     "firstSeen": "2026-11-26T08:47:35.948Z"
+  },
+  "hygorfragas.sftp-bridge": {
+    "repoId": 1470316484,
+    "ownerId": 49405898,
+    "repository": "hygorfragas/sftp-bridge",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "iamfaist.source-control": {
     "repoId": 1474503423,
@@ -1472,6 +1496,12 @@
     "repository": "iml885203/orca-orbit",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "incompletebiped.localdock": {
+    "repoId": 1410848657,
+    "ownerId": 16612816,
+    "repository": "incompletebiped/orca-localdock",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "inody.solarized-dark-theme": {
     "repoId": 1464184104,
     "ownerId": 13987367,
@@ -1489,6 +1519,12 @@
     "ownerId": 184130225,
     "repository": "iosrxwy/ChatStamp",
     "firstSeen": "2026-11-27T16:43:00.686Z"
+  },
+  "ishubhoshaha.apple-reminders": {
+    "repoId": 1466228157,
+    "ownerId": 7293317,
+    "repository": "ishubhoshaha/orca-apple-reminders",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "ivanha-dev.openproject": {
     "repoId": 1446347493,
@@ -1603,6 +1639,12 @@
     "ownerId": 297254608,
     "repository": "jerrazuw/orca-gallery-panel",
     "firstSeen": "2026-11-05T14:40:06.953Z"
+  },
+  "jiang-xiaoxing.quiet-usage": {
+    "repoId": 1472998788,
+    "ownerId": 323080157,
+    "repository": "Jiang-Xiaoxing/orca-quiet-usage",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "jiangwanyutao.claude-theme": {
     "repoId": 1450899416,
@@ -1802,6 +1844,24 @@
     "repository": "li363920783/orca-tapd-todo",
     "firstSeen": "2026-11-26T09:18:51.967Z"
   },
+  "lifegood-acc.3d-modeler": {
+    "repoId": 1469140011,
+    "ownerId": 278775939,
+    "repository": "LifeGood-acc/3d-modeler",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "lifegood-acc.model-viewer-3d": {
+    "repoId": 1467266502,
+    "ownerId": 278775939,
+    "repository": "LifeGood-acc/model-viewer-3d",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "lifegood-acc.step-viewer-3d": {
+    "repoId": 1467266834,
+    "ownerId": 278775939,
+    "repository": "LifeGood-acc/step-viewer-3d",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "lilykos.design-canvas": {
     "repoId": 1472450433,
     "ownerId": 2445433,
@@ -1843,6 +1903,12 @@
     "ownerId": 777984,
     "repository": "llima/craftar-orca",
     "firstSeen": "2026-11-09T01:16:08.445Z"
+  },
+  "luxiangze.plasmid-viewer": {
+    "repoId": 1474437404,
+    "ownerId": 48643189,
+    "repository": "luxiangze/plasmid-viewer",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "manasbhati24.before-after": {
     "repoId": 1455952849,
@@ -2102,6 +2168,12 @@
     "repository": "namnameeroo/orca-pinboard",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "nanangprasetya.ascii-themes": {
+    "repoId": 1469254369,
+    "ownerId": 47396677,
+    "repository": "Nanangprasetya/ascii-glyphscape",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "narimanisakhanov-creator.xlsx-editor": {
     "repoId": 1447300057,
     "ownerId": 291232506,
@@ -2185,6 +2257,12 @@
     "ownerId": 159034763,
     "repository": "Nomadiction8991/terminal-clearup",
     "firstSeen": "2026-11-21T04:18:16.503Z"
+  },
+  "noppu-labs.phpantom": {
+    "repoId": 1472732560,
+    "ownerId": 150813436,
+    "repository": "noppu-labs/orca-phpantom",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "noripi10.expo-themes": {
     "repoId": 1462308162,
@@ -2492,6 +2570,12 @@
     "repository": "rickyoliva/keep-awake",
     "firstSeen": "2026-11-27T21:43:10.470Z"
   },
+  "rizanw.steno": {
+    "repoId": 1457501116,
+    "ownerId": 32553461,
+    "repository": "rizanw/steno-spec",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "rmrfmybrain.session-tree": {
     "repoId": 1472466419,
     "ownerId": 111752404,
@@ -2762,6 +2846,12 @@
     "repository": "shaurgon/conport-orca",
     "firstSeen": "2026-11-09T11:14:18.152Z"
   },
+  "sheaguev.cursor-dark-theme": {
+    "repoId": 1473779490,
+    "ownerId": 128555572,
+    "repository": "SheaGuev/orca-cursor-dark-theme",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "sheaguev.review-desk": {
     "repoId": 1473779365,
     "ownerId": 128555572,
@@ -2810,11 +2900,23 @@
     "repository": "SimplyCreateCode/companion-chat",
     "firstSeen": "2026-11-21T20:42:41.411Z"
   },
+  "simplycreatecode.copilot-chat-agent": {
+    "repoId": 1466892932,
+    "ownerId": 359530843,
+    "repository": "SimplyCreateCode/github-copilot-for-orca-ade",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "simplycreatecode.projects-sessions-sidebar": {
     "repoId": 1466911137,
     "ownerId": 359530843,
     "repository": "SimplyCreateCode/projects-sessions-sidebar",
     "firstSeen": "2026-11-21T20:15:38.162Z"
+  },
+  "singray.doubleshift": {
+    "repoId": 1468173274,
+    "ownerId": 25574287,
+    "repository": "singray/doubleshift",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "sjlee42.seasons": {
     "repoId": 1476182109,
@@ -3236,6 +3338,12 @@
     "repository": "vrwolf1004/orca-tetris",
     "firstSeen": "2026-11-18T03:39:43.286Z"
   },
+  "vukancekic.council": {
+    "repoId": 1448148816,
+    "ownerId": 68559496,
+    "repository": "VukanCekic/orca-council",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
   "vzxxbacq.colab": {
     "repoId": 1450989917,
     "ownerId": 29952934,
@@ -3319,6 +3427,12 @@
     "ownerId": 78588705,
     "repository": "wurenrumian/canvas-view",
     "firstSeen": "2026-11-03T05:14:51.642Z"
+  },
+  "wurenrumian.night-owl-custom": {
+    "repoId": 1475565954,
+    "ownerId": 78588705,
+    "repository": "wurenrumian/lightowl",
+    "firstSeen": "2026-11-30T00:07:01.693Z"
   },
   "x-taqu.japanese": {
     "repoId": 1475175914,

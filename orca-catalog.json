@@ -71,6 +71,106 @@
       ]
     },
     {
+      "id": "1am.agent-deck",
+      "ownerId": 959323,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/1am/orca-agent-deck.git",
+        "ref": "v1.0.0"
+      },
+      "description": "See at a glance which Orca agent needs you. Each pane gets a Stream Deck key that shows its state and focuses the pane when pressed.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "19fc197d1d43a8821320af676d797517085c9c05",
+          "contentHash": "dededd99d07516e97d1b73fd12d4ccc4a5331cc15f2b9f863f322187e34a667f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Deck for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Deck"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Open panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Show status"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Record events"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Uninstall"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+K",
+              "detail": "deck.map"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agent Deck"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/1am.agent-deck/2454f3c90a3f7079.png",
+              "alt": "A Stream Deck showing Orca agent panes as colored keys: working, done, idle and empty",
+              "sha256": "2454f3c90a3f7079268cc08b1ce20569c423674d888653ff8b6e7186694470f7",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
+              "alt": "Agent Deck for Orca icon",
+              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/1am.agent-deck/e5a8480f97bcbf1d.png",
+                "alt": "A 5x3 Stream Deck grid of Orca pane keys with status icons",
+                "sha256": "e5a8480f97bcbf1d27ec08fe27e50a76c680cf9006ab4bf28c3841eb7dc7b947",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/1am.agent-deck/fee60629c40d439f.jpg",
+                "alt": "A Stream Deck in front of a laptop, its keys lit with agent status colors and one key counting 1 agent that needs you",
+                "sha256": "fee60629c40d439f2fb315ac3201c50a5b3ae3f19f4c8de4eabb9ad1dffb7494",
+                "width": 1920,
+                "height": 1656
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/1am/orca-agent-deck",
+          "updatedAt": "2026-11-29T17:17:31+01:00"
+        }
+      ]
+    },
+    {
       "id": "2589195970.jumplens",
       "ownerId": 25520960,
       "source": {
@@ -1347,14 +1447,74 @@
       "ownerId": 24702294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.3.0"
+        "url": "https://github.com/adamthewilliam/orca-diff-breakdown.git",
+        "ref": "v0.4.0"
       },
       "description": "See a branch's changes broken down by kind: runtime, tests, contracts, DB migrations, CI/CD, config, dependencies and docs, with each kind's share of the changed lines. Reads repositories on this computer; remote workspaces aren’t supported yet.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "20d9ef204ab553d8f306c39fbf2b019f2bf3fb4f",
+          "contentHash": "cb0ffb013b07369d6e52015cf405e360a990ee691d8bddf67a8bbd3a02595a17",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Diff Breakdown",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Diff Breakdown"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Diff",
+              "detail": ".breakdown.diff"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/adamthewilliam.diff-breakdown/98e0e10b370ffd9b.png",
+              "alt": "The Diff Breakdown panel, collapsed and expanded, beside the list of change kinds it sorts files into",
+              "sha256": "98e0e10b370ffd9bfbb6e2e1ffd9d57c4834a90cbb5b980d819e198e6c3d4eea",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/adamthewilliam.diff-breakdown/7229a4af5f63fcb9.png",
+              "alt": "Diff Breakdown icon",
+              "sha256": "7229a4af5f63fcb9e9d3ac2eaa1c46d649664d2f363e957f68efef64b4d836c3",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/adamthewilliam.diff-breakdown/cdaf35e724211000.png",
+                "alt": "The panel showing a branch's changes as a share bar and one row per kind, from Runtime to Generated",
+                "sha256": "cdaf35e724211000c35ccd269330391750f6b9f2315c4443a88751940c6e7c40",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/adamthewilliam.diff-breakdown/d89a62b091dc12d1.png",
+                "alt": "The panel with its groups open, listing each changed file with its folder, lines changed and status",
+                "sha256": "d89a62b091dc12d123532200a4f54c044b3525737041949d6bcd871eee2e6acc",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-11-22T01:57:42Z",
+          "license": "MIT",
+          "repository": "https://github.com/adamthewilliam/orca-diff-breakdown"
+        },
         {
           "version": "0.3.0",
           "commit": "52a4775b3c86d13cca09fa1ae4d0797897a9c173",
@@ -2561,14 +2721,77 @@
       "ownerId": 300051964,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/aetna000/atmem-ai-architect-orca/0.2.2"
+        "url": "https://github.com/aetna000/atmem-ai-architect-orca.git",
+        "ref": "v0.2.4"
       },
-      "description": "Explore a complete AI project, create your own design and download project files inside Orca. Contact: hello@atmem.ai.",
+      "description": "Explore a runnable AI example, create your own design and download project files inside Orca. Contact: hello@atmem.ai.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.4",
+          "commit": "7e935d1fbcfde8c20c20d7257c2cf92f4f621c01",
+          "contentHash": "811244a08559af1c3642c006155aea1ba779e4057c000d51468eba576a561392",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.257",
+          "name": "AtMem AI Architect",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AtMem AI Architect"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/aetna000.atmem-architect/59865d03bae2a3ba.png",
+              "alt": "Midnight cover showing Architect’s enterprise diagram with a floating Terraform excerpt and AtMem AI Architect branding.",
+              "sha256": "59865d03bae2a3ba74379e84dc616c6205c42518a12529508a9f08a70578664c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/aetna000.atmem-architect/dfecc37d0568b682.png",
+              "alt": "AtMem AI Architect icon",
+              "sha256": "dfecc37d0568b682c61091858aad85f886b2cb3742656c6f50ff6cbda2847582",
+              "width": 192,
+              "height": 192
+            },
+            "screenshots": [
+              {
+                "path": "assets/aetna000.atmem-architect/50532759552b687f.png",
+                "alt": "Architect visual workspace showing the public enterprise knowledge assistant and its connected components.",
+                "sha256": "50532759552b687f668d2db7b3c7a8855d2bbbf2b3f9c0dc7093926f5ba55cc4",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/aetna000.atmem-architect/2852ca97be5830df.png",
+                "alt": "Generated Terraform draft open in Orca beside the AtMem AI Architect panel and receiving files.",
+                "sha256": "2852ca97be5830df10d6c54a0ab6712c791d294100b03b4c5500c8772837542c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/aetna000.atmem-architect/d6ec4181ca46d8ea.png",
+                "alt": "Recorded reference Delivery with requirements, costs, source and local reference checks.",
+                "sha256": "d6ec4181ca46d8ea23451231574107a5d6283e688c845d79d4dc85e5cf4a8eb0",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-11-22T22:49:42+11:00",
+          "license": "Apache-2.0",
+          "repository": "https://github.com/aetna000/atmem-ai-architect-orca"
+        },
         {
           "version": "0.2.2",
           "commit": "9a6bff3eb505ecfccdd8217a978de050bf12bcd4",
@@ -2813,62 +3036,6 @@
           "license": "Apache-2.0",
           "repository": "https://github.com/aetna000/atmem-ai-architect-orca",
           "updatedAt": "2026-11-15T21:12:42+11:00"
-        },
-        {
-          "version": "0.1.5",
-          "commit": "e52c767ce9078b1fa2cfd88206d4772af4306a15",
-          "contentHash": "04be9ecfec098b69f398970241c2f674960f3ff49ebfee0c6806ec344b3fb768",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.257",
-          "name": "AtMem AI Architect",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "AtMem AI Architect"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "terminal:send",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/aetna000.atmem-architect/59865d03bae2a3ba.png",
-              "alt": "Midnight cover showing Architect’s enterprise diagram with a floating Terraform excerpt and AtMem AI Architect branding.",
-              "sha256": "59865d03bae2a3ba74379e84dc616c6205c42518a12529508a9f08a70578664c",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/aetna000.atmem-architect/dfecc37d0568b682.png",
-              "alt": "AtMem AI Architect icon",
-              "sha256": "dfecc37d0568b682c61091858aad85f886b2cb3742656c6f50ff6cbda2847582",
-              "width": 192,
-              "height": 192
-            },
-            "screenshots": [
-              {
-                "path": "assets/aetna000.atmem-architect/50532759552b687f.png",
-                "alt": "Architect visual workspace showing the public enterprise knowledge assistant and its connected components.",
-                "sha256": "50532759552b687f668d2db7b3c7a8855d2bbbf2b3f9c0dc7093926f5ba55cc4",
-                "width": 1920,
-                "height": 1200
-              },
-              {
-                "path": "assets/aetna000.atmem-architect/2852ca97be5830df.png",
-                "alt": "Generated Terraform draft open in Orca beside the AtMem AI Architect panel and receiving files.",
-                "sha256": "2852ca97be5830df10d6c54a0ab6712c791d294100b03b4c5500c8772837542c",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "Apache-2.0",
-          "repository": "https://github.com/aetna000/atmem-ai-architect-orca",
-          "updatedAt": "2026-11-13T16:11:48+11:00"
         }
       ]
     },
@@ -4117,14 +4284,45 @@
       "ownerId": 22537210,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/angelcrown24/orca-traffic-light/0.3.4"
+        "url": "https://github.com/angelcrown24/orca-traffic-light.git",
+        "ref": "v0.15.0"
       },
-      "description": "Show observed skill, plugin, MCP and agent activity.",
+      "description": "Observe agent activity, sync shared capabilities, and connect agents on demand.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.15.0",
+          "commit": "2b5eb1022104b563a76a69e5aa322728a84996c5",
+          "contentHash": "eb4631d954bfa0d00c7538647cc7350d544f8b7c271eafa815460b29726e72ed",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.261",
+          "name": "Traffic Light",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Traffic Light"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "updatedAt": "2026-11-26T19:09:31+09:00",
+          "license": "MIT-0",
+          "repository": "https://github.com/angelcrown24/orca-traffic-light"
+        },
         {
           "version": "0.3.4",
           "commit": "ee8e93e0c0031d591c7ce9c68a95bbe542774fe6",
@@ -5151,6 +5349,80 @@
           "license": "MIT",
           "repository": "https://github.com/ArthurLauCS/agent-ansi-palettes",
           "updatedAt": "2026-11-05T21:26:04-08:00"
+        }
+      ]
+    },
+    {
+      "id": "asterysk.flightdeck",
+      "ownerId": 18931813,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/asterysk/Orca-Flightdeck.git",
+        "ref": "v0.6.0"
+      },
+      "description": "Every Orca coding agent on one screen: see what is running, what needs you and what failed, answer agents in place, open a full-width view, and drive it all from an on-screen deck that matches any Stream Deck (hardware optional).",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.6.0",
+          "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
+          "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Flightdeck for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Flightdeck"
+            },
+            {
+              "kind": "commands",
+              "name": "Flightdeck: Show or hide the right sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Flightdeck: Open the full-width view"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Flightdeck",
+              "detail": ".flightdeck"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Flightdeck"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "history:read",
+            "notifications:show",
+            "settings:own",
+            "storage:own",
+            "agent:launch",
+            "workspace:create",
+            "appearance:write"
+          ],
+          "fileTypes": [
+            "flightdeck"
+          ],
+          "editorFileTypes": [
+            "flightdeck"
+          ],
+          "updatedAt": "2026-11-24T14:20:42+04:00",
+          "license": "MIT",
+          "repository": "https://github.com/asterysk/Orca-Flightdeck"
         }
       ]
     },
@@ -11074,8 +11346,8 @@
       "ownerId": 75719217,
       "source": {
         "kind": "git",
-        "url": "https://github.com/chantawatthanyaphattharin/pixel-base.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/chantawatthanyaphattharin/pixel-base/0.2.1"
       },
       "description": "An isometric pixel-art virtual office for your AI agents. Every agent running in Orca becomes a little office worker: it sits at a desk while it works, raises a ? when it waits for you, shouts ! when it is blocked and wanders to the lounge when it is idle. Click a character to see its profile, focus",
       "categories": [
@@ -14166,15 +14438,79 @@
       "ownerId": 6973711,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/crilofer/orca-streamdeck/1.0.2"
+        "url": "https://github.com/crilofer/orca-streamdeck.git",
+        "ref": "v1.1.0"
       },
-      "description": "Shows your agents on an Elgato Stream Deck: their status on keys, and taps that open a workspace, go to an agent or start one.",
+      "description": "Shows your agents and bots on an Elgato Stream Deck: their status on keys, and taps that open a workspace or a bot, go to an agent or start one.",
       "categories": [
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "0ea7848195d4d834ce37ec08565709c7f0224104",
+          "contentHash": "dd69ca1b72f7af7bfce8de3a4049e050c0ea1cd049ece3a4bfac42f457feabb1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.261",
+          "name": "Stream Deck Bridge",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Stream Deck: bridge status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "0"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "agent:launch"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/crilofer.streamdeck-bridge/5b0216eff55271df.jpg",
+              "alt": "A macro keypad whose keys show one project each with its agent's logo and state: needs you, working, done, waiting",
+              "sha256": "5b0216eff55271df3c6621cb090d242f23b3a4ff4496769d7af87bf46278301f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/crilofer.streamdeck-bridge/4fc9fed685f88bd4.png",
+              "alt": "Stream Deck Bridge icon",
+              "sha256": "4fc9fed685f88bd424c71e944c845354b8f9faf4becb709314ce20c4df876aaa",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/crilofer.streamdeck-bridge/f9c55486ea18994d.png",
+                "alt": "Eight keys and a touch strip showing agents per project with their logo and state",
+                "sha256": "f9c55486ea18994d7ea3ccabd53a2fd340025d044e4be2be919a86447a010095",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-11-20T15:10:17+04:00",
+          "license": "MIT",
+          "repository": "https://github.com/crilofer/orca-streamdeck"
+        },
         {
           "version": "1.0.2",
           "commit": "3dc2fab3dbee50c597568f56a985cf2c660c6340",
@@ -16484,8 +16820,8 @@
       "ownerId": 229688200,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ddoobyddooby/orca-retro-theme.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ddoobyddooby/orca-retro-theme/1.0.0"
       },
       "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a black retro terminal and pixel-art file icons. Includes an app theme, a terminal theme and an icon theme.",
       "categories": [
@@ -19844,6 +20180,127 @@
           "license": "MIT",
           "repository": "https://github.com/Donghyun-git/petting-friends",
           "updatedAt": "2026-11-18T21:11:57+09:00"
+        }
+      ]
+    },
+    {
+      "id": "dos2locos.openspec-pulse",
+      "ownerId": 63706182,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Dos2Locos/openspec-pulse.git",
+        "ref": "v0.2.1"
+      },
+      "description": "Track OpenSpec changes, tasks, specs and shared stores in Orca's sidebar and board. Review agent commands and local Claude/Codex usage, in English, Spanish or Simplified Chinese.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "77363f3159f0457075c34534a406016d4f200791",
+          "contentHash": "62ef3739e1ce16d9491ca8ad46160958a80900f0237bb4b39f63f0f8447ec613",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "OpenSpec Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenSpec"
+            },
+            {
+              "kind": "commands",
+              "name": "OpenSpec Pulse: Show panel"
+            },
+            {
+              "kind": "commands",
+              "name": "OpenSpec Pulse: Open board"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "OpenSpec Board",
+              "detail": ".pulse-board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "OpenSpec"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "fileTypes": [
+            "pulse-board"
+          ],
+          "editorFileTypes": [
+            "pulse-board"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dos2locos.openspec-pulse/6ff6f2bb0c9ac9a5.jpg",
+              "alt": "OpenSpec Pulse: Your specs. In motion. Three specification sheets connected by a pulse line show drafting, implementation and completion.",
+              "sha256": "6ff6f2bb0c9ac9a5bab6c1870d87e66227a684c5b7124cff81174c94e03ae31e",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/dos2locos.openspec-pulse/62ee38bb505a742f.png",
+                "alt": "OpenSpec Pulse main-area board in a dark theme, with four local-state columns, task progress, dependency warnings and workspace context. Synthetic sample data.",
+                "sha256": "62ee38bb505a742f7de61ae06849e78e6b550ddb1f4c6293d7db730b443d386e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/42240ac10bacac3a.png",
+                "alt": "Stores and Spend tabs: shared OpenSpec roots, store controls, Claude/Codex tokens and estimated API-equivalent USD. Synthetic sample data.",
+                "sha256": "42240ac10bacac3a574ab5c920c046a797e5dbdb907392f7841082518c6fa226",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/287b2c5f8c41aab7.png",
+                "alt": "OpenSpec Pulse in Spanish and Simplified Chinese: localized Stores and Spend controls with regional USD formatting. Synthetic sample data.",
+                "sha256": "287b2c5f8c41aab72b5bc52000ee9ff8697b7569fb3a1db51a1074359e7a3202",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/7a1aa731d517bbeb.png",
+                "alt": "OpenSpec Pulse in a light theme: active change states and progress beside a change's artifacts and related changes, using sample data.",
+                "sha256": "7a1aa731d517bbeb945e316d0cefd2ea1402749b7ded3715057cce8c00bbda1c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/25be80c8c81d9b68.png",
+                "alt": "OpenSpec Pulse in a dark theme: active change states and progress beside a change's artifacts and related changes, using sample data.",
+                "sha256": "25be80c8c81d9b68e233d0326dbd15205e67c4a038acba3d2bcc6bde1a8fc3da",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/b652454843795603.png",
+                "alt": "OpenSpec Pulse showing archived proposals and shared capability specs side by side, using sample data.",
+                "sha256": "b652454843795603565cadd6669f8793c4b879474e8ce846ddfac28fe7b38d3a",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Dos2Locos/openspec-pulse",
+          "updatedAt": "2026-11-27T15:24:22+01:00"
         }
       ]
     },
@@ -23604,8 +24061,8 @@
       "ownerId": 146684,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/erom/orca-plugin-agent-skills/0.1.1"
+        "url": "https://github.com/eRom/orca-plugin-agent-skills.git",
+        "ref": "v0.2.0"
       },
       "description": "Manage the skills of the open project for every agent Orca runs: search skills.sh, add from a repo or a local folder, remove, see which agent reads which skill.",
       "categories": [
@@ -23613,6 +24070,71 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "0a4f6fca843b1f22650a37f15b86ddfd00452060",
+          "contentHash": "1df29867e7c4061feb346876f13d401d94e23d62ee1c332ac84f0240fd3630d6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Skills",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Skills"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "history:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/erom.agent-skills/0535c90ed5251e39.png",
+              "alt": "The Skills panel listing the project's skills with the agents that read each one, beside a skills.sh search result.",
+              "sha256": "0535c90ed5251e3982206e5c50f2a8dd0d63cfd8a0b6699b8ff83aaf197b2274",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/erom.agent-skills/d127e5dfe1ab4229.png",
+              "alt": "Agent Skills icon",
+              "sha256": "d127e5dfe1ab4229d4d21f682e92c114d4f1cbc56cb229fd1a17c58929db600f",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/erom.agent-skills/5d1c45cf62d8ba1d.png",
+                "alt": "The Skills panel in Orca's light theme: four skills, each with its source and agent icons, two with a warning.",
+                "sha256": "5d1c45cf62d8ba1d166e602dc9ad6195e2b6eaf43f247aca48ede1b6ed12ed54",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/erom.agent-skills/19f7457b7f02208f.png",
+                "alt": "A skill's details in the dark theme: its description, and two diverging versions, each with the agents that read it and a Keep this one button.",
+                "sha256": "19f7457b7f02208f6d1117b65628d4d50654343d6078b22e9ee6121b5114eeb5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/erom.agent-skills/95adc8ffc7b6cf85.png",
+                "alt": "The same skill details in the light theme: its description, and diverging versions with Keep this one.",
+                "sha256": "95adc8ffc7b6cf85b6e099ec10f4c6718aba823fcf9b6f072b401d45a93720d5",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/eRom/orca-plugin-agent-skills",
+          "updatedAt": "2026-11-21T09:47:47+01:00"
+        },
         {
           "version": "0.1.1",
           "commit": "82ee90c807ce890e532e5b17a23088249eb31c6b",
@@ -29095,14 +29617,74 @@
       "ownerId": 6063899,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.0"
+        "url": "https://github.com/gokul-kulkarni/narada-orca.git",
+        "ref": "v0.2.1"
       },
       "description": "Send your saved Narada and Postman collection requests from Orca's sidebar: pick a request and an environment, edit its params, headers and body, read the response, or save a new request from cURL.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "035e2d0e6ec6a796514687d8efa62a1275593990",
+          "contentHash": "0736bb4f69794a6a31980683d53ad7fd479b71bdd307b85a59511fd259e9eb81",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Narada",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Narada"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/gokul-kulkarni.narada/63087f4ff6255dc3.png",
+              "alt": "Narada in Orca's sidebar: a Shop API collection, the List orders request with its query parameters, and a 200 OK JSON response",
+              "sha256": "63087f4ff6255dc3fd757257249a0c2a4f283ca76c06690f7b560f708b5aad5c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/gokul-kulkarni.narada/d8c0f7ea02ec5293.png",
+              "alt": "Narada icon",
+              "sha256": "d8c0f7ea02ec529373992c9248e40682bc8b63526f338187a91de3e67b09ab30",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/gokul-kulkarni.narada/5a9af2a94358ff28.png",
+                "alt": "The Narada panel with List orders chosen in the Local environment, status=open and limit=3 as params, and a 200 OK response listing three orders",
+                "sha256": "5a9af2a94358ff283a7aec6ad151aae69ffdf1ac57189583a160192beffd090a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/gokul-kulkarni.narada/19516818f79198d1.png",
+                "alt": "The Narada panel with the Production environment, a prompt for one secret variable, and the Shop API collection open at Create order",
+                "sha256": "19516818f79198d11cef607f23914d96bf233f2363d60878877a3fe4817eb78e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/gokul-kulkarni.narada/9f9ebcf2551e3ac4.png",
+                "alt": "The new request from cURL form with a POST refund command, the name Refund order, the Shop API collection and the Orders folder",
+                "sha256": "9f9ebcf2551e3ac4b9e50bfb21333221ecfa470b79611645b470d074c31939a7",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-11-23T06:09:29+05:30",
+          "license": "MIT",
+          "repository": "https://github.com/gokul-kulkarni/narada-orca"
+        },
         {
           "version": "0.2.0",
           "commit": "e9fe009e58e7433b8a1b8044410b5635405806fc",
@@ -31316,12 +31898,65 @@
       "ownerId": 125417294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hadisd/markdown-colorize/1.2.1"
+        "url": "https://github.com/Hadisd/markdown-colorize.git",
+        "ref": "v1.3.2"
       },
-      "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, badges and an outline. Click a block to edit it.",
+      "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [],
       "releases": [
+        {
+          "version": "1.3.2",
+          "commit": "86d05df4c05920531497136fc7358c393fa81bd1",
+          "contentHash": "01ae064b8656cad8c1d4d1ab4b757c0f684c7946ecfa3962048b6a2d53d027cb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Markdown Colorize",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".md, .markdown"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".mdx"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "editorFileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hadisd.markdown-colorize/2a161fe2e9fdce5c.png",
+              "alt": "Markdown Colorize preview: a README with a pink title, colored badges, a tagline and highlighted code, with Source and Colorized tabs.",
+              "sha256": "2a161fe2e9fdce5c8bc016d7ca2681c4f887c4f78f1310b04abdbef3701d4ffd",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
+              "alt": "Markdown Colorize icon",
+              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "updatedAt": "2026-11-26T16:53:35+09:00",
+          "license": "MIT",
+          "repository": "https://github.com/Hadisd/markdown-colorize"
+        },
         {
           "version": "1.2.1",
           "commit": "d91417ce4cac6a9c705c7c8b3eaa448de989ab6c",
@@ -31812,14 +32447,48 @@
       "ownerId": 8539918,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hasanalituran/orca-auto-dark-mode-windows/0.1.2"
+        "url": "https://github.com/hasanalituran/orca-auto-dark-mode-windows.git",
+        "ref": "v0.2.0"
       },
-      "description": "Status bar button to toggle Orca between light and dark themes.",
+      "description": "Toggle Orca between light and dark themes from the status bar. Pick any installed theme for each mode in the Theme Picker panel; the status bar button switches instantly. Defaults to Orca's neutral palette when no theme is configured.",
       "categories": [
+        "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "9f4e0563fc044af1973dc8c8c4d1fd87d1b3019c",
+          "contentHash": "1252a00e7848075ccd02a4b26f627b07f9ba375c6722c92e82e04eee27a6f676",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.251",
+          "name": "Toggle Light/Dark Theme",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Theme Picker"
+            },
+            {
+              "kind": "commands",
+              "name": "Toggle Light/Dark Theme"
+            },
+            {
+              "kind": "commands",
+              "name": "List Installed Themes"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "☀"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "appearance:write"
+          ],
+          "updatedAt": "2026-11-23T13:41:16+03:00",
+          "license": "MIT",
+          "repository": "https://github.com/hasanalituran/orca-auto-dark-mode-windows"
+        },
         {
           "version": "0.1.2",
           "commit": "6138505cf7a92a2041b5531ed3361a06207fcaf9",
@@ -32940,6 +33609,135 @@
       ]
     },
     {
+      "id": "hseunghwan.coordinator-board",
+      "ownerId": 47944635,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hseunghwan/orca-coordinator-board.git",
+        "ref": "v0.10.2"
+      },
+      "description": "Group agent sessions by project and answer the ones waiting for you, from a sidebar panel or a full-width dashboard tab.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.10.2",
+          "commit": "f3d66107458cfa311bc03b450ed6129c7d4ec530",
+          "contentHash": "0ea5c9c0f29d84700b5eb468d24f11d5e7dd451c085fb2d3101c84b86d634690",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Coordinator Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Coordinator Board"
+            },
+            {
+              "kind": "commands",
+              "name": "Coordinator Board: Open dashboard"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Coordinator Board",
+              "detail": ".coordinator-board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Board"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "workspace:write",
+            "agent:launch",
+            "history:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hseunghwan.coordinator-board/68b0225cf2bb43c9.webp",
+              "alt": "Coordinator Board: a focus view of one pending decision above a matrix of projects and session states.",
+              "sha256": "68b0225cf2bb43c96b00204d4ec4b668e104cfe34f15798c5bedc8caccb02bce",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hseunghwan.coordinator-board/6be19bb592ca7ebb.png",
+              "alt": "Coordinator Board icon",
+              "sha256": "6be19bb592ca7ebb5255b4e43726f77427c5de2aa59a55a887386b0eed904d2d",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/hseunghwan.coordinator-board/c2a5908cd0b5b54d.webp",
+                "alt": "Inbox view listing decisions by urgency with the selected decision open on the right.",
+                "sha256": "c2a5908cd0b5b54d989f3a84b9062f4f7c7f477719e590b8505a5f988464c63b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hseunghwan.coordinator-board/9f426bee67605c81.webp",
+                "alt": "Focus view showing a single overdue decision with a recommendation and a reply box.",
+                "sha256": "9f426bee67605c81f1149db22289e616607a5df1e19a99cd682ce9ceb0ca2118",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hseunghwan.coordinator-board/50e751035b695622.webp",
+                "alt": "Matrix view with a ribbon of decisions and a table of projects by session state.",
+                "sha256": "50e751035b69562247eee28f4dd625522016f379e805eb71114734119d09a515",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hseunghwan.coordinator-board/adc499fe12efa93b.webp",
+                "alt": "A reply card with option buttons that fill the reply, plus questions and answers below.",
+                "sha256": "adc499fe12efa93bfb6f1444fd38e03c4a74fda76e325db0625310182e4a6d5b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hseunghwan.coordinator-board/b2d7e2d088214d81.webp",
+                "alt": "A coordinator's decision record with single and multiple choice questions.",
+                "sha256": "b2d7e2d088214d816a7c086d368189ffd213d9acf0e131392d7d131c66be4e10",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hseunghwan.coordinator-board/6c4d88ddc0dd82e9.webp",
+                "alt": "A merge review card showing branches, reviewed HEAD, checks and merge method buttons.",
+                "sha256": "6c4d88ddc0dd82e9e2691dd3d006c46ae00cb3529a8768df574fb1945787b669",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hseunghwan/orca-coordinator-board",
+          "updatedAt": "2026-11-28T13:09:49+09:00"
+        }
+      ]
+    },
+    {
       "id": "hsnils.github-notifications",
       "ownerId": 26026366,
       "source": {
@@ -33227,6 +34025,96 @@
           "license": "MIT",
           "repository": "https://github.com/HusrevKorpe/orca-turkce",
           "updatedAt": "2026-11-26T11:11:03+03:00"
+        }
+      ]
+    },
+    {
+      "id": "hygorfragas.sftp-bridge",
+      "ownerId": 49405898,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hygorfragas/sftp-bridge.git",
+        "ref": "v0.3.2"
+      },
+      "description": "Dual-pane and tabbed SFTP browser for Orca SSH hosts and Remote Orca Servers with Remote-to-Remote streaming, pause/resume priority transfer queue, diff/backup conflict guard, live log tail, and quick editor.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.3.2",
+          "commit": "915cc15219c6b01d819abffeb5cb37333319ca0e",
+          "contentHash": "57f3d6cbe78419354995be3c33210ae523638f24b3602465cab4d27ff2dc058a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "SFTP Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "SFTP Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "SFTP Bridge: Mostrar status da fila"
+            },
+            {
+              "kind": "commands",
+              "name": "SFTP Bridge: Pausar todas as transferências"
+            },
+            {
+              "kind": "commands",
+              "name": "SFTP Bridge: Retomar todas as transferências"
+            },
+            {
+              "kind": "commands",
+              "name": "SFTP Bridge: Atualizar lista de hosts Orca e SSH"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "SFTP"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hygorfragas.sftp-bridge/6d11e7303877b614.png",
+              "alt": "SFTP Bridge dual-pane SFTP browser showing Local and Remote directories with live transfer queue",
+              "sha256": "6d11e7303877b614dae37e67e477885c617df5eddef4e98399923707c9a745bf",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hygorfragas.sftp-bridge/d4d4b1911c359756.png",
+              "alt": "SFTP Bridge icon",
+              "sha256": "d4d4b1911c3597564f084ca068481e775a9cdbee7bbae36ceb63974206224778",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/hygorfragas.sftp-bridge/40bf34bc972f1e98.png",
+                "alt": "Remote-to-remote SFTP transfer conflict modal comparing source and destination hosts with visual diff and .bak backup option",
+                "sha256": "40bf34bc972f1e9849ca5c62ff759504345dee07d96b08f18adf1f94565fc5bc",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hygorfragas/sftp-bridge",
+          "updatedAt": "2026-11-25T17:14:43-03:00"
         }
       ]
     },
@@ -34659,6 +35547,108 @@
       ]
     },
     {
+      "id": "incompletebiped.localdock",
+      "ownerId": 16612816,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/incompletebiped/orca-localdock.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Pull WordPress sites from cPanel servers over SSH, run them locally with DDEV, and sync changes back like Source Control.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "ad2d82a22e76368d18495adfb7c0581ddf8ef0d9",
+          "contentHash": "10a07c571fb07ae537764f4f7e7e06db862b0e53f9b2b1421f1d6f8503172a2a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "LocalDock",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "LocalDock"
+            },
+            {
+              "kind": "commands",
+              "name": "LocalDock: Refresh"
+            },
+            {
+              "kind": "commands",
+              "name": "LocalDock: Check for changes"
+            },
+            {
+              "kind": "commands",
+              "name": "LocalDock: Start local site (DDEV)"
+            },
+            {
+              "kind": "commands",
+              "name": "LocalDock: Stop local site (DDEV)"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "LocalDock"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "notifications:show",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/incompletebiped.localdock/0ac04643ef4bc80a.png",
+              "alt": "LocalDock for Orca, beside its sidebar showing local and server changes for an example WordPress site.",
+              "sha256": "0ac04643ef4bc80ac06747d54576d963bd2c63bc2ad8500920a1371a117a9f07",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/incompletebiped.localdock/4ac0d4c72231e74b.png",
+              "alt": "LocalDock icon",
+              "sha256": "4ac0d4c72231e74b54ce2aa13e59be6c78e8f29a72502f7c31fb6b462f4fdc64",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/incompletebiped.localdock/3225c1dc9fa2cdfa.png",
+                "alt": "The LocalDock sidebar listing local changes, server changes and files changed on both sides, grouped by theme and plugin.",
+                "sha256": "3225c1dc9fa2cdfa3a2c422a4a80d1f3b993685a5a76cc6159b26770490771eb",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/incompletebiped.localdock/58cb3534026ea78f.png",
+                "alt": "The list of WordPress sites found on a cPanel server, and the offer to resume a pull that stopped part-way.",
+                "sha256": "58cb3534026ea78f75ca4be7d7354151c0d4b94b727fde01d38ca35f79f51e53",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/incompletebiped.localdock/ce52da6437bfa6dc.png",
+                "alt": "The database section with table groups to push, and a notice that the live database was backed up first.",
+                "sha256": "ce52da6437bfa6dc1b00da7b30147a1d5bff8c447184ac2ed74e6c072d222b03",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/incompletebiped/orca-localdock",
+          "updatedAt": "2026-11-20T19:14:02-05:00"
+        }
+      ]
+    },
+    {
       "id": "inody.solarized-dark-theme",
       "ownerId": 13987367,
       "source": {
@@ -34813,6 +35803,56 @@
           "license": "MIT",
           "repository": "https://github.com/iosrxwy/ChatStamp",
           "updatedAt": "2026-11-28T00:40:25+08:00"
+        }
+      ]
+    },
+    {
+      "id": "ishubhoshaha.apple-reminders",
+      "ownerId": 7293317,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ishubhoshaha/orca-apple-reminders.git",
+        "ref": "v0.2.2"
+      },
+      "description": "Apple Reminders in Orca’s sidebar. Claude Code and Codex commands are available through the Orca CLI in development mode; no separate MCP server required.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "9006c8fad4b6e5cce6666d645ead87d5afa2baeb",
+          "contentHash": "e45888ca4a4a7fada3494d844ed687c45d7c0a18ac951922b2cb0a991fd07735",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Apple Reminders",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Apple Reminders"
+            },
+            {
+              "kind": "commands",
+              "name": "Apple Reminders: Agent command guide"
+            },
+            {
+              "kind": "commands",
+              "name": "Apple Reminders: List reminder lists"
+            }
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/ishubhoshaha.apple-reminders/4299fd38e5469efe.png",
+              "alt": "Apple Reminders icon",
+              "sha256": "4299fd38e5469efe088f0e188a6a9a95aea59bd3b6ae32b8b352417f077751c0",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ishubhoshaha/orca-apple-reminders",
+          "updatedAt": "2026-11-21T16:03:49+09:00"
         }
       ]
     },
@@ -36692,6 +37732,100 @@
           "license": "MIT",
           "repository": "https://github.com/jerrazuw/orca-gallery-panel",
           "updatedAt": "2026-11-05T11:22:20-03:00"
+        }
+      ]
+    },
+    {
+      "id": "jiang-xiaoxing.quiet-usage",
+      "ownerId": 323080157,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Jiang-Xiaoxing/orca-quiet-usage.git",
+        "ref": "v1.0.1"
+      },
+      "description": "Minimalist, Orca-native usage, segmented multi-account quota, and reference cost sidebar. Auto-detects bound Orca accounts and Pi, with a 70-day heatmap and column-aligned quota blocks. English & Chinese.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "8195fc80455e2aab604efed66c64b126567580ba",
+          "contentHash": "013d484f6f1cd1f8d3c5e686c8ad3a085ec2a11982aee3285d7902cfcf696984",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Quiet Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quiet Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Quiet Usage: Open Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Quiet Usage: Refresh Data"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "quietUsage.open"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Usage"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "history:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/jiang-xiaoxing.quiet-usage/57a316b234cdcdf2.png",
+              "alt": "Quiet Usage sidebar showing a 70-day soft-blue activity heatmap with compact hover bubble, three-column token breakdown, and segmented multi-account quota bars",
+              "sha256": "57a316b234cdcdf203ec3aaf994d60172be4120f3438775b043d1f4b0e494eb0",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/jiang-xiaoxing.quiet-usage/edd4b054cabc2f39.png",
+              "alt": "Quiet Usage icon",
+              "sha256": "edd4b054cabc2f39ae3f251996e562a968d786431d0c217e19db5fffd6429b89",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/jiang-xiaoxing.quiet-usage/38c5ee2e6f3bb57a.png",
+                "alt": "Quiet Usage light theme showing Usage, Quotas, and Cost panels",
+                "sha256": "38c5ee2e6f3bb57a8948ba35b130c9659296294104517b29a48324c91040de8b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/jiang-xiaoxing.quiet-usage/97b1a85c3d8d5ebe.png",
+                "alt": "Quiet Usage dark theme showing Usage, Quotas, and Cost panels",
+                "sha256": "97b1a85c3d8d5ebea84ddda3fae435831515d9e5b5877301b0d8af59d8511967",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Jiang-Xiaoxing/orca-quiet-usage",
+          "updatedAt": "2026-11-27T10:55:47+08:00"
         }
       ]
     },
@@ -42509,6 +43643,385 @@
       ]
     },
     {
+      "id": "lifegood-acc.3d-modeler",
+      "ownerId": 278775939,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/LifeGood-acc/3d-modeler.git",
+        "ref": "v0.13.0"
+      },
+      "description": "Build solid parts from numbers. A recipe file (.3dparam: parameters and steps as plain JSON) becomes a closed 3D model you can see, measure, check for 3D printing and export as a copy (3MF, STL, GLB, OBJ, PLY). Change a number and the shape follows at once; an agent can write the recipe file and the",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.13.0",
+          "commit": "f3a5f845acb9c6ad5312ae72eed38aef2f11e4dd",
+          "contentHash": "b0a0bbc9fa70aa647f253d10ab9bda49a2467a2fa4ee5c0cfe7e79c466c8da76",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "3D Modeler",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "3D Modeler"
+            },
+            {
+              "kind": "customEditors",
+              "name": "3D Modeler",
+              "detail": ".3dparam"
+            },
+            {
+              "kind": "newFiles",
+              "name": "3D Modeler: Plate with holes",
+              "detail": ".3dparam"
+            },
+            {
+              "kind": "newFiles",
+              "name": "3D Modeler: Angle bracket",
+              "detail": ".3dparam"
+            },
+            {
+              "kind": "newFiles",
+              "name": "3D Modeler: Enclosure with lid",
+              "detail": ".3dparam"
+            },
+            {
+              "kind": "newFiles",
+              "name": "3D Modeler: Spacer",
+              "detail": ".3dparam"
+            },
+            {
+              "kind": "newFiles",
+              "name": "3D Modeler: Gear blank",
+              "detail": ".3dparam"
+            }
+          ],
+          "fileTypes": [
+            "3dparam"
+          ],
+          "editorFileTypes": [
+            "3dparam"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lifegood-acc.3d-modeler/9c25088c82af8ce2.png",
+              "alt": "A box and its lid built from numbers: five parameters on the left, both parts with dimensions in the view, steps and 3D-printing check on the right",
+              "sha256": "9c25088c82af8ce20e0a9a33c39ccc4ae076aa843d2a6aa27f418f36cad6ec74",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lifegood-acc.3d-modeler/940e73ed16b95e8a.png",
+              "alt": "3D Modeler icon",
+              "sha256": "940e73ed16b95e8a1421eedfca3c1f29ba12b44a26d045f88635a7f8b335c5f5",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/lifegood-acc.3d-modeler/62a02e7c6bd7925e.png",
+                "alt": "A plate with four holes and a slot: the parameters on the left, the steps and the check card on the right",
+                "sha256": "62a02e7c6bd7925ed854b5c795318a1e4ef09699b26d06a1209e5136bdf1d242",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.3d-modeler/4aff3137692d39c7.png",
+                "alt": "A recipe with a fillet step opened in the small edition: a notice says the step needs the precise kernel, which is not included; the steps stay listed",
+                "sha256": "4aff3137692d39c70c53261e66ec0bb5383147d70cec7246dfe1ea515a17cb20",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.3d-modeler/8c82033376f8c549.png",
+                "alt": "The Add step menu: box, cylinder, sphere, extrusion, revolve and hole as usual; fillet, chamfer and shell listed with the note that they need the precise kernel",
+                "sha256": "8c82033376f8c54901fbaba75ddd8807014ca308c09c4a5e09f8e35d5b0a3d1a",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.3d-modeler/f6bac8fdd3ba1120.png",
+                "alt": "A pipe clamp on a dark background: parameters, five steps, and the check card with size, volume, weight, thinnest wall and overhangs",
+                "sha256": "f6bac8fdd3ba11201507846f842e50a082b106e24c4a67b31ee555fdbbee87e6",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.3d-modeler/a341c56f96a29732.png",
+                "alt": "The export dialog with 3D file chosen: the formats 3MF, STL, GLB, OBJ, PLY and STEP (marked as needing the precise kernel), file name, size and Save as",
+                "sha256": "a341c56f96a29732bcbc28021d6ae99c0f40062b19b2569fe304811d7cccab13",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.3d-modeler/96e03549433ad78c.png",
+                "alt": "The recipe of a bracket as plain JSON text in the Recipe card: parameters and steps, the file an agent can write and the editor takes over",
+                "sha256": "96e03549433ad78c08b74685f341ad4d8166e88bb5543f69fd140ad948f137c9",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT AND Apache-2.0",
+          "repository": "https://github.com/LifeGood-acc/3d-modeler",
+          "updatedAt": "2026-11-23T19:09:37+01:00"
+        }
+      ]
+    },
+    {
+      "id": "lifegood-acc.model-viewer-3d",
+      "ownerId": 278775939,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/LifeGood-acc/model-viewer-3d.git",
+        "ref": "v0.37.0"
+      },
+      "description": "View 3D models in Orca without leaving it: GLB, PLY (meshes and point clouds), OBJ, STL and 3MF. Orbit, zoom and pan, preset views, section plane, measuring, wireframe, textures, and per-part colors and visibility. Export as GLB, STL, OBJ, PLY, 3MF, PNG or a turntable video, compress a model under a",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.37.0",
+          "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
+          "contentHash": "5f3cf549d99535af1e405d42d6a1c220e25ba005cf6e44f9d15d7c221900e0d0",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "3D Model Viewer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "3D"
+            },
+            {
+              "kind": "customEditors",
+              "name": "3D",
+              "detail": ".glb, .ply, .stl, .3mf, .usdz, .splat, .spz, .fbx, .pcd"
+            },
+            {
+              "kind": "customEditors",
+              "name": "3D",
+              "detail": ".obj, .gltf, .fbx, .pcd, .xyz, .gcode, .ply, .stl, .3dview"
+            },
+            {
+              "kind": "newFiles",
+              "name": "3D Viewer (drop a model)",
+              "detail": ".3dview"
+            }
+          ],
+          "fileTypes": [
+            "glb",
+            "ply",
+            "stl",
+            "3mf",
+            "usdz",
+            "splat",
+            "spz",
+            "fbx",
+            "pcd",
+            "obj",
+            "gltf",
+            "xyz",
+            "gcode",
+            "3dview"
+          ],
+          "editorFileTypes": [
+            "glb",
+            "ply",
+            "stl",
+            "3mf",
+            "usdz",
+            "splat",
+            "spz",
+            "fbx",
+            "pcd",
+            "obj",
+            "gltf",
+            "xyz",
+            "gcode",
+            "3dview"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lifegood-acc.model-viewer-3d/aa6039baa4995630.png",
+              "alt": "A table scene with a vase and a ball; the vase is selected. Toolbar on top, part tree on the left, cards of the selected part on the right",
+              "sha256": "aa6039baa4995630b861d812fd5f0b16f103f23ccb1fc2e8f7aca8a0e2bd64fb",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lifegood-acc.model-viewer-3d/c8fc9821c60dab25.png",
+              "alt": "3D Model Viewer icon",
+              "sha256": "c8fc9821c60dab2593fa4f417e1565acbe03b6326eb9b5fb5dd89afdc31e3503",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/lifegood-acc.model-viewer-3d/110a6b0e1a80e1f1.png",
+                "alt": "The part tree of the scene on the left; on the right the cards of the selected part with its size, triangles and share of the model",
+                "sha256": "110a6b0e1a80e1f1d77c5abca8814612da750cf6cb288ee03b9224f5746cb41b",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.model-viewer-3d/e6e6c67e56e17ab4.png",
+                "alt": "The Appearance menu: four ways to color the surface (Original, Gray, Color per part, X-ray) with a sentence each, floor grid, axes and Advanced",
+                "sha256": "e6e6c67e56e17ab4ca43c85d5ae37d30ffbc6e642e12bf05f6bc5a2eb659c65c",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.model-viewer-3d/da89d6535578f8d9.png",
+                "alt": "The Studio menu on a dark background: background swatches, look tiles, floor shadow, turntable and Save image, Film and Reset the look",
+                "sha256": "da89d6535578f8d9ddbd09a295fd934d5924d9bb4d8b22c4a2d6e4c696ebfe15",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.model-viewer-3d/c4b245056f285dd5.png",
+                "alt": "The export dialog with 3D file chosen: format, Make smaller, only visible parts, Advanced and Save as",
+                "sha256": "c4b245056f285dd562ad15a449294f157a9b1789c8a8aae34bac79b81620659e",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.model-viewer-3d/3b6af896dbca7640.png",
+                "alt": "The Edit card unfolded: position and size, parts and simplify mesh, with the sentence that it changes the working copy, never the file",
+                "sha256": "3b6af896dbca7640c212e2149c2f8e35bedaf5af818c4ed9f5df821be006c70e",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.model-viewer-3d/6209a84e4f4dc7d0.png",
+                "alt": "A colored point cloud of a knot on a dark background",
+                "sha256": "6209a84e4f4dc7d08d2d54c82a68ee0d259e4f8eebf59ec4ca203a8b32eb6abb",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/LifeGood-acc/model-viewer-3d",
+          "updatedAt": "2026-11-23T12:07:34+01:00"
+        }
+      ]
+    },
+    {
+      "id": "lifegood-acc.step-viewer-3d",
+      "ownerId": 278775939,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/LifeGood-acc/step-viewer-3d.git",
+        "ref": "v0.35.0"
+      },
+      "description": "View STEP CAD files (.step, .stp) in Orca: assemblies and parts as a part tree with color and visibility, surface or mesh view, mesh quality, size and unit from the file. The OpenCascade converter runs in a background worker, fully offline, with no permissions. Export a copy as GLB, STL, OBJ, PLY, 3",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.35.0",
+          "commit": "049d8a35b02ab89a56c226536f06f3127ea6e156",
+          "contentHash": "1c7678cc6f893e82e4821302a1c3b988ad8f5540df7aa183f24b7bb643a86620",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "STEP Viewer 3D",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "STEP"
+            },
+            {
+              "kind": "customEditors",
+              "name": "3D",
+              "detail": ".step, .stp, .stepview"
+            },
+            {
+              "kind": "newFiles",
+              "name": "STEP Viewer (drop a model)",
+              "detail": ".stepview"
+            }
+          ],
+          "fileTypes": [
+            "step",
+            "stp",
+            "stepview"
+          ],
+          "editorFileTypes": [
+            "step",
+            "stp",
+            "stepview"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lifegood-acc.step-viewer-3d/1f50a6b2b8ceb2e8.png",
+              "alt": "A small CAD assembly with one part selected. Toolbar on top, part tree on the left, cards of the selected part on the right",
+              "sha256": "1f50a6b2b8ceb2e8f68defb950c7b14f96004fbc4939b7385daed8e280501033",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lifegood-acc.step-viewer-3d/999835ea142250c7.png",
+              "alt": "STEP Viewer 3D icon",
+              "sha256": "999835ea142250c7a70e14c303c4efe3e3e0cba9ac7e98a649867fcbd756ad15",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/lifegood-acc.step-viewer-3d/2d3ce3adbe666257.png",
+                "alt": "The part tree of the assembly on the left; on the right the cards of the selected part: information, dimensions, volume and the optional weight estimate",
+                "sha256": "2d3ce3adbe6662570a7599086eae69d5a9974a1e22646b824ee5c7b7a493ef09",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.step-viewer-3d/4f18fca825edec2c.png",
+                "alt": "The Appearance menu: four ways to color the surface (Original, Gray, Color per part, X-ray), Show edges, floor grid, axes and Advanced",
+                "sha256": "4f18fca825edec2c4bfe22d08692393fb766e425b4e804ef845322886cc11690",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.step-viewer-3d/81ff2b67b2578653.png",
+                "alt": "The sidebar on a dark background: the Model card with size, parts, faces, triangles, volume, mesh quality and the unit",
+                "sha256": "81ff2b67b25786531dd79640d169ffb84ca047e2ced0c6f73113759f25b103a1",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.step-viewer-3d/e646e9473a720336.png",
+                "alt": "The Studio menu on a dark background: background swatches, look tiles, floor shadow and turntable",
+                "sha256": "e646e9473a7203361d7a1c62b14bc4031fc250a124a4d92293388394a409eaf5",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.step-viewer-3d/69e268470b0f8956.png",
+                "alt": "The export dialog with 3D file chosen and Save as",
+                "sha256": "69e268470b0f89565ff92730f8735dd55f492333e351ebb51ba07eaa62ae54b1",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/lifegood-acc.step-viewer-3d/1af40360970f4d84.png",
+                "alt": "The viewer with the interface in German (Dateien, Bauteilbaum, Modell)",
+                "sha256": "1af40360970f4d84008a8dd72072dce2e403ea104f9ae3fd91c0d1997d80890c",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT AND LGPL-2.1-only",
+          "repository": "https://github.com/LifeGood-acc/step-viewer-3d",
+          "updatedAt": "2026-11-23T12:07:34+01:00"
+        }
+      ]
+    },
+    {
       "id": "lilykos.design-canvas",
       "ownerId": 2445433,
       "source": {
@@ -44053,6 +45566,91 @@
       ]
     },
     {
+      "id": "luxiangze.plasmid-viewer",
+      "ownerId": 48643189,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/luxiangze/plasmid-viewer.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Read-only GenBank (.gb, .gbk) and SnapGene (.dna) plasmid viewer with synchronized sequence view, circular and linear maps, and base-level zoom.",
+      "categories": [],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
+          "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Plasmid Viewer",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Plasmid Viewer",
+              "detail": ".gb, .gbk"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Plasmid Viewer",
+              "detail": ".dna"
+            }
+          ],
+          "fileTypes": [
+            "gb",
+            "gbk",
+            "dna"
+          ],
+          "editorFileTypes": [
+            "gb",
+            "gbk",
+            "dna"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/luxiangze.plasmid-viewer/bf81ff26a7760e2b.png",
+              "alt": "Plasmid Viewer displaying the circular pUC19 GenBank map alongside its double-stranded DNA sequence",
+              "sha256": "bf81ff26a7760e2bb221b9e142d631ba1d63750285bf3f8e50a21e3354db816d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/luxiangze.plasmid-viewer/3c85efc6157fc870.png",
+              "alt": "Plasmid Viewer icon",
+              "sha256": "3c85efc6157fc8706fab8b3b9c01894d4ecd66f0c46eeef13a808593de1778b6",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/luxiangze.plasmid-viewer/33dce5541fbf2184.png",
+                "alt": "Plasmid Viewer displaying an 8,016 bp multi-track circular SnapGene (.dna) plasmid map and synchronized sequence",
+                "sha256": "33dce5541fbf21841564ff95a823220e2f52f8c7ae7acd68914f9aaefaff1664",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/luxiangze.plasmid-viewer/955bc6a6264dd8db.png",
+                "alt": "Plasmid Viewer displaying a 1,280 bp linear SnapGene (.dna) map beside its double-stranded sequence",
+                "sha256": "955bc6a6264dd8db9851c17c9369bc4d394cec6fa50019a6faf3a9fbe2db3c52",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/luxiangze.plasmid-viewer/9a338e06a31d0642.png",
+                "alt": "Plasmid Viewer showing a multi-record GenBank file with the record switcher dropdown and curved feature labels",
+                "sha256": "9a338e06a31d06425080e06717d63d45562c6e016f952c4f42e093ae10c1f775",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "GPL-3.0-only",
+          "repository": "https://github.com/luxiangze/plasmid-viewer",
+          "updatedAt": "2026-11-27T20:53:28+08:00"
+        }
+      ]
+    },
+    {
       "id": "manasbhati24.before-after",
       "ownerId": 284469418,
       "source": {
@@ -44322,8 +45920,8 @@
       "ownerId": 2756956,
       "source": {
         "kind": "git",
-        "url": "https://github.com/MarciusMcflay/antigravity-usage.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/marciusmcflay/antigravity-usage/0.1.1"
       },
       "description": "Mostra a cota de uso do Antigravity no rodapé e em um painel lateral com grupos de modelos e tempo de reset.",
       "categories": [
@@ -50614,6 +52212,119 @@
       ]
     },
     {
+      "id": "nanangprasetya.ascii-themes",
+      "ownerId": 47396677,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Nanangprasetya/ascii-glyphscape.git",
+        "ref": "v1.1.0"
+      },
+      "description": "Turn any picture or video into an ASCII-art wallpaper for Orca, with matching dark and light themes, terminal colours and sidebars. Fifteen character sets, four looks, colour grading and looping motion, tuned in a live preview editor that opens in Orca's browser.",
+      "categories": [
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "908df83a7431f4570642bbaff0cbf52ec26fa498",
+          "contentHash": "14f9d9c4b9c522a9ee01d48b72c9f6e99119c926057a4180fc0eaa4ce0d88d99",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.258",
+          "name": "ASCII Glyphscape",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "ASCII Glyphscape: Open editor (live preview)"
+            },
+            {
+              "kind": "commands",
+              "name": "ASCII Glyphscape: Choose image or video…"
+            },
+            {
+              "kind": "commands",
+              "name": "ASCII Glyphscape: Render now"
+            },
+            {
+              "kind": "commands",
+              "name": "ASCII Glyphscape: Cancel render"
+            },
+            {
+              "kind": "commands",
+              "name": "ASCII Glyphscape: Reset settings"
+            },
+            {
+              "kind": "commands",
+              "name": "ASCII Glyphscape: Show setup checklist"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "ASCII"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nanangprasetya.ascii-themes/cc62963659686db5.webp",
+              "alt": "ASCII Glyphscape: a picture redrawn in coloured characters, with the plugin name and its main features",
+              "sha256": "cc62963659686db5e4fdba396d853fc06840a40acc78ea8dba7dc22faec9b41f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/nanangprasetya.ascii-themes/33eacb003a670eec.png",
+              "alt": "ASCII Glyphscape icon",
+              "sha256": "33eacb003a670eecdbd3047ed90b0447eca5e6a928111265d8ffe5fe933ebec2",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/nanangprasetya.ascii-themes/9bcb028d1a364a1a.webp",
+                "alt": "The same picture rendered as the ASCII Glyphscape Dark and ASCII Glyphscape Light wallpapers",
+                "sha256": "9bcb028d1a364a1a878f72c2df37b4944749e75e1845095dc86c12624c334b41",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/nanangprasetya.ascii-themes/c60826d68358f6d5.webp",
+                "alt": "The ASCII Glyphscape editor in an Orca browser tab, with the live preview and the settings panel",
+                "sha256": "c60826d68358f6d5f60accf64a07c6a72fa97d0a26445b1fbb3095e0076960c8",
+                "width": 1519,
+                "height": 1056
+              },
+              {
+                "path": "assets/nanangprasetya.ascii-themes/3a5c35639dfaba6f.webp",
+                "alt": "The 1:1 detail lens showing the real pixels of the Detailed character set under the pointer",
+                "sha256": "3a5c35639dfaba6f6ff74bbf3b35e9f88b959c86c36792accefd0a6e14fc8752",
+                "width": 1519,
+                "height": 1056
+              },
+              {
+                "path": "assets/nanangprasetya.ascii-themes/2573426cc52c0942.webp",
+                "alt": "Fifteen tiles, one per character set, cropped from the same render",
+                "sha256": "2573426cc52c0942527fb6cf57720a48c9c291f617be287c2d623ab757688d28",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/nanangprasetya.ascii-themes/b2eb65c95f30c405.webp",
+                "alt": "The editor previewing the light theme with the colour settings open",
+                "sha256": "b2eb65c95f30c405c67c0645b7f18d83bc765add657bb345691be4321eac19b7",
+                "width": 1519,
+                "height": 1056
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Nanangprasetya/ascii-glyphscape",
+          "updatedAt": "2026-11-26T16:05:21+07:00"
+        }
+      ]
+    },
+    {
       "id": "narimanisakhanov-creator.xlsx-editor",
       "ownerId": 291232506,
       "source": {
@@ -52132,6 +53843,79 @@
           "license": "MIT",
           "repository": "https://github.com/Nomadiction8991/terminal-clearup",
           "updatedAt": "2026-11-23T15:12:44-04:00"
+        }
+      ]
+    },
+    {
+      "id": "noppu-labs.phpantom",
+      "ownerId": 150813436,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/noppu-labs/orca-phpantom.git",
+        "ref": "v0.3.1"
+      },
+      "description": "Errors as you type, completion, go to definition and quick fixes for PHP. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
+      "categories": [
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "708426951a717c975c4c8e1df7b2c0e0f7f6fc69",
+          "contentHash": "c0c5bed37a6137e3ecfd5d4ea8a6540be22d8b2aaaf431377bc432447abead2f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "PHP, Laravel, Symfony, WP",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "PHPantom: Show status"
+            },
+            {
+              "kind": "commands",
+              "name": "PHPantom: Restart language servers"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".php, .module, .install, .theme, .profile, .inc, .engine"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "PHPantom"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "editorFileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "updatedAt": "2026-11-28T18:01:49+08:00",
+          "license": "MIT",
+          "repository": "https://github.com/noppu-labs/orca-phpantom"
         }
       ]
     },
@@ -58997,8 +60781,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rickyking/orca-tasks/0.7.0"
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "v0.7.1"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -59007,6 +60791,125 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.7.1",
+          "commit": "0b232b4ce9a1524fd09e989a294541675b40a566",
+          "contentHash": "2d2d47ae1fb0ba9be7a7d65c262773128d7eab63f898260f3e7e52c96746d1c6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/2c3aa650f3dedb2c.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "2c3aa650f3dedb2cd870e8e009d1654c58f73a43910076bee131e8ba1cdb64a9",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/99af4077c5696f71.png",
+                "alt": "The list in a dark theme with a task open in the details pane: status, due, priority, project, tags, checklist and notes.",
+                "sha256": "99af4077c5696f716771aaabbc55188d51fe0d4ee685ce78d6e89eb25b1d5a49",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/c9f5fad69041f7ca.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "c9f5fad69041f7ca5e0a0583c2d8dce0d20af39b70b6188627954196d1782723",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/b2d5087817fc1f6d.png",
+                "alt": "The board in a dark theme.",
+                "sha256": "b2d5087817fc1f6d7c76c88900e5405b580de4538304da0f6288cbc92abdff82",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-11-28T21:03:11-07:00"
+        },
         {
           "version": "0.7.0",
           "commit": "07be700bedb681225fb4e5e71ed386c8738cd90a",
@@ -59470,121 +61373,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-11-27T10:47:56-07:00"
-        },
-        {
-          "version": "0.6.2",
-          "commit": "d9cd023486d76e41971379e851d71373446a1b7c",
-          "contentHash": "497ae6dc688537b5d10628152c1fd363df69ea30f8b7ddb250d0fb93b98b7639",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/edd3d0912bdd6715.png",
-              "alt": "The Agent Tasks board: a column per status with made-up tasks, their due days, priorities, projects, and a bot at work on one.",
-              "sha256": "edd3d0912bdd67152a8059e67395d9f63af80f99b5b1c6c53b61aaf4792f4032",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/15ace125a28025f2.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "15ace125a28025f260d226ab2a8e3322d97d3c65f22746f0336fe264190aa76e",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/b460046a9853d8f4.png",
-                "alt": "The list in a dark theme with a task open in the details pane: status, due, priority, project, tags, checklist and notes.",
-                "sha256": "b460046a9853d8f49062d76e3b0d76e44a66e996e47a93bdcb60dd0ac385751e",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/83f32fba0c29e251.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "83f32fba0c29e251cffbd303493371c36fda3a53cf8d330abfc447eaca785c8e",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/e8105a350273479b.png",
-                "alt": "The board in a dark theme.",
-                "sha256": "e8105a350273479b6f6754ca845a9f8bc3fa68c33e89eaaa7607fa906ade085d",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-11-27T09:47:59-07:00"
         }
       ]
     },
@@ -59654,6 +61442,113 @@
           "license": "MIT",
           "repository": "https://github.com/rickyoliva/keep-awake",
           "updatedAt": "2026-11-28T08:42:30+11:00"
+        }
+      ]
+    },
+    {
+      "id": "rizanw.steno",
+      "ownerId": 32553461,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/rizanw/steno-spec.git",
+        "ref": "v0.1.6",
+        "path": "packages/orca"
+      },
+      "description": "Shorthand specs in your agent panel: spec-driven development that is agent-agnostic and token-efficient.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.6",
+          "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
+          "contentHash": "358dbd236c5ff115aafa2598045d1e1f8e437e94a52326694da973164f17fa08",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.262",
+          "name": "steno spec",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "steno"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:launch",
+            "agent:read",
+            "terminal:send",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rizanw.steno/683815632ed2ad35.png",
+              "alt": "The steno mark and name beside the steno panel listing specs and tasks in Orca",
+              "sha256": "683815632ed2ad35ec4f4aab7d028b8e0b177b2865ae937f7a234c0ad846b84d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rizanw.steno/f18cee0b25a3d88a.png",
+              "alt": "steno spec icon",
+              "sha256": "f18cee0b25a3d88af39f311247f4ac0091de33d0a8526226b249cc7b3fca18b5",
+              "width": 480,
+              "height": 480
+            },
+            "screenshots": [
+              {
+                "path": "assets/rizanw.steno/824f3bce4a6f7b23.png",
+                "alt": "Codex in Orca with a steno task call typed into its terminal and not sent, beside the steno panel",
+                "sha256": "824f3bce4a6f7b236ab1084a64e3e43153d49e0381241414c8b1c28ee20b4477",
+                "width": 2560,
+                "height": 1394
+              },
+              {
+                "path": "assets/rizanw.steno/c46753916aadc560.png",
+                "alt": "A requirements document open in Orca, with its lint warning shown in the steno panel",
+                "sha256": "c46753916aadc56064239abfa696725622283a05b16dd259bb56711cc65c8ce4",
+                "width": 2560,
+                "height": 1394
+              },
+              {
+                "path": "assets/rizanw.steno/f81168f37b84271f.png",
+                "alt": "The steno panel's right-click menu on a task, with Mark Done and Run Task",
+                "sha256": "f81168f37b84271f2862fe89e51bd5581f8c6ebcac1262500c0cff090781f2b9",
+                "width": 2560,
+                "height": 1394
+              },
+              {
+                "path": "assets/rizanw.steno/13b6bc5a930a75bd.png",
+                "alt": "The Run Task form asking which coding agent should take the task",
+                "sha256": "13b6bc5a930a75bd46b7d1445774fca2023b104a3f6c9d434535247b3e1f5f21",
+                "width": 2560,
+                "height": 1394
+              },
+              {
+                "path": "assets/rizanw.steno/649db5036b40a45e.png",
+                "alt": "Codex in Orca with a steno task call typed into its terminal and not sent, beside the steno panel",
+                "sha256": "649db5036b40a45e547845de442b0a2cb998974ad08a6c1b44bbf1b34758eabc",
+                "width": 2560,
+                "height": 1394
+              },
+              {
+                "path": "assets/rizanw.steno/9289280c833ff506.png",
+                "alt": "A requirements document open in Orca, with its lint warning shown in the steno panel",
+                "sha256": "9289280c833ff50604d5ce181697a04715ceeb7812aa3ad5d70b467dfeb3b2c1",
+                "width": 2560,
+                "height": 1394
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rizanw/steno-spec",
+          "updatedAt": "2026-11-23T06:28:41Z"
         }
       ]
     },
@@ -60681,14 +62576,97 @@
       "ownerId": 24721832,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rr235/orca-power-sessions/0.1.4"
+        "url": "https://github.com/rr235/orca-power-sessions.git",
+        "ref": "v0.2.2"
       },
-      "description": "See what every Claude and Codex agent is doing and how much it has used, compact long chats, and run your dev scripts.",
+      "description": "See what every Claude and Codex agent is doing and how much it has used, compact long terminal sessions, and run your dev scripts.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "d37b15ac7ac4bd323a3468e9f946bcc8baa21ef2",
+          "contentHash": "a32dbe555dd59646adfb7740cf53ba6faf5ee097085854838fcfa2dc6357a45b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "Power Sessions",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Power Sessions"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rr235.power-sessions/a633d5d3f9971156.png",
+              "alt": "Power Sessions: the Orca side panel with sessions by project, session details with model, tokens, context and pull requests, and quick actions",
+              "sha256": "a633d5d3f997115640b227da96c9de98c64721df2968db9f0cd62e8a0d989ce6",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rr235.power-sessions/331ec5354281e797.png",
+              "alt": "Power Sessions icon",
+              "sha256": "331ec5354281e797f48c44bf90ddf7bac369a6de7a460fa5cba5802a9354e810",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rr235.power-sessions/91125eb42839a9c3.png",
+                "alt": "The Sessions list in a dark theme: projects with their Claude and Codex sessions, two marked with a green dot, each with pin and terminal buttons",
+                "sha256": "91125eb42839a9c34373ef5607ad91d810e1a6a1af5e4c7dfa42e77d75ff7579",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/d353b8f595983b63.png",
+                "alt": "Session details in a light theme: active, Opus 5.5 High, 3.4M tokens, a context bar at 182k of 1M, turn counts, a branch and two pull requests",
+                "sha256": "d353b8f595983b6353ae5c09b1c7dacf71171371b59728cc3a9f7eb523090cc8",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/00ba5fc2895418c6.png",
+                "alt": "Two session details in a dark theme: an active session with 27 turns in the warning colour, and an idle one with Fable 5.2 in the warning colour",
+                "sha256": "00ba5fc2895418c670f1bb22a2002cd1beb7d29b439e6c24970fb38c1e571bd7",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/a3ccd993107f37e7.png",
+                "alt": "Session details in a light theme: a failed session with the Compact button beside its status",
+                "sha256": "a3ccd993107f37e7adbd3e243c10a93361793b08232aeb557e588679483110d7",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/b09987f2c360bf89.png",
+                "alt": "Quick actions in a dark theme: two running actions with stop, terminal and open buttons, and two stopped ones with run and edit buttons",
+                "sha256": "b09987f2c360bf89b79ac747f348d324da0868e912852328b8dc94a258f6d5d3",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/1316c9682b3c1787.png",
+                "alt": "The Add new action form in a light theme, with a project, a name, the command bun run docs:preview and an optional URL",
+                "sha256": "1316c9682b3c178783fbb007c66d9f441811eaf0d50457998d8fec57acb707ba",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-11-25T11:57:27+01:00",
+          "license": "MIT",
+          "repository": "https://github.com/rr235/orca-power-sessions"
+        },
         {
           "version": "0.1.4",
           "commit": "43e0493aff2014a652b9e6f08cace6e8c3063b83",
@@ -61016,88 +62994,6 @@
           "license": "MIT",
           "repository": "https://github.com/rr235/orca-power-sessions",
           "updatedAt": "2026-11-11T14:01:10+01:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "19386dc4c8933fecec9b424f540d882cbfa57662",
-          "contentHash": "712f84b2785339271133b0c0b88c4cd823c43473397349065a45b0f7d14d3224",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Power Sessions",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Power Sessions"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "agent:read"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rr235.power-sessions/ff5ac4090a33762e.png",
-              "alt": "Power Sessions: the Orca side panel with sessions by project, session details with model, tokens, context and pull requests, and quick actions",
-              "sha256": "ff5ac4090a33762e31c3768d25cdc39d755cb242f93babc491047d037056ae12",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rr235.power-sessions/331ec5354281e797.png",
-              "alt": "Power Sessions icon",
-              "sha256": "331ec5354281e797f48c44bf90ddf7bac369a6de7a460fa5cba5802a9354e810",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rr235.power-sessions/3438ecd4b9acf341.png",
-                "alt": "The Sessions list in a dark theme: three projects with their Claude and Codex sessions, one marked with a green dot",
-                "sha256": "3438ecd4b9acf3412ffa3b127885038791f059863597691b314ab31f580b2e50",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/2c902b9bdc304a3d.png",
-                "alt": "Session details in a light theme: idle, Opus 5.5 High, 153M tokens, a context bar at 275k of 400k, turn counts, a branch and four pull requests",
-                "sha256": "2c902b9bdc304a3d1c137a8717a42fbcbf595233760b412afad37d518ead89c0",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/480fec58c46d019a.png",
-                "alt": "Two session details in a dark theme: an active session with 27 turns in the warning colour, and an idle one with Fable 5.1 in the warning colour",
-                "sha256": "480fec58c46d019aeae406deeeb1819e34187db7ec4525fbddb23f8cafa9450a",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/1800dfa8d6797737.png",
-                "alt": "Session details in a light theme with the Compact button and its tooltip, Run /compact in this session",
-                "sha256": "1800dfa8d679773708be931db0c5d8aa4731f9bc2f35da20ca317b62c7092610",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/490c415eafd0106a.png",
-                "alt": "Quick actions in a dark theme: two running actions with stop, terminal and open buttons, and two stopped ones with run and edit buttons",
-                "sha256": "490c415eafd0106ac6658f08b92730354aba304b6c5a466f34e47d6af5ff7be7",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/1981fd23ef340864.png",
-                "alt": "The Add new action form in a light theme, with a project, a name, the command bun run dev and an optional URL",
-                "sha256": "1981fd23ef3408641aee51306a86f92a736e02651f0c7d46fb63b1ed06bdc3a4",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rr235/orca-power-sessions",
-          "updatedAt": "2026-11-10T16:42:03+01:00"
         }
       ]
     },
@@ -67525,6 +69421,38 @@
       ]
     },
     {
+      "id": "sheaguev.cursor-dark-theme",
+      "ownerId": 128555572,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/SheaGuev/orca-cursor-dark-theme.git",
+        "ref": "v0.1.0"
+      },
+      "description": "An unofficial dark theme modelled on Cursor's default editor colors: teal keywords, orange types, pink strings on a #181818 editor.",
+      "categories": [
+        "themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "9207ed116a1b7e2f5f8d83754410e7252044ff07",
+          "contentHash": "50da9d10355eab822c1cc1621c52f51e0ea51e14e19790a498a37b96ceef3177",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Cursor Dark (unofficial)",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Cursor Dark (unofficial)"
+            }
+          ],
+          "updatedAt": "2026-11-26T23:41:52Z",
+          "license": "MIT",
+          "repository": "https://github.com/SheaGuev/orca-cursor-dark-theme"
+        }
+      ]
+    },
+    {
       "id": "sheaguev.review-desk",
       "ownerId": 128555572,
       "source": {
@@ -69264,6 +71192,68 @@
       ]
     },
     {
+      "id": "simplycreatecode.copilot-chat-agent",
+      "ownerId": 359530843,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/SimplyCreateCode/github-copilot-for-orca-ade.git",
+        "ref": "v0.3.1"
+      },
+      "description": "A chat panel for the official GitHub Copilot CLI, which you install and sign in to separately (needs a Copilot subscription). Independent project, not affiliated with or endorsed by GitHub or Microsoft; GitHub and Copilot are trademarks of GitHub, Inc., named only to indicate compatibility.",
+      "categories": [
+        "panels",
+        "commands",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "c9016a431bbf2625977735009258d7ea20049798",
+          "contentHash": "61b12075a0579bc0128798cc1747549733221e5a42eaa02dc85b600ace21b454",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Copilot CLI Chat (Community)",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Copilot CLI Chat (Community)"
+            },
+            {
+              "kind": "commands",
+              "name": "Copilot CLI Chat: Open (toggle right sidebar)"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+K",
+              "detail": "copilot-cli-chat.open"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Copilot CLI"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/simplycreatecode.copilot-chat-agent/76beb6e709d63bde.png",
+              "alt": "Copilot CLI Chat (Community) icon",
+              "sha256": "76beb6e709d63bde4baf192f81075685fc74b491794e91372d13af68ba11e853",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/SimplyCreateCode/github-copilot-for-orca-ade",
+          "updatedAt": "2026-11-21T21:01:57+01:00"
+        }
+      ]
+    },
+    {
       "id": "simplycreatecode.projects-sessions-sidebar",
       "ownerId": 359530843,
       "source": {
@@ -69313,6 +71303,83 @@
           "license": "MIT",
           "repository": "https://github.com/SimplyCreateCode/projects-sessions-sidebar",
           "updatedAt": "2026-11-21T21:02:39+01:00"
+        }
+      ]
+    },
+    {
+      "id": "singray.doubleshift",
+      "ownerId": 25574287,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/singray/doubleshift.git",
+        "ref": "v0.1.1"
+      },
+      "description": "双击 Shift，搜文件、查内容、即刻预览。Windows Electron 悬浮窗，支持文件名与正文混合搜索、源码高亮和图片预览。",
+      "categories": [
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "e2bf945849cf07be5a93fb4b01e268799bdb2227",
+          "contentHash": "38b88abd384b95b34a9960db0a66eb5f04189d004802509cc11b0627f8daee22",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "DoubleShift",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "DoubleShift"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "DoubleTap+Shift",
+              "detail": "open"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "open"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/singray.doubleshift/d9b0225b0706e73c.png",
+              "alt": "DoubleShift 悬浮窗中的文件与正文混合搜索，以及右侧代码高亮预览",
+              "sha256": "d9b0225b0706e73ccfab2b48ad03b6c2c7e05ce0a12295f7052a641aa43b3f2d",
+              "width": 2560,
+              "height": 1600
+            },
+            "screenshots": [
+              {
+                "path": "assets/singray.doubleshift/d9b0225b0706e73c.png",
+                "alt": "文件名结果、正文命中行及代码预览",
+                "sha256": "d9b0225b0706e73ccfab2b48ad03b6c2c7e05ce0a12295f7052a641aa43b3f2d",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/singray.doubleshift/d5d665acd3359b43.png",
+                "alt": "在搜索结果右侧预览图片",
+                "sha256": "d5d665acd3359b43c9c4dbf5222e5d094fffc52ac100643ad7e367800e265b6d",
+                "width": 2560,
+                "height": 1562
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/singray/doubleshift",
+          "updatedAt": "2026-11-23T11:29:09+08:00"
         }
       ]
     },
@@ -72734,15 +74801,125 @@
       "ownerId": 93583813,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/thanhh2615/datanoa/1.1.2"
+        "url": "https://github.com/Thanhh2615/datanoa.git",
+        "ref": "v1.3.0"
       },
-      "description": "Database client and SQL studio for Orca. Browse schemas, edit and import data, design tables, and run SQL or Redis queries over SSH and TLS across SQLite, PostgreSQL, MySQL, MariaDB, CockroachDB, ClickHouse, Redis, LibSQL/Turso, Cloudflare D1, SQL Server (MSSQL), Oracle, and MongoDB.",
+      "description": "Multi-engine database client & SQL studio for Orca: 12 built-in engines (PostgreSQL, MySQL, MariaDB, SQLite, CockroachDB, ClickHouse, MSSQL, Oracle, MongoDB, Redis, LibSQL/Turso, D1) + 7 BYOD drivers. Interactive ER diagrams, Visual EXPLAIN trees, Vim/custom keymaps, virtual grid & table designer, S",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.3.0",
+          "commit": "5d1fbe0c1f5dd41ac1ac98dddb58a5d7c8a8d9a2",
+          "contentHash": "462e757c531476720ac0db72aef931128f183a851536ae498a243d9a42176422",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Datanoa Studio",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Datanoa"
+            },
+            {
+              "kind": "commands",
+              "name": "Datanoa: Open SQLite File"
+            },
+            {
+              "kind": "commands",
+              "name": "Datanoa: New SQL Query"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Datanoa Studio",
+              "detail": ".sql, .datanoa"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Datanoa Studio",
+              "detail": ".datanoa"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "workspace:read",
+            "workspace:write",
+            "settings:own"
+          ],
+          "fileTypes": [
+            "sql",
+            "datanoa"
+          ],
+          "editorFileTypes": [
+            "sql",
+            "datanoa"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/thanhh2615.datanoa/686e977709c07db3.webp",
+              "alt": "Datanoa Studio v1.3.0 database client and SQL studio for Orca showing Studio Split View and interactive ER Diagram",
+              "sha256": "686e977709c07db338af30b4e4d1275cb09917e1fee0ce9a8976d3272d456e7d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/thanhh2615.datanoa/240d38db2598e081.png",
+              "alt": "Datanoa Studio icon",
+              "sha256": "240d38db2598e08170e18d12859f8123af66814b4880729a66cddce0367d524c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/thanhh2615.datanoa/e46efeb021afed62.webp",
+                "alt": "Datanoa Studio Split View with 5 view tabs, inline AI SQL ghost completion, manual transaction toolbar, data grid, and JSON Value Inspector",
+                "sha256": "e46efeb021afed62c5e270fab91fb229d443263b9852415806da4d8f66d7b8b9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/thanhh2615.datanoa/47bead25e2243818.webp",
+                "alt": "Datanoa interactive ER Diagram showing PostgreSQL table cards, PK/FK/UK badges, Crow's Foot relationships, zoom fit, and Mermaid/DOT/SVG/PNG export",
+                "sha256": "47bead25e22438183ee7c475c69a3577d1ddc7e8cc90f29a31f4f06e5308bcfe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/thanhh2615.datanoa/08a8b97d74f69a57.webp",
+                "alt": "Datanoa SQL Console Visual EXPLAIN Tree highlighting Seq Scan bottleneck alongside Missing Index DDL hints and AI Execution Plan Analysis",
+                "sha256": "08a8b97d74f69a5769102d3c725e43f536422946a2695d44687496ad7450c5fa",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/thanhh2615.datanoa/e1ee0e73fcaf7b74.webp",
+                "alt": "Datanoa Connection Manager with 12 built-in engines, 7 BYOD drivers, verified PostgreSQL TLS/SSH settings, and workspace auto-discovery",
+                "sha256": "e1ee0e73fcaf7b74fea15ba0257516bc167b80592bfb57ba683ab2d6752415e8",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/thanhh2615.datanoa/2f78556cb6bb3220.webp",
+                "alt": "Datanoa Studio Light Theme Data Grid with quick table switcher bar, pinned columns, and conditional row/cell highlighting",
+                "sha256": "2f78556cb6bb3220f441a12b513de77dabeff96bb20350e5d2bbb55ee9e3a738",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/thanhh2615.datanoa/776364a5ec510caf.webp",
+                "alt": "Datanoa Docked Side Panel showing multi-engine Schema Explorer folders, staged Data Grid edits with aggregates, and Visual EXPLAIN SQL runner",
+                "sha256": "776364a5ec510caf34a48a14af33b3f60f282cf027241a5ace6f79123f704432",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Thanhh2615/datanoa",
+          "updatedAt": "2026-11-27T17:14:16+07:00"
+        },
         {
           "version": "1.1.2",
           "commit": "16316e0517a9ba14f9bbce2c3dc89ea0951f262d",
@@ -79536,6 +81713,86 @@
       ]
     },
     {
+      "id": "vukancekic.council",
+      "ownerId": 68559496,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/VukanCekic/orca-council.git",
+        "ref": "v0.5.0"
+      },
+      "description": "Ask a question in the Council panel: Claude, GPT (Codex) and Gemini (agy) answer blind, a blind Claude chair judges, and you watch it live in an Orca tab.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "74b7232a536a18d997645de248fa16432759d5c3",
+          "contentHash": "607b7810f9f20dd4c7049c1bc69e1ee0b32095041b084d8c590e031a5c2debb7",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Council",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Council"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Council",
+              "detail": ".view"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "view"
+          ],
+          "editorFileTypes": [
+            "view"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/vukancekic.council/c4f7c4026ba1b442.jpg",
+              "alt": "Four fluted stone heads on columns: three members facing a taller fourth head whose eyes are covered by a stone band, the blind chair",
+              "sha256": "c4f7c4026ba1b442aabf915bef1a23d3b4a3efd29329fdfddf1c8ae1f1a3004c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/vukancekic.council/709dfa3f7db2b526.png",
+              "alt": "Council icon",
+              "sha256": "709dfa3f7db2b5269ac35bd5dc4944017281cc28938fc568166f6c53ec1b3488",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/vukancekic.council/c0e64f6dc2c43e50.png",
+                "alt": "The Council tab in Orca after a council: the verdict with what needs you, then Claude, GPT and Gemini's answers and the blind chair",
+                "sha256": "c0e64f6dc2c43e50f9517a978a4b187d1627c474a48669dae10115c12571600a",
+                "width": 1280,
+                "height": 900
+              },
+              {
+                "path": "assets/vukancekic.council/5d74a7c8ab6203c0.png",
+                "alt": "The Council tab in Orca's dark theme after a council: the verdict with what needs you, then Claude, GPT and Gemini's answers and the blind chair",
+                "sha256": "5d74a7c8ab6203c0ca213d8646d940f9bd4dea57c1c677a7a9c0beaecba88260",
+                "width": 1920,
+                "height": 1523
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/VukanCekic/orca-council",
+          "updatedAt": "2026-11-06T12:25:20+01:00"
+        }
+      ]
+    },
+    {
       "id": "vzxxbacq.colab",
       "ownerId": 29952934,
       "source": {
@@ -82372,6 +84629,43 @@
           "license": "MIT",
           "repository": "https://github.com/wurenrumian/canvas-view",
           "updatedAt": "2026-11-03T13:13:41+08:00"
+        }
+      ]
+    },
+    {
+      "id": "wurenrumian.night-owl-custom",
+      "ownerId": 78588705,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/wurenrumian/lightowl.git",
+        "ref": "v1.0.0"
+      },
+      "description": "A clear, high-contrast Light Owl theme for Orca, based on Sarah Drasner's Night Owl Light.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "b13e75840312447b1df6f9b24d8ded9b7b2aec2e",
+          "contentHash": "388ccd7d95024ec7436bc64482201985567b4ad3de55644139b3beaa180f4266",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Light Owl for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Light Owl"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Light Owl"
+            }
+          ],
+          "updatedAt": "2026-11-28T20:41:01+08:00",
+          "license": "MIT",
+          "repository": "https://github.com/wurenrumian/lightowl"
         }
       ]
     },

@@ -222,6 +222,11 @@
       "stats": null
     },
     {
+      "id": "1am.agent-deck",
+      "stars": 7,
+      "stats": null
+    },
+    {
       "id": "2589195970.jumplens",
       "stars": 1,
       "stats": null
@@ -278,7 +283,7 @@
     },
     {
       "id": "adamthewilliam.diff-breakdown",
-      "stars": null,
+      "stars": 3,
       "stats": null
     },
     {
@@ -298,7 +303,7 @@
     },
     {
       "id": "aetna000.atmem-architect",
-      "stars": null,
+      "stars": 3,
       "stats": null
     },
     {
@@ -378,7 +383,7 @@
     },
     {
       "id": "angelcrown24.traffic-light",
-      "stars": null,
+      "stars": 1,
       "stats": null
     },
     {
@@ -435,6 +440,11 @@
     {
       "id": "arthurlaucs.agent-ansi-palettes",
       "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "asterysk.flightdeck",
+      "stars": 1,
       "stats": null
     },
     {
@@ -725,7 +735,7 @@
     },
     {
       "id": "crilofer.streamdeck-bridge",
-      "stars": null,
+      "stars": 2,
       "stats": null
     },
     {
@@ -869,6 +879,11 @@
       "stats": null
     },
     {
+      "id": "dos2locos.openspec-pulse",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "dr-xjx.session-progress",
       "stars": 0,
       "stats": null
@@ -990,7 +1005,7 @@
     },
     {
       "id": "erom.agent-skills",
-      "stars": null,
+      "stars": 3,
       "stats": null
     },
     {
@@ -1221,7 +1236,7 @@
     },
     {
       "id": "gokul-kulkarni.narada",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -1276,7 +1291,7 @@
     },
     {
       "id": "hadisd.markdown-colorize",
-      "stars": null,
+      "stars": 1,
       "stats": null
     },
     {
@@ -1306,7 +1321,7 @@
     },
     {
       "id": "hasanalituran.toggle-light-dark-theme",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -1350,6 +1365,11 @@
       "stats": null
     },
     {
+      "id": "hseunghwan.coordinator-board",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "hsnils.github-notifications",
       "stars": 0,
       "stats": null
@@ -1367,6 +1387,11 @@
     {
       "id": "husrevkorpe.turkce",
       "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "hygorfragas.sftp-bridge",
+      "stars": 3,
       "stats": null
     },
     {
@@ -1400,6 +1425,11 @@
       "stats": null
     },
     {
+      "id": "incompletebiped.localdock",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "inody.solarized-dark-theme",
       "stars": 0,
       "stats": null
@@ -1412,6 +1442,11 @@
     {
       "id": "iosrxwy.chatstamp",
       "stars": 16,
+      "stats": null
+    },
+    {
+      "id": "ishubhoshaha.apple-reminders",
+      "stars": 0,
       "stats": null
     },
     {
@@ -1501,6 +1536,11 @@
     },
     {
       "id": "jerrazuw.gallery-panel-demo",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "jiang-xiaoxing.quiet-usage",
       "stars": 0,
       "stats": null
     },
@@ -1666,6 +1706,21 @@
       "stats": null
     },
     {
+      "id": "lifegood-acc.3d-modeler",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "lifegood-acc.model-viewer-3d",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "lifegood-acc.step-viewer-3d",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "lilykos.design-canvas",
       "stars": 0,
       "stats": null
@@ -1697,6 +1752,11 @@
     },
     {
       "id": "llima.craftar",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "luxiangze.plasmid-viewer",
       "stars": 0,
       "stats": null
     },
@@ -1906,6 +1966,11 @@
       "stats": null
     },
     {
+      "id": "nanangprasetya.ascii-themes",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "narimanisakhanov-creator.xlsx-editor",
       "stars": 3,
       "stats": null
@@ -1958,6 +2023,11 @@
     {
       "id": "nomadiction8991.automation-terminal-cleanup",
       "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "noppu-labs.phpantom",
+      "stars": 1,
       "stats": null
     },
     {
@@ -2202,12 +2272,17 @@
     },
     {
       "id": "rickyking.agent-tasks",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
       "id": "rickyoliva.keep-awake",
       "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "rizanw.steno",
+      "stars": 1,
       "stats": null
     },
     {
@@ -2257,7 +2332,7 @@
     },
     {
       "id": "rr235.power-sessions",
-      "stars": null,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2436,6 +2511,11 @@
       "stats": null
     },
     {
+      "id": "sheaguev.cursor-dark-theme",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "sheaguev.review-desk",
       "stars": 0,
       "stats": null
@@ -2476,7 +2556,17 @@
       "stats": null
     },
     {
+      "id": "simplycreatecode.copilot-chat-agent",
+      "stars": 1,
+      "stats": null
+    },
+    {
       "id": "simplycreatecode.projects-sessions-sidebar",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "singray.doubleshift",
       "stars": 0,
       "stats": null
     },
@@ -2612,7 +2702,7 @@
     },
     {
       "id": "thanhh2615.datanoa",
-      "stars": null,
+      "stars": 7,
       "stats": null
     },
     {
@@ -2826,6 +2916,11 @@
       "stats": null
     },
     {
+      "id": "vukancekic.council",
+      "stars": 16,
+      "stats": null
+    },
+    {
       "id": "vzxxbacq.colab",
       "stars": null,
       "stats": null
@@ -2887,6 +2982,11 @@
     },
     {
       "id": "wurenrumian.canvas-view",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "wurenrumian.night-owl-custom",
       "stars": 0,
       "stats": null
     },

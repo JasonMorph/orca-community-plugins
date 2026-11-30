@@ -9,13 +9,10 @@
       ]
     },
     "1am/orca-agent-deck": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.0.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code, size"
-        }
+      "plugins": [
+        "1am.agent-deck"
       ]
     },
     "2589195970/jumplens": {
@@ -99,19 +96,13 @@
     },
     "adamthewilliam/orca-diff-breakdown": {
       "state": "listed",
-      "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.3.0",
+      "ref": "v0.4.0",
       "plugins": [
         "adamthewilliam.diff-breakdown"
       ],
-      "update": {
-        "ref": "v0.4.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size, update"
-          }
-        ]
-      }
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
+      ]
     },
     "adamthewilliam/orca-pr-tour": {
       "state": "listed",
@@ -158,19 +149,10 @@
     },
     "aetna000/atmem-ai-architect-orca": {
       "state": "listed",
-      "ref": "refs/tags/aetna000/atmem-ai-architect-orca/0.2.2",
+      "ref": "v0.2.4",
       "plugins": [
         "aetna000.atmem-architect"
-      ],
-      "update": {
-        "ref": "v0.2.4",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "ainlee/orca_zh-hant": {
       "state": "listed",
@@ -331,19 +313,10 @@
     },
     "angelcrown24/orca-traffic-light": {
       "state": "listed",
-      "ref": "refs/tags/angelcrown24/orca-traffic-light/0.3.4",
+      "ref": "v0.15.0",
       "plugins": [
         "angelcrown24.traffic-light"
-      ],
-      "update": {
-        "ref": "v0.15.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code, update"
-          }
-        ]
-      }
+      ]
     },
     "angtdiaz/kittens-arcade": {
       "state": "listed",
@@ -437,13 +410,10 @@
       ]
     },
     "asterysk/orca-flightdeck": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.6.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "asterysk.flightdeck"
       ]
     },
     "atherrehan/orca-vapi": {
@@ -819,7 +789,7 @@
     },
     "chantawatthanyaphattharin/pixel-base": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/chantawatthanyaphattharin/pixel-base/0.2.1",
       "plugins": [
         "chantawatthanyaphattharin.pixel-base"
       ]
@@ -961,11 +931,11 @@
     },
     "contextum-ai/orca-board": {
       "state": "rejected",
-      "ref": "v0.4.3",
+      "ref": "v0.4.4",
       "reasons": [
         {
-          "category": "reserved-name",
-          "detail": "name \"Orca Board\" starts with the word \"Orca\", which is reserved for official plugins: rename it, e.g. \"<Name> for Orca\" (a pun such as \"Orcatopia\" is fine)"
+          "category": "under-review",
+          "detail": "code, size"
         }
       ]
     },
@@ -987,19 +957,10 @@
     },
     "crilofer/orca-streamdeck": {
       "state": "listed",
-      "ref": "refs/tags/crilofer/orca-streamdeck/1.0.2",
+      "ref": "v1.1.0",
       "plugins": [
         "crilofer.streamdeck-bridge"
-      ],
-      "update": {
-        "ref": "v1.1.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "crsthn-slv/orca-spaces": {
       "state": "listed",
@@ -1120,7 +1081,7 @@
     },
     "ddoobyddooby/orca-retro-theme": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/ddoobyddooby/orca-retro-theme/1.0.0",
       "plugins": [
         "ddoobyddooby.retro-98-theme"
       ]
@@ -1253,13 +1214,13 @@
       ]
     },
     "dos2locos/openspec-pulse": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.2.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "dos2locos.openspec-pulse"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "dr-xjx/orca-session-progress": {
@@ -1456,19 +1417,10 @@
     },
     "erom/orca-plugin-agent-skills": {
       "state": "listed",
-      "ref": "refs/tags/erom/orca-plugin-agent-skills/0.1.1",
+      "ref": "v0.2.0",
       "plugins": [
         "erom.agent-skills"
-      ],
-      "update": {
-        "ref": "v0.2.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code, update"
-          }
-        ]
-      }
+      ]
     },
     "erom/orca-plugin-cma": {
       "state": "listed",
@@ -1940,19 +1892,10 @@
     },
     "gokul-kulkarni/narada-orca": {
       "state": "listed",
-      "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.0",
+      "ref": "v0.2.1",
       "plugins": [
         "gokul-kulkarni.narada"
-      ],
-      "update": {
-        "ref": "v0.2.1",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code, update"
-          }
-        ]
-      }
+      ]
     },
     "gokul-kulkarni/objectlens": {
       "state": "listed",
@@ -2070,19 +2013,10 @@
     },
     "hadisd/markdown-colorize": {
       "state": "listed",
-      "ref": "refs/tags/hadisd/markdown-colorize/1.2.1",
+      "ref": "v1.3.2",
       "plugins": [
         "hadisd.markdown-colorize"
-      ],
-      "update": {
-        "ref": "v1.3.2",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "hadisd/quiet-pastel": {
       "state": "listed",
@@ -2121,19 +2055,10 @@
     },
     "hasanalituran/orca-auto-dark-mode-windows": {
       "state": "listed",
-      "ref": "refs/tags/hasanalituran/orca-auto-dark-mode-windows/0.1.2",
+      "ref": "v0.2.0",
       "plugins": [
         "hasanalituran.toggle-light-dark-theme"
-      ],
-      "update": {
-        "ref": "v0.2.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "hds-vdomingos/orca-github-explorer": {
       "state": "listed",
@@ -2258,13 +2183,10 @@
       ]
     },
     "hseunghwan/orca-coordinator-board": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.10.2",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "hseunghwan.coordinator-board"
       ]
     },
     "hsnils/orca-github-notifications": {
@@ -2299,13 +2221,10 @@
       ]
     },
     "hygorfragas/sftp-bridge": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.3.2",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "hygorfragas.sftp-bridge"
       ]
     },
     "iamfaist/orca-source-control": {
@@ -2351,13 +2270,10 @@
       ]
     },
     "incompletebiped/orca-localdock": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "incompletebiped.localdock"
       ]
     },
     "inody/orca-solarized-dark-theme": {
@@ -2385,13 +2301,10 @@
       ]
     },
     "ishubhoshaha/orca-apple-reminders": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.2.2",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "name"
-        }
+      "plugins": [
+        "ishubhoshaha.apple-reminders"
       ]
     },
     "ivanha-dev/mcp-openproject": {
@@ -2564,13 +2477,10 @@
       ]
     },
     "jiang-xiaoxing/orca-quiet-usage": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.0.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "jiang-xiaoxing.quiet-usage"
       ]
     },
     "jiangwanyutao/orca-claude-theme": {
@@ -2903,33 +2813,27 @@
       ]
     },
     "lifegood-acc/3d-modeler": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.13.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code, content"
-        }
+      "plugins": [
+        "lifegood-acc.3d-modeler"
       ]
     },
     "lifegood-acc/model-viewer-3d": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.37.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code, content, size"
-        }
+      "plugins": [
+        "lifegood-acc.model-viewer-3d"
+      ],
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
       ]
     },
     "lifegood-acc/step-viewer-3d": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.35.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code, size"
-        }
+      "plugins": [
+        "lifegood-acc.step-viewer-3d"
       ]
     },
     "lilykos/orca-design": {
@@ -3036,13 +2940,10 @@
       ]
     },
     "luxiangze/plasmid-viewer": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code, size"
-        }
+      "plugins": [
+        "luxiangze.plasmid-viewer"
       ]
     },
     "m1105/vibeguard": {
@@ -3121,7 +3022,7 @@
     },
     "marciusmcflay/antigravity-usage": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/marciusmcflay/antigravity-usage/0.1.1",
       "plugins": [
         "marciusmcflay.antigravity-usage"
       ]
@@ -3516,13 +3417,10 @@
       ]
     },
     "nanangprasetya/ascii-glyphscape": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "nanangprasetya.ascii-themes"
       ]
     },
     "naqswell/orca-threadbrief": {
@@ -3674,13 +3572,10 @@
       ]
     },
     "noppu-labs/orca-phpantom": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.3.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "noppu-labs.phpantom"
       ]
     },
     "noripi10/orca-expo-themes": {
@@ -4088,19 +3983,10 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/0.7.0",
+      "ref": "v0.7.1",
       "plugins": [
         "rickyking.agent-tasks"
-      ],
-      "update": {
-        "ref": "v0.7.1",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "rickyoliva/keep-awake": {
       "state": "listed",
@@ -4110,20 +3996,10 @@
       ]
     },
     "rizanw/steno-spec": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.6",
-      "reasons": [],
       "plugins": [
-        {
-          "path": "packages/orca",
-          "id": "steno",
-          "reasons": [
-            {
-              "category": "under-review",
-              "detail": "code, size"
-            }
-          ]
-        }
+        "rizanw.steno"
       ]
     },
     "rmrfmybrain/orca-session-tree": {
@@ -4200,19 +4076,10 @@
     },
     "rr235/orca-power-sessions": {
       "state": "listed",
-      "ref": "refs/tags/rr235/orca-power-sessions/0.1.4",
+      "ref": "v0.2.2",
       "plugins": [
         "rr235.power-sessions"
-      ],
-      "update": {
-        "ref": "v0.2.2",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code, update"
-          }
-        ]
-      }
+      ]
     },
     "rr235/orca-task-launcher": {
       "state": "listed",
@@ -4560,13 +4427,10 @@
       ]
     },
     "sheaguev/orca-cursor-dark-theme": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "name"
-        }
+      "plugins": [
+        "sheaguev.cursor-dark-theme"
       ]
     },
     "sheaguev/orca-review-desk": {
@@ -4629,13 +4493,10 @@
       ]
     },
     "simplycreatecode/github-copilot-for-orca-ade": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.3.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "simplycreatecode.copilot-chat-agent"
       ]
     },
     "simplycreatecode/projects-sessions-sidebar": {
@@ -4646,13 +4507,10 @@
       ]
     },
     "singray/doubleshift": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "singray.doubleshift"
       ]
     },
     "sjlee42/seasons": {
@@ -4938,19 +4796,13 @@
     },
     "thanhh2615/datanoa": {
       "state": "listed",
-      "ref": "refs/tags/thanhh2615/datanoa/1.1.2",
+      "ref": "v1.3.0",
       "plugins": [
         "thanhh2615.datanoa"
       ],
-      "update": {
-        "ref": "v1.3.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code, size, update"
-          }
-        ]
-      }
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
+      ]
     },
     "thanhtrung5763/orca-git-graph": {
       "state": "listed",
@@ -5375,13 +5227,10 @@
       ]
     },
     "vukancekic/orca-council": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.5.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "vukancekic.council"
       ]
     },
     "vyacheslav-voloshyn/orca-agent-river": {
@@ -5567,13 +5416,13 @@
       ]
     },
     "wurenrumian/lightowl": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.0.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "name"
-        }
+      "plugins": [
+        "wurenrumian.night-owl-custom"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "x-taqu/orca-japanese": {
