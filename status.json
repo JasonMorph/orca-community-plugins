@@ -817,21 +817,11 @@
         "chandraliuswanto.subagent-graph"
       ]
     },
-    "chantawat741/isometric-pixel-art": {
-      "state": "listed",
-      "ref": "refs/tags/chantawat741/isometric-pixel-art/0.2.0",
-      "plugins": [
-        "chantawat741.pixel-base"
-      ]
-    },
     "chantawatthanyaphattharin/pixel-base": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.2.1",
-      "reasons": [
-        {
-          "category": "identity-hold",
-          "detail": "moved from chantawat741/isometric-pixel-art (chantawat741.pixel-base) to chantawatthanyaphattharin/pixel-base (chantawatthanyaphattharin.pixel-base); new versions paused until a maintainer confirms the move in identity-moves.json"
-        }
+      "plugins": [
+        "chantawatthanyaphattharin.pixel-base"
       ]
     },
     "chilango74/orca-agent-preflight": {
@@ -917,16 +907,6 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
-    "clemencechee/orca-board": {
-      "state": "rejected",
-      "ref": "v0.4.3",
-      "reasons": [
-        {
-          "category": "reserved-name",
-          "detail": "name \"Orca Board\" starts with the word \"Orca\", which is reserved for official plugins: rename it, e.g. \"<Name> for Orca\" (a pun such as \"Orcatopia\" is fine)"
-        }
-      ]
-    },
     "cmdaltctr/orca-plugin-openspec": {
       "state": "listed",
       "ref": "refs/tags/cmdaltctr/orca-plugin-openspec/0.3.2",
@@ -977,6 +957,16 @@
       "ref": "refs/tags/computerhof/orca-merge-review/0.5.0",
       "plugins": [
         "computerhof.merge-review"
+      ]
+    },
+    "contextum-ai/orca-board": {
+      "state": "rejected",
+      "ref": "v0.4.3",
+      "reasons": [
+        {
+          "category": "reserved-name",
+          "detail": "name \"Orca Board\" starts with the word \"Orca\", which is reserved for official plugins: rename it, e.g. \"<Name> for Orca\" (a pun such as \"Orcatopia\" is fine)"
+        }
       ]
     },
     "cplog/trending-for-orca": {
@@ -1129,18 +1119,8 @@
       ]
     },
     "ddoobyddooby/orca-retro-theme": {
-      "state": "rejected",
-      "ref": "v1.0.0",
-      "reasons": [
-        {
-          "category": "identity-hold",
-          "detail": "moved from Ddoobyddooby/orca-window-theme (ddoobyddooby.retro-98-theme) to Ddoobyddooby/orca-retro-theme (ddoobyddooby.retro-98-theme); new versions paused until a maintainer confirms the move in identity-moves.json"
-        }
-      ]
-    },
-    "ddoobyddooby/orca-window-theme": {
       "state": "listed",
-      "ref": "refs/tags/ddoobyddooby/orca-window-theme/0.1.2",
+      "ref": "v1.0.0",
       "plugins": [
         "ddoobyddooby.retro-98-theme"
       ]
@@ -1338,7 +1318,7 @@
     },
     "durumari-cloud/orca-durumari-context": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/durumari-cloud/orca-durumari-context/0.2.0",
       "plugins": [
         "durumari-cloud.durumari-context"
       ]
@@ -2854,7 +2834,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.2.5",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.5",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3141,7 +3121,7 @@
     },
     "marciusmcflay/antigravity-usage": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "marciusmcflay.antigravity-usage"
       ]

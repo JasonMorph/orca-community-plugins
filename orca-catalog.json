@@ -11070,22 +11070,23 @@
       ]
     },
     {
-      "id": "chantawat741.pixel-base",
+      "id": "chantawatthanyaphattharin.pixel-base",
       "ownerId": 75719217,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/chantawat741/isometric-pixel-art/0.2.0"
+        "url": "https://github.com/chantawatthanyaphattharin/pixel-base.git",
+        "ref": "v0.2.1"
       },
       "description": "An isometric pixel-art virtual office for your AI agents. Every agent running in Orca becomes a little office worker: it sits at a desk while it works, raises a ? when it waits for you, shouts ! when it is blocked and wanders to the lounge when it is idle. Click a character to see its profile, focus",
       "categories": [
-        "panels"
+        "panels",
+        "integrations"
       ],
       "releases": [
         {
-          "version": "0.2.0",
-          "commit": "68365a997c7e0ad46645976a3689149eb9b83680",
-          "contentHash": "394adc5484cade1645a72d9e1d52d63fefba14cd1bc180e135b0082948bab7b2",
+          "version": "0.2.1",
+          "commit": "254a1e332b9f17f97e7d8ca332a03bf1331c19b9",
+          "contentHash": "65d195c8b735a4f2d6ef17e6fb65a380cb9e0b8291eccb6803249d82e9dec7fc",
           "execution": "trusted-worker",
           "minimumOrca": "1.4.259",
           "name": "Pixel Base",
@@ -11093,6 +11094,14 @@
             {
               "kind": "panels",
               "name": "Pixel Base"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
             }
           ],
           "capabilities": [
@@ -11103,14 +11112,14 @@
           ],
           "images": {
             "cover": {
-              "path": "assets/chantawat741.pixel-base/0817b21c3df9336a.png",
+              "path": "assets/chantawatthanyaphattharin.pixel-base/afdf6ef39b63f4f5.png",
               "alt": "An isometric pixel-art office with five rooms and small characters working at desks",
-              "sha256": "0817b21c3df9336a7af87f4fa6fe8333f0c3dcf099d89ea47115b9d871b688f6",
+              "sha256": "afdf6ef39b63f4f546d9e8d7995f4fca0951ee93834c232a726b57cdbfc059b2",
               "width": 1300,
               "height": 800
             },
             "icon": {
-              "path": "assets/chantawat741.pixel-base/86ea9883c7f46816.png",
+              "path": "assets/chantawatthanyaphattharin.pixel-base/86ea9883c7f46816.png",
               "alt": "Pixel Base icon",
               "sha256": "86ea9883c7f468166e9aefa61ab172f42b8cd6a2e5e750d6eebdf2771c7b5ff2",
               "width": 256,
@@ -11118,154 +11127,24 @@
             },
             "screenshots": [
               {
-                "path": "assets/chantawat741.pixel-base/0817b21c3df9336a.png",
+                "path": "assets/chantawatthanyaphattharin.pixel-base/afdf6ef39b63f4f5.png",
                 "alt": "The Pixel Base office with simulated agents at their desks",
-                "sha256": "0817b21c3df9336a7af87f4fa6fe8333f0c3dcf099d89ea47115b9d871b688f6",
+                "sha256": "afdf6ef39b63f4f546d9e8d7995f4fca0951ee93834c232a726b57cdbfc059b2",
                 "width": 1300,
                 "height": 800
               },
               {
-                "path": "assets/chantawat741.pixel-base/b94e8c569a7a1f8a.png",
+                "path": "assets/chantawatthanyaphattharin.pixel-base/941b169bce642fec.png",
                 "alt": "A selected character with its profile card open",
-                "sha256": "b94e8c569a7a1f8a9a3cc224d817e97e4dbf60c7f99b1a4e25306671e62623df",
+                "sha256": "941b169bce642fecc2a7e4a8151894b2b0f01fde990c07e81f5fcda232f0492c",
                 "width": 1300,
                 "height": 800
               }
             ]
           },
           "license": "MIT",
-          "repository": "https://github.com/chantawat741/isometric-pixel-art",
-          "updatedAt": "2026-11-27T11:23:01+07:00"
-        },
-        {
-          "version": "0.1.3",
-          "commit": "8b8f15a4752b39d48dad4fbda56638a5814c20c4",
-          "contentHash": "aec4c9e576ca4c246f6ca1c58c4eb8bcf1651df8875b245937d6297327eccb68",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Pixel Base",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Pixel Base"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "workspace:write"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/chantawat741.pixel-base/8eb967df0f12c606.png",
-              "alt": "An isometric pixel-art office with five rooms and small characters working at desks",
-              "sha256": "8eb967df0f12c606a72b45dd089dab63d7e801c229c81eb194382f1c11e76da1",
-              "width": 1300,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/chantawat741.pixel-base/86ea9883c7f46816.png",
-              "alt": "Pixel Base icon",
-              "sha256": "86ea9883c7f468166e9aefa61ab172f42b8cd6a2e5e750d6eebdf2771c7b5ff2",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/chantawat741.pixel-base/8eb967df0f12c606.png",
-                "alt": "The Pixel Base office with simulated agents at their desks",
-                "sha256": "8eb967df0f12c606a72b45dd089dab63d7e801c229c81eb194382f1c11e76da1",
-                "width": 1300,
-                "height": 800
-              },
-              {
-                "path": "assets/chantawat741.pixel-base/c61cdc10bc64758b.png",
-                "alt": "A selected character with its profile card open",
-                "sha256": "c61cdc10bc64758b2ae68a588fec6dcfad2fc20f976d72cc75797d9fb1a0e3e4",
-                "width": 1300,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/chantawat741/isometric-pixel-art",
-          "updatedAt": "2026-11-26T14:11:18+07:00"
-        },
-        {
-          "version": "0.1.2",
-          "commit": "b30ac1da3b7342cf35429608a33ee3da45cd1b7d",
-          "contentHash": "2f4564aafc3ee074f73035b26eefb7681704189d843e91477381481a2039ab8c",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Pixel Base",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Pixel Base"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "workspace:write"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/chantawat741.pixel-base/8eb967df0f12c606.png",
-              "alt": "An isometric pixel-art office with five rooms and small characters working at desks",
-              "sha256": "8eb967df0f12c606a72b45dd089dab63d7e801c229c81eb194382f1c11e76da1",
-              "width": 1300,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/chantawat741.pixel-base/86ea9883c7f46816.png",
-              "alt": "Pixel Base icon",
-              "sha256": "86ea9883c7f468166e9aefa61ab172f42b8cd6a2e5e750d6eebdf2771c7b5ff2",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/chantawat741.pixel-base/8eb967df0f12c606.png",
-                "alt": "The Pixel Base office with simulated agents at their desks",
-                "sha256": "8eb967df0f12c606a72b45dd089dab63d7e801c229c81eb194382f1c11e76da1",
-                "width": 1300,
-                "height": 800
-              },
-              {
-                "path": "assets/chantawat741.pixel-base/c61cdc10bc64758b.png",
-                "alt": "A selected character with its profile card open",
-                "sha256": "c61cdc10bc64758b2ae68a588fec6dcfad2fc20f976d72cc75797d9fb1a0e3e4",
-                "width": 1300,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/chantawat741/isometric-pixel-art",
-          "updatedAt": "2026-11-26T13:38:53+07:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "efc058c77259dc5c1afee38cc8b5efaaa4d908ba",
-          "contentHash": "e50404b3160c175b3b98a3cc1b7fad15ba9d2a2ab74e4b224b26ad92ee50294f",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Pixel Base",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Pixel Base"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "workspace:write"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/chantawat741/isometric-pixel-art",
-          "updatedAt": "2026-11-26T12:11:12+07:00"
+          "repository": "https://github.com/chantawatthanyaphattharin/pixel-base",
+          "updatedAt": "2026-11-27T14:31:41+07:00"
         }
       ]
     },
@@ -16605,16 +16484,81 @@
       "ownerId": 229688200,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ddoobyddooby/orca-window-theme/0.1.2"
+        "url": "https://github.com/Ddoobyddooby/orca-retro-theme.git",
+        "ref": "v1.0.0"
       },
-      "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a black DOS-style terminal and pixel-art file icons. Includes an app theme, a terminal theme and an icon theme.",
+      "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a black retro terminal and pixel-art file icons. Includes an app theme, a terminal theme and an icon theme.",
       "categories": [
         "themes",
         "terminal-themes",
         "icons"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "f2606d7affef4422c1083ed237aab3eec1583ed0",
+          "contentHash": "3e261603ef1a545973cb434197b5c46687a00a7fbd8fb420fdb09797038da677",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Retro 98",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Retro 98"
+            },
+            {
+              "kind": "themes",
+              "name": "Retro 98 (Dark slot)"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Retro 98 Console"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Retro 98 Console (Light slot)"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Retro 98 Icons"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ddoobyddooby.retro-98-theme/dc7cc80a17e7078f.png",
+              "alt": "Retro 98 theme in Orca: light gray panels, yellow folder icons and a black retro terminal",
+              "sha256": "dc7cc80a17e7078fd3844b421d324738632101650d963317aab0c6e0c0747d27",
+              "width": 1280,
+              "height": 667
+            },
+            "icon": {
+              "path": "assets/ddoobyddooby.retro-98-theme/74f9ca1cf8b3bf76.png",
+              "alt": "Retro 98 icon",
+              "sha256": "74f9ca1cf8b3bf76415e1f857a478fafea3659f75d93dbe45a1476108936de2f",
+              "width": 128,
+              "height": 128
+            },
+            "screenshots": [
+              {
+                "path": "assets/ddoobyddooby.retro-98-theme/6d518e086da93535.png",
+                "alt": "Whole Orca screen with the Retro 98 app theme, icon theme and terminal theme",
+                "sha256": "6d518e086da93535cd5069133dbab802f4a6d951bb7650d7a0c5e14e742f77ac",
+                "width": 1905,
+                "height": 993
+              },
+              {
+                "path": "assets/ddoobyddooby.retro-98-theme/856ba797597d0bb2.png",
+                "alt": "File explorer showing Retro 98 pixel folder and file icons",
+                "sha256": "856ba797597d0bb210b1a549956eab6009b30f1675a75295bc3eb68498785809",
+                "width": 1684,
+                "height": 1500
+              }
+            ]
+          },
+          "updatedAt": "2026-11-25T11:22:19+09:00",
+          "license": "MIT",
+          "repository": "https://github.com/Ddoobyddooby/orca-retro-theme"
+        },
         {
           "version": "0.1.2",
           "commit": "ebeb0fdf5357df43f9043a3fa5dd97dc1ddfd9e9",
@@ -21143,8 +21087,8 @@
       "ownerId": 342318185,
       "source": {
         "kind": "git",
-        "url": "https://github.com/durumari-cloud/orca-durumari-context.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/durumari-cloud/orca-durumari-context/0.2.0"
       },
       "description": "Browse and search your Durumari Context from the sidebar: clouds, spaces and documents. Sign in with your Durumari account in the browser.",
       "categories": [
@@ -41308,8 +41252,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.2.5",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.5",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -44379,7 +44323,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/MarciusMcflay/antigravity-usage.git",
-        "ref": "v0.1.0"
+        "ref": "v0.1.1"
       },
       "description": "Mostra a cota de uso do Antigravity no rodapé e em um painel lateral com grupos de modelos e tempo de reset.",
       "categories": [
@@ -44387,6 +44331,34 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "27131f36eeea718a6f890a7c14231b5fc6d16e7a",
+          "contentHash": "a16105cffb4514b8306b52cb79b917c79860a449308da09745554815ec086f2f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Alternar painel de cota do Antigravity"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "▱▱▱▱▱▱ —"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/MarciusMcflay/antigravity-usage",
+          "updatedAt": "2026-11-29T20:52:46-03:00"
+        },
         {
           "version": "0.1.0",
           "commit": "7b7b5c92adee59fe25d2b51a3a7f6700c6445a50",
