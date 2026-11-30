@@ -2792,7 +2792,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.3.2",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.2",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -2858,6 +2858,16 @@
       "ref": "refs/tags/li363920783/orca-tapd-todo/0.3.3",
       "plugins": [
         "li363920783.tapd-todo"
+      ]
+    },
+    "lielinah/orca-pixel-office": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
       ]
     },
     "lifegood-acc/3d-modeler": {
@@ -3043,7 +3053,7 @@
     },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
-      "ref": "v0.3.0",
+      "ref": "v0.3.1",
       "reasons": [
         {
           "category": "binary-files",
@@ -3817,7 +3827,7 @@
     },
     "peterhiroshi-hub/cyber-hq-radar": {
       "state": "listed",
-      "ref": "v0.5.1",
+      "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.1",
       "plugins": [
         "peterhiroshi-hub.cyber-hq-radar"
       ]
