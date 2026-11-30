@@ -904,7 +904,7 @@
     },
     "cnzgray/orca-mattpocock-workflow": {
       "state": "listed",
-      "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.7.0",
+      "ref": "v0.7.1",
       "plugins": [
         "cnzgray.mattpocock-workflow"
       ]
@@ -1665,6 +1665,16 @@
       ],
       "notes": [
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
+    "fatjyc/orca-english-branches": {
+      "state": "rejected",
+      "ref": "v0.2.1",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "fbqweasd/orca-antigravity-usage": {
@@ -2751,7 +2761,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.0",
+      "ref": "v0.3.1",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3590,7 +3600,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "v0.3.2",
+      "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.2",
       "plugins": [
         "noppu-labs.phpantom"
       ]

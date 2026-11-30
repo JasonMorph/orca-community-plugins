@@ -13504,8 +13504,8 @@
       "ownerId": 5411281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.7.0"
+        "url": "https://github.com/cnzgray/orca-mattpocock-workflow.git",
+        "ref": "v0.7.1"
       },
       "description": "Matt Pocock workflow panel: ticket triage, backlog overview, environment checks, one-click prompt copy, and Orca worktree creation.",
       "categories": [
@@ -13514,6 +13514,43 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.7.1",
+          "commit": "ab7845d505fdcfb0ecfe3c1fea697b795ec963d4",
+          "contentHash": "c60414f27c92bd6ba337f95966c6aa076cbe3ed8b973eff69a30ab7b6c10d8ac",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "MattWorkflow",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "MattWorkflow"
+            },
+            {
+              "kind": "commands",
+              "name": "MattWorkflow: Refresh tickets"
+            },
+            {
+              "kind": "commands",
+              "name": "MattWorkflow: Open current workspace in Orca"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
+          "updatedAt": "2026-11-30T12:27:58+08:00"
+        },
         {
           "version": "0.7.0",
           "commit": "628d54c8f9f591b9c0f92bb05f263d8b659812fd",
@@ -13661,43 +13698,6 @@
           "license": "MIT",
           "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
           "updatedAt": "2026-11-25T12:27:34+08:00"
-        },
-        {
-          "version": "0.4.0",
-          "commit": "15409d081890c0c7a871341170c54487deb055eb",
-          "contentHash": "233c1dcaa769b42e9e726600eb4f6451687ca786e1ac3ca93814a69ede92a674",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "MattWorkflow",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "MattWorkflow"
-            },
-            {
-              "kind": "commands",
-              "name": "MattWorkflow: Refresh tickets"
-            },
-            {
-              "kind": "commands",
-              "name": "MattWorkflow: Open current workspace in Orca"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "storage:own",
-            "settings:own",
-            "notifications:show",
-            "agent:read"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
-          "updatedAt": "2026-11-25T10:42:45+08:00"
         }
       ]
     },
@@ -42487,8 +42487,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.0",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.1",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -42496,6 +42496,27 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "70a470ed4059db8f50787a71b7f723fc288cb93e",
+          "contentHash": "ce4ff3682e826fcdbcb2a3c80fc2d52b87517b3687ea5c806e871456a26ad7ab",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-11-30T13:22:25+09:00"
+        },
         {
           "version": "0.3.0",
           "commit": "6f93d9a2e987f19bb3bd47ce8ab8990345b829de",
@@ -54013,8 +54034,8 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/noppu-labs/orca-phpantom.git",
-        "ref": "v0.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.2"
       },
       "description": "Errors as you type, completion, go to definition and quick fixes for PHP. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [
