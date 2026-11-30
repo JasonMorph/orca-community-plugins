@@ -796,7 +796,7 @@
     },
     "chantawatthanyaphattharin/pixel-base": {
       "state": "listed",
-      "ref": "v0.2.2",
+      "ref": "refs/tags/chantawatthanyaphattharin/pixel-base/0.2.2",
       "plugins": [
         "chantawatthanyaphattharin.pixel-base"
       ]
@@ -1088,7 +1088,7 @@
     },
     "ddoobyddooby/orca-retro-theme": {
       "state": "listed",
-      "ref": "v1.1.0",
+      "ref": "refs/tags/ddoobyddooby/orca-retro-theme/1.1.0",
       "plugins": [
         "ddoobyddooby.retro-98-theme"
       ]
@@ -2182,6 +2182,13 @@
         "hilbana.hilbana"
       ]
     },
+    "hlhr202/orca-argocd": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "hlhr202.argocd"
+      ]
+    },
     "hlhr202/orca-carbon-indigo": {
       "state": "listed",
       "ref": "refs/tags/hlhr202/orca-carbon-indigo/1.0.0",
@@ -3187,7 +3194,7 @@
     },
     "mingi6292/orca-emulator-panel": {
       "state": "listed",
-      "ref": "refs/tags/mingi6292/orca-emulator-panel/0.4.5",
+      "ref": "v0.4.6",
       "plugins": [
         "mingi6292.emulator-panel"
       ]
@@ -3613,7 +3620,16 @@
       "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.2",
       "plugins": [
         "noppu-labs.phpantom"
-      ]
+      ],
+      "update": {
+        "ref": "v0.3.3",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "noripi10/orca-expo-themes": {
       "state": "listed",

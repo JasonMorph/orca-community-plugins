@@ -3827,6 +3827,12 @@
     "repoId": 1451666508,
     "firstSeen": "2026-11-10T07:39:33.466Z"
   },
+  "hlhr202.argocd@1.0.0": {
+    "commit": "88cf457ca71efa0adf98744f27d5723b55609003",
+    "contentHash": "6fbcef89c2856270418ab959eb0c72e9432cd1954d3f70f3a1ae0f55065a872e",
+    "repoId": 1477425347,
+    "firstSeen": "2026-11-30T06:35:29.513Z"
+  },
   "hlhr202.carbon-indigo@1.0.0": {
     "commit": "e27ac33251b61b569c2b2613a164814339e2f718",
     "contentHash": "a136b7675bbf7af0b6af57a2e4532d5fc24253552c1831283a900b4d33ee04fe",
@@ -5314,6 +5320,12 @@
     "contentHash": "6c4482a75166e8a1b83fe02270df875d9f6f103b24a04e48d3f73953d8438374",
     "repoId": 1476425577,
     "firstSeen": "2026-11-30T03:22:38.103Z"
+  },
+  "mingi6292.emulator-panel@0.4.6": {
+    "commit": "40c04679cf43e34f51ef7d6d82c90e224069329b",
+    "contentHash": "acb10d809a7a3c37f48f48610ebca1fddb88a180ed9d1a495d4a17d4fe28978c",
+    "repoId": 1476425577,
+    "firstSeen": "2026-11-30T06:35:29.513Z"
   },
   "miragon.bpmn-modeler@0.1.1": {
     "commit": "dd61650e7e6e78574fcc2dd3e3649e4be46b2c0d",

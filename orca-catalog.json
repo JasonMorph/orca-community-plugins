@@ -11447,8 +11447,8 @@
       "ownerId": 75719217,
       "source": {
         "kind": "git",
-        "url": "https://github.com/chantawatthanyaphattharin/pixel-base.git",
-        "ref": "v0.2.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/chantawatthanyaphattharin/pixel-base/0.2.2"
       },
       "description": "An isometric pixel-art virtual office for your AI agents. Every agent running in Orca becomes a little office worker: it sits at a desk while it works, raises a ? when it waits for you, shouts ! when it is blocked and wanders to the lounge when it is idle. Click a character to see its profile, focus",
       "categories": [
@@ -16984,8 +16984,8 @@
       "ownerId": 229688200,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ddoobyddooby/orca-retro-theme.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ddoobyddooby/orca-retro-theme/1.1.0"
       },
       "description": "A retro 90s desktop look for Orca: silver panels, navy highlights, a teal night variant, a classic blue-editor variant, a black retro terminal and pixel-art file icons.",
       "categories": [
@@ -33611,6 +33611,99 @@
       ]
     },
     {
+      "id": "hlhr202.argocd",
+      "ownerId": 2355528,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hlhr202/orca-argocd.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Manage Argo CD applications, resource trees, logs, watches, and all 13 official Argo CD services directly from Orca.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "88cf457ca71efa0adf98744f27d5723b55609003",
+          "contentHash": "6fbcef89c2856270418ab959eb0c72e9432cd1954d3f70f3a1ae0f55065a872e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Argo CD",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Argo CD"
+            },
+            {
+              "kind": "commands",
+              "name": "Argo CD: Refresh Applications"
+            },
+            {
+              "kind": "commands",
+              "name": "Argo CD: Toggle Read-Only Mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Argo CD: Clear Query Cache"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Argo CD"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hlhr202.argocd/6057394b0a7ef790.png",
+              "alt": "Orca Argo CD dark theme showing the high-density application list, hierarchical resource tree, and syntax-highlighted YAML manifest inspector",
+              "sha256": "6057394b0a7ef790724c3c83ad041918069967653f82d4b45e17226b69041582",
+              "width": 1920,
+              "height": 1080
+            },
+            "screenshots": [
+              {
+                "path": "assets/hlhr202.argocd/609c6f5fc79591e8.png",
+                "alt": "Orca Argo CD dark theme showing collapsible resource diff cards with YAML syntax highlighting and hunk statistics",
+                "sha256": "609c6f5fc79591e88ebe48b92e66fe3cbe673c9208f85fc35503df7ed4279d4f",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.argocd/a3ca8525e9a2ff52.png",
+                "alt": "Orca Argo CD dark theme showing the Management workspace with Accounts and interactive RBAC CanI inspector",
+                "sha256": "a3ca8525e9a2ff52406e9de35e1eeda2e23755d886ef194c03490e9cc9434309",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.argocd/e678ced4c5298aab.png",
+                "alt": "Orca Argo CD light theme showing the application list, nested resource tree, and YAML manifest inspector",
+                "sha256": "e678ced4c5298aabc99188a35d2469374268c733407ebcfaa803c6518ee874ea",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "path": "assets/hlhr202.argocd/c7f3249f11a0871b.png",
+                "alt": "Orca Argo CD light theme showing side-by-side YAML diff cards with syntax highlighting",
+                "sha256": "c7f3249f11a0871b59945a8217da99da1b742664ee3c306c54dd599bdf24394c",
+                "width": 1920,
+                "height": 1080
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hlhr202/orca-argocd",
+          "updatedAt": "2026-11-29T21:52:27-08:00"
+        }
+      ]
+    },
+    {
       "id": "hlhr202.carbon-indigo",
       "ownerId": 2355528,
       "source": {
@@ -47967,14 +48060,34 @@
       "ownerId": 45776453,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mingi6292/orca-emulator-panel/0.4.5"
+        "url": "https://github.com/mingi6292/orca-emulator-panel.git",
+        "ref": "v0.4.6"
       },
       "description": "사이드바에서 Android 에뮬레이터를 켜고 끄는 패널 (Windows 전용). Android SDK와 AVD가 필요하다.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.6",
+          "commit": "40c04679cf43e34f51ef7d6d82c90e224069329b",
+          "contentHash": "acb10d809a7a3c37f48f48610ebca1fddb88a180ed9d1a495d4a17d4fe28978c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "에뮬레이터",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "에뮬레이터"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/mingi6292/orca-emulator-panel",
+          "updatedAt": "2026-11-30T15:06:53+09:00"
+        },
         {
           "version": "0.4.5",
           "commit": "079f6de4f61ce4fada7ed23ff588cf2809ce8b1a",

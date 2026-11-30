@@ -1418,6 +1418,12 @@
     "repository": "hilbana/orca-plugin",
     "firstSeen": "2026-11-09T18:40:05.940Z"
   },
+  "hlhr202.argocd": {
+    "repoId": 1477425347,
+    "ownerId": 2355528,
+    "repository": "hlhr202/orca-argocd",
+    "firstSeen": "2026-11-30T06:35:29.513Z"
+  },
   "hlhr202.carbon-indigo": {
     "repoId": 1476651777,
     "ownerId": 2355528,

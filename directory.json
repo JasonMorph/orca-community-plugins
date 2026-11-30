@@ -1360,6 +1360,11 @@
       "stats": null
     },
     {
+      "id": "hlhr202.argocd",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "hlhr202.carbon-indigo",
       "stars": 0,
       "stats": null
@@ -2032,7 +2037,7 @@
     },
     {
       "id": "noppu-labs.phpantom",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
