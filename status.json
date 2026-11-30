@@ -2004,6 +2004,13 @@
         }
       ]
     },
+    "gyach/orca-deepseek-balance": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "gyach.deepseek-balance"
+      ]
+    },
     "gyj99/agy-cache-monitor": {
       "state": "rejected",
       "ref": null,
@@ -3053,11 +3060,11 @@
     },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
-      "ref": "v0.3.1",
+      "ref": "v0.3.2",
       "reasons": [
         {
-          "category": "binary-files",
-          "detail": "bundles binary files (assets/doubao-acp-shim.exe)"
+          "category": "under-review",
+          "detail": "code"
         }
       ]
     },

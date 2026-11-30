@@ -31793,6 +31793,69 @@
       ]
     },
     {
+      "id": "gyach.deepseek-balance",
+      "ownerId": 9217872,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/gyach/orca-deepseek-balance.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Your DeepSeek API balance in Orca's status bar: topped-up and granted split, low-balance warning, and a panel with a refresh button.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
+          "contentHash": "991730a90a9c681ed162847c60d8d19cda5c83bd1b748a753e97a69898ced02a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "DeepSeek Balance",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "DeepSeek Balance"
+            },
+            {
+              "kind": "commands",
+              "name": "DeepSeek: Refresh Balance"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "DeepSeek"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/gyach.deepseek-balance/0e4cbea673164200.png",
+              "alt": "The DeepSeek Balance panel in Orca showing a $19.60 balance with its topped-up and granted split, and the $19.60 status bar item.",
+              "sha256": "0e4cbea6731642005159892033e9093e8dda2463b2c9cfe2cbb35a7acf4332c9",
+              "width": 1440,
+              "height": 900
+            },
+            "icon": {
+              "path": "assets/gyach.deepseek-balance/5a3e924c65f21d38.png",
+              "alt": "DeepSeek Balance icon",
+              "sha256": "5a3e924c65f21d3822f348cbef784c3f6534bd367b6c74b635240c3d26c51fb6",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/gyach/orca-deepseek-balance",
+          "updatedAt": "2026-11-30T11:32:07+03:00"
+        }
+      ]
+    },
+    {
       "id": "gzimbron.svelte-syntax",
       "ownerId": 7065779,
       "source": {

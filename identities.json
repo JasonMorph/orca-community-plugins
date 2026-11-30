@@ -1322,6 +1322,12 @@
     "repository": "gusainhimanshu/orca-control-room-plugin",
     "firstSeen": "2026-11-25T07:19:09.106Z"
   },
+  "gyach.deepseek-balance": {
+    "repoId": 1477577926,
+    "ownerId": 9217872,
+    "repository": "gyach/orca-deepseek-balance",
+    "firstSeen": "2026-11-30T08:43:58.820Z"
+  },
   "gzimbron.svelte-syntax": {
     "repoId": 1443718470,
     "ownerId": 7065779,
