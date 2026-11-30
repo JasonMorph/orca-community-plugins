@@ -161,7 +161,7 @@
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2174 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2172 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "albuquerquesz/orca-github-dark-theme": {
@@ -3267,7 +3267,7 @@
     },
     "mnm-matin/threadex": {
       "state": "rejected",
-      "ref": "v0.20.3",
+      "ref": "v0.21.0",
       "reasons": [
         {
           "category": "under-review",
@@ -3500,7 +3500,7 @@
         "ngxuancam.backlog-tasks"
       ],
       "update": {
-        "ref": "v0.3.15",
+        "ref": "v0.3.16",
         "reasons": [
           {
             "category": "under-review",
@@ -3629,7 +3629,7 @@
         "olegoliyar-cmd.oliyar-uk"
       ],
       "notes": [
-        "contributes.languagePacks \"uk\" (uk.json): 2383 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"uk\" (uk.json): 2381 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "omar227/orca-peon-ping": {
@@ -4648,7 +4648,7 @@
     },
     "spscream/orca-fairway": {
       "state": "listed",
-      "ref": "refs/tags/spscream/orca-fairway/0.9.1",
+      "ref": "v0.9.2",
       "plugins": [
         "spscream.fairway"
       ]
@@ -5442,7 +5442,7 @@
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 1622 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 1620 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/xclas721-theme": {
