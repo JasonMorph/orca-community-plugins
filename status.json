@@ -2006,7 +2006,7 @@
     },
     "gyach/orca-deepseek-balance": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/gyach/orca-deepseek-balance/1.0.0",
       "plugins": [
         "gyach.deepseek-balance"
       ]
@@ -2795,7 +2795,8 @@
       "ref": "refs/tags/lamtuanvu/cv-hub-orca-plugin/0.6.2",
       "plugins": [
         "lamtuanvu.cv-hub"
-      ]
+      ],
+      "sourceUnavailable": true
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
@@ -2868,13 +2869,13 @@
       ]
     },
     "lielinah/orca-pixel-office": {
-      "state": "rejected",
-      "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "lielinah.pixel-office"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "lifegood-acc/3d-modeler": {
@@ -3658,7 +3659,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.3",
+      "ref": "v0.4.0",
       "plugins": [
         "noppu-labs.phpantom"
       ]
@@ -3893,7 +3894,7 @@
     },
     "plozmun/orca-redmine": {
       "state": "listed",
-      "ref": "refs/tags/plozmun/orca-redmine/0.3.1",
+      "ref": "v0.3.2",
       "plugins": [
         "plozmun.redmine-tasks"
       ]
@@ -3966,6 +3967,16 @@
       "ref": "refs/tags/qobyn/s-git-extension/s-git/0.0.8",
       "plugins": [
         "qobyn.s-git"
+      ]
+    },
+    "quddlr9015/ai-token-ranking": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "quddlr9015.ai-token-ranking"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "quocnt85/orca-better-tasks": {

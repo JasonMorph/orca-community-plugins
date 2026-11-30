@@ -31797,8 +31797,8 @@
       "ownerId": 9217872,
       "source": {
         "kind": "git",
-        "url": "https://github.com/gyach/orca-deepseek-balance.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/gyach/orca-deepseek-balance/1.0.0"
       },
       "description": "Your DeepSeek API balance in Orca's status bar: topped-up and granted split, low-balance warning, and a panel with a refresh button.",
       "categories": [
@@ -42917,7 +42917,8 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/lamtuanvu/cv-hub-orca-plugin",
-          "updatedAt": "2026-11-26T01:57:32Z"
+          "updatedAt": "2026-11-26T01:57:32Z",
+          "sourceUnavailable": true
         },
         {
           "version": "0.6.1",
@@ -42961,7 +42962,8 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/lamtuanvu/cv-hub-orca-plugin",
-          "updatedAt": "2026-11-23T08:26:39Z"
+          "updatedAt": "2026-11-23T08:26:39Z",
+          "sourceUnavailable": true
         }
       ]
     },
@@ -44290,6 +44292,52 @@
           "license": "MIT",
           "repository": "https://github.com/li363920783/orca-tapd-todo",
           "updatedAt": "2026-11-26T17:15:09+08:00"
+        }
+      ]
+    },
+    {
+      "id": "lielinah.pixel-office",
+      "ownerId": 98141404,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/LielinaH/orca-pixel-office.git",
+        "ref": "v0.1.1"
+      },
+      "description": "A pixel-art office where every Orca agent is a character and every project gets a room, with account badges and a usage limits board.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "fcb5328fe00681f3adb219423966e822e7fb966e",
+          "contentHash": "da1c06d81b89571d51383ebf57dc8ea0812affb3b3e330d2bfb45fbecabaef14",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Pixel Office",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pixel Office"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/LielinaH/orca-pixel-office",
+          "updatedAt": "2026-11-30T12:22:45+03:00"
         }
       ]
     },
@@ -54562,15 +54610,148 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.3"
+        "url": "https://github.com/noppu-labs/orca-phpantom.git",
+        "ref": "v0.4.0"
       },
-      "description": "Errors as you type, completion, go to definition and quick fixes for PHP. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
+      "description": "Syntax highlighting, context and quick fixes on hover, completion and errors as you type, and go to definition for PHP and Blade. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [
         "commands",
         "languages"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "435b8799928fda237030750489749ed664a54d17",
+          "contentHash": "8583cddf71a8644db7b6a97b954dd33c8d6b5b3ec7edfe2bbc849a4737924a58",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "PHP, Laravel, Symfony, WP",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "PHPantom: Show status"
+            },
+            {
+              "kind": "commands",
+              "name": "PHPantom: Restart language servers"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Blade",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML tags (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "CSS (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JavaScript (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JSON (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "SQL (in Blade)"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".php, .module, .install, .theme, .profile, .inc, .engine"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "PHPantom"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "editorFileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/noppu-labs.phpantom/1268874510b50dbe.png",
+              "alt": "PHP Support: a Laravel controller in the editor, with a hover showing a model scope's description and return type",
+              "sha256": "1268874510b50dbe7a41626508c4b553e7a66e8391141fdb750f07fad8d1952f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/noppu-labs.phpantom/12315c8ed83f15ec.png",
+              "alt": "PHP, Laravel, Symfony, WP icon",
+              "sha256": "12315c8ed83f15ec62bb161f0060c416db55c099616ef98e2d561e574a5f35a1",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/noppu-labs.phpantom/4555d39d47db0588.png",
+                "alt": "Completion list after $product-> in a Laravel controller, listing the Product model's properties with their types",
+                "sha256": "4555d39d47db0588a2e3a2f9e3d06f378ebaa5d9a33776d9a04360ed02f49c87",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/202807932f9e16af.png",
+                "alt": "Hover over a call to the available() scope, showing its description and its return type, Builder<Product>",
+                "sha256": "202807932f9e16af3ac83fbd3ba0e0c24cdb2346d9ecd584e0da0fc4d59f4fc9",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/a060eafb9e02aaa5.png",
+                "alt": "Peek view opened from a Blade template, showing the formattedPrice() method of the Product model",
+                "sha256": "a060eafb9e02aaa5db2e0a2f8b3cbf52b5cf2785276fc19d6dbde34b6e80207c",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/1bae91e982fec5ea.png",
+                "alt": "A PHP class with a misspelled method and an unknown class underlined, and parameter names shown as inlay hints",
+                "sha256": "1bae91e982fec5eaad876f3a9ee3f1ab592d0a9b5cfd6eb8b0df767ed382565b",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/noppu-labs/orca-phpantom",
+          "updatedAt": "2026-11-30T17:06:52+08:00"
+        },
         {
           "version": "0.3.3",
           "commit": "9a645d10245d2f778ed6564862259e31f66ac51f",
@@ -59384,8 +59565,8 @@
       "ownerId": 879675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/plozmun/orca-redmine/0.3.1"
+        "url": "https://github.com/plozmun/orca-redmine.git",
+        "ref": "v0.3.2"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
       "categories": [
@@ -59394,6 +59575,87 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.2",
+          "commit": "3153a5c40078399a290b8a866d043077ad690479",
+          "contentHash": "b65fe81298e77dc0a9e92a607a0223e897c8bc260358d3aa8b70af3ae260d42e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Redmine",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Redmine"
+            },
+            {
+              "kind": "commands",
+              "name": "Redmine: my open tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Redmine: open panel"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "workspace.create.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "open-tasks"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "notifications:show",
+            "storage:own",
+            "agent:launch",
+            "workspace:create",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/plozmun.redmine-tasks/8bd45c8b326b36c0.png",
+              "alt": "The Redmine logo on a white tile beside the title “Redmine for Orca” and the tagline “Your Redmine tasks, tied to workspaces and agents.”",
+              "sha256": "8bd45c8b326b36c098c6f38ba2f3857e0ccf22df8a2103827cd1ff9564750960",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/plozmun.redmine-tasks/58788fb1ad327929.png",
+              "alt": "Redmine icon",
+              "sha256": "58788fb1ad3279293eea337e4a32eac742bf7c49c78dc695a8d95f22d1ec1b78",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/plozmun/orca-redmine",
+          "updatedAt": "2026-11-30T10:06:24+01:00"
+        },
         {
           "version": "0.3.1",
           "commit": "253a27f1945c262d3c6dce4fb967e1234eb85e9e",
@@ -59713,49 +59975,6 @@
           "license": "MIT",
           "repository": "https://github.com/plozmun/orca-redmine",
           "updatedAt": "2026-11-12T15:11:23+01:00"
-        },
-        {
-          "version": "0.1.8",
-          "commit": "092bad4d5a1055cf81cca87e8f6c915a049e400e",
-          "contentHash": "3cb6bb6455899b68488a043d0f767ddfb12f2c40100de1fe5acc8d1dcff9eae3",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.246",
-          "name": "Redmine",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Redmine"
-            },
-            {
-              "kind": "commands",
-              "name": "Redmine: my open tasks"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own",
-            "workspace:read",
-            "terminal:send"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/plozmun.redmine-tasks/8bd45c8b326b36c0.png",
-              "alt": "The Redmine logo on a white tile beside the title “Redmine for Orca” and the tagline “Your Redmine tasks, tied to workspaces and agents.”",
-              "sha256": "8bd45c8b326b36c098c6f38ba2f3857e0ccf22df8a2103827cd1ff9564750960",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/plozmun.redmine-tasks/58788fb1ad327929.png",
-              "alt": "Redmine icon",
-              "sha256": "58788fb1ad3279293eea337e4a32eac742bf7c49c78dc695a8d95f22d1ec1b78",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/plozmun/orca-redmine",
-          "updatedAt": "2026-11-10T08:47:21+01:00"
         }
       ]
     },
@@ -60182,6 +60401,91 @@
           "license": "PolyForm-Shield-1.0.0",
           "repository": "https://github.com/QOBYN/s-git-extension",
           "updatedAt": "2026-11-23T16:35:09+07:00"
+        }
+      ]
+    },
+    {
+      "id": "quddlr9015.ai-token-ranking",
+      "ownerId": 68423627,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/quddlr9015/ai-token-ranking.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Token usage, cost and leaderboards for every AI you code with (Claude, GPT, Gemini, Grok, DeepSeek, Qwen and more), by person and by country on a world map. Reads Claude Code, Codex, OpenCode, Gemini CLI and Qwen Code logs.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "2f00c08e60fd2728945ff09098c6b2bba630598f",
+          "contentHash": "8e9aae8256e879a6f8820091a622304ce8e814a0a39050d08c63f70f12813044",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "AI Token Ranking",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AI Token Ranking"
+            },
+            {
+              "kind": "commands",
+              "name": "AI Token Ranking: Refresh usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "…"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/quddlr9015.ai-token-ranking/bb8cf055124b5f04.png",
+              "alt": "AI Token Ranking: usage by AI and a world map of usage by country",
+              "sha256": "bb8cf055124b5f0416465fecd28c1fa72c6e50a0b7532267b0557de1b6069714",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/quddlr9015.ai-token-ranking/a57f599c1471f6bf.png",
+              "alt": "AI Token Ranking icon",
+              "sha256": "a57f599c1471f6bf7d62fe1e3fde2950bd2f8fce3490a58670a27d79f75ea408",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/5d20d6a60c2e416f.png",
+                "alt": "Usage tab with cost, a 30-day chart by AI, the AI mix and top models",
+                "sha256": "5d20d6a60c2e416f5115d52cbc929e57ce5643511f871649c77825fecd4ad861",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/4c53a32973d5dab1.png",
+                "alt": "Leaderboard with a podium, rank changes and the gap to the person above",
+                "sha256": "4c53a32973d5dab102915b0e79f57e1c50239b632ba1a3038a6f5698e7e3fbd3",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/quddlr9015.ai-token-ranking/bc6fe20d6d23a552.png",
+                "alt": "World map coloured by each country's top AI, with the country ranking",
+                "sha256": "bc6fe20d6d23a552bc70195ab3a090ff5e8e2636018523e38751a68edac140dd",
+                "width": 1920,
+                "height": 1200
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/quddlr9015/ai-token-ranking",
+          "updatedAt": "2026-11-30T18:14:42+09:00"
         }
       ]
     },
