@@ -5568,14 +5568,47 @@
       "ownerId": 73999996,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/arvinho2020/bot-todo-md/0.1.0"
+        "url": "https://github.com/ArvinHo2020/bot-todo-md.git",
+        "ref": "v0.1.1"
       },
       "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
       "categories": [
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "f96cbd43c0d740ea277f8e334cc7203d557d93bc",
+          "contentHash": "55a9d6eb25f9e3fe3d9c90f1a67613985cd742260cf24724b212ef56eacc72c2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Todo Markdown",
+          "contributes": [
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Todo",
+              "detail": ".todo.md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Bot todo list (.todo.md)",
+              "detail": ".todo.md"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ArvinHo2020/bot-todo-md",
+          "updatedAt": "2026-11-30T23:54:52+08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "ead7e1f7fad92207b12817a88f841c07a974c9b8",
@@ -25701,8 +25734,8 @@
       "ownerId": 2476006,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evgarct/orca-doop-canvas/0.1.2"
+        "url": "https://github.com/evgarct/orca-doop-canvas.git",
+        "ref": "v0.1.3"
       },
       "description": "AI-native HTML/CSS design canvas for every Orca project (Doop Cloud or Self-hosted). Open live in right split and auto-connect Codex, Claude Code & Antigravity.",
       "categories": [
@@ -25711,6 +25744,102 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "ca672831e6dbc66fa1043db075f832cce924e07a",
+          "contentHash": "d50104721567457653f326389e6e33e31ed488781841a04e003b8317dbb6e646",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Doop Design",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Doop Design"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Open Project Canvas in Right Split"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Create Canvas for Current Project"
+            },
+            {
+              "kind": "commands",
+              "name": "Doop: Connect Codex, Claude Code & Antigravity"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Doop"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "doop",
+              "detail": "node -e Promise.all([import('node:os'),import('node:path'),import('node:url')]).then(([{homedir},{join},{pathToFileURL}])=>import(pathToFileURL(join(homedir(),…"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evgarct.doop-canvas/ec625908f8682f48.png",
+              "alt": "Doop Design for Orca showing the right-sidebar panel alongside a live multiplayer Doop canvas with mobile app screens and active AI agent cursors",
+              "sha256": "ec625908f8682f4853584d3c915d7269b7f51e81b0dd4ff3b6333838eb13c33e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/evgarct.doop-canvas/529bac80571a2364.png",
+              "alt": "Doop Design icon",
+              "sha256": "529bac80571a2364179f499d8275d6899811f3e6980244fddd0d9306337e3b6e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/evgarct.doop-canvas/05b11e36a9cbe22d.png",
+                "alt": "Orca workspace in dark mode with Claude Code designing live on a project's Doop canvas in the right split",
+                "sha256": "05b11e36a9cbe22d7696af11055a3f527a510af38979f88abd405ddcfa70b9ff",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/65da2b226bc702b4.png",
+                "alt": "Orca workspace in light mode with Codex editing frames on the linked Doop canvas beside code",
+                "sha256": "65da2b226bc702b4fa149cec9390ef1aa867afd2f5faa2d79710c9714cdeb185",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/evgarct.doop-canvas/36b87ec34b5b82d1.png",
+                "alt": "Three-step overview of Doop in Orca: one-click connect, real HTML/CSS frames with design tokens, and multiplayer MCP sync for agents",
+                "sha256": "36b87ec34b5b82d1c28a0ceccbf190a0b78f5f7d780370f2fca865bb4a614f89",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evgarct/orca-doop-canvas",
+          "updatedAt": "2026-11-30T17:07:34+01:00"
+        },
         {
           "version": "0.1.2",
           "commit": "07741aaad193fc986263f387d6df97effc8db88c",
@@ -27703,7 +27832,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/favasconcelos/ftools-orca-pod.git",
-        "ref": "v1.0.0"
+        "ref": "v1.1.0"
       },
       "description": "A right-sidebar dashboard of every running agent: see what needs you, what is running and what is done, and jump to it in one click.",
       "categories": [
@@ -27712,6 +27841,97 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "d6d9b82a48801c7c77bfa686b3d763f6e35434c0",
+          "contentHash": "ce61142bcb2b3d206a38672e2118311547b6095246ba1ad6154494056a8888a8",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Pod",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pod"
+            },
+            {
+              "kind": "commands",
+              "name": "Toggle right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "settings:own",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/favasconcelos.pod/ddedf8a58cef2099.png",
+              "alt": "The Pod panel in Orca's right sidebar, listing agents grouped as Needs you, Running and Done, next to the ftools mark and the name pod.",
+              "sha256": "ddedf8a58cef20998e0f5e06232e3612c5cf7b1c957e80b7823572b4ee06bc63",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/favasconcelos.pod/2338e14c8093cdab.png",
+              "alt": "Pod icon",
+              "sha256": "2338e14c8093cdabcadb48bc7fbc8e2eea4bd453683471f5d33b26dc7c2cd1e3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/favasconcelos.pod/33d0c2f95739c7f8.png",
+                "alt": "The Pod panel with seven agents grouped as Needs you, Running and Done, each cluster under its project name.",
+                "sha256": "33d0c2f95739c7f80a3f6696a2e2bec294e45f9201e183f6baf0b494ac1f7932",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/64e6d414621d27f9.png",
+                "alt": "The Pod panel on the Needs you tab, showing one blocked and one waiting agent.",
+                "sha256": "64e6d414621d27f9fccedf536d7d3d56d58638acb973bc233bd33d73fbf157bf",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/4f7448817065fb9c.png",
+                "alt": "The Pod panel in Orca's light theme with all agents listed.",
+                "sha256": "4f7448817065fb9c298683c20b0a9248a94146b9094df86b1e0079d51691491c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/favasconcelos.pod/736b135b739a8bbd.png",
+                "alt": "The Pod panel on the Running tab, showing three working agents grouped by project.",
+                "sha256": "736b135b739a8bbdd548e1d17a9120694d5afeee192bee6b869936d3c7460d9b",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-11-30T16:29:03+01:00",
+          "license": "MIT",
+          "repository": "https://github.com/favasconcelos/ftools-orca-pod"
+        },
         {
           "version": "1.0.0",
           "commit": "6ab1bebd9b0bc8bc1ed2c7d5f4f75030beb29127",
@@ -31926,16 +32146,72 @@
       "ownerId": 3341820,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/gusainhimanshu/orca-control-room-plugin/0.10.2"
+        "url": "https://github.com/gusainhimanshu/orca-control-room-plugin.git",
+        "ref": "v0.12.1"
       },
       "description": "Control room: who hands work to whom, what waits on you (decision gates answered after a confirm), every agent by product, each product's pull requests and CI, pings of the sites you list, and a full-page Dashboard of keys.",
       "categories": [
         "panels",
-        "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.12.1",
+          "commit": "c7b8b6fb110bb8887d005daad1d93881addcf592",
+          "contentHash": "84b6257c0fa10172f81473c4179c2a12801c8c91a32a39beb2f3169fe213b726",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Control Room",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Control Room"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Control Room",
+              "detail": ".crdeck"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Control Room dashboard",
+              "detail": ".crdeck"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Control Room"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "notifications:show",
+            "storage:own",
+            "settings:own"
+          ],
+          "fileTypes": [
+            "crdeck"
+          ],
+          "editorFileTypes": [
+            "crdeck"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/gusainhimanshu/orca-control-room-plugin",
+          "updatedAt": "2026-11-29T19:50:22+05:30"
+        },
         {
           "version": "0.10.2",
           "commit": "0909694237d48889562e5d160ec6422b0646eee2",
@@ -58822,8 +59098,8 @@
       "ownerId": 361849047,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.1"
+        "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
+        "ref": "v0.5.2"
       },
       "description": "All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export.",
       "categories": [
@@ -58832,6 +59108,82 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.2",
+          "commit": "e3c6b9fabc426d9acb1d6b2146cde823024a0523",
+          "contentHash": "d351e2fd6ed9dfa1bdedb1176dc6da744478a2a8947b62e009ba03cbfa5f9fbc",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Cyber HQ Radar",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Cyber HQ Radar"
+            },
+            {
+              "kind": "commands",
+              "name": "Cyber HQ: Refresh Fleet Radar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "HQ · Booting"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
+              "alt": "Cyber HQ Radar dashboard showing live Orca Bots, 5 AI engine icons, animated mesh conduits, and host CPU/RAM/Disk/GPU gauges",
+              "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/db40659ec2b4af70.png",
+              "alt": "Cyber HQ Radar icon",
+              "sha256": "db40659ec2b4af703284fc94c0dedbcef6ee673646b2263c1664faddb9c69f45",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
+                "alt": "All-in-one 3-layer live fleet topology with Bot brains, Engine Mix chart, and real-time host gauges",
+                "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/e611cbe64cb565c9.png",
+                "alt": "Interactive spotlight mode pinning a GPU node to isolate its dispatching Bots and active worker conduits",
+                "sha256": "e611cbe64cb565c91ff1e29fb7e7f16f2885cc8a03b05cf7c3a2fdd6df457586",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
+          "updatedAt": "2026-12-01T00:02:07+08:00"
+        },
         {
           "version": "0.5.1",
           "commit": "c46ae67eb8e47f0072e7473a591dc26e1e577daa",
@@ -59135,82 +59487,6 @@
           "license": "MIT",
           "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
           "updatedAt": "2026-11-27T18:03:35+08:00"
-        },
-        {
-          "version": "0.3.4",
-          "commit": "79c3ebc98be4b7dc5d283981872c88a941e4bc7d",
-          "contentHash": "d6c4a0ff7d603db730c722aa7809d352b4d4ee935b832011d4f2fed65c1ce746",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.274",
-          "name": "Cyber HQ Radar",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Cyber HQ Radar"
-            },
-            {
-              "kind": "commands",
-              "name": "Cyber HQ: Refresh Fleet Radar"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "HQ · Booting"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
-              "alt": "Cyber HQ Radar dashboard showing live Orca Bots, 5 AI engine icons, animated mesh conduits, and host CPU/RAM/Disk/GPU gauges",
-              "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/peterhiroshi-hub.cyber-hq-radar/db40659ec2b4af70.png",
-              "alt": "Cyber HQ Radar icon",
-              "sha256": "db40659ec2b4af703284fc94c0dedbcef6ee673646b2263c1664faddb9c69f45",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
-                "alt": "All-in-one 3-layer live fleet topology with Bot brains, Engine Mix chart, and real-time host gauges",
-                "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/peterhiroshi-hub.cyber-hq-radar/e611cbe64cb565c9.png",
-                "alt": "Interactive spotlight mode pinning a GPU node to isolate its dispatching Bots and active worker conduits",
-                "sha256": "e611cbe64cb565c91ff1e29fb7e7f16f2885cc8a03b05cf7c3a2fdd6df457586",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
-          "updatedAt": "2026-11-27T17:31:52+08:00"
         }
       ]
     },

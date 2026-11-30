@@ -779,6 +779,12 @@
     "repoId": 1477986734,
     "firstSeen": "2026-11-30T15:18:36.796Z"
   },
+  "arvinho2020.bot-todo-md@0.1.1": {
+    "commit": "f96cbd43c0d740ea277f8e334cc7203d557d93bc",
+    "contentHash": "55a9d6eb25f9e3fe3d9c90f1a67613985cd742260cf24724b212ef56eacc72c2",
+    "repoId": 1477986734,
+    "firstSeen": "2026-11-30T16:20:16.972Z"
+  },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
     "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
@@ -2939,6 +2945,12 @@
     "repoId": 1476467008,
     "firstSeen": "2026-11-29T14:43:02.696Z"
   },
+  "evgarct.doop-canvas@0.1.3": {
+    "commit": "ca672831e6dbc66fa1043db075f832cce924e07a",
+    "contentHash": "d50104721567457653f326389e6e33e31ed488781841a04e003b8317dbb6e646",
+    "repoId": 1476467008,
+    "firstSeen": "2026-11-30T16:20:16.972Z"
+  },
   "fabiopbarbieri.azure-boards@0.1.1": {
     "commit": "78517b513919656074dda3c755b204aafbc91409",
     "contentHash": "5d540cf76768a9f0e7af2e3c6ef206c70df0d6c7ced052938c1d75771f3743cc",
@@ -3088,6 +3100,12 @@
     "contentHash": "9b1700d9a2a24678cd3e6f864ebd57aefe8aff33e637b4827207a9990b13951a",
     "repoId": 1477978795,
     "firstSeen": "2026-11-30T15:18:36.796Z"
+  },
+  "favasconcelos.pod@1.1.0": {
+    "commit": "d6d9b82a48801c7c77bfa686b3d763f6e35434c0",
+    "contentHash": "ce61142bcb2b3d206a38672e2118311547b6095246ba1ad6154494056a8888a8",
+    "repoId": 1477978795,
+    "firstSeen": "2026-11-30T16:20:16.972Z"
   },
   "fbqweasd.antigravity-usage@0.1.0": {
     "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
@@ -3652,6 +3670,12 @@
     "contentHash": "b01aa331ac54399195b0953115709a45e3f4155de274e6a3043d3b3f977b5a43",
     "repoId": 1467795697,
     "firstSeen": "2026-11-25T07:19:09.106Z"
+  },
+  "gusainhimanshu.control-room@0.12.1": {
+    "commit": "c7b8b6fb110bb8887d005daad1d93881addcf592",
+    "contentHash": "84b6257c0fa10172f81473c4179c2a12801c8c91a32a39beb2f3169fe213b726",
+    "repoId": 1467795697,
+    "firstSeen": "2026-11-30T16:20:16.972Z"
   },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
@@ -6568,6 +6592,12 @@
     "contentHash": "0873fd59fbbdb6a7d95b2e1087bd50c67bae5d0a88bd0ba17b99f917037587d3",
     "repoId": 1474078540,
     "firstSeen": "2026-11-30T07:43:52.775Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar@0.5.2": {
+    "commit": "e3c6b9fabc426d9acb1d6b2146cde823024a0523",
+    "contentHash": "d351e2fd6ed9dfa1bdedb1176dc6da744478a2a8947b62e009ba03cbfa5f9fbc",
+    "repoId": 1474078540,
+    "firstSeen": "2026-11-30T16:20:16.972Z"
   },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
