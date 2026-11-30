@@ -75,8 +75,8 @@
       "ownerId": 959323,
       "source": {
         "kind": "git",
-        "url": "https://github.com/1am/orca-agent-deck.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/1am/orca-agent-deck/1.0.0"
       },
       "description": "See at a glance which Orca agent needs you. Each pane gets a Stream Deck key that shows its state and focuses the pane when pressed.",
       "categories": [
@@ -1447,8 +1447,8 @@
       "ownerId": 24702294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/adamthewilliam/orca-diff-breakdown.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.4.0"
       },
       "description": "See a branch's changes broken down by kind: runtime, tests, contracts, DB migrations, CI/CD, config, dependencies and docs, with each kind's share of the changed lines. Reads repositories on this computer; remote workspaces aren’t supported yet.",
       "categories": [
@@ -2721,8 +2721,8 @@
       "ownerId": 300051964,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aetna000/atmem-ai-architect-orca.git",
-        "ref": "v0.2.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aetna000/atmem-ai-architect-orca/0.2.4"
       },
       "description": "Explore a runnable AI example, create your own design and download project files inside Orca. Contact: hello@atmem.ai.",
       "categories": [
@@ -4284,8 +4284,8 @@
       "ownerId": 22537210,
       "source": {
         "kind": "git",
-        "url": "https://github.com/angelcrown24/orca-traffic-light.git",
-        "ref": "v0.15.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/angelcrown24/orca-traffic-light/0.15.0"
       },
       "description": "Observe agent activity, sync shared capabilities, and connect agents on demand.",
       "categories": [
@@ -5357,8 +5357,8 @@
       "ownerId": 18931813,
       "source": {
         "kind": "git",
-        "url": "https://github.com/asterysk/Orca-Flightdeck.git",
-        "ref": "v0.6.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/asterysk/orca-flightdeck/0.6.0"
       },
       "description": "Every Orca coding agent on one screen: see what is running, what needs you and what failed, answer agents in place, open a full-width view, and drive it all from an on-screen deck that matches any Stream Deck (hardware optional).",
       "categories": [
@@ -14438,8 +14438,8 @@
       "ownerId": 6973711,
       "source": {
         "kind": "git",
-        "url": "https://github.com/crilofer/orca-streamdeck.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/crilofer/orca-streamdeck/1.1.0"
       },
       "description": "Shows your agents and bots on an Elgato Stream Deck: their status on keys, and taps that open a workspace or a bot, go to an agent or start one.",
       "categories": [
@@ -20188,8 +20188,8 @@
       "ownerId": 63706182,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Dos2Locos/openspec-pulse.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dos2locos/openspec-pulse/0.2.1"
       },
       "description": "Track OpenSpec changes, tasks, specs and shared stores in Orca's sidebar and board. Review agent commands and local Claude/Codex usage, in English, Spanish or Simplified Chinese.",
       "categories": [
@@ -24061,8 +24061,8 @@
       "ownerId": 146684,
       "source": {
         "kind": "git",
-        "url": "https://github.com/eRom/orca-plugin-agent-skills.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/erom/orca-plugin-agent-skills/0.2.0"
       },
       "description": "Manage the skills of the open project for every agent Orca runs: search skills.sh, add from a repo or a local folder, remove, see which agent reads which skill.",
       "categories": [
@@ -29617,8 +29617,8 @@
       "ownerId": 6063899,
       "source": {
         "kind": "git",
-        "url": "https://github.com/gokul-kulkarni/narada-orca.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.1"
       },
       "description": "Send your saved Narada and Postman collection requests from Orca's sidebar: pick a request and an environment, edit its params, headers and body, read the response, or save a new request from cURL.",
       "categories": [
@@ -31898,8 +31898,8 @@
       "ownerId": 125417294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Hadisd/markdown-colorize.git",
-        "ref": "v1.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hadisd/markdown-colorize/1.3.2"
       },
       "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [],
@@ -32447,8 +32447,8 @@
       "ownerId": 8539918,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hasanalituran/orca-auto-dark-mode-windows.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hasanalituran/orca-auto-dark-mode-windows/0.2.0"
       },
       "description": "Toggle Orca between light and dark themes from the status bar. Pick any installed theme for each mode in the Theme Picker panel; the status bar button switches instantly. Defaults to Orca's neutral palette when no theme is configured.",
       "categories": [
@@ -33613,8 +33613,8 @@
       "ownerId": 47944635,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hseunghwan/orca-coordinator-board.git",
-        "ref": "v0.10.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hseunghwan/orca-coordinator-board/0.10.2"
       },
       "description": "Group agent sessions by project and answer the ones waiting for you, from a sidebar panel or a full-width dashboard tab.",
       "categories": [
@@ -34033,8 +34033,8 @@
       "ownerId": 49405898,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hygorfragas/sftp-bridge.git",
-        "ref": "v0.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hygorfragas/sftp-bridge/0.3.2"
       },
       "description": "Dual-pane and tabbed SFTP browser for Orca SSH hosts and Remote Orca Servers with Remote-to-Remote streaming, pause/resume priority transfer queue, diff/backup conflict guard, live log tail, and quick editor.",
       "categories": [
@@ -35551,8 +35551,8 @@
       "ownerId": 16612816,
       "source": {
         "kind": "git",
-        "url": "https://github.com/incompletebiped/orca-localdock.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/incompletebiped/orca-localdock/0.1.0"
       },
       "description": "Pull WordPress sites from cPanel servers over SSH, run them locally with DDEV, and sync changes back like Source Control.",
       "categories": [
@@ -35811,8 +35811,8 @@
       "ownerId": 7293317,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ishubhoshaha/orca-apple-reminders.git",
-        "ref": "v0.2.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ishubhoshaha/orca-apple-reminders/0.2.2"
       },
       "description": "Apple Reminders in Orca’s sidebar. Claude Code and Codex commands are available through the Orca CLI in development mode; no separate MCP server required.",
       "categories": [
@@ -37740,8 +37740,8 @@
       "ownerId": 323080157,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Jiang-Xiaoxing/orca-quiet-usage.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jiang-xiaoxing/orca-quiet-usage/1.0.1"
       },
       "description": "Minimalist, Orca-native usage, segmented multi-account quota, and reference cost sidebar. Auto-detects bound Orca accounts and Pi, with a 70-day heatmap and column-aligned quota blocks. English & Chinese.",
       "categories": [
@@ -42386,8 +42386,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.5",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.0",
         "path": "plugins/p-999k"
       },
       "description": "Connect the agents you use outside the terminal to Orca. Ask Dot, Muse, GrokBot, Cue, or Instinct and get replies in your project chat.",
@@ -42395,6 +42395,27 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "6f93d9a2e987f19bb3bd47ce8ab8990345b829de",
+          "contentHash": "85ea9df1345cb3a3ee99d491de2207537f19e39d9a04f45b62aeae5675d5126e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-11-30T09:15:14+09:00"
+        },
         {
           "version": "0.2.5",
           "commit": "ff7ee53feb71ee814b7af4130f3c1e96329bf3c2",
@@ -43647,8 +43668,8 @@
       "ownerId": 278775939,
       "source": {
         "kind": "git",
-        "url": "https://github.com/LifeGood-acc/3d-modeler.git",
-        "ref": "v0.13.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lifegood-acc/3d-modeler/0.13.0"
       },
       "description": "Build solid parts from numbers. A recipe file (.3dparam: parameters and steps as plain JSON) becomes a closed 3D model you can see, measure, check for 3D printing and export as a copy (3MF, STL, GLB, OBJ, PLY). Change a number and the shape follows at once; an agent can write the recipe file and the",
       "categories": [
@@ -43775,8 +43796,8 @@
       "ownerId": 278775939,
       "source": {
         "kind": "git",
-        "url": "https://github.com/LifeGood-acc/model-viewer-3d.git",
-        "ref": "v0.37.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lifegood-acc/model-viewer-3d/0.37.0"
       },
       "description": "View 3D models in Orca without leaving it: GLB, PLY (meshes and point clouds), OBJ, STL and 3MF. Orbit, zoom and pan, preset views, section plane, measuring, wireframe, textures, and per-part colors and visibility. Export as GLB, STL, OBJ, PLY, 3MF, PNG or a turntable video, compress a model under a",
       "categories": [
@@ -43914,8 +43935,8 @@
       "ownerId": 278775939,
       "source": {
         "kind": "git",
-        "url": "https://github.com/LifeGood-acc/step-viewer-3d.git",
-        "ref": "v0.35.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lifegood-acc/step-viewer-3d/0.35.0"
       },
       "description": "View STEP CAD files (.step, .stp) in Orca: assemblies and parts as a part tree with color and visibility, surface or mesh view, mesh quality, size and unit from the file. The OpenCascade converter runs in a background worker, fully offline, with no permissions. Export a copy as GLB, STL, OBJ, PLY, 3",
       "categories": [
@@ -45570,8 +45591,8 @@
       "ownerId": 48643189,
       "source": {
         "kind": "git",
-        "url": "https://github.com/luxiangze/plasmid-viewer.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/luxiangze/plasmid-viewer/0.1.0"
       },
       "description": "Read-only GenBank (.gb, .gbk) and SnapGene (.dna) plasmid viewer with synchronized sequence view, circular and linear maps, and base-level zoom.",
       "categories": [],
@@ -52216,8 +52237,8 @@
       "ownerId": 47396677,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Nanangprasetya/ascii-glyphscape.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nanangprasetya/ascii-glyphscape/1.1.0"
       },
       "description": "Turn any picture or video into an ASCII-art wallpaper for Orca, with matching dark and light themes, terminal colours and sidebars. Fifteen character sets, four looks, colour grading and looping motion, tuned in a live preview editor that opens in Orca's browser.",
       "categories": [
@@ -53851,8 +53872,8 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/noppu-labs/orca-phpantom.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.1"
       },
       "description": "Errors as you type, completion, go to definition and quick fixes for PHP. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [
@@ -60781,8 +60802,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v0.7.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/0.7.1"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -61450,8 +61471,8 @@
       "ownerId": 32553461,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rizanw/steno-spec.git",
-        "ref": "v0.1.6",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rizanw/steno-spec/steno/0.1.6",
         "path": "packages/orca"
       },
       "description": "Shorthand specs in your agent panel: spec-driven development that is agent-agnostic and token-efficient.",
@@ -62576,8 +62597,8 @@
       "ownerId": 24721832,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rr235/orca-power-sessions.git",
-        "ref": "v0.2.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rr235/orca-power-sessions/0.2.2"
       },
       "description": "See what every Claude and Codex agent is doing and how much it has used, compact long terminal sessions, and run your dev scripts.",
       "categories": [
@@ -69425,8 +69446,8 @@
       "ownerId": 128555572,
       "source": {
         "kind": "git",
-        "url": "https://github.com/SheaGuev/orca-cursor-dark-theme.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sheaguev/orca-cursor-dark-theme/0.1.0"
       },
       "description": "An unofficial dark theme modelled on Cursor's default editor colors: teal keywords, orange types, pink strings on a #181818 editor.",
       "categories": [
@@ -71196,8 +71217,8 @@
       "ownerId": 359530843,
       "source": {
         "kind": "git",
-        "url": "https://github.com/SimplyCreateCode/github-copilot-for-orca-ade.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/simplycreatecode/github-copilot-for-orca-ade/0.3.1"
       },
       "description": "A chat panel for the official GitHub Copilot CLI, which you install and sign in to separately (needs a Copilot subscription). Independent project, not affiliated with or endorsed by GitHub or Microsoft; GitHub and Copilot are trademarks of GitHub, Inc., named only to indicate compatibility.",
       "categories": [
@@ -71311,8 +71332,8 @@
       "ownerId": 25574287,
       "source": {
         "kind": "git",
-        "url": "https://github.com/singray/doubleshift.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/singray/doubleshift/0.1.1"
       },
       "description": "双击 Shift，搜文件、查内容、即刻预览。Windows Electron 悬浮窗，支持文件名与正文混合搜索、源码高亮和图片预览。",
       "categories": [
@@ -74801,8 +74822,8 @@
       "ownerId": 93583813,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Thanhh2615/datanoa.git",
-        "ref": "v1.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/thanhh2615/datanoa/1.3.0"
       },
       "description": "Multi-engine database client & SQL studio for Orca: 12 built-in engines (PostgreSQL, MySQL, MariaDB, SQLite, CockroachDB, ClickHouse, MSSQL, Oracle, MongoDB, Redis, LibSQL/Turso, D1) + 7 BYOD drivers. Interactive ER diagrams, Visual EXPLAIN trees, Vim/custom keymaps, virtual grid & table designer, S",
       "categories": [
@@ -81717,8 +81738,8 @@
       "ownerId": 68559496,
       "source": {
         "kind": "git",
-        "url": "https://github.com/VukanCekic/orca-council.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/vukancekic/orca-council/0.5.0"
       },
       "description": "Ask a question in the Council panel: Claude, GPT (Codex) and Gemini (agy) answer blind, a blind Claude chair judges, and you watch it live in an Orca tab.",
       "categories": [
@@ -84637,8 +84658,8 @@
       "ownerId": 78588705,
       "source": {
         "kind": "git",
-        "url": "https://github.com/wurenrumian/lightowl.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/wurenrumian/lightowl/1.0.0"
       },
       "description": "A clear, high-contrast Light Owl theme for Orca, based on Sarah Drasner's Night Owl Light.",
       "categories": [

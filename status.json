@@ -10,7 +10,7 @@
     },
     "1am/orca-agent-deck": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/1am/orca-agent-deck/1.0.0",
       "plugins": [
         "1am.agent-deck"
       ]
@@ -96,7 +96,7 @@
     },
     "adamthewilliam/orca-diff-breakdown": {
       "state": "listed",
-      "ref": "v0.4.0",
+      "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.4.0",
       "plugins": [
         "adamthewilliam.diff-breakdown"
       ],
@@ -149,7 +149,7 @@
     },
     "aetna000/atmem-ai-architect-orca": {
       "state": "listed",
-      "ref": "v0.2.4",
+      "ref": "refs/tags/aetna000/atmem-ai-architect-orca/0.2.4",
       "plugins": [
         "aetna000.atmem-architect"
       ]
@@ -313,7 +313,7 @@
     },
     "angelcrown24/orca-traffic-light": {
       "state": "listed",
-      "ref": "v0.15.0",
+      "ref": "refs/tags/angelcrown24/orca-traffic-light/0.15.0",
       "plugins": [
         "angelcrown24.traffic-light"
       ]
@@ -411,7 +411,7 @@
     },
     "asterysk/orca-flightdeck": {
       "state": "listed",
-      "ref": "v0.6.0",
+      "ref": "refs/tags/asterysk/orca-flightdeck/0.6.0",
       "plugins": [
         "asterysk.flightdeck"
       ]
@@ -957,7 +957,7 @@
     },
     "crilofer/orca-streamdeck": {
       "state": "listed",
-      "ref": "v1.1.0",
+      "ref": "refs/tags/crilofer/orca-streamdeck/1.1.0",
       "plugins": [
         "crilofer.streamdeck-bridge"
       ]
@@ -1215,7 +1215,7 @@
     },
     "dos2locos/openspec-pulse": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/dos2locos/openspec-pulse/0.2.1",
       "plugins": [
         "dos2locos.openspec-pulse"
       ],
@@ -1417,7 +1417,7 @@
     },
     "erom/orca-plugin-agent-skills": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/erom/orca-plugin-agent-skills/0.2.0",
       "plugins": [
         "erom.agent-skills"
       ]
@@ -1892,7 +1892,7 @@
     },
     "gokul-kulkarni/narada-orca": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.1",
       "plugins": [
         "gokul-kulkarni.narada"
       ]
@@ -2013,7 +2013,7 @@
     },
     "hadisd/markdown-colorize": {
       "state": "listed",
-      "ref": "v1.3.2",
+      "ref": "refs/tags/hadisd/markdown-colorize/1.3.2",
       "plugins": [
         "hadisd.markdown-colorize"
       ]
@@ -2055,7 +2055,7 @@
     },
     "hasanalituran/orca-auto-dark-mode-windows": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/hasanalituran/orca-auto-dark-mode-windows/0.2.0",
       "plugins": [
         "hasanalituran.toggle-light-dark-theme"
       ]
@@ -2184,7 +2184,7 @@
     },
     "hseunghwan/orca-coordinator-board": {
       "state": "listed",
-      "ref": "v0.10.2",
+      "ref": "refs/tags/hseunghwan/orca-coordinator-board/0.10.2",
       "plugins": [
         "hseunghwan.coordinator-board"
       ]
@@ -2222,7 +2222,7 @@
     },
     "hygorfragas/sftp-bridge": {
       "state": "listed",
-      "ref": "v0.3.2",
+      "ref": "refs/tags/hygorfragas/sftp-bridge/0.3.2",
       "plugins": [
         "hygorfragas.sftp-bridge"
       ]
@@ -2271,7 +2271,7 @@
     },
     "incompletebiped/orca-localdock": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/incompletebiped/orca-localdock/0.1.0",
       "plugins": [
         "incompletebiped.localdock"
       ]
@@ -2302,7 +2302,7 @@
     },
     "ishubhoshaha/orca-apple-reminders": {
       "state": "listed",
-      "ref": "v0.2.2",
+      "ref": "refs/tags/ishubhoshaha/orca-apple-reminders/0.2.2",
       "plugins": [
         "ishubhoshaha.apple-reminders"
       ]
@@ -2478,7 +2478,7 @@
     },
     "jiang-xiaoxing/orca-quiet-usage": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "refs/tags/jiang-xiaoxing/orca-quiet-usage/1.0.1",
       "plugins": [
         "jiang-xiaoxing.quiet-usage"
       ]
@@ -2744,7 +2744,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.2.5",
+      "ref": "v0.3.0",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -2814,14 +2814,14 @@
     },
     "lifegood-acc/3d-modeler": {
       "state": "listed",
-      "ref": "v0.13.0",
+      "ref": "refs/tags/lifegood-acc/3d-modeler/0.13.0",
       "plugins": [
         "lifegood-acc.3d-modeler"
       ]
     },
     "lifegood-acc/model-viewer-3d": {
       "state": "listed",
-      "ref": "v0.37.0",
+      "ref": "refs/tags/lifegood-acc/model-viewer-3d/0.37.0",
       "plugins": [
         "lifegood-acc.model-viewer-3d"
       ],
@@ -2831,7 +2831,7 @@
     },
     "lifegood-acc/step-viewer-3d": {
       "state": "listed",
-      "ref": "v0.35.0",
+      "ref": "refs/tags/lifegood-acc/step-viewer-3d/0.35.0",
       "plugins": [
         "lifegood-acc.step-viewer-3d"
       ]
@@ -2941,7 +2941,7 @@
     },
     "luxiangze/plasmid-viewer": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/luxiangze/plasmid-viewer/0.1.0",
       "plugins": [
         "luxiangze.plasmid-viewer"
       ]
@@ -3418,7 +3418,7 @@
     },
     "nanangprasetya/ascii-glyphscape": {
       "state": "listed",
-      "ref": "v1.1.0",
+      "ref": "refs/tags/nanangprasetya/ascii-glyphscape/1.1.0",
       "plugins": [
         "nanangprasetya.ascii-themes"
       ]
@@ -3573,7 +3573,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/noppu-labs/orca-phpantom/0.3.1",
       "plugins": [
         "noppu-labs.phpantom"
       ]
@@ -3983,7 +3983,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v0.7.1",
+      "ref": "refs/tags/rickyking/orca-tasks/0.7.1",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -3997,7 +3997,7 @@
     },
     "rizanw/steno-spec": {
       "state": "listed",
-      "ref": "v0.1.6",
+      "ref": "refs/tags/rizanw/steno-spec/steno/0.1.6",
       "plugins": [
         "rizanw.steno"
       ]
@@ -4076,7 +4076,7 @@
     },
     "rr235/orca-power-sessions": {
       "state": "listed",
-      "ref": "v0.2.2",
+      "ref": "refs/tags/rr235/orca-power-sessions/0.2.2",
       "plugins": [
         "rr235.power-sessions"
       ]
@@ -4428,7 +4428,7 @@
     },
     "sheaguev/orca-cursor-dark-theme": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/sheaguev/orca-cursor-dark-theme/0.1.0",
       "plugins": [
         "sheaguev.cursor-dark-theme"
       ]
@@ -4494,7 +4494,7 @@
     },
     "simplycreatecode/github-copilot-for-orca-ade": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/simplycreatecode/github-copilot-for-orca-ade/0.3.1",
       "plugins": [
         "simplycreatecode.copilot-chat-agent"
       ]
@@ -4508,7 +4508,7 @@
     },
     "singray/doubleshift": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/singray/doubleshift/0.1.1",
       "plugins": [
         "singray.doubleshift"
       ]
@@ -4796,7 +4796,7 @@
     },
     "thanhh2615/datanoa": {
       "state": "listed",
-      "ref": "v1.3.0",
+      "ref": "refs/tags/thanhh2615/datanoa/1.3.0",
       "plugins": [
         "thanhh2615.datanoa"
       ],
@@ -5228,7 +5228,7 @@
     },
     "vukancekic/orca-council": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/vukancekic/orca-council/0.5.0",
       "plugins": [
         "vukancekic.council"
       ]
@@ -5417,7 +5417,7 @@
     },
     "wurenrumian/lightowl": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/wurenrumian/lightowl/1.0.0",
       "plugins": [
         "wurenrumian.night-owl-custom"
       ],
