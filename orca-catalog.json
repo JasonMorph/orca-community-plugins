@@ -4324,8 +4324,8 @@
       "ownerId": 73726076,
       "source": {
         "kind": "git",
-        "url": "https://github.com/AncletoCEO/orca-ancleto.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ancletoceo/orca-ancleto/0.1.1"
       },
       "description": "Ancleto (@ancleto/spec) en Orca: panel de changes/specs, comandos SDD y memoria.",
       "categories": [
@@ -16090,15 +16090,97 @@
       "ownerId": 110404901,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/davidseptimus/armada-theme-orca-plugin/1.1.1"
+        "url": "https://github.com/DavidSeptimus/armada-theme-orca-plugin.git",
+        "ref": "v1.2.0"
       },
-      "description": "A dark color theme inspired by the dark themes of JetBrains Fleet and Air.",
+      "description": "Dark and light color themes inspired by the themes of JetBrains Fleet and Air.",
       "categories": [
         "themes",
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "2d8ed3656b44b296ec0697eda1488bc6c47f8300",
+          "contentHash": "9ae393b6c5627eba9976c44fe4c75b9f9a9da5f3aed76d425f1e293d471dd47a",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Armada for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Armada"
+            },
+            {
+              "kind": "themes",
+              "name": "Armada Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Armada"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Armada Light"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/davidseptimus.armada-theme/3baa14f7a235f107.webp",
+              "alt": "Armada and Armada Light in Orca: a TypeScript file above a terminal showing git status and the 16 terminal colors, in each theme",
+              "sha256": "3baa14f7a235f10706496d3663afc05d5b88d306688964f475477ec2e73337d9",
+              "width": 3200,
+              "height": 2000
+            },
+            "screenshots": [
+              {
+                "path": "assets/davidseptimus.armada-theme/02f2538fe2f905d1.png",
+                "alt": "A chat with an agent in Orca with the Armada theme",
+                "sha256": "02f2538fe2f905d10ed3d2919c6aea49a1f5ec53f9ec4dbe024f0838620813f8",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/7e6d6ba25581ef2a.png",
+                "alt": "A chat with an agent in Orca with the Armada Light theme",
+                "sha256": "7e6d6ba25581ef2a07b2c23f18ba2a7329474ce38b36a8cc8a93b363e06f4211",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/f6680a294faea0eb.png",
+                "alt": "A Python file in Orca with the Armada theme",
+                "sha256": "f6680a294faea0eb166d63f61ac91839984706f92e43f42a1da98a619b775af0",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/77066e2513ca054e.png",
+                "alt": "A Python file in Orca with the Armada Light theme",
+                "sha256": "77066e2513ca054e78bd6bcfd056a0ab19d29ef84f176d311795a14b1f017bab",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/8a9209d6dfed844c.png",
+                "alt": "A diff of a TypeScript file in Orca with the Armada theme",
+                "sha256": "8a9209d6dfed844caf4d468a95c95301fb779f9b2a1cf8aec575e8f74b4b37fd",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/e464e1226b341eec.png",
+                "alt": "A diff of a TypeScript file in Orca with the Armada Light theme",
+                "sha256": "e464e1226b341eec4170b7e37905f6ca0609f4ca114093c871096931899aac15",
+                "width": 3200,
+                "height": 2000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
+          "updatedAt": "2026-11-30T13:37:45-05:00"
+        },
         {
           "version": "1.1.1",
           "commit": "5e639a507e385bcabc3b6eeade98bf76be9246a9",

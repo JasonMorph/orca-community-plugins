@@ -2033,6 +2033,12 @@
     "repoId": 1464938043,
     "firstSeen": "2026-11-23T09:22:48.769Z"
   },
+  "davidseptimus.armada-theme@1.2.0": {
+    "commit": "2d8ed3656b44b296ec0697eda1488bc6c47f8300",
+    "contentHash": "9ae393b6c5627eba9976c44fe4c75b9f9a9da5f3aed76d425f1e293d471dd47a",
+    "repoId": 1464938043,
+    "firstSeen": "2026-11-30T19:16:00.147Z"
+  },
   "davidtaboas.fountain@1.0.0": {
     "commit": "2331cf2c406570bcada0f885be8d38328f3fdb00",
     "contentHash": "865a3788768bc8a03480a708fde7e1e7784a1235cce86baa3720e1b4fd020e7b",
