@@ -306,7 +306,7 @@
     },
     "ancletoceo/orca-ancleto": {
       "state": "listed",
-      "ref": "refs/tags/ancletoceo/orca-ancleto/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "ancletoceo.ancleto-sdd"
       ]
@@ -425,7 +425,7 @@
     },
     "arvinho2020/bot-todo-md": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/arvinho2020/bot-todo-md/0.2.0",
       "plugins": [
         "arvinho2020.bot-todo-md"
       ]
@@ -1041,9 +1041,15 @@
       "plugins": [
         "davidseptimus.armada-theme"
       ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
-      ]
+      "update": {
+        "ref": "v1.2.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "davidtaboas/orca-fountain-plugin": {
       "state": "listed",
@@ -1562,7 +1568,7 @@
     },
     "etheranl/reviewdock": {
       "state": "rejected",
-      "ref": "v1.0.2",
+      "ref": "v1.0.3",
       "reasons": [
         {
           "category": "under-review",
@@ -1730,7 +1736,7 @@
     },
     "favasconcelos/ftools-orca-pod": {
       "state": "listed",
-      "ref": "v1.1.1",
+      "ref": "refs/tags/favasconcelos/ftools-orca-pod/1.1.1",
       "plugins": [
         "favasconcelos.pod"
       ]
@@ -2260,7 +2266,7 @@
     },
     "hlhr202/orca-kubernetes": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/hlhr202/orca-kubernetes/1.0.0",
       "plugins": [
         "hlhr202.kubernetes"
       ]

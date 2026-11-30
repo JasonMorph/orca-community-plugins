@@ -4324,8 +4324,8 @@
       "ownerId": 73726076,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ancletoceo/orca-ancleto/0.1.0"
+        "url": "https://github.com/AncletoCEO/orca-ancleto.git",
+        "ref": "v0.1.1"
       },
       "description": "Ancleto (@ancleto/spec) en Orca: panel de changes/specs, comandos SDD y memoria.",
       "categories": [
@@ -4334,6 +4334,90 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "7f7667113390a8500af39572bd69cb5e81eb833d",
+          "contentHash": "22a326298b38153b5ba2a78a5bfdf76da4d45e2cb353ab1c87451a977e889e83",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.253",
+          "name": "Ancleto SDD",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Ancleto"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: inicializar proyecto"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: estado de memoria"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: technical seed"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: reparar memoria"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: validar specs"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: abrir board"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Ancleto board",
+              "detail": ".ancleto"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Ancleto board",
+              "detail": ".ancleto"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "terminal:read",
+            "notifications:show",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "ancleto"
+          ],
+          "editorFileTypes": [
+            "ancleto"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/ancletoceo.ancleto-sdd/061f69dfa8e22961.png",
+              "alt": "Ancleto SDD icon",
+              "sha256": "061f69dfa8e229613acc0711ba731ad21185b7fbefe12fe83b243806eae704f5",
+              "width": 128,
+              "height": 128
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/AncletoCEO/orca-ancleto",
+          "updatedAt": "2026-11-30T15:33:32-03:00"
+        },
         {
           "version": "0.1.0",
           "commit": "010299e59aebede213a449da06181169b81568d9",
@@ -5568,8 +5652,8 @@
       "ownerId": 73999996,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ArvinHo2020/bot-todo-md.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/arvinho2020/bot-todo-md/0.2.0"
       },
       "description": "An inline, interactive editor for .todo.md files: click status badges, assign tasks to a bot's Home Chat, sync read-only Zentao bugs by ZT-number, and see each bot's live item status under the task — while the file on disk stays clean Markdown.",
       "categories": [
@@ -27997,8 +28081,8 @@
       "ownerId": 758190,
       "source": {
         "kind": "git",
-        "url": "https://github.com/favasconcelos/ftools-orca-pod.git",
-        "ref": "v1.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/favasconcelos/ftools-orca-pod/1.1.1"
       },
       "description": "A right-sidebar dashboard of every running agent: see what needs you, what is running and what is done, and jump to it in one click.",
       "categories": [
@@ -34775,8 +34859,8 @@
       "ownerId": 2355528,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hlhr202/orca-kubernetes.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hlhr202/orca-kubernetes/1.0.0"
       },
       "description": "Explore Kubernetes clusters, workloads, manifests, logs, events, container terminals, port forwards, and Helm repositories/releases directly from Orca.",
       "categories": [
