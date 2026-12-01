@@ -437,6 +437,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-01T01:30:49.918Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.284": {
+    "commit": "7be4dae6b6b257b5bbf5c515498e7f7b0d248647",
+    "contentHash": "14700d82bf676fd81d2b3382b951a63ab4378f8955e6d10c6aab45d569a11cb6",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-01T04:25:29.788Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -2429,6 +2435,12 @@
     "repoId": 1444105283,
     "firstSeen": "2026-11-11T02:17:53.939Z"
   },
+  "dohaidang.vietnamese@1.3.1": {
+    "commit": "e355e44e7c3f42cc62602a1aa10ea3f95c9a779f",
+    "contentHash": "18f7a58eb04cc35ced5b83668cbc1b995337d73ac48957d80674c71f22a58190",
+    "repoId": 1444105283,
+    "firstSeen": "2026-12-01T04:25:29.788Z"
+  },
   "dohaidang.wallpaper-studio@1.0.2": {
     "commit": "6c254ae76114bc045fd48c9c22dad80a7f96fccc",
     "contentHash": "10c45ff8cc35a5f707a5aa52aafad5e43f96ea77a8d498e925c8bd9e3b9f624b",
@@ -3196,6 +3208,12 @@
     "contentHash": "75e3a0cbc8072d7710257121c1de724c55ac8e1e15cf4b756ceb7265dc0fa5f1",
     "repoId": 1476184864,
     "firstSeen": "2026-12-01T03:52:43.104Z"
+  },
+  "fbqweasd.antigravity-usage@0.4.0": {
+    "commit": "00b1eca1ed76f655704c78cda2914f18fb3ad840",
+    "contentHash": "87b4943757ea5c1798260e271dd424864c80dc744338185f6f61e6413a05f6d7",
+    "repoId": 1476184864,
+    "firstSeen": "2026-12-01T04:25:29.788Z"
   },
   "feifeifeimoon.neo-brutalism@1.0.0": {
     "commit": "c504db1878ac0b35921b4283793ccd34cb01a44c",
@@ -9406,6 +9424,12 @@
     "contentHash": "6fa60a18fc8a53610f85652a2fb436e4105c204b2072f2a24db4b1bc97423bbe",
     "repoId": 1456355136,
     "firstSeen": "2026-11-18T08:58:50.942Z"
+  },
+  "vrwolf1004.radio-for-orca@0.7.3": {
+    "commit": "0bba4e6339782258de973cb22696a384dbe3d4fd",
+    "contentHash": "e67ebb97933d86b88c2b5c2b6e152343f40a479758555423a90d146807ed26ef",
+    "repoId": 1456355136,
+    "firstSeen": "2026-12-01T04:25:29.788Z"
   },
   "vrwolf1004.tetris-for-orca@0.5.0": {
     "commit": "f5c72a555541cdf1d28a2f893b9462f27f5207f0",
