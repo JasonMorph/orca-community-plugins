@@ -2759,6 +2759,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-11-29T12:42:24.759Z"
   },
+  "ebbop.italiano@1.4.285": {
+    "commit": "2811bf448c210a1f5e2555dc334b1de9073fa927",
+    "contentHash": "e655f97cbfffcb2fa6af78913c799d60952ea8b869562cfc515a6934185b175e",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-01T21:22:04.564Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -6076,6 +6082,12 @@
     "contentHash": "740d509c451f1e7a752334379550dbf7f9d25fc15025b1450acbff603654ba39",
     "repoId": 1472009063,
     "firstSeen": "2026-11-30T11:43:10.991Z"
+  },
+  "moilolon.sfcc-tools@0.4.3": {
+    "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
+    "contentHash": "3c36636dab7bbdac7e06e94d5197b03aef7314f886a95c47458e8c851de97eae",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-01T21:22:04.564Z"
   },
   "molanojf.json-canvas@1.0.0": {
     "commit": "be1394f4fdb90ae0e39d88ce98fc2ccb5127ba21",

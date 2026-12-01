@@ -1472,12 +1472,9 @@
     },
     "ebbop/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/ebbop/orca-italiano/1.4.282",
+      "ref": "v1.4.285",
       "plugins": [
         "ebbop.italiano"
-      ],
-      "notes": [
-        "contributes.languagePacks \"it\" (locales/it.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -3727,6 +3724,16 @@
       "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.1",
       "plugins": [
         "moilolon.notes"
+      ]
+    },
+    "moilolon/orca-sfcc-tools": {
+      "state": "listed",
+      "ref": "v0.4.3",
+      "plugins": [
+        "moilolon.sfcc-tools"
+      ],
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
       ]
     },
     "molanojf/orca-json-canvas": {

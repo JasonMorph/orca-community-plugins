@@ -23316,14 +23316,47 @@
       "ownerId": 205441686,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ebbop/orca-italiano/1.4.282"
+        "url": "https://github.com/Ebbop/orca-italiano.git",
+        "ref": "v1.4.285"
       },
-      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.746 testi su 23.746 (100%), allineato a Orca 1.4.282. Pacchetto della community, non ufficiale.",
+      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.902 testi su 23.902 (100%), allineato a Orca 1.4.285. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.285",
+          "commit": "2811bf448c210a1f5e2555dc334b1de9073fa927",
+          "contentHash": "e655f97cbfffcb2fa6af78913c799d60952ea8b869562cfc515a6934185b175e",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
+              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
+              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
+              "width": 3200,
+              "height": 2000
+            },
+            "icon": {
+              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
+              "alt": "Italiano icon",
+              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Ebbop/orca-italiano",
+          "updatedAt": "2026-12-01T21:59:30+01:00"
+        },
         {
           "version": "1.4.282",
           "commit": "438abb82262c0f1d8719b76b64ca5f94657602d7",
@@ -23455,39 +23488,6 @@
           "license": "MIT",
           "repository": "https://github.com/Ebbop/orca-italiano",
           "updatedAt": "2026-11-27T11:44:34+01:00"
-        },
-        {
-          "version": "1.4.278",
-          "commit": "c5b4a59d7f47c9d2cfee4f1c0913a69b74831bf7",
-          "contentHash": "0ac2fb2d66de9989db9898969f8c6d3f0a0d670d042278496a4014579cc02dcf",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-11-26T12:38:52+01:00"
         }
       ]
     },
@@ -54912,6 +54912,177 @@
           "license": "MIT",
           "repository": "https://github.com/moilolon/orca-obsidian-notes",
           "updatedAt": "2026-11-26T17:26:56+01:00"
+        }
+      ]
+    },
+    {
+      "id": "moilolon.sfcc-tools",
+      "ownerId": 17927894,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/moilolon/orca-sfcc-tools.git",
+        "ref": "v0.4.3"
+      },
+      "description": "Salesforce Commerce Cloud work in Orca: ISML, cartridge upload, sandbox status and the new errors of its log, over the official b2c CLI.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings",
+        "languages"
+      ],
+      "releases": [
+        {
+          "version": "0.4.3",
+          "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
+          "contentHash": "3c36636dab7bbdac7e06e94d5197b03aef7314f886a95c47458e8c851de97eae",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "SFCC Tools",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "SFCC"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Start debugging the sandbox"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Stop debugging"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Continue (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Step over (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Step in (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Step out (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Open in SFCC editor"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Upload from this workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Stop uploading"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Deploy everything again"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Reload the code version"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Refresh sandbox status"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Start sandbox"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Stop sandbox"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Alt+Shift+E",
+              "detail": "editor.openInEditor"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "ISML",
+              "detail": ".isml"
+            },
+            {
+              "kind": "customEditors",
+              "name": "SFCC",
+              "detail": ".isml"
+            },
+            {
+              "kind": "customEditors",
+              "name": "SFCC",
+              "detail": ".js, .xml, .properties"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Errors"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sandbox"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Upload"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "isml",
+            "js",
+            "xml",
+            "properties"
+          ],
+          "editorFileTypes": [
+            "isml",
+            "js",
+            "xml",
+            "properties"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/moilolon.sfcc-tools/ade1f8b9a346c66e.png",
+              "alt": "The plugin name beside a panel with the sandbox status, the upload of each cartridge, the new errors of the log and a line of ISML",
+              "sha256": "ade1f8b9a346c66ed7857eb2c4d3102caeb700481a6a67b35df0efaaf4e9e8ac",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/moilolon.sfcc-tools/5e8cc2ad3a01e2ca.png",
+              "alt": "SFCC Tools icon",
+              "sha256": "5e8cc2ad3a01e2ca9d6f1a2d09b5f687b4fe3558bc5b0c52a6fd3ce962c8776d",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/moilolon/orca-sfcc-tools",
+          "updatedAt": "2026-12-01T21:16:22+01:00"
         }
       ]
     },
