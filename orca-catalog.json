@@ -3994,8 +3994,8 @@
       "ownerId": 16024029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/allgorithm/worktree-skills.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/allgorithm/worktree-skills/0.1.1"
       },
       "description": "Shows each worktree's skills, disk usage, and running agents. Unload renames SKILL.md to SKILL.md.unloaded and deletes nothing.",
       "categories": [
@@ -14380,8 +14380,8 @@
       "ownerId": 5411281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.7.1"
+        "url": "https://github.com/cnzgray/orca-mattpocock-workflow.git",
+        "ref": "v0.9.0"
       },
       "description": "Matt Pocock workflow panel: ticket triage, backlog overview, environment checks, one-click prompt copy, and Orca worktree creation.",
       "categories": [
@@ -14390,6 +14390,43 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.9.0",
+          "commit": "161737a9c694e095f9e2f282d754f2552eeedb68",
+          "contentHash": "99b47a9375d224bd040317f2ab6a0fa2e8718e5e84bbbf707f24fc093d43ecd6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "MattWorkflow",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "MattWorkflow"
+            },
+            {
+              "kind": "commands",
+              "name": "MattWorkflow: Refresh tickets"
+            },
+            {
+              "kind": "commands",
+              "name": "MattWorkflow: Open current workspace in Orca"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
+          "updatedAt": "2026-12-01T22:38:18+08:00"
+        },
         {
           "version": "0.7.1",
           "commit": "ab7845d505fdcfb0ecfe3c1fea697b795ec963d4",
@@ -14537,43 +14574,6 @@
           "license": "MIT",
           "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
           "updatedAt": "2026-11-26T10:56:20+08:00"
-        },
-        {
-          "version": "0.6.0",
-          "commit": "57af3826651babc40e97b3d4e3a33d9398077dcc",
-          "contentHash": "7f5d55f924047e9f5f6dc1c5c6399b718174f824ad20df35f453e007a675a9bc",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "MattWorkflow",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "MattWorkflow"
-            },
-            {
-              "kind": "commands",
-              "name": "MattWorkflow: Refresh tickets"
-            },
-            {
-              "kind": "commands",
-              "name": "MattWorkflow: Open current workspace in Orca"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "storage:own",
-            "settings:own",
-            "notifications:show",
-            "agent:read"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
-          "updatedAt": "2026-11-25T12:27:34+08:00"
         }
       ]
     },
@@ -16686,8 +16686,8 @@
       "ownerId": 110404901,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/davidseptimus/armada-theme-orca-plugin/1.2.0"
+        "url": "https://github.com/DavidSeptimus/armada-theme-orca-plugin.git",
+        "ref": "v1.3.0"
       },
       "description": "Dark and light color themes inspired by the themes of JetBrains Fleet and Air.",
       "categories": [
@@ -16695,6 +16695,88 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.3.0",
+          "commit": "f9598ad3857d47eafc60defbfb6222fb99785686",
+          "contentHash": "c1a298612600749ef37bfc35047be650125b4048c43d6af2cbfa7bf79f9cc1e6",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Armada for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Armada"
+            },
+            {
+              "kind": "themes",
+              "name": "Armada Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Armada"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Armada Light"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/davidseptimus.armada-theme/c09501b58fdcaf97.webp",
+              "alt": "Armada and Armada Light in Orca: a TypeScript file above a terminal showing git status and the 16 terminal colors, in each theme",
+              "sha256": "c09501b58fdcaf9722c7f6598b262ed46ad25c505b844707540008ddf4b46763",
+              "width": 3200,
+              "height": 2000
+            },
+            "screenshots": [
+              {
+                "path": "assets/davidseptimus.armada-theme/64902c9c70962094.png",
+                "alt": "A chat with an agent in Orca with the Armada theme",
+                "sha256": "64902c9c70962094dd1dd663b7ce8e3582cb04d40f49975bab3a7e4fe9c2e14a",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/731a4b12efad6653.png",
+                "alt": "A chat with an agent in Orca with the Armada Light theme",
+                "sha256": "731a4b12efad6653b85433692f07a7f7e9edcfed73f1e8541772ba4851e2de00",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/8c83441290cf6f53.png",
+                "alt": "A Python file in Orca with the Armada theme",
+                "sha256": "8c83441290cf6f53533ce79fbaf9be274360d7abe85c5c3dfb409f5a1c3a2a35",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/1fb5b828f392b9d7.png",
+                "alt": "A Python file in Orca with the Armada Light theme",
+                "sha256": "1fb5b828f392b9d766954dc78887f6e0db62589b56894fdd9c6e43bc657f964c",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/231f42cab37a3042.png",
+                "alt": "A diff of a TypeScript file in Orca with the Armada theme",
+                "sha256": "231f42cab37a3042f69175378994bc5d9d64540b59e9a18827b63b2ef379acec",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/182390b6a96a5afb.png",
+                "alt": "A diff of a TypeScript file in Orca with the Armada Light theme",
+                "sha256": "182390b6a96a5afb3fbee8d326e1e844ad0f0edfc8315772b56e540dfbbed4f4",
+                "width": 3200,
+                "height": 2000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
+          "updatedAt": "2026-12-01T09:34:52-05:00"
+        },
         {
           "version": "1.2.0",
           "commit": "2d8ed3656b44b296ec0697eda1488bc6c47f8300",
@@ -16998,27 +17080,6 @@
           "license": "MIT",
           "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
           "updatedAt": "2026-11-20T18:54:10-07:00"
-        },
-        {
-          "version": "1.0.1",
-          "commit": "0be84d4ac01eec07bec7d755a58de9d179e86579",
-          "contentHash": "f921f1df93427ae0e3511dc25ea3a791b53d4e69d5d89c2414815de64002cc92",
-          "execution": "data",
-          "minimumOrca": "1.4.245",
-          "name": "Armada for Orca",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "Armada"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "Armada"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
-          "updatedAt": "2026-11-20T11:10:44-07:00"
         }
       ]
     },
@@ -29398,8 +29459,8 @@
       "ownerId": 31226525,
       "source": {
         "kind": "git",
-        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
-        "ref": "v0.5.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.5.1"
       },
       "description": "Antigravity (agy) quota in Orca: status-bar chip and sidebar panel with 5-hour/weekly windows, reset countdowns, history trends, threshold alerts, and manual refresh.",
       "categories": [
@@ -43553,8 +43614,8 @@
       "ownerId": 2955345,
       "source": {
         "kind": "git",
-        "url": "https://github.com/keltuo/touchbar-claude-orca.git",
-        "ref": "v0.2.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.5"
       },
       "description": "Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar: jump to the agent that needs you, answer its permission prompt, send slash commands. The Touch Bar mascot is a separate app: github.com/keltuo/touchbar-claude, branch orca-support (see the first screenshot).",
       "categories": [
@@ -46436,8 +46497,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.2",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.3",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -46445,6 +46506,52 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.3",
+          "commit": "10281d254bdb03ac2b3601c339847b2f9a88472c",
+          "contentHash": "aadeb249b6b319254406a629e4bf93ed738d04c2c74a8ef8b620687e84bb8e31",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-01T23:22:20+09:00"
+        },
         {
           "version": "0.3.2",
           "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
@@ -46553,27 +46660,6 @@
           "license": "MIT",
           "repository": "https://github.com/lazy9sascha/p-999k",
           "updatedAt": "2026-11-30T08:23:58+09:00"
-        },
-        {
-          "version": "0.2.4",
-          "commit": "5e16f6b36abc738699ef977d63489e7b252dfb2a",
-          "contentHash": "11a6e3535498a2776cc5bf773814de5d0806ad952d515d026a03197544ffc94d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-11-30T04:16:55+09:00"
         }
       ]
     },
@@ -51835,7 +51921,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mel0day/agent-auto-recover.git",
-        "ref": "v1.2.1"
+        "ref": "v1.3.0"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -51844,6 +51930,65 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.3.0",
+          "commit": "28411660abeb39bd995e501f32ad73a40f470b1e",
+          "contentHash": "9cde8b414b71ead875a2799b96e300048273cb234cafbaebfbdeed3692140019",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Auto-Recover",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Auto-Recover"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Toggle Enabled"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Show Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Reset All Circuit Breakers"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Hand Off Latest Session to Next Model"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Auto-Recover"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "workspace:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/mel0day.agent-auto-recover/e000193593d04db0.png",
+              "alt": "Agent Auto-Recover icon",
+              "sha256": "e000193593d04db07a6994cdb44fbdfb32dfe94f077d73c285e082784e63eed4",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Mel0day/agent-auto-recover",
+          "updatedAt": "2026-12-01T09:27:59-05:00"
+        },
         {
           "version": "1.2.1",
           "commit": "00738c6cd158eeb54457c841ffeba464b1c554f7",
@@ -65194,8 +65339,8 @@
       "ownerId": 291965963,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rekanara/git-source-control-orca-plugin.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rekanara/git-source-control-orca-plugin/0.1.0"
       },
       "description": "VS Code-style Source Control for folders with many Git repositories: every repository's branch, changes and diff in Orca's sidebar, with commit, stage by hunk, sync, branches, stash, tags, history, blame and conflict resolution.",
       "categories": [
