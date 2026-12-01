@@ -3659,6 +3659,12 @@
     "repoId": 1460739421,
     "firstSeen": "2026-11-25T07:43:18.023Z"
   },
+  "gook-lab.agent-scheduler@0.14.0": {
+    "commit": "d99e156fce86b85606a6c5523e7d1583ce03da0a",
+    "contentHash": "19ac5571fed5e1f4cdf0a381788d4958b84e3e0a10207f48c1071b26fe3fa6fd",
+    "repoId": 1460739421,
+    "firstSeen": "2026-12-01T04:49:58.889Z"
+  },
   "gook-lab.agent-scheduler@0.9.11": {
     "commit": "a197a8d0315bbd65b674b6454759994f93e76bb8",
     "contentHash": "fbdbde5831fcce7fa72091975580cf3a251471d942d86ad8a4df8d1ec9937f21",
@@ -3862,6 +3868,12 @@
     "contentHash": "7ff0721de124cbb3682d965526cbd52ddeaabed83ca5de06463e51923599d87f",
     "repoId": 1450798059,
     "firstSeen": "2026-12-01T03:52:43.104Z"
+  },
+  "hadisd.markdown-colorize@1.3.6": {
+    "commit": "c63522ea683b35e207008e574790b81bd046e6fc",
+    "contentHash": "5127b9ccda3717ae4d2e7cd2e4bbaaf59de86ae675d1b723e695bac43bd9bbdf",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-01T04:49:58.889Z"
   },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",

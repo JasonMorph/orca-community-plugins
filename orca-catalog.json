@@ -3154,8 +3154,8 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
-        "ref": "v1.4.284"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.284"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
@@ -20695,8 +20695,8 @@
       "ownerId": 41058561,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dohaidang/orca-vietnamese-plugin.git",
-        "ref": "v1.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dohaidang/orca-vietnamese-plugin/1.3.1"
       },
       "description": "Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.",
       "categories": [
@@ -28861,8 +28861,8 @@
       "ownerId": 31226525,
       "source": {
         "kind": "git",
-        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.4.0"
       },
       "description": "Status-bar quota meter and usage panel for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
       "categories": [
@@ -32148,8 +32148,8 @@
       "ownerId": 319692094,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/gook-lab/orca-agent-scheduler/0.13.1"
+        "url": "https://github.com/gook-lab/orca-agent-scheduler.git",
+        "ref": "v0.14.0"
       },
       "description": "Sends a prompt to a Claude Code, Codex or Gemini CLI terminal in Orca at set times — every day, on weekdays, on picked days or dates, or every N minutes. It waits until the terminal is idle, can ask a command first whether to send, fills in the last run's result, sends through the Orca CLI, and reco",
       "categories": [
@@ -32157,6 +32157,70 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.14.0",
+          "commit": "d99e156fce86b85606a6c5523e7d1583ce03da0a",
+          "contentHash": "19ac5571fed5e1f4cdf0a381788d4958b84e3e0a10207f48c1071b26fe3fa6fd",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Scheduler",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Scheduler"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Schedules"
+            }
+          ],
+          "capabilities": [
+            "terminal:read",
+            "agent:read",
+            "workspace:read",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/gook-lab.agent-scheduler/ff8409bfb9b9a63c.png",
+              "alt": "Agent Scheduler: the Schedules tab with three schedules under their terminals — one done, one running, one waiting — beside the first page of the introduction",
+              "sha256": "ff8409bfb9b9a63ca9722be8faa5c073b7574102040e7ee5897853ccee2ad969",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/gook-lab.agent-scheduler/70a49c92c2d54f00.png",
+              "alt": "Agent Scheduler icon",
+              "sha256": "70a49c92c2d54f00cd386e32395bbe9dd47fb253779760fae8752ae801635420",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/gook-lab.agent-scheduler/743f2b0753e87f11.png",
+                "alt": "The Schedules tab with three schedules under their terminals: one done, one running, a third waiting to send while the agent works",
+                "sha256": "743f2b0753e87f1102c7ca4fd16fd683e5bc871ff67e8891915be90c7c24f5d7",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/gook-lab.agent-scheduler/c05cfd8b4c6ee170.png",
+                "alt": "The same Schedules tab with the panel in Korean",
+                "sha256": "c05cfd8b4c6ee170af0aab1b58e662ca5ef8909bc00b274e6ea14c7e1c0192f8",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/gook-lab/orca-agent-scheduler",
+          "updatedAt": "2026-11-27T14:48:15+09:00"
+        },
         {
           "version": "0.13.1",
           "commit": "42edbfa59e81ac2d62610e5fc9024e1f9c1bcfd8",
@@ -32412,70 +32476,6 @@
           "license": "MIT",
           "repository": "https://github.com/gook-lab/orca-agent-scheduler",
           "updatedAt": "2026-11-18T11:19:24+09:00"
-        },
-        {
-          "version": "0.12.7",
-          "commit": "ce685ae0035df37989235ce190677d231fd0c4df",
-          "contentHash": "53a8e5743f44ecb680ff65017866104677508ddedbe0fa7953d22f7334c490d0",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Agent Scheduler",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Scheduler"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Schedules"
-            }
-          ],
-          "capabilities": [
-            "terminal:read",
-            "agent:read",
-            "workspace:read",
-            "storage:own",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/gook-lab.agent-scheduler/bc31a525b4c2782e.png",
-              "alt": "Agent Scheduler: the Schedules tab with three schedules under their terminals — one done, one running, one waiting — beside the first page of the introduction",
-              "sha256": "bc31a525b4c2782eeae2acc7eda306637d183131567e39a9d0ab4d93c1ec75ea",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/gook-lab.agent-scheduler/70a49c92c2d54f00.png",
-              "alt": "Agent Scheduler icon",
-              "sha256": "70a49c92c2d54f00cd386e32395bbe9dd47fb253779760fae8752ae801635420",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/gook-lab.agent-scheduler/b8a94f39c1959f2a.png",
-                "alt": "The Schedules tab with three schedules under their terminals: one done, one running, a third waiting to send while the agent works",
-                "sha256": "b8a94f39c1959f2aa284de1ccb08fc93abb7ad8396dbc3bc7c0f1f157f8ed675",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/gook-lab.agent-scheduler/8cc902c6d32ae7e4.png",
-                "alt": "The same Schedules tab with the panel in Korean",
-                "sha256": "8cc902c6d32ae7e4fd242ba4ec66ab8112dca983255175cefee5c8734ad383ab",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/gook-lab/orca-agent-scheduler",
-          "updatedAt": "2026-11-18T10:36:03+09:00"
         }
       ]
     },
@@ -33719,12 +33719,65 @@
       "ownerId": 125417294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hadisd/markdown-colorize/1.3.5"
+        "url": "https://github.com/Hadisd/markdown-colorize.git",
+        "ref": "v1.3.6"
       },
       "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [],
       "releases": [
+        {
+          "version": "1.3.6",
+          "commit": "c63522ea683b35e207008e574790b81bd046e6fc",
+          "contentHash": "5127b9ccda3717ae4d2e7cd2e4bbaaf59de86ae675d1b723e695bac43bd9bbdf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Markdown Colorize",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".md, .markdown"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".mdx"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "editorFileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hadisd.markdown-colorize/2a161fe2e9fdce5c.png",
+              "alt": "Markdown Colorize preview: a README with a pink title, colored badges, a tagline and highlighted code, with Source and Colorized tabs.",
+              "sha256": "2a161fe2e9fdce5c8bc016d7ca2681c4f887c4f78f1310b04abdbef3701d4ffd",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
+              "alt": "Markdown Colorize icon",
+              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Hadisd/markdown-colorize",
+          "updatedAt": "2026-12-01T13:29:50+09:00"
+        },
         {
           "version": "1.3.5",
           "commit": "fb26c09adb1e09e5c7d2a164643f45aa3b61935e",
@@ -33935,58 +33988,6 @@
           "license": "MIT",
           "repository": "https://github.com/Hadisd/markdown-colorize",
           "updatedAt": "2026-11-17T08:32:30+09:00"
-        },
-        {
-          "version": "1.2.0",
-          "commit": "6c2ba4816868987cacdeaa2a42c0490154fac799",
-          "contentHash": "2ba6eb6b479e712d32b979dbaf2792cace4e2f6adeef5e1e08c5f15bab9c57cc",
-          "execution": "sandboxed-ui",
-          "minimumOrca": "1.4.248",
-          "name": "Markdown Colorize",
-          "contributes": [
-            {
-              "kind": "customEditors",
-              "name": "Colorized",
-              "detail": ".md, .markdown"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Colorized",
-              "detail": ".mdx"
-            }
-          ],
-          "capabilities": [
-            "settings:own"
-          ],
-          "fileTypes": [
-            "md",
-            "markdown",
-            "mdx"
-          ],
-          "editorFileTypes": [
-            "md",
-            "markdown",
-            "mdx"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/hadisd.markdown-colorize/2a161fe2e9fdce5c.png",
-              "alt": "Markdown Colorize preview: a README with a pink title, colored badges, a tagline and highlighted code, with Source and Colorized tabs.",
-              "sha256": "2a161fe2e9fdce5c8bc016d7ca2681c4f887c4f78f1310b04abdbef3701d4ffd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
-              "alt": "Markdown Colorize icon",
-              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Hadisd/markdown-colorize",
-          "updatedAt": "2026-11-16T17:14:03+09:00"
         }
       ]
     },
@@ -85452,8 +85453,8 @@
       "ownerId": 181196302,
       "source": {
         "kind": "git",
-        "url": "https://github.com/vrwolf1004/orca-radio.git",
-        "ref": "v0.7.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/vrwolf1004/orca-radio/0.7.3"
       },
       "description": "Play internet radio from the Orca sidebar.",
       "categories": [
