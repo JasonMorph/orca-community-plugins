@@ -349,7 +349,16 @@
       "ref": "refs/tags/and3r817/orca-skills-update/0.1.1",
       "plugins": [
         "and3r817.skills-update"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.1",
+        "reasons": [
+          {
+            "category": "identity-refused",
+            "detail": "and3r817/orca-skills-update was deleted and recreated (GitHub repository id 1473779371 is now 1479604310); and3r817.skills-update stays frozen at its listed releases"
+          }
+        ]
+      }
     },
     "angelcrown24/orca-traffic-light": {
       "state": "listed",
@@ -436,7 +445,7 @@
     },
     "apple-ouyang/orca-antigravity-usage": {
       "state": "rejected",
-      "ref": "v1.0.0",
+      "ref": "v1.1.0",
       "reasons": [
         {
           "category": "under-review",
@@ -3574,7 +3583,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.3.3",
+      "ref": "v0.5.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
