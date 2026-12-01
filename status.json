@@ -9,10 +9,12 @@
       ]
     },
     "1251912798/account-quota": {
-      "state": "listed",
-      "ref": "refs/tags/1251912798/account-quota/1.0.0",
-      "plugins": [
-        "1251912798.account-quota"
+      "state": "rejected",
+      "ref": "v1.0.0",
+      "reasons": [
+        {
+          "category": "archived"
+        }
       ]
     },
     "1am/orca-agent-deck": {
@@ -838,6 +840,13 @@
         "carlosmanueldiaz.task-bridge"
       ]
     },
+    "cartodb/orca-shortcut": {
+      "state": "listed",
+      "ref": "refs/tags/cartodb/orca-shortcut/0.1.0",
+      "plugins": [
+        "cartodb.shortcut-for-orca"
+      ]
+    },
     "cattfan/orca-enhance-prompt": {
       "state": "listed",
       "ref": "refs/tags/cattfan/orca-enhance-prompt/2.8.1",
@@ -846,13 +855,10 @@
       ]
     },
     "ccmax-ai/quota-monitor": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.0.1",
-      "reasons": [
-        {
-          "category": "identity-hold",
-          "detail": "moved from 1251912798/account-quota (1251912798.account-quota) to ccmax-ai/quota-monitor (ccmax-ai.quota-monitor); new versions paused until a maintainer confirms the move in identity-moves.json"
-        }
+      "plugins": [
+        "ccmax-ai.quota-monitor"
       ]
     },
     "cd3vane/jetbrains-orca": {
@@ -1013,7 +1019,7 @@
     },
     "cnzgray/orca-mattpocock-workflow": {
       "state": "listed",
-      "ref": "v0.9.0",
+      "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.9.0",
       "plugins": [
         "cnzgray.mattpocock-workflow"
       ]
@@ -1129,7 +1135,7 @@
     },
     "davidseptimus/armada-theme-orca-plugin": {
       "state": "listed",
-      "ref": "v1.3.0",
+      "ref": "refs/tags/davidseptimus/armada-theme-orca-plugin/1.3.0",
       "plugins": [
         "davidseptimus.armada-theme"
       ],
@@ -1180,11 +1186,11 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.0.0",
+      "ref": "v1.2.0",
       "reasons": [
         {
           "category": "under-review",
-          "detail": "code"
+          "detail": "code, size"
         }
       ]
     },
@@ -3040,7 +3046,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.3.3",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.3",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3503,7 +3509,7 @@
     },
     "mel0day/agent-auto-recover": {
       "state": "listed",
-      "ref": "v1.3.0",
+      "ref": "refs/tags/mel0day/agent-auto-recover/1.3.0",
       "plugins": [
         "mel0day.agent-auto-recover"
       ]
@@ -3557,6 +3563,13 @@
       "ref": "refs/tags/mike623/kanagawa-orca-theme/0.1.0",
       "plugins": [
         "mike623.kanagawa-theme"
+      ]
+    },
+    "mike666wq/orca-alma": {
+      "state": "listed",
+      "ref": "v0.3.2",
+      "plugins": [
+        "mike666wq.alma-console"
       ]
     },
     "mingi6292/orca-emulator-panel": {
@@ -3946,19 +3959,10 @@
     },
     "ninjars/orca-pr-radar": {
       "state": "listed",
-      "ref": "refs/tags/ninjars/orca-pr-radar/0.2.1",
+      "ref": "refs/tags/ninjars/orca-pr-radar/0.3.0",
       "plugins": [
         "ninjars.pr-radar"
-      ],
-      "update": {
-        "ref": "v0.3.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "nithinpaul1360/orca-plugins": {
       "state": "listed",

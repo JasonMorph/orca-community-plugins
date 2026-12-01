@@ -533,11 +533,23 @@
     "repository": "CarlosManuelDiaz/task-bridge",
     "firstSeen": "2026-11-14T23:39:15.027Z"
   },
+  "cartodb.shortcut-for-orca": {
+    "repoId": 1451186004,
+    "ownerId": 1799254,
+    "repository": "CartoDB/orca-shortcut",
+    "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
   "cattfan.enhance-prompt": {
     "repoId": 1450002101,
     "ownerId": 128306749,
     "repository": "cattfan/orca-enhance-prompt",
     "firstSeen": "2026-11-08T05:39:13.616Z"
+  },
+  "ccmax-ai.quota-monitor": {
+    "repoId": 1479505816,
+    "ownerId": 363561027,
+    "repository": "ccmax-ai/quota-monitor",
+    "firstSeen": "2026-12-01T15:48:05.182Z"
   },
   "cd3vane.jetbrains-themes": {
     "repoId": 1444412158,
@@ -2221,6 +2233,12 @@
     "ownerId": 14008281,
     "repository": "mike623/kanagawa-orca-theme",
     "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "mike666wq.alma-console": {
+    "repoId": 1479496057,
+    "ownerId": 224575247,
+    "repository": "Mike666wq/orca-alma",
+    "firstSeen": "2026-12-01T15:48:05.182Z"
   },
   "mingi6292.emulator-panel": {
     "repoId": 1476425577,

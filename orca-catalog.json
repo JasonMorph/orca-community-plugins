@@ -101,64 +101,6 @@
       ]
     },
     {
-      "id": "1251912798.account-quota",
-      "ownerId": 127011504,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/1251912798/account-quota/1.0.0"
-      },
-      "description": "状态栏按三色显示代理网关当前账号的 5h / 7d / Fable 额度；面板里查看全部账号、切换主席位；越过阈值时推送到桌面与已配对手机。适用于 /api/user/me 同款接口的代理，配置主域名 + SK 即可。",
-      "categories": [
-        "panels",
-        "commands"
-      ],
-      "releases": [
-        {
-          "version": "1.0.0",
-          "commit": "c9d55369f1bee6e4f9b5a0e6b365eaaae28fce36",
-          "contentHash": "1db3d9c64ae145428a50dac872b90a26fcc70f11c62a0eb481f78330711979be",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.274",
-          "name": "账号额度",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "账号额度"
-            },
-            {
-              "kind": "commands",
-              "name": "账号额度：刷新并查看全部账号"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "w5h"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "w7d"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "fable"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "额度 …"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own",
-            "notifications:show"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/1251912798/account-quota",
-          "updatedAt": "2026-12-01T20:30:02+08:00"
-        }
-      ]
-    },
-    {
       "id": "1am.agent-deck",
       "ownerId": 959323,
       "source": {
@@ -11138,6 +11080,100 @@
       ]
     },
     {
+      "id": "cartodb.shortcut-for-orca",
+      "ownerId": 1799254,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cartodb/orca-shortcut/0.1.0"
+      },
+      "description": "Your Shortcut stories in Orca's sidebar: start workspaces from stories, link them, and update state and comments.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "c07a05f0da0fae4caa8e93d770f8376e5922e24b",
+          "contentHash": "e2d038bceeaa5e15be384707c7d7d96ce1363a864931dce07663d2e649d4f10f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Shortcut for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Shortcut"
+            },
+            {
+              "kind": "commands",
+              "name": "Shortcut: open the story of this workspace"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Shortcut"
+            }
+          ],
+          "capabilities": [
+            "secrets:own",
+            "settings:own",
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/cartodb.shortcut-for-orca/63b85ed45544760f.png",
+              "alt": "A flag with two branching lines on a dark tile beside the title \"Shortcut for Orca\" and the tagline \"Stories in your sidebar, tied to workspaces and agents\".",
+              "sha256": "63b85ed45544760f4f0135ead86359e561cc8c2fa76798f877d6067e2bfd9c40",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/cartodb.shortcut-for-orca/36cbd4276e077e75.png",
+              "alt": "Shortcut for Orca icon",
+              "sha256": "36cbd4276e077e75f3e23def9cd3c38f680fb86159382c9440d28cd245755eee",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/cartodb.shortcut-for-orca/162a99da38177679.png",
+                "alt": "The Shortcut panel listing made-up stories grouped by epic, with the current workspace's story at the top.",
+                "sha256": "162a99da3817767924bbfec4c06016c7eea314087159a03aed8309513aa23fb3",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cartodb.shortcut-for-orca/963bb5a5c0c30c64.png",
+                "alt": "A made-up story with its two workspaces, tasks, pull request and description.",
+                "sha256": "963bb5a5c0c30c640f8c59624b77222db78d565dcafce463610e431bd7966b93",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/cartodb.shortcut-for-orca/a9f39150a9aae69e.png",
+                "alt": "A made-up story with the start-workspace form and its Details section open, showing owners, requester, epic and labels.",
+                "sha256": "a9f39150a9aae69ea97a21b8a6940b25a2f8406349964904322084fe469d1e08",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/CartoDB/orca-shortcut",
+          "updatedAt": "2026-12-01T16:16:04+01:00"
+        }
+      ]
+    },
+    {
       "id": "cattfan.enhance-prompt",
       "ownerId": 128306749,
       "source": {
@@ -11752,6 +11788,64 @@
           "license": "MIT",
           "repository": "https://github.com/cattfan/orca-enhance-prompt",
           "updatedAt": "2026-11-11T15:19:34+07:00"
+        }
+      ]
+    },
+    {
+      "id": "ccmax-ai.quota-monitor",
+      "ownerId": 363561027,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ccmax-ai/quota-monitor.git",
+        "ref": "v1.0.1"
+      },
+      "description": "状态栏按三色显示代理网关当前账号的 5h / 7d / Fable 额度；面板里查看全部账号、切换主席位；越过阈值时推送到桌面与已配对手机。适用于 /api/user/me 同款接口的代理，配置主域名 + SK 即可。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "5148406153f56c1cdcb8080199c154ed53d03054",
+          "contentHash": "9880effe589e222516d05374fac88094c3bae96f16e3660562be046bd3f9378c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "账号额度",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "账号额度"
+            },
+            {
+              "kind": "commands",
+              "name": "账号额度：刷新并查看全部账号"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "w5h"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "w7d"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "fable"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "额度 …"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "updatedAt": "2026-12-01T21:40:20+08:00",
+          "license": "MIT",
+          "repository": "https://github.com/ccmax-ai/quota-monitor"
         }
       ]
     },
@@ -14380,8 +14474,8 @@
       "ownerId": 5411281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/cnzgray/orca-mattpocock-workflow.git",
-        "ref": "v0.9.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.9.0"
       },
       "description": "Matt Pocock workflow panel: ticket triage, backlog overview, environment checks, one-click prompt copy, and Orca worktree creation.",
       "categories": [
@@ -16686,8 +16780,8 @@
       "ownerId": 110404901,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DavidSeptimus/armada-theme-orca-plugin.git",
-        "ref": "v1.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/davidseptimus/armada-theme-orca-plugin/1.3.0"
       },
       "description": "Dark and light color themes inspired by the themes of JetBrains Fleet and Air.",
       "categories": [
@@ -46497,8 +46591,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.3",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.3",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -51920,8 +52014,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mel0day/agent-auto-recover.git",
-        "ref": "v1.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mel0day/agent-auto-recover/1.3.0"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -52337,6 +52431,73 @@
           "license": "MIT",
           "repository": "https://github.com/mike623/kanagawa-orca-theme",
           "updatedAt": "2026-11-17T01:00:28Z"
+        }
+      ]
+    },
+    {
+      "id": "mike666wq.alma-console",
+      "ownerId": 224575247,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.3.2",
+        "path": "plugin"
+      },
+      "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.3.2",
+          "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
+          "contentHash": "f3ac89a2a97f63aa1badd1e3f1469705660b5a598b0dc9997a84dd8ad3a66bea",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-01T23:26:01+08:00"
         }
       ]
     },
@@ -58345,14 +58506,79 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ninjars/orca-pr-radar/0.2.1"
+        "ref": "refs/tags/ninjars/orca-pr-radar/0.3.0"
       },
       "description": "Your open pull requests and the reviews asked of you, across every repository, in a section per repository. Flags what needs you: failing checks, conflicts, comments waiting for your reply, re-requested reviews and replies to your review. Reads GitHub through the gh command.",
       "categories": [
         "panels",
-        "commands"
+        "commands",
+        "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "92882503276cee2aa0008b939e7316fc30f3d9da",
+          "contentHash": "8bb732b8f0ff0c564994fba41bb42355cd5b9c24d877be1740a528d45e188241",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "PR Radar",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "PR Radar"
+            },
+            {
+              "kind": "commands",
+              "name": "PR Radar: Toggle the right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "PRs"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "notifications:show",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ninjars.pr-radar/9a37695ac56d06df.png",
+              "alt": "PR Radar: open pull requests grouped by repository, coloured red to fix, yellow to reply or review, green to merge.",
+              "sha256": "9a37695ac56d06df40c66701822917b4db52616ddcf57b343b583af7896e9f3f",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/ninjars.pr-radar/3b7cf1956641354d.png",
+                "alt": "The PR Radar panel in the dark theme: one repository expanded with pull requests in every state, another collapsed.",
+                "sha256": "3b7cf1956641354d9021aefbbf905b65c6cec16e5dd6399125ba30d7c221ec3c",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/ninjars.pr-radar/24f5e5e6219ed780.png",
+                "alt": "The PR Radar panel in the light theme: one repository expanded with pull requests in every state, another collapsed.",
+                "sha256": "24f5e5e6219ed780e002f994d95beaed000d0090f0586f909be6484d0ff7ee61",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "updatedAt": "2026-12-01T14:25:46Z",
+          "license": "MIT",
+          "repository": "https://github.com/Ninjars/orca-pr-radar"
+        },
         {
           "version": "0.2.1",
           "commit": "7d674b7559f5ff94b2b0ac684072318f5316d6cc",

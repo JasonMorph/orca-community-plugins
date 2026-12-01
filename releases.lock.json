@@ -1361,6 +1361,12 @@
     "repoId": 1458270078,
     "firstSeen": "2026-11-28T16:42:16.250Z"
   },
+  "cartodb.shortcut-for-orca@0.1.0": {
+    "commit": "c07a05f0da0fae4caa8e93d770f8376e5922e24b",
+    "contentHash": "e2d038bceeaa5e15be384707c7d7d96ce1363a864931dce07663d2e649d4f10f",
+    "repoId": 1451186004,
+    "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
   "cattfan.enhance-prompt@1.2.0": {
     "commit": "c2327f02bcd5a259552b0396496c3214ff509afe",
     "contentHash": "e5b85ce966456c4802a5a553cc43d2565e26d4a26abcaf0c4c12f4d100fffa0c",
@@ -1504,6 +1510,12 @@
     "contentHash": "6a0319a1be4aeac31b8f2e88fa6fb6007f6074ed69405e8ee9a6ad57f7849906",
     "repoId": 1450002101,
     "firstSeen": "2026-11-15T12:18:08.252Z"
+  },
+  "ccmax-ai.quota-monitor@1.0.1": {
+    "commit": "5148406153f56c1cdcb8080199c154ed53d03054",
+    "contentHash": "9880effe589e222516d05374fac88094c3bae96f16e3660562be046bd3f9378c",
+    "repoId": 1479505816,
+    "firstSeen": "2026-12-01T15:48:05.182Z"
   },
   "cd3vane.jetbrains-themes@1.0.0": {
     "commit": "dbc699d0af71121dbe6a0b0ad7713204897f16e7",
@@ -5771,6 +5783,12 @@
     "repoId": 1460746101,
     "firstSeen": "2026-11-17T12:20:52.001Z"
   },
+  "mike666wq.alma-console@0.3.2": {
+    "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
+    "contentHash": "f3ac89a2a97f63aa1badd1e3f1469705660b5a598b0dc9997a84dd8ad3a66bea",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
   "mingi6292.emulator-panel@0.3.0": {
     "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
     "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",
@@ -6448,6 +6466,12 @@
     "contentHash": "510ff586c84694352f35737d59a08ca14ba84c3e84131e66594bdbb3b20d2371",
     "repoId": 1473090779,
     "firstSeen": "2026-11-26T12:49:15.741Z"
+  },
+  "ninjars.pr-radar@0.3.0": {
+    "commit": "92882503276cee2aa0008b939e7316fc30f3d9da",
+    "contentHash": "8bb732b8f0ff0c564994fba41bb42355cd5b9c24d877be1740a528d45e188241",
+    "repoId": 1473090779,
+    "firstSeen": "2026-12-01T15:48:05.182Z"
   },
   "nithinpaul1360.claude-subagent-viewer@1.3.0": {
     "commit": "2470b6f37d14c1cd4b31269e351183fe89adfd66",

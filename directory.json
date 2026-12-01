@@ -222,11 +222,6 @@
       "stats": null
     },
     {
-      "id": "1251912798.account-quota",
-      "stars": null,
-      "stats": null
-    },
-    {
       "id": "1am.agent-deck",
       "stars": 7,
       "stats": null
@@ -650,8 +645,18 @@
       "stats": null
     },
     {
+      "id": "cartodb.shortcut-for-orca",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "cattfan.enhance-prompt",
       "stars": 9,
+      "stats": null
+    },
+    {
+      "id": "ccmax-ai.quota-monitor",
+      "stars": 0,
       "stats": null
     },
     {
@@ -1742,7 +1747,7 @@
     },
     {
       "id": "keltuo.touchbar-claude",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2013,6 +2018,11 @@
       "stats": null
     },
     {
+      "id": "mike666wq.alma-console",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "mingi6292.emulator-panel",
       "stars": 0,
       "stats": null
@@ -2159,7 +2169,7 @@
     },
     {
       "id": "ninjars.pr-radar",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -3074,7 +3084,7 @@
     },
     {
       "id": "victorstochero.agent-pool",
-      "stars": 7,
+      "stars": 8,
       "stats": null
     },
     {
