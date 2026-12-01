@@ -1359,19 +1359,13 @@
     },
     "dustywusty/yak-orca": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.3.0",
       "plugins": [
         "dustywusty.yak"
       ],
-      "update": {
-        "ref": "v0.3.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
     },
     "dwenking/commit-file-tree": {
       "state": "listed",
@@ -3305,7 +3299,7 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "v1.4.284",
+      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.284",
       "plugins": [
         "matteoeusebi.italiano"
       ]
@@ -4778,7 +4772,7 @@
     },
     "shenkegs/orca-agent-token-monitor": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/shenkegs/orca-agent-token-monitor/0.5.0",
       "plugins": [
         "shenkegs.agent-token-monitor"
       ]
@@ -5699,7 +5693,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.7",
+      "ref": "v0.2.8",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]
@@ -5843,7 +5837,7 @@
     },
     "yohaneowo/pstack-orca-sync": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.2",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
       ]

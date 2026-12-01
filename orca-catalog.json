@@ -22715,13 +22715,35 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/dustywusty/yak-orca.git",
-        "ref": "v0.1.0"
+        "ref": "v0.3.0"
       },
-      "description": "Read and post to your Yak board from the workspace sidebar.",
+      "description": "Read tasks and follow conversations on your Yak board from the workspace sidebar.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "583041a52e9fb50c7c67a1b1bc8daf6ccef969f1",
+          "contentHash": "7ed101d97ba51bd5782788ca69fcf6ec944912931fbcece0f6d7a4c7368232fb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.281",
+          "name": "Yak",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Yak"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "updatedAt": "2026-11-30T23:06:44-08:00",
+          "license": "Apache-2.0",
+          "repository": "https://github.com/dustywusty/yak-orca"
+        },
         {
           "version": "0.1.0",
           "commit": "7c9734f22bce6bbf86566e8925adf64741be8cd2",
@@ -49290,8 +49312,8 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/matteoeusebi/orca-italiano.git",
-        "ref": "v1.4.284"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.284"
       },
       "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.284. Pacchetto della community, non ufficiale.",
       "categories": [
@@ -75036,8 +75058,8 @@
       "ownerId": 24503843,
       "source": {
         "kind": "git",
-        "url": "https://github.com/shenkegs/orca-agent-token-monitor.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/shenkegs/orca-agent-token-monitor/0.5.0"
       },
       "description": "Live tokens/second for the current Orca agent session — opencode, pi, omp or any agent Orca tracks — with per-step rates, token breakdowns and list-price costing you can configure.",
       "categories": [
@@ -87614,8 +87636,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.7"
+        "url": "https://github.com/wilsonliu123/orca-token-used.git",
+        "ref": "v0.2.8"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [
@@ -87624,6 +87646,87 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.8",
+          "commit": "e349e9efd0549233f7e6037f02116573527a898c",
+          "contentHash": "a8af442479379e64473857a2170ad2a0b7bb7f89b8b6eeffe4d98aafd3eacc1c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Token Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Token Pulse"
+            },
+            {
+              "kind": "commands",
+              "name": "Token Pulse: Refresh Usage & Live Pricing"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Token Pulse"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
+              "alt": "Token Pulse live token throughput dashboard",
+              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
+              "alt": "Token Pulse icon",
+              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
+                "alt": "Token Pulse live model input and output rates",
+                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
+                "width": 1280,
+                "height": 990
+              },
+              {
+                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
+                "alt": "Token Pulse expanded agent telemetry view",
+                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
+                "width": 1280,
+                "height": 990
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/wilsonliu123/orca-token-used",
+          "updatedAt": "2026-12-01T15:45:16+08:00"
+        },
         {
           "version": "0.2.7",
           "commit": "c18e45802c0c8b8f6700874a61ccd8e2f134bd48",
@@ -87947,87 +88050,6 @@
           "license": "MIT",
           "repository": "https://github.com/wilsonliu123/orca-token-used",
           "updatedAt": "2026-11-26T22:21:27+08:00"
-        },
-        {
-          "version": "0.2.3",
-          "commit": "e8665ec52c4d406e717461919d76d7a74c081458",
-          "contentHash": "7e3d8a30c18fc6b9bc41e7182c28a6eb1fabe6333a1517f52984ed3cdf9e013d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Token Pulse",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Token Pulse"
-            },
-            {
-              "kind": "commands",
-              "name": "Token Pulse: Refresh Usage & Live Pricing"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Token Pulse"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
-              "alt": "Token Pulse live token throughput dashboard",
-              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
-              "alt": "Token Pulse icon",
-              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
-                "alt": "Token Pulse live model input and output rates",
-                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
-                "width": 1280,
-                "height": 990
-              },
-              {
-                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
-                "alt": "Token Pulse expanded agent telemetry view",
-                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
-                "width": 1280,
-                "height": 990
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/wilsonliu123/orca-token-used",
-          "updatedAt": "2026-11-24T15:50:15+08:00"
         }
       ]
     },
@@ -92070,8 +92092,8 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
-        "ref": "v0.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.2"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [

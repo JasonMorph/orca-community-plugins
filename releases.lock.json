@@ -2609,6 +2609,12 @@
     "repoId": 1478602966,
     "firstSeen": "2026-12-01T00:53:04.149Z"
   },
+  "dustywusty.yak@0.3.0": {
+    "commit": "583041a52e9fb50c7c67a1b1bc8daf6ccef969f1",
+    "contentHash": "7ed101d97ba51bd5782788ca69fcf6ec944912931fbcece0f6d7a4c7368232fb",
+    "repoId": 1478602966,
+    "firstSeen": "2026-12-01T07:51:26.972Z"
+  },
   "dwenking.commit-file-tree@0.1.2": {
     "commit": "0b6c27486da863e797a338b53f802c42f70a0d00",
     "contentHash": "08b6ffd23501f03b8255c2320b30622454ea35af708283d75342bac6d13bba76",
@@ -9730,6 +9736,12 @@
     "contentHash": "c9e61941925215d810c7e1195dc633da1fb90397c89ea95a6c4f9f7e0dae2134",
     "repoId": 1453595219,
     "firstSeen": "2026-12-01T03:27:08.505Z"
+  },
+  "wilsonliu123.token-pulse@0.2.8": {
+    "commit": "e349e9efd0549233f7e6037f02116573527a898c",
+    "contentHash": "a8af442479379e64473857a2170ad2a0b7bb7f89b8b6eeffe4d98aafd3eacc1c",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-01T07:51:26.972Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
