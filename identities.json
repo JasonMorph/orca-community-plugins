@@ -2162,6 +2162,12 @@
     "repository": "Mel0day/account-failover",
     "firstSeen": "2026-11-30T14:19:20.793Z"
   },
+  "mel0day.agent-auto-recover": {
+    "repoId": 1479216196,
+    "ownerId": 3293883,
+    "repository": "Mel0day/agent-auto-recover",
+    "firstSeen": "2026-12-01T11:46:41.767Z"
+  },
   "michelvelzr.ork-dbclient": {
     "repoId": 1448636810,
     "ownerId": 131314046,

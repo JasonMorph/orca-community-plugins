@@ -1967,6 +1967,11 @@
       "stats": null
     },
     {
+      "id": "mel0day.agent-auto-recover",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "michelvelzr.ork-dbclient",
       "stars": 2,
       "stats": null

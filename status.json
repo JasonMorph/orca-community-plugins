@@ -3,7 +3,7 @@
   "repos": {
     "111e111/orca-droid-usage": {
       "state": "listed",
-      "ref": "v1.1.2",
+      "ref": "refs/tags/111e111/orca-droid-usage/1.1.2",
       "plugins": [
         "111e111.droid-usage"
       ]
@@ -168,7 +168,7 @@
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2284 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2312 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "albuquerquesz/orca-github-dark-theme": {
@@ -1083,6 +1083,16 @@
         "danielcech.jira-branch-link"
       ]
     },
+    "davide97g/orchina": {
+      "state": "rejected",
+      "ref": "v1.0.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
+      ]
+    },
     "davidseptimus/armada-theme-orca-plugin": {
       "state": "listed",
       "ref": "refs/tags/davidseptimus/armada-theme-orca-plugin/1.2.0",
@@ -1266,6 +1276,9 @@
       "ref": "refs/tags/dohaidang/orca-vietnamese-plugin/1.3.1",
       "plugins": [
         "dohaidang.vietnamese"
+      ],
+      "notes": [
+        "contributes.languagePacks \"vi-VN\" (locales/vi-VN.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "dohaidang/orca-wallpaper-studio": {
@@ -1389,6 +1402,9 @@
       "ref": "refs/tags/ebbop/orca-italiano/1.4.282",
       "plugins": [
         "ebbop.italiano"
+      ],
+      "notes": [
+        "contributes.languagePacks \"it\" (locales/it.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -1627,6 +1643,16 @@
       "ref": "refs/tags/etherll/orca-usage-insights/1.2.1",
       "plugins": [
         "etherll.usage-insights"
+      ]
+    },
+    "evanbiz08/feishu-agent-bridge": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
       ]
     },
     "eveetc/flutter-dart-orca-plugin": {
@@ -2382,12 +2408,12 @@
         "husrevkorpe.turkce"
       ],
       "notes": [
-        "contributes.languagePacks \"tr\" (locales/tr.json): 7 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"tr\" (locales/tr.json): 8 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "hygorfragas/sftp-bridge": {
       "state": "listed",
-      "ref": "refs/tags/hygorfragas/sftp-bridge/0.3.2",
+      "ref": "v0.3.3",
       "plugins": [
         "hygorfragas.sftp-bridge"
       ]
@@ -2672,7 +2698,7 @@
         "jiaonang.zh-cn"
       ],
       "notes": [
-        "contributes.languagePacks \"zh\" (locales/zh.json): 56 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh\" (locales/zh.json): 57 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "jig-harness/orca-plugin": {
@@ -2818,7 +2844,7 @@
     },
     "keltuo/touchbar-claude-orca": {
       "state": "listed",
-      "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.1",
+      "ref": "v0.2.3",
       "plugins": [
         "keltuo.touchbar-claude"
       ]
@@ -3336,6 +3362,9 @@
       "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.284",
       "plugins": [
         "matteoeusebi.italiano"
+      ],
+      "notes": [
+        "contributes.languagePacks \"it\" (locales/it.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "matteoeusebi/orca-pulse": {
@@ -3398,6 +3427,13 @@
       "ref": "refs/tags/mel0day/account-failover/1.0.0",
       "plugins": [
         "mel0day.account-failover"
+      ]
+    },
+    "mel0day/agent-auto-recover": {
+      "state": "listed",
+      "ref": "v1.1.0",
+      "plugins": [
+        "mel0day.agent-auto-recover"
       ]
     },
     "mercs600/orca-cezar-monitor": {
@@ -3932,7 +3968,7 @@
         "olegoliyar-cmd.oliyar-uk"
       ],
       "notes": [
-        "contributes.languagePacks \"uk\" (uk.json): 2377 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"uk\" (uk.json): 2378 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "omar227/orca-peon-ping": {
@@ -5448,7 +5484,7 @@
         "vann-dev.indonesian"
       ],
       "notes": [
-        "contributes.languagePacks \"id\" (locales/id.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"id\" (locales/id.json): 2 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "vann-dev/orca-palenight-theme": {
@@ -5578,7 +5614,7 @@
     },
     "vladislav009/orca-sentry-issues": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/vladislav009/orca-sentry-issues/0.1.0",
       "plugins": [
         "vladislav009.sentry-issues"
       ]
@@ -5817,7 +5853,7 @@
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 1838 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 1839 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/xclas721-theme": {
