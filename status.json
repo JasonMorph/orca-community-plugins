@@ -1069,7 +1069,7 @@
     },
     "contextum-ai/orca-board": {
       "state": "rejected",
-      "ref": "v0.4.5",
+      "ref": "v0.4.6",
       "reasons": [],
       "plugins": [
         {
@@ -3600,7 +3600,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.9.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.9.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
