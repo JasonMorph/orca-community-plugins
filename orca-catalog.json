@@ -89412,14 +89412,47 @@
       "ownerId": 332784777,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/x-taqu/orca-japanese/0.2.2"
+        "url": "https://github.com/x-taqu/orca-japanese.git",
+        "ref": "v0.2.3"
       },
-      "description": "Orca の画面を日本語に。内蔵の日本語にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。",
+      "description": "Orca の画面を日本語で表示します。内蔵の日本語訳にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "0.2.3",
+          "commit": "165dce12fadc6b53052c21a060b75a9ed4d76c8a",
+          "contentHash": "3d22327c6a067b2bb65c2784ac110c33f8c8ed394c9829352e4824493af8d0f8",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "日本語（補完）",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "ja"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/x-taqu.japanese/530ef2703a7a3e27.png",
+              "alt": "非公式の日本語（補完）パックの表紙。撮影時の Orca の言語メニューと日本語パックのアイコン",
+              "sha256": "530ef2703a7a3e2742f310e45def86d36e20bece675628e93b0ba92670c875f6",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/x-taqu.japanese/b293bba41ddc4902.png",
+              "alt": "日本語（補完） icon",
+              "sha256": "b293bba41ddc49025573b0a2ab095c18108d7377e9163dcdf46ab4b0efb125d4",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/x-taqu/orca-japanese",
+          "updatedAt": "2026-12-01T18:31:36+09:00"
+        },
         {
           "version": "0.2.2",
           "commit": "2c8c438b05f2263fcdd59354c8d7d56f37fb9035",

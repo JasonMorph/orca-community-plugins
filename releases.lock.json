@@ -9917,6 +9917,12 @@
     "repoId": 1475175914,
     "firstSeen": "2026-11-28T12:42:25.891Z"
   },
+  "x-taqu.japanese@0.2.3": {
+    "commit": "165dce12fadc6b53052c21a060b75a9ed4d76c8a",
+    "contentHash": "3d22327c6a067b2bb65c2784ac110c33f8c8ed394c9829352e4824493af8d0f8",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-01T09:48:44.260Z"
+  },
   "xclas721.xclas721-theme@0.3.1": {
     "commit": "ccacf6176840f7204ec3a25af54ab4906ff216d6",
     "contentHash": "15207468dad5d39c50bd1c61e2e9f4cca7ddc4e165d3d3db2b41c193842246ee",
