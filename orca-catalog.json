@@ -16862,8 +16862,8 @@
       "ownerId": 110404901,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/davidseptimus/armada-theme-orca-plugin/1.3.0"
+        "url": "https://github.com/DavidSeptimus/armada-theme-orca-plugin.git",
+        "ref": "v1.3.1"
       },
       "description": "Dark and light color themes inspired by the themes of JetBrains Fleet and Air.",
       "categories": [
@@ -16871,6 +16871,88 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.3.1",
+          "commit": "78bb366b1393318822543d28f6016b66900d93ff",
+          "contentHash": "209378b867e3cdd06c60d6d16256506599449e9cdfebd743b274fdcae70c6ba9",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Armada for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Armada"
+            },
+            {
+              "kind": "themes",
+              "name": "Armada Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Armada"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Armada Light"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/davidseptimus.armada-theme/c09501b58fdcaf97.webp",
+              "alt": "Armada and Armada Light in Orca: a TypeScript file above a terminal showing git status and the 16 terminal colors, in each theme",
+              "sha256": "c09501b58fdcaf9722c7f6598b262ed46ad25c505b844707540008ddf4b46763",
+              "width": 3200,
+              "height": 2000
+            },
+            "screenshots": [
+              {
+                "path": "assets/davidseptimus.armada-theme/64902c9c70962094.png",
+                "alt": "A chat with an agent in Orca with the Armada theme",
+                "sha256": "64902c9c70962094dd1dd663b7ce8e3582cb04d40f49975bab3a7e4fe9c2e14a",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/731a4b12efad6653.png",
+                "alt": "A chat with an agent in Orca with the Armada Light theme",
+                "sha256": "731a4b12efad6653b85433692f07a7f7e9edcfed73f1e8541772ba4851e2de00",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/8c83441290cf6f53.png",
+                "alt": "A Python file in Orca with the Armada theme",
+                "sha256": "8c83441290cf6f53533ce79fbaf9be274360d7abe85c5c3dfb409f5a1c3a2a35",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/1fb5b828f392b9d7.png",
+                "alt": "A Python file in Orca with the Armada Light theme",
+                "sha256": "1fb5b828f392b9d766954dc78887f6e0db62589b56894fdd9c6e43bc657f964c",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/231f42cab37a3042.png",
+                "alt": "A diff of a TypeScript file in Orca with the Armada theme",
+                "sha256": "231f42cab37a3042f69175378994bc5d9d64540b59e9a18827b63b2ef379acec",
+                "width": 3200,
+                "height": 2000
+              },
+              {
+                "path": "assets/davidseptimus.armada-theme/182390b6a96a5afb.png",
+                "alt": "A diff of a TypeScript file in Orca with the Armada Light theme",
+                "sha256": "182390b6a96a5afb3fbee8d326e1e844ad0f0edfc8315772b56e540dfbbed4f4",
+                "width": 3200,
+                "height": 2000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
+          "updatedAt": "2026-12-01T13:49:09-05:00"
+        },
         {
           "version": "1.3.0",
           "commit": "f9598ad3857d47eafc60defbfb6222fb99785686",
@@ -17182,80 +17264,6 @@
           "license": "MIT",
           "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
           "updatedAt": "2026-11-23T01:11:35-07:00"
-        },
-        {
-          "version": "1.0.2",
-          "commit": "0621b509e26c9b7c367ab255bf835ba035addb71",
-          "contentHash": "156d0d91b40a8187a76f06c40477148e9490cb5d52fc9693ab40a9fab85b911d",
-          "execution": "data",
-          "minimumOrca": "1.4.245",
-          "name": "Armada for Orca",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "Armada"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "Armada"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/davidseptimus.armada-theme/6a4757a9083ec50f.png",
-              "alt": "Armada in Orca: a TypeScript file above a terminal showing git status and the 16 terminal colors",
-              "sha256": "6a4757a9083ec50f2c895fa938224534e50d1f859b22f1d0875b8d41cc4e45b6",
-              "width": 3200,
-              "height": 2000
-            },
-            "screenshots": [
-              {
-                "path": "assets/davidseptimus.armada-theme/08e483b8b2a2408f.png",
-                "alt": "A TypeScript file in Orca with the Armada theme",
-                "sha256": "08e483b8b2a2408f49a9e41a48925f1b84eb6f847fe160195e8e7ab0109007e3",
-                "width": 3200,
-                "height": 2000
-              },
-              {
-                "path": "assets/davidseptimus.armada-theme/1d84cda00c1da07d.png",
-                "alt": "A Python file in Orca with the Armada theme",
-                "sha256": "1d84cda00c1da07d144aaa438736342cfbcc0cc1ee92d4658a8512a3371c21fd",
-                "width": 3200,
-                "height": 2000
-              },
-              {
-                "path": "assets/davidseptimus.armada-theme/8840ac61f6cc2171.png",
-                "alt": "A CSS file in Orca with the Armada theme",
-                "sha256": "8840ac61f6cc21717a144e575ae6bd7c07a6c6e6fce3ac3522312797939e1fe7",
-                "width": 3200,
-                "height": 2000
-              },
-              {
-                "path": "assets/davidseptimus.armada-theme/440034022fcfea9a.png",
-                "alt": "A Markdown file in Orca with the Armada theme",
-                "sha256": "440034022fcfea9ac69a6a304fe8a77638884daabb86b641a63c19cc9355b02f",
-                "width": 3200,
-                "height": 2000
-              },
-              {
-                "path": "assets/davidseptimus.armada-theme/0648361332106160.png",
-                "alt": "A diff of a TypeScript file in Orca with the Armada theme",
-                "sha256": "0648361332106160708597a05fe17e212741aea1f776b039a3973e760a930508",
-                "width": 3200,
-                "height": 2000
-              },
-              {
-                "path": "assets/davidseptimus.armada-theme/88c5422f6ded9379.png",
-                "alt": "Orca's terminal with the Armada terminal colors",
-                "sha256": "88c5422f6ded93791a61be2e26f149617ccc99df5e60b479b9587aa8e8cdd2c6",
-                "width": 3200,
-                "height": 2000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/DavidSeptimus/armada-theme-orca-plugin",
-          "updatedAt": "2026-11-20T18:54:10-07:00"
         }
       ]
     },
@@ -52521,8 +52529,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.8.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.8.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
