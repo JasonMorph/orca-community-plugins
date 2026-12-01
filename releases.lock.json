@@ -431,6 +431,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-11-24T05:43:14.370Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.273": {
+    "commit": "ab0d15571bc2ae195dba8dc0f2cb57fa52dabdb1",
+    "contentHash": "e6fdea084dcd8a15e9eecc5d504e4f4cacbe133806117f3aa9db026ee7632774",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-01T01:30:49.918Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -802,6 +808,12 @@
     "contentHash": "31b80f09f5123fd1105971af79075434327aa24051887b0e72a405ddc604623a",
     "repoId": 1477986734,
     "firstSeen": "2026-11-30T18:22:17.520Z"
+  },
+  "arvinho2020.bot-todo-md@0.2.1": {
+    "commit": "a91d102282b141c367cca18d0fe971c217e6b8d0",
+    "contentHash": "ea4334bd6053b7c3b33d6898022149b9ada751b63cdf4da1f219ce37f8a44c2d",
+    "repoId": 1477986734,
+    "firstSeen": "2026-12-01T01:30:49.918Z"
   },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
@@ -3808,6 +3820,12 @@
     "contentHash": "01ae064b8656cad8c1d4d1ab4b757c0f684c7946ecfa3962048b6a2d53d027cb",
     "repoId": 1450798059,
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "hadisd.markdown-colorize@1.3.4": {
+    "commit": "b8ab5d0c4282904d8aa59e1d9a1a3c0650d7ca19",
+    "contentHash": "2e0400f3dc9935e8e8466d7785dfca5cc5d2b411039a746b7183046f8ee64ee5",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-01T01:30:49.918Z"
   },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
