@@ -1703,7 +1703,7 @@
     },
     "etheranl/reviewdock": {
       "state": "rejected",
-      "ref": "v1.0.6",
+      "ref": "v1.1.0",
       "reasons": [
         {
           "category": "under-review",
@@ -3600,7 +3600,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.10.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.10.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
