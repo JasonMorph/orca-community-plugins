@@ -5465,6 +5465,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-11-30T07:22:43.783Z"
   },
+  "matteoeusebi.italiano@1.4.284": {
+    "commit": "b5bb7434282a76d7251390a596d55508ce12c699",
+    "contentHash": "ff3bda7c123ded321b2c880732caa92da83cf78582755427bdd4908cbff0de07",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-01T07:28:51.812Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",
@@ -8177,6 +8183,12 @@
     "repoId": 1468795228,
     "firstSeen": "2026-11-23T16:18:06.461Z"
   },
+  "shenkegs.agent-token-monitor@0.5.0": {
+    "commit": "495456f59fa398e9217f21256c2ee40bc4258503",
+    "contentHash": "0d7f0c845fe49ae692ab88968cf085190c8a6dbbba8bb1469f0577e173b4449d",
+    "repoId": 1478945769,
+    "firstSeen": "2026-12-01T07:28:51.812Z"
+  },
   "shu-vro.read-aloud@0.1.0": {
     "commit": "7e0b47b37dd029940197d116f090a67b07642579",
     "contentHash": "3083fb1ead1d1d257c355a3251aac6a54326780ce975b77572837c78fcc9f850",
@@ -10000,6 +10012,12 @@
     "contentHash": "3bf7ab07ef21f4973e5794a27635be800582e15ff08447ba95df47e065cdaa5c",
     "repoId": 1470983035,
     "firstSeen": "2026-11-29T13:43:05.904Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.2": {
+    "commit": "f9c5805bf22705cc28d68c033ebb986a4d8041b7",
+    "contentHash": "70e2eaf311994afe1c88276f9ef9f7febc0c49fa0e340289e396f29a4d15bdd3",
+    "repoId": 1470983035,
+    "firstSeen": "2026-12-01T07:28:51.812Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",

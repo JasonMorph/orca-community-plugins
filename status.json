@@ -1327,7 +1327,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.9",
+        "ref": "v0.5.10",
         "reasons": [
           {
             "category": "under-review",
@@ -1364,7 +1364,7 @@
         "dustywusty.yak"
       ],
       "update": {
-        "ref": "v0.2.0",
+        "ref": "v0.3.0",
         "reasons": [
           {
             "category": "under-review",
@@ -2015,7 +2015,7 @@
     },
     "gokul-kulkarni/narada-orca": {
       "state": "listed",
-      "ref": "v0.2.5",
+      "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.5",
       "plugins": [
         "gokul-kulkarni.narada"
       ]
@@ -3305,7 +3305,7 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.283",
+      "ref": "v1.4.284",
       "plugins": [
         "matteoeusebi.italiano"
       ]
@@ -4776,6 +4776,13 @@
         "shelmecha.doki-terminal-light"
       ]
     },
+    "shenkegs/orca-agent-token-monitor": {
+      "state": "listed",
+      "ref": "v0.5.0",
+      "plugins": [
+        "shenkegs.agent-token-monitor"
+      ]
+    },
     "shu-vro/orca-read-aloud": {
       "state": "listed",
       "ref": "refs/tags/shu-vro/orca-read-aloud/0.1.0",
@@ -5022,7 +5029,7 @@
     },
     "suside/spacemacs-orca-theme": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/suside/spacemacs-orca-theme/1.0.0",
       "plugins": [
         "suside.spacemacs-orca-theme"
       ],
@@ -5492,7 +5499,7 @@
     },
     "victorhmh18713/orca-git-graph-diff": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/victorhmh18713/orca-git-graph-diff/0.1.0",
       "plugins": [
         "victorhmh18713.git-graph-diff"
       ]
@@ -5836,7 +5843,7 @@
     },
     "yohaneowo/pstack-orca-sync": {
       "state": "listed",
-      "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.1",
+      "ref": "v0.1.2",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
       ]

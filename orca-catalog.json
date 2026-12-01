@@ -31448,8 +31448,8 @@
       "ownerId": 6063899,
       "source": {
         "kind": "git",
-        "url": "https://github.com/gokul-kulkarni/narada-orca.git",
-        "ref": "v0.2.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.5"
       },
       "description": "Send your saved Narada and Postman collection requests from Orca's sidebar: pick a request and an environment, edit its params, headers and body, read the response, or save a new request from cURL.",
       "categories": [
@@ -49290,14 +49290,47 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.283"
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "v1.4.284"
       },
-      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.283. Pacchetto della community, non ufficiale.",
+      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.284. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.284",
+          "commit": "b5bb7434282a76d7251390a596d55508ce12c699",
+          "contentHash": "ff3bda7c123ded321b2c880732caa92da83cf78582755427bdd4908cbff0de07",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
+              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
+              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
+              "alt": "Italiano icon",
+              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/matteoeusebi/orca-italiano",
+          "updatedAt": "2026-12-01T08:16:55+01:00"
+        },
         {
           "version": "1.4.283",
           "commit": "a88f16c6492c73fd0f75f818fd9598f2a542ab7e",
@@ -49429,39 +49462,6 @@
           "license": "MIT",
           "repository": "https://github.com/matteoeusebi/orca-italiano",
           "updatedAt": "2026-11-27T08:18:15+01:00"
-        },
-        {
-          "version": "1.4.277",
-          "commit": "f440cdd206ad8964b6c4aa9a55c2d32ee416cf20",
-          "contentHash": "7d183d618a0917f13598ad7f3f1ba5998452dd4851a70ebbea751cac62cde94a",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-11-26T08:18:10+01:00"
         }
       ]
     },
@@ -75032,6 +75032,53 @@
       ]
     },
     {
+      "id": "shenkegs.agent-token-monitor",
+      "ownerId": 24503843,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/shenkegs/orca-agent-token-monitor.git",
+        "ref": "v0.5.0"
+      },
+      "description": "Live tokens/second for the current Orca agent session — opencode, pi, omp or any agent Orca tracks — with per-step rates, token breakdowns and list-price costing you can configure.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "495456f59fa398e9217f21256c2ee40bc4258503",
+          "contentHash": "0d7f0c845fe49ae692ab88968cf085190c8a6dbbba8bb1469f0577e173b4449d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Token Monitor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Token Monitor"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "0 t/s"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "agent:read",
+            "history:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/shenkegs/orca-agent-token-monitor",
+          "updatedAt": "2026-12-01T14:32:07+08:00"
+        }
+      ]
+    },
+    {
       "id": "shu-vro.read-aloud",
       "ownerId": 72239897,
       "source": {
@@ -78182,8 +78229,8 @@
       "ownerId": 197044,
       "source": {
         "kind": "git",
-        "url": "https://github.com/suside/spacemacs-orca-theme.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/suside/spacemacs-orca-theme/1.0.0"
       },
       "description": "Classic Spacemacs Dark and Light themes for Orca, covering the application UI, syntax highlighting, and integrated terminal.",
       "categories": [
@@ -84976,8 +85023,8 @@
       "ownerId": 85204399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/VictorHMH18713/orca-git-graph-diff.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/victorhmh18713/orca-git-graph-diff/0.1.0"
       },
       "description": "Multi-repo Git Graph & Diff viewer for Orca (local & SSH): visualize branch commit graphs, auto-follow active workspaces, inspect working-tree diffs, and compare commits or branches.",
       "categories": [
@@ -92023,14 +92070,43 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.1"
+        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
+        "ref": "v0.1.2"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "f9c5805bf22705cc28d68c033ebb986a4d8041b7",
+          "contentHash": "70e2eaf311994afe1c88276f9ef9f7febc0c49fa0e340289e396f29a4d15bdd3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "pstack for Orca (Upstream Sync)",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Install or update skills for my agents"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Show where skills are installed"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Remove skills from my agents"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pstack Sync"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/yohaneowo/pstack-orca-sync",
+          "updatedAt": "2026-12-01T07:04:10Z"
+        },
         {
           "version": "0.1.1",
           "commit": "c4d300900c0dfd98b6fff455aafcc73316663906",

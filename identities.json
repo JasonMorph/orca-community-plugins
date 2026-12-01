@@ -3014,6 +3014,12 @@
     "repository": "shelmecha/doki-orca-light",
     "firstSeen": "2026-11-23T14:43:27.583Z"
   },
+  "shenkegs.agent-token-monitor": {
+    "repoId": 1478945769,
+    "ownerId": 24503843,
+    "repository": "shenkegs/orca-agent-token-monitor",
+    "firstSeen": "2026-12-01T07:28:51.812Z"
+  },
   "shu-vro.read-aloud": {
     "repoId": 1455716056,
     "ownerId": 72239897,
