@@ -5813,6 +5813,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-01T17:22:31.987Z"
   },
+  "mike666wq.alma-console@0.8.0": {
+    "commit": "ac4a991944884c66462327554e887f52c0fa3e8e",
+    "contentHash": "25cf06df2c280aa1d7703db510846b7f8e687d948f0cfd71fede1b58723f949e",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-01T18:27:21.386Z"
+  },
   "mingi6292.emulator-panel@0.3.0": {
     "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
     "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",

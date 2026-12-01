@@ -3590,7 +3590,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.7.0",
+      "ref": "v0.8.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3958,7 +3958,7 @@
     },
     "nhangen/orca-plugins": {
       "state": "listed",
-      "ref": "v0.1.9",
+      "ref": "refs/tags/nhangen/orca-plugins/git-issues/0.1.9",
       "plugins": [
         "nhangen.git-issues"
       ]

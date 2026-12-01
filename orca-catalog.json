@@ -52521,8 +52521,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.7.0",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.8.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -52531,6 +52531,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.8.0",
+          "commit": "ac4a991944884c66462327554e887f52c0fa3e8e",
+          "contentHash": "25cf06df2c280aa1d7703db510846b7f8e687d948f0cfd71fede1b58723f949e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T02:05:22+08:00"
+        },
         {
           "version": "0.7.0",
           "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
@@ -58489,8 +58539,8 @@
       "ownerId": 451202,
       "source": {
         "kind": "git",
-        "url": "https://github.com/nhangen/orca-plugins.git",
-        "ref": "v0.1.9",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nhangen/orca-plugins/git-issues/0.1.9",
         "path": "plugins/git-issues"
       },
       "description": "Show GitHub issues, pull requests, and git branches for the currently loaded repository in Orca's sidebar.",
