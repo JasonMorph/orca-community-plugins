@@ -3,7 +3,7 @@
   "repos": {
     "111e111/orca-droid-usage": {
       "state": "listed",
-      "ref": "refs/tags/111e111/orca-droid-usage/1.1.1",
+      "ref": "v1.1.2",
       "plugins": [
         "111e111.droid-usage"
       ]
@@ -738,6 +738,16 @@
       "ref": "refs/tags/bwrong/codepulse/codepulse/1.1.7",
       "plugins": [
         "bwrong.codepulse"
+      ]
+    },
+    "byoungholee0821/orca-bot-projects": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "bzenky/yotei-orca": {
@@ -4052,7 +4062,7 @@
     },
     "peterhiroshi-hub/cyber-hq-radar": {
       "state": "listed",
-      "ref": "v0.5.3",
+      "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.3",
       "plugins": [
         "peterhiroshi-hub.cyber-hq-radar"
       ]
@@ -5564,6 +5574,13 @@
           "category": "no-manifest",
           "detail": "no orca-plugin.json or orca-catalog.json"
         }
+      ]
+    },
+    "vladislav009/orca-sentry-issues": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "vladislav009.sentry-issues"
       ]
     },
     "vribeirocmp/session-radar": {

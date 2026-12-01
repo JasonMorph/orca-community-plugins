@@ -11,6 +11,12 @@
     "repoId": 1475166706,
     "firstSeen": "2026-11-28T15:42:17.639Z"
   },
+  "111e111.droid-usage@1.1.2": {
+    "commit": "2674befa567427262b1f384da49f6aa73dbd3ab9",
+    "contentHash": "df0067ce2cd2662c5d30ef0abc9e6cdd604b5606cbc0e18a080943db7497dc81",
+    "repoId": 1475166706,
+    "firstSeen": "2026-12-01T11:22:18.178Z"
+  },
   "1am.agent-deck@0.1.2": {
     "commit": "208668047b563821484dc57309e6bbd89d88339c",
     "contentHash": "732c10824b585c9c5826f7e4d63a401c6d4b01c3228881094a958258c1a9031c",
@@ -9430,6 +9436,12 @@
     "contentHash": "981bae65e4c2bd381e0fbb3ca16032dd2616212b26c5c54008185e71c9017693",
     "repoId": 1461751587,
     "firstSeen": "2026-11-17T19:13:16.439Z"
+  },
+  "vladislav009.sentry-issues@0.1.0": {
+    "commit": "15959fd980843a2b4d603b2d0107489d0836e6e4",
+    "contentHash": "5829523f65331000b5609d39fa2883683d00fd8f8f0f58bb8080b80dc649b093",
+    "repoId": 1479189189,
+    "firstSeen": "2026-12-01T11:22:18.178Z"
   },
   "vribeirocmp.session-radar@0.1.0": {
     "commit": "200f1d1fe3f1d413c21e86dde851ace5eb563fdb",

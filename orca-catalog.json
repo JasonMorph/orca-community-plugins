@@ -9,14 +9,44 @@
       "ownerId": 127002122,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/111e111/orca-droid-usage/1.1.1"
+        "url": "https://github.com/111e111/orca-droid-usage.git",
+        "ref": "v1.1.2"
       },
       "description": "Factory Droid quota usage in the Orca status bar. Click to refresh the five-hour, weekly and monthly windows.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.1.2",
+          "commit": "2674befa567427262b1f384da49f6aa73dbd3ab9",
+          "contentHash": "df0067ce2cd2662c5d30ef0abc9e6cdd604b5606cbc0e18a080943db7497dc81",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Droid Usage",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Droid Usage: Refresh"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Droid …"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/111e111.droid-usage/2c20e421148f747a.jpg",
+              "alt": "Droid Usage in the Orca status bar, showing example quota usage of 12% over five hours, 42% for the week and 17% for the month.",
+              "sha256": "2c20e421148f747abf41ed6c0486c38cb5c01cf1dde465e1e710acfe94e3df8c",
+              "width": 1440,
+              "height": 900
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/111e111/orca-droid-usage",
+          "updatedAt": "2026-12-01T19:21:44+08:00"
+        },
         {
           "version": "1.1.1",
           "commit": "c3665826e39a9dc55cb03de20ed6560f8e2736eb",
@@ -61123,8 +61153,8 @@
       "ownerId": 361849047,
       "source": {
         "kind": "git",
-        "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
-        "ref": "v0.5.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.3"
       },
       "description": "All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export.",
       "categories": [
@@ -85731,6 +85761,43 @@
           "license": "MIT",
           "repository": "https://github.com/vincentferniot/catppuccin-orca-icons",
           "updatedAt": "2026-11-17T19:50:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "vladislav009.sentry-issues",
+      "ownerId": 36544567,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Vladislav009/orca-sentry-issues.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Просмотр Sentry Issues: поиск, фильтры и детали в боковой панели Orca.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "15959fd980843a2b4d603b2d0107489d0836e6e4",
+          "contentHash": "5829523f65331000b5609d39fa2883683d00fd8f8f0f58bb8080b80dc649b093",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Sentry Issues",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Sentry Issues"
+            }
+          ],
+          "capabilities": [
+            "secrets:own",
+            "workspace:read",
+            "workspace:create"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Vladislav009/orca-sentry-issues",
+          "updatedAt": "2026-12-01T16:06:24+05:00"
         }
       ]
     },
