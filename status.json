@@ -2015,7 +2015,7 @@
     },
     "gokul-kulkarni/narada-orca": {
       "state": "listed",
-      "ref": "refs/tags/gokul-kulkarni/narada-orca/0.2.1",
+      "ref": "v0.2.4",
       "plugins": [
         "gokul-kulkarni.narada"
       ]

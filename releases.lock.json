@@ -3515,6 +3515,12 @@
     "repoId": 1467596953,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "gokul-kulkarni.narada@0.2.4": {
+    "commit": "1f9af88a0f011c682790953603200ea9e50d75d6",
+    "contentHash": "a0e01653c4b3f2cd9846312a2146463a837b2a6f8010e79ca77dd31724e75a9b",
+    "repoId": 1467596953,
+    "firstSeen": "2026-12-01T06:35:56.369Z"
+  },
   "gokul-kulkarni.objectlens@0.1.1": {
     "commit": "1b88e2a0d7bd2a42da795b3a08a86b256351b895",
     "contentHash": "9def832af4ad3759da851064d5a38333648b00618d09aebf6f3a5efda04cc8f2",
