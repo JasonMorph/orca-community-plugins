@@ -1177,7 +1177,7 @@
     },
     {
       "id": "fbqweasd.antigravity-usage",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -1357,6 +1357,11 @@
     },
     {
       "id": "h00ns.test-runner",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "hackoak.gitscope",
       "stars": 0,
       "stats": null
     },

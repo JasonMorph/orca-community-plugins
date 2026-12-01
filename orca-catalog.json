@@ -26302,8 +26302,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.1.0"
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.2.0"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -26311,6 +26311,73 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "6145faba2cbda0f2ee5791c96d725002659be0c8",
+          "contentHash": "2bc874518ffc0486e120e27da6e3b485c2008f4c32019a28ec823fa373a64225",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
+              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
+              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
+              "width": 1536,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-01T21:46:27+08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "f596115b53829333cba9fb4440c0b39e4d6c448c",
@@ -34224,6 +34291,119 @@
           "license": "MIT",
           "repository": "https://github.com/h00ns/test-runner-for-orca",
           "updatedAt": "2026-11-20T23:32:37+09:00"
+        }
+      ]
+    },
+    {
+      "id": "hackoak.gitscope",
+      "ownerId": 42913248,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Hackoak/GitScope.git",
+        "ref": "v0.1.0"
+      },
+      "description": "VS Code-style Source Control, GitLens-style history and GitHub pull requests in Orca's sidebar: stage single lines and hunks, browse a commit graph, manage stashes and worktrees, and create or review pull requests.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "34e997a01e00580f6a616006293cacfa1181bbda",
+          "contentHash": "31480476b9fd6ab58b396cf1cd57c4c9377009bcb813247909637f4d8a28db90",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "GitScope",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Source Control"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Commit Diff",
+              "detail": ".scmdiff"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own"
+          ],
+          "fileTypes": [
+            "scmdiff"
+          ],
+          "editorFileTypes": [
+            "scmdiff"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hackoak.gitscope/1ab9c589b4f6586b.png",
+              "alt": "GitScope: the Source Control panel overlapping a split diff with stage and revert buttons in the gutter, beside the app icon",
+              "sha256": "1ab9c589b4f6586bf628df8618461d6f80ab438705c64376bea0fe96d0b46b81",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hackoak.gitscope/4287027d7a62a84b.png",
+              "alt": "GitScope icon",
+              "sha256": "4287027d7a62a84b4800d119a7f0f14b113f056bec38cf098da7b5ca94228555",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/hackoak.gitscope/a81b478d08dac3ed.png",
+                "alt": "A split diff of CheckoutForm.tsx with revert and stage buttons in the gutter, beside the Changes tree",
+                "sha256": "a81b478d08dac3ed06e68e70003886bcc1d1c802593e5f078e0b50616571bd95",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hackoak.gitscope/8384e2f284eb1462.png",
+                "alt": "A commit diff beside the Commits list with one commit expanded to its files",
+                "sha256": "8384e2f284eb1462bed036ea3200e7953689827d6745baa6c197c17d8184db83",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hackoak.gitscope/c09fec96a67ef6e1.png",
+                "alt": "The pull requests list beside a pull request page with its conversation",
+                "sha256": "c09fec96a67ef6e14b94ccbc333f837377dcd33fa49dd763b7f0ecdbe7b0b4b9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hackoak.gitscope/be364ff1f741e57c.png",
+                "alt": "A stash right-click menu beside the stash compared with HEAD",
+                "sha256": "be364ff1f741e57c43775c7d5edba0d930f22e8ac8a68d44af0e82f79eb97197",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hackoak.gitscope/803c04fc7d33f8c5.png",
+                "alt": "The repository menu open with Pull, Push, Clone, Checkout to, Fetch and the Commit, Changes, Branch, Stash, Tags and Worktrees groups",
+                "sha256": "803c04fc7d33f8c5b77e68a616e3366f20ed30e3b863cc90b7eb71ce27e68480",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/hackoak.gitscope/f2347b06c27e8392.png",
+                "alt": "The panel and a diff in Orca’s light theme",
+                "sha256": "f2347b06c27e8392108af66989559103aca9785c337558a0762effbcb8716d45",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Hackoak/GitScope",
+          "updatedAt": "2026-12-01T17:17:03+05:30"
         }
       ]
     },
@@ -42169,8 +42349,8 @@
       "ownerId": 110410554,
       "source": {
         "kind": "git",
-        "url": "https://github.com/jookebawx/orca-agent-sounds.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jookebawx/orca-agent-sounds/0.1.0"
       },
       "description": "Plays a sound of your choice when an agent picks up a prompt, needs you, finishes, fails, stops or launches, and when a workspace is created or removed. Windows only.",
       "categories": [
@@ -42223,8 +42403,8 @@
       "ownerId": 110410554,
       "source": {
         "kind": "git",
-        "url": "https://github.com/jookebawx/orca-bastion.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jookebawx/orca-bastion/0.1.0"
       },
       "description": "Unofficial port of opencode-bastion: the lead agent of your workspace with its subagents, their status, current activity and a lanes timeline.",
       "categories": [
@@ -43258,8 +43438,8 @@
       "ownerId": 2955345,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.3"
+        "url": "https://github.com/keltuo/touchbar-claude-orca.git",
+        "ref": "v0.2.4"
       },
       "description": "Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar with the Touchbar Claude app: jump to the agent that needs you, answer its permission prompt, send slash commands.",
       "categories": [
@@ -43267,6 +43447,119 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.4",
+          "commit": "fc04f39b5bde05778a770843e4287ec1fb31c0a7",
+          "contentHash": "5d8071ba07588a52d7cd4e0030aae150fd2684fb781e1003d1e24b1bc0ab44db",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Touchbar Claude",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Touchbar Claude: Jump to the agent that needs me"
+            },
+            {
+              "kind": "commands",
+              "name": "Touchbar Claude: Show agent status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Ready"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "terminal:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/keltuo.touchbar-claude/4374225becdebf39.png",
+              "alt": "Touchbar Claude for Orca: the mascot on a Touch Bar saying Needs you, with Yes, Always and No buttons",
+              "sha256": "4374225becdebf3982b589b2e6d16493ec470394a262f1a366e7375a748b6483",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/keltuo.touchbar-claude/aff17f1107d2b8d8.png",
+              "alt": "Touchbar Claude icon",
+              "sha256": "aff17f1107d2b8d8e570b2bec4b551831bdca07198171bc24f065ad6d682e527",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/keltuo.touchbar-claude/a36472d8e7a2519d.png",
+                "alt": "Touch Bar: the mascot says Needs you, Claude needs you in auth, with Yes, Always and No buttons",
+                "sha256": "a36472d8e7a2519d32bda295ad5bd67ba28af7c462500931345d9cf6bd2a1e99",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/59b34b16570214b6.png",
+                "alt": "Touch Bar agents page: fix-login (Claude, needs you), api (Codex, working), docs (Claude, done), website (Claude, idle)",
+                "sha256": "59b34b16570214b6354cae452de404162f293a8fa7933040c971d9be653959f1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/54e0f54496c436fe.png",
+                "alt": "Touch Bar Stats page: Claude 5 hours 38%, week 22%, Codex 4% and 6%, context 234k of 1M, 14 prompts",
+                "sha256": "54e0f54496c436fe7d5e425cc62b3c8f2131b17e3c27e895c5ce92c8368d5880",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/4e3a52eb75e8456b.png",
+                "alt": "Touch Bar: the mascot hammering, Wrangling, Running a command for 1m 5s across 3 sessions",
+                "sha256": "4e3a52eb75e8456b9a5ab2e209ca1f2651bf5acc13698899662d3768f4cb8430",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/d0fbbf6866f1ee03.png",
+                "alt": "Touch Bar commands page: /compact, /context, /deploy, /review-pr, /model, /simplify",
+                "sha256": "d0fbbf6866f1ee037038e0c856aafc5ff601eca0d60ab38fa55ebcb55595be36",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/dabaadcc39e3aa42.png",
+                "alt": "Orca's status bar with the plugin's item: Needs you, orca-support",
+                "sha256": "dabaadcc39e3aa4287229071c9810aed6f6452d7b2a393a4a855e005eeba2fb7",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/keltuo/touchbar-claude-orca",
+          "updatedAt": "2026-12-01T14:38:31+01:00"
+        },
         {
           "version": "0.2.3",
           "commit": "3d8a96cca920d68c55b9f4d3b4daaef6c0f55f62",

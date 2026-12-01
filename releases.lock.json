@@ -3011,6 +3011,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-01T12:30:53.106Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.2.0": {
+    "commit": "6145faba2cbda0f2ee5791c96d725002659be0c8",
+    "contentHash": "2bc874518ffc0486e120e27da6e3b485c2008f4c32019a28ec823fa373a64225",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-01T13:47:35.312Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -3892,6 +3898,12 @@
     "contentHash": "a56f3f15c7ab146f6a82dd385e7f5e029b98ecb52f35a191b7cf7c8c06214e3d",
     "repoId": 1465406152,
     "firstSeen": "2026-11-28T05:42:33.750Z"
+  },
+  "hackoak.gitscope@0.1.0": {
+    "commit": "34e997a01e00580f6a616006293cacfa1181bbda",
+    "contentHash": "31480476b9fd6ab58b396cf1cd57c4c9377009bcb813247909637f4d8a28db90",
+    "repoId": 1479074450,
+    "firstSeen": "2026-12-01T13:47:35.312Z"
   },
   "hadisd.markdown-colorize@1.1.2": {
     "commit": "98600d90e80221c3e87ccf08195c5a35a2945d55",
@@ -4882,6 +4894,12 @@
     "contentHash": "50e8b194c8bea14c139c6bb25b5189cb6cfb807aa55af8f64459c828a23dcf44",
     "repoId": 1479074319,
     "firstSeen": "2026-12-01T11:46:41.767Z"
+  },
+  "keltuo.touchbar-claude@0.2.4": {
+    "commit": "fc04f39b5bde05778a770843e4287ec1fb31c0a7",
+    "contentHash": "5d8071ba07588a52d7cd4e0030aae150fd2684fb781e1003d1e24b1bc0ab44db",
+    "repoId": 1479074319,
+    "firstSeen": "2026-12-01T13:47:35.312Z"
   },
   "kennedytedesco.wake@0.2.2": {
     "commit": "8e873f45fd79a0a4dd5651fa59485437794ef6da",

@@ -1671,7 +1671,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.1.0",
+      "ref": "v0.2.0",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -1839,7 +1839,16 @@
       "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.4.0",
       "plugins": [
         "fbqweasd.antigravity-usage"
-      ]
+      ],
+      "update": {
+        "ref": "v0.5.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "feifeifeimoon/orca-neo-brutalism": {
       "state": "listed",
@@ -2193,13 +2202,10 @@
       ]
     },
     "hackoak/gitscope": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "hackoak.gitscope"
       ]
     },
     "hadisd/markdown-colorize": {
@@ -2776,14 +2782,14 @@
     },
     "jookebawx/orca-agent-sounds": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/jookebawx/orca-agent-sounds/0.1.0",
       "plugins": [
         "jookebawx.agent-sounds"
       ]
     },
     "jookebawx/orca-bastion": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/jookebawx/orca-bastion/0.1.0",
       "plugins": [
         "jookebawx.bastion"
       ]
@@ -2879,7 +2885,7 @@
     },
     "keltuo/touchbar-claude-orca": {
       "state": "listed",
-      "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.3",
+      "ref": "v0.2.4",
       "plugins": [
         "keltuo.touchbar-claude"
       ]
@@ -3240,6 +3246,16 @@
         "src/worker.ts: calls host method \"statusBar.update\" from panels, which cannot call it (surfaces: worker)",
         "src/worker.ts: calls host method \"commands.run\" from panels, which cannot call it (surfaces: worker)",
         "src/worker.ts: calls host method \"editor.open\" from panels, which cannot call it (surfaces: worker)"
+      ]
+    },
+    "lteawoo/orca-settings-sync": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "lucasaguiar11/zpl-viewer": {
