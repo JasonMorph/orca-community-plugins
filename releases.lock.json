@@ -3473,6 +3473,12 @@
     "repoId": 1475141089,
     "firstSeen": "2026-11-29T08:42:31.873Z"
   },
+  "ghxxaqtv.agy-dart-monitor@0.4.2": {
+    "commit": "e9013e7f37f55ad819c94622d93f2ee6d788529c",
+    "contentHash": "fd08277ee62a31eb38a9f959e00d4368212d1a5e66472053a0fb2b6ba9501d33",
+    "repoId": 1475141089,
+    "firstSeen": "2026-12-01T08:28:53.722Z"
+  },
   "gino8080.git-overview@0.1.10": {
     "commit": "60d32e139104724e446fdb491695f211b47180ba",
     "contentHash": "e9637b5841370ee38ae34273d5f60b69317d40bf245bbe0c0641afe08fe0fc11",

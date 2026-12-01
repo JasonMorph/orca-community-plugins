@@ -22714,8 +22714,8 @@
       "ownerId": 389949,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dustywusty/yak-orca.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dustywusty/yak-orca/0.3.0"
       },
       "description": "Read tasks and follow conversations on your Yak board from the workspace sidebar.",
       "categories": [
@@ -31059,8 +31059,8 @@
       "ownerId": 362186617,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.1"
+        "url": "https://github.com/ghxxaqtv/agy-dart-monitor.git",
+        "ref": "v0.4.2"
       },
       "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, estimated token cost, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
       "categories": [
@@ -31069,6 +31069,45 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.2",
+          "commit": "e9013e7f37f55ad819c94622d93f2ee6d788529c",
+          "contentHash": "fd08277ee62a31eb38a9f959e00d4368212d1a5e66472053a0fb2b6ba9501d33",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "agy-dart Monitor for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "agy-dart Context"
+            },
+            {
+              "kind": "commands",
+              "name": "agy-dart: Refresh Context Monitor"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "agy-dart"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
+          "updatedAt": "2026-12-01T16:18:28+08:00"
+        },
         {
           "version": "0.4.1",
           "commit": "0bd415709c336340c98602088ab44dae8fc8f585",
@@ -31224,45 +31263,6 @@
           "license": "MIT",
           "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
           "updatedAt": "2026-11-28T12:14:46+08:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
-          "contentHash": "ae08c40b9952f5a719ee5a555c444d3a18eb57af4b1d9d7f5fe009237ea7b263",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "agy-dart Monitor for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "agy-dart Context"
-            },
-            {
-              "kind": "commands",
-              "name": "agy-dart: Refresh Context Monitor"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "agy-dart"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
-          "updatedAt": "2026-11-28T11:19:31+08:00"
         }
       ]
     },
@@ -87636,8 +87636,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/wilsonliu123/orca-token-used.git",
-        "ref": "v0.2.8"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.8"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [

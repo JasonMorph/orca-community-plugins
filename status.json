@@ -1359,7 +1359,7 @@
     },
     "dustywusty/yak-orca": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/dustywusty/yak-orca/0.3.0",
       "plugins": [
         "dustywusty.yak"
       ],
@@ -1988,7 +1988,7 @@
     },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
-      "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.1",
+      "ref": "v0.4.2",
       "plugins": [
         "ghxxaqtv.agy-dart-monitor"
       ]
@@ -5693,7 +5693,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "v0.2.8",
+      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.8",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]
