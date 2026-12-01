@@ -3521,6 +3521,12 @@
     "repoId": 1467596953,
     "firstSeen": "2026-12-01T06:35:56.369Z"
   },
+  "gokul-kulkarni.narada@0.2.5": {
+    "commit": "37a9d95f93e480a968917fba16224e2e76aca1e0",
+    "contentHash": "54937d0faffc76b757999ba33543995449be7b99452a48ca957b5996c6acd2e5",
+    "repoId": 1467596953,
+    "firstSeen": "2026-12-01T07:02:43.165Z"
+  },
   "gokul-kulkarni.objectlens@0.1.1": {
     "commit": "1b88e2a0d7bd2a42da795b3a08a86b256351b895",
     "contentHash": "9def832af4ad3759da851064d5a38333648b00618d09aebf6f3a5efda04cc8f2",
@@ -8573,6 +8579,12 @@
     "repoId": 1476232486,
     "firstSeen": "2026-11-29T06:24:36.059Z"
   },
+  "suside.spacemacs-orca-theme@1.0.0": {
+    "commit": "434cae7226de8e4c3c152e57a51785a009f36eca",
+    "contentHash": "b0ce5f43db3262773a7ddb522aa0868586605025a49ff0f0347413509fd9a9a5",
+    "repoId": 1478904846,
+    "firstSeen": "2026-12-01T07:02:43.165Z"
+  },
   "syharipf.antigravity-rotator@1.0.0": {
     "commit": "8f3e60b15cadd7e4d0cd116baf170aeb4964c0bb",
     "contentHash": "aa5fb1bd5bf18eabe8917e2ff6bb82f34e7562921ac1b7a1fcaf11ecec4f3c60",
@@ -9316,6 +9328,12 @@
     "contentHash": "1c5eb7756a91c0e1cee752461b0d11e8a5e64d2df7b1f2a2c4ed5a3a58e4fc71",
     "repoId": 1461744702,
     "firstSeen": "2026-11-17T17:41:46.765Z"
+  },
+  "victorhmh18713.git-graph-diff@0.1.0": {
+    "commit": "ce154ff5b177d725f3ccfac137fd906d72247be1",
+    "contentHash": "98d5d7a7484bca3dfeccd23d75e3c8d33682c5d024fa08af95e8c471fc1ae90e",
+    "repoId": 1478924532,
+    "firstSeen": "2026-12-01T07:02:43.165Z"
   },
   "victorstochero.agent-pool@1.0.11": {
     "commit": "5f8726fd68cab9ddfb8c7c85b10b972f52d74b0f",

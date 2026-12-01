@@ -31449,13 +31449,73 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/gokul-kulkarni/narada-orca.git",
-        "ref": "v0.2.4"
+        "ref": "v0.2.5"
       },
       "description": "Send your saved Narada and Postman collection requests from Orca's sidebar: pick a request and an environment, edit its params, headers and body, read the response, or save a new request from cURL.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.5",
+          "commit": "37a9d95f93e480a968917fba16224e2e76aca1e0",
+          "contentHash": "54937d0faffc76b757999ba33543995449be7b99452a48ca957b5996c6acd2e5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Narada",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Narada"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/gokul-kulkarni.narada/63087f4ff6255dc3.png",
+              "alt": "Narada in Orca's sidebar: a Shop API collection, the List orders request with its query parameters, and a 200 OK JSON response",
+              "sha256": "63087f4ff6255dc3fd757257249a0c2a4f283ca76c06690f7b560f708b5aad5c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/gokul-kulkarni.narada/d8c0f7ea02ec5293.png",
+              "alt": "Narada icon",
+              "sha256": "d8c0f7ea02ec529373992c9248e40682bc8b63526f338187a91de3e67b09ab30",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/gokul-kulkarni.narada/5a9af2a94358ff28.png",
+                "alt": "The Narada panel with List orders chosen in the Local environment, status=open and limit=3 as params, and a 200 OK response listing three orders",
+                "sha256": "5a9af2a94358ff283a7aec6ad151aae69ffdf1ac57189583a160192beffd090a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/gokul-kulkarni.narada/19516818f79198d1.png",
+                "alt": "The Narada panel with the Production environment, a prompt for one secret variable, and the Shop API collection open at Create order",
+                "sha256": "19516818f79198d11cef607f23914d96bf233f2363d60878877a3fe4817eb78e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/gokul-kulkarni.narada/9f9ebcf2551e3ac4.png",
+                "alt": "The new request from cURL form with a POST refund command, the name Refund order, the Shop API collection and the Orders folder",
+                "sha256": "9f9ebcf2551e3ac4b9e50bfb21333221ecfa470b79611645b470d074c31939a7",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/gokul-kulkarni/narada-orca",
+          "updatedAt": "2026-12-01T12:16:02+05:30"
+        },
         {
           "version": "0.2.4",
           "commit": "1f9af88a0f011c682790953603200ea9e50d75d6",
@@ -31665,27 +31725,6 @@
           "license": "MIT",
           "repository": "https://github.com/gokul-kulkarni/narada-orca",
           "updatedAt": "2026-11-22T21:03:44+05:30"
-        },
-        {
-          "version": "0.1.1",
-          "commit": "a2d68999f6072ac4b1c9831c4103eb32545ddbe5",
-          "contentHash": "97fe453f08978dad7b9bce806955977930a1fea44b3f72656783ef95e3f03f49",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Narada",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Narada"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/gokul-kulkarni/narada-orca",
-          "updatedAt": "2026-11-22T19:08:43+05:30"
         }
       ]
     },
@@ -78139,6 +78178,51 @@
       ]
     },
     {
+      "id": "suside.spacemacs-orca-theme",
+      "ownerId": 197044,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/suside/spacemacs-orca-theme.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Classic Spacemacs Dark and Light themes for Orca, covering the application UI, syntax highlighting, and integrated terminal.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "434cae7226de8e4c3c152e57a51785a009f36eca",
+          "contentHash": "b0ce5f43db3262773a7ddb522aa0868586605025a49ff0f0347413509fd9a9a5",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Spacemacs for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Spacemacs Dark"
+            },
+            {
+              "kind": "themes",
+              "name": "Spacemacs Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Spacemacs Dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Spacemacs Light"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/suside/spacemacs-orca-theme",
+          "updatedAt": "2026-12-01T07:32:19+01:00"
+        }
+      ]
+    },
+    {
       "id": "syharipf.antigravity-rotator",
       "ownerId": 154748261,
       "source": {
@@ -84884,6 +84968,66 @@
           "license": "MIT",
           "repository": "https://github.com/VectorFlight/symbols-orca-icon-theme",
           "updatedAt": "2026-11-17T09:37:00-08:00"
+        }
+      ]
+    },
+    {
+      "id": "victorhmh18713.git-graph-diff",
+      "ownerId": 85204399,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/VictorHMH18713/orca-git-graph-diff.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Multi-repo Git Graph & Diff viewer for Orca (local & SSH): visualize branch commit graphs, auto-follow active workspaces, inspect working-tree diffs, and compare commits or branches.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "ce154ff5b177d725f3ccfac137fd906d72247be1",
+          "contentHash": "98d5d7a7484bca3dfeccd23d75e3c8d33682c5d024fa08af95e8c471fc1ae90e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Git Graph Diff",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git Graph Diff"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Git Graph Diff"
+            },
+            {
+              "kind": "commands",
+              "name": "Refresh Git Graph Diff"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/VictorHMH18713/orca-git-graph-diff",
+          "updatedAt": "2026-12-01T14:50:56+08:00"
         }
       ]
     },

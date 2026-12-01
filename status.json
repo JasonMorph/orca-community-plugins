@@ -2015,7 +2015,7 @@
     },
     "gokul-kulkarni/narada-orca": {
       "state": "listed",
-      "ref": "v0.2.4",
+      "ref": "v0.2.5",
       "plugins": [
         "gokul-kulkarni.narada"
       ]
@@ -5020,6 +5020,16 @@
         "surferhalo.opencode-theme"
       ]
     },
+    "suside/spacemacs-orca-theme": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "suside.spacemacs-orca-theme"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
     "sydneydesign/requests": {
       "state": "rejected",
       "ref": null,
@@ -5478,6 +5488,13 @@
           "category": "licence",
           "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
         }
+      ]
+    },
+    "victorhmh18713/orca-git-graph-diff": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "victorhmh18713.git-graph-diff"
       ]
     },
     "victorstochero/orca-agent-pool": {

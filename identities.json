@@ -3158,6 +3158,12 @@
     "repository": "surferHalo/OrcaOpencodeTheme",
     "firstSeen": "2026-11-29T06:24:36.059Z"
   },
+  "suside.spacemacs-orca-theme": {
+    "repoId": 1478904846,
+    "ownerId": 197044,
+    "repository": "suside/spacemacs-orca-theme",
+    "firstSeen": "2026-12-01T07:02:43.165Z"
+  },
   "syharipf.antigravity-rotator": {
     "repoId": 1458871008,
     "ownerId": 154748261,
@@ -3445,6 +3451,12 @@
     "ownerId": 357952307,
     "repository": "VectorFlight/symbols-orca-icon-theme",
     "firstSeen": "2026-11-17T17:41:46.765Z"
+  },
+  "victorhmh18713.git-graph-diff": {
+    "repoId": 1478924532,
+    "ownerId": 85204399,
+    "repository": "VictorHMH18713/orca-git-graph-diff",
+    "firstSeen": "2026-12-01T07:02:43.165Z"
   },
   "victorstochero.agent-pool": {
     "repoId": 1443550013,
