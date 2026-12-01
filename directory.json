@@ -474,8 +474,9 @@
     },
     {
       "id": "arthurlaucs.agent-ansi-palettes",
-      "stars": 0,
-      "stats": null
+      "stars": null,
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "arvinho2020.bot-todo-md",
@@ -1675,6 +1676,16 @@
       "stats": null
     },
     {
+      "id": "jookebawx.agent-sounds",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "jookebawx.bastion",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "jozoko.agy-swarm",
       "stars": 0,
       "stats": null
@@ -2043,7 +2054,7 @@
     },
     {
       "id": "molanojf.json-canvas",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {

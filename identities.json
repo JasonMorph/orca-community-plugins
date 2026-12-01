@@ -1802,6 +1802,18 @@
     "repository": "jonstuebe/orca-todos",
     "firstSeen": "2026-11-14T18:15:34.260Z"
   },
+  "jookebawx.agent-sounds": {
+    "repoId": 1479313723,
+    "ownerId": 110410554,
+    "repository": "jookebawx/orca-agent-sounds",
+    "firstSeen": "2026-12-01T13:24:32.813Z"
+  },
+  "jookebawx.bastion": {
+    "repoId": 1479170767,
+    "ownerId": 110410554,
+    "repository": "jookebawx/orca-bastion",
+    "firstSeen": "2026-12-01T13:24:32.813Z"
+  },
   "jozoko.agy-swarm": {
     "repoId": 1474899615,
     "ownerId": 8778425,

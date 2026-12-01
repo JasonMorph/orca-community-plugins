@@ -105,8 +105,8 @@
       "ownerId": 127011504,
       "source": {
         "kind": "git",
-        "url": "https://github.com/1251912798/account-quota.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/1251912798/account-quota/1.0.0"
       },
       "description": "状态栏按三色显示代理网关当前账号的 5h / 7d / Fable 额度；面板里查看全部账号、切换主席位；越过阈值时推送到桌面与已配对手机。适用于 /api/user/me 同款接口的代理，配置主域名 + SK 即可。",
       "categories": [
@@ -6058,7 +6058,8 @@
           },
           "license": "MIT",
           "repository": "https://github.com/ArthurLauCS/agent-ansi-palettes",
-          "updatedAt": "2026-11-05T21:26:04-08:00"
+          "updatedAt": "2026-11-05T21:26:04-08:00",
+          "sourceUnavailable": true
         }
       ]
     },
@@ -16538,8 +16539,8 @@
       "ownerId": 45457304,
       "source": {
         "kind": "git",
-        "url": "https://github.com/davide97g/orchina.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/davide97g/orchina/1.0.1"
       },
       "description": "Kawaii orca dials for your Claude, Codex and Cursor usage windows, your agent sessions and subagents in orbit, and what your subscription is worth at API prices.",
       "categories": [
@@ -42164,6 +42165,110 @@
       ]
     },
     {
+      "id": "jookebawx.agent-sounds",
+      "ownerId": 110410554,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jookebawx/orca-agent-sounds.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Plays a sound of your choice when an agent picks up a prompt, needs you, finishes, fails, stops or launches, and when a workspace is created or removed. Windows only.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "47a8da5ac8f993e6723e2c5072f2f46936d04728",
+          "contentHash": "b5da49c38bd4095c0e7197faedabc405711a7e0ac7abd42931aef756e5989a0d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Sounds",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Sounds"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jookebawx/orca-agent-sounds",
+          "updatedAt": "2026-12-01T21:55:54+09:00"
+        }
+      ]
+    },
+    {
+      "id": "jookebawx.bastion",
+      "ownerId": 110410554,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jookebawx/orca-bastion.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Unofficial port of opencode-bastion: the lead agent of your workspace with its subagents, their status, current activity and a lanes timeline.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "4283426b9ae2a39ae6c67bc4487919f9263bb242",
+          "contentHash": "71122f519ec40a8fa621eb3ce802c0df16fb1e938557254f87f1cc5362d51152",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bastion for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Fleet"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Fleet: Go to the agent that needs you"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "needs-you"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jookebawx/orca-bastion",
+          "updatedAt": "2026-12-01T20:50:22+09:00"
+        }
+      ]
+    },
+    {
       "id": "jozoko.agy-swarm",
       "ownerId": 8778425,
       "source": {
@@ -51208,8 +51313,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mel0day/agent-auto-recover.git",
-        "ref": "v1.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mel0day/agent-auto-recover/1.2.0"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [

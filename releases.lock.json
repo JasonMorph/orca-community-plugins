@@ -4757,6 +4757,18 @@
     "repoId": 1458007942,
     "firstSeen": "2026-11-14T18:15:34.260Z"
   },
+  "jookebawx.agent-sounds@0.1.0": {
+    "commit": "47a8da5ac8f993e6723e2c5072f2f46936d04728",
+    "contentHash": "b5da49c38bd4095c0e7197faedabc405711a7e0ac7abd42931aef756e5989a0d",
+    "repoId": 1479313723,
+    "firstSeen": "2026-12-01T13:24:32.813Z"
+  },
+  "jookebawx.bastion@0.1.0": {
+    "commit": "4283426b9ae2a39ae6c67bc4487919f9263bb242",
+    "contentHash": "71122f519ec40a8fa621eb3ce802c0df16fb1e938557254f87f1cc5362d51152",
+    "repoId": 1479170767,
+    "firstSeen": "2026-12-01T13:24:32.813Z"
+  },
   "jozoko.agy-swarm@0.1.0": {
     "commit": "80b4515066e2f9982474c1f1fdfc5c6db7919ca5",
     "contentHash": "843d261294857957a178a925663f364e01ba2ad327e9ad7d4f9e9ce70408f405",
