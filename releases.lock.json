@@ -575,6 +575,12 @@
     "repoId": 1478610835,
     "firstSeen": "2026-12-01T00:53:04.149Z"
   },
+  "allgorithm.worktree-skills@0.1.1": {
+    "commit": "8c70b150cf600b58b1fd86066e63fb315161287c",
+    "contentHash": "934ed1e575ac50ddcfbf346c5bd7fe5987000f3cff30ef9f6ea1ad80d4328cf3",
+    "repoId": 1478610835,
+    "firstSeen": "2026-12-01T14:22:18.180Z"
+  },
   "alterdianne.inspo-board@1.0.0": {
     "commit": "dffa7676c10842aa9c528b9cb8e503f79e14b382",
     "contentHash": "d1f659cb7e3ae589148cb7a3c760de7ce4f46496c67e7a9de271971be55d9f62",
@@ -3263,6 +3269,12 @@
     "repoId": 1476184864,
     "firstSeen": "2026-12-01T04:25:29.788Z"
   },
+  "fbqweasd.antigravity-usage@0.5.1": {
+    "commit": "24805ae706173657a1fbaa83d52a82079d30147b",
+    "contentHash": "b8f9bf5ff3271fe74f8ada5fe9ebf67e68a4f9a0f993c7dc2cbbab2f39d8e0a5",
+    "repoId": 1476184864,
+    "firstSeen": "2026-12-01T14:22:18.180Z"
+  },
   "feifeifeimoon.neo-brutalism@1.0.0": {
     "commit": "c504db1878ac0b35921b4283793ccd34cb01a44c",
     "contentHash": "8339cd797912cbb0cb55688e58354a2f756d23161caf1dce7e0d20b9b5e1f661",
@@ -4901,6 +4913,12 @@
     "repoId": 1479074319,
     "firstSeen": "2026-12-01T13:47:35.312Z"
   },
+  "keltuo.touchbar-claude@0.2.5": {
+    "commit": "4275cd8e035cb81aa47651688e7090b05c5cc37b",
+    "contentHash": "cf69d8f1c72b6c2193345955cce9f93467b18a5bf950a200538c846fe49be162",
+    "repoId": 1479074319,
+    "firstSeen": "2026-12-01T14:22:18.180Z"
+  },
   "kennedytedesco.wake@0.2.2": {
     "commit": "8e873f45fd79a0a4dd5651fa59485437794ef6da",
     "contentHash": "0f8d789e14524cda2c08302e72053eaf436e6c2fb7b6758f3114054d3435099c",
@@ -5686,6 +5704,12 @@
     "contentHash": "992a96c14580a7c7a90d1ffb8dda69677d78d3c0f04f0d119b1bab67cb15b5b4",
     "repoId": 1479216196,
     "firstSeen": "2026-12-01T12:54:34.616Z"
+  },
+  "mel0day.agent-auto-recover@1.2.1": {
+    "commit": "00738c6cd158eeb54457c841ffeba464b1c554f7",
+    "contentHash": "b455a36abb57d43e3d170745c217632d10e716ae8606c8cf6820b454dc9f887d",
+    "repoId": 1479216196,
+    "firstSeen": "2026-12-01T14:22:18.180Z"
   },
   "michelvelzr.ork-dbclient@0.1.0": {
     "commit": "0e7ce33aea23bc4bbfd742960a7e369361ea3a12",
@@ -7156,6 +7180,12 @@
     "contentHash": "d915f596f286193ac4b24b87ecd81f20988c52b88d08293a2748c63445811508",
     "repoId": 1468403937,
     "firstSeen": "2026-11-23T07:42:31.383Z"
+  },
+  "rekanara.git-source-control@0.1.0": {
+    "commit": "8354a93f49e7914b0e8a6534f2a616fce5a4c206",
+    "contentHash": "e18419282d3835ce75480d5d8273c20288069b2e36202371c6eced86f609ed53",
+    "repoId": 1479355997,
+    "firstSeen": "2026-12-01T14:22:18.180Z"
   },
   "rekanara.nvm-manager@0.1.0": {
     "commit": "6992ff3a750d47fd28c37d0441f11cb326a51b45",

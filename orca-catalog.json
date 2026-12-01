@@ -3994,15 +3994,71 @@
       "ownerId": 16024029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/allgorithm/worktree-skills/0.1.0"
+        "url": "https://github.com/allgorithm/worktree-skills.git",
+        "ref": "v0.1.1"
       },
-      "description": "Zeigt die Skills jedes Worktrees, ihren Platz auf der Platte und die laufenden Agenten. Entladen benennt SKILL.md in SKILL.md.unloaded um und löscht nichts.",
+      "description": "Shows each worktree's skills, disk usage, and running agents. Unload renames SKILL.md to SKILL.md.unloaded and deletes nothing.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "8c70b150cf600b58b1fd86066e63fb315161287c",
+          "contentHash": "934ed1e575ac50ddcfbf346c5bd7fe5987000f3cff30ef9f6ea1ad80d4328cf3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Worktree Skills",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Skills"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/allgorithm.worktree-skills/ab2938ffd206f953.jpg",
+              "alt": "Worktree Skills dashboard with metrics, the active worktree, and the SKILL.md to SKILL.md.unloaded toggle, connected to Claude, Cursor, Gemini, and Codex.",
+              "sha256": "ab2938ffd206f95332f0fda5a9544207b25521676715f5bfc14e2fc3f8533104",
+              "width": 1376,
+              "height": 768
+            },
+            "screenshots": [
+              {
+                "path": "assets/allgorithm.worktree-skills/4b631c57db56b47e.jpg",
+                "alt": "Scattered skill folders with warnings on the left; an overview with share bars, the active skill, and a toggle that deletes nothing on the right.",
+                "sha256": "4b631c57db56b47efbb2b3b1f2d4b0e0f4ce7684c327c97aa9359025d2cb52af",
+                "width": 1433,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/allgorithm/worktree-skills",
+          "updatedAt": "2026-12-01T14:50:49+01:00"
+        },
         {
           "version": "0.1.0",
           "commit": "09055664ef0d9fbd9b1aafb0924fa1e1154c71f1",
@@ -26302,8 +26358,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.2.0"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -29342,15 +29398,74 @@
       "ownerId": 31226525,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.4.0"
+        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
+        "ref": "v0.5.1"
       },
-      "description": "Status-bar quota meter and usage panel for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
+      "description": "Antigravity (agy) quota in Orca: status-bar chip and sidebar panel with 5-hour/weekly windows, reset countdowns, history trends, threshold alerts, and manual refresh.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.5.1",
+          "commit": "24805ae706173657a1fbaa83d52a82079d30147b",
+          "contentHash": "b8f9bf5ff3271fe74f8ada5fe9ebf67e68a4f9a0f993c7dc2cbbab2f39d8e0a5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.280",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Refresh usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Show quota details"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG ..."
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/fbqweasd.antigravity-usage/da1ba0f6d28b656e.png",
+              "alt": "Antigravity Usage cover: quota panel for Orca",
+              "sha256": "da1ba0f6d28b656e528df803640bf0c383764f0867b072293ac43b8d2e1dbbe2",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/fbqweasd.antigravity-usage/c4c2c741495769a5.png",
+                "alt": "Panel with four Antigravity quota windows, reset countdowns and trends",
+                "sha256": "c4c2c741495769a5ed32ad823569ed3e688920a58f6a4df264d849478810d8cf",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/fbqweasd.antigravity-usage/b80901e67a900415.png",
+                "alt": "Consent screen shown before the first agy read",
+                "sha256": "b80901e67a90041502ab8075cd8c0e4aebc65f634c3b4ab6af6cbe09696a48cb",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
+          "updatedAt": "2026-12-01T22:45:26+09:00"
+        },
         {
           "version": "0.4.0",
           "commit": "00b1eca1ed76f655704c78cda2914f18fb3ad840",
@@ -34299,8 +34414,8 @@
       "ownerId": 42913248,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Hackoak/GitScope.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hackoak/gitscope/0.1.0"
       },
       "description": "VS Code-style Source Control, GitLens-style history and GitHub pull requests in Orca's sidebar: stage single lines and hunks, browse a commit graph, manage stashes and worktrees, and create or review pull requests.",
       "categories": [
@@ -43439,14 +43554,127 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/keltuo/touchbar-claude-orca.git",
-        "ref": "v0.2.4"
+        "ref": "v0.2.5"
       },
-      "description": "Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar with the Touchbar Claude app: jump to the agent that needs you, answer its permission prompt, send slash commands.",
+      "description": "Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar: jump to the agent that needs you, answer its permission prompt, send slash commands. The Touch Bar mascot is a separate app: github.com/keltuo/touchbar-claude, branch orca-support (see the first screenshot).",
       "categories": [
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.5",
+          "commit": "4275cd8e035cb81aa47651688e7090b05c5cc37b",
+          "contentHash": "cf69d8f1c72b6c2193345955cce9f93467b18a5bf950a200538c846fe49be162",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Touchbar Claude",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Touchbar Claude: Jump to the agent that needs me"
+            },
+            {
+              "kind": "commands",
+              "name": "Touchbar Claude: Show agent status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Ready"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "terminal:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/keltuo.touchbar-claude/4374225becdebf39.png",
+              "alt": "Touchbar Claude for Orca: the mascot on a Touch Bar saying Needs you, with Yes, Always and No buttons",
+              "sha256": "4374225becdebf3982b589b2e6d16493ec470394a262f1a366e7375a748b6483",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/keltuo.touchbar-claude/aff17f1107d2b8d8.png",
+              "alt": "Touchbar Claude icon",
+              "sha256": "aff17f1107d2b8d8e570b2bec4b551831bdca07198171bc24f065ad6d682e527",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/keltuo.touchbar-claude/60991a47cf56b2f8.png",
+                "alt": "How to install: the plugin with orca plugin install, the mascot by cloning keltuo/touchbar-claude (branch orca-support) and running ./install.sh",
+                "sha256": "60991a47cf56b2f8aecdadefd2bf1ff34d22271b7232aa30bcac25c5f66a3901",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/a36472d8e7a2519d.png",
+                "alt": "Touch Bar: the mascot says Needs you, Claude needs you in auth, with Yes, Always and No buttons",
+                "sha256": "a36472d8e7a2519d32bda295ad5bd67ba28af7c462500931345d9cf6bd2a1e99",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/59b34b16570214b6.png",
+                "alt": "Touch Bar agents page: fix-login (Claude, needs you), api (Codex, working), docs (Claude, done), website (Claude, idle)",
+                "sha256": "59b34b16570214b6354cae452de404162f293a8fa7933040c971d9be653959f1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/54e0f54496c436fe.png",
+                "alt": "Touch Bar Stats page: Claude 5 hours 38%, week 22%, Codex 4% and 6%, context 234k of 1M, 14 prompts",
+                "sha256": "54e0f54496c436fe7d5e425cc62b3c8f2131b17e3c27e895c5ce92c8368d5880",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/d0fbbf6866f1ee03.png",
+                "alt": "Touch Bar commands page: /compact, /context, /deploy, /review-pr, /model, /simplify",
+                "sha256": "d0fbbf6866f1ee037038e0c856aafc5ff601eca0d60ab38fa55ebcb55595be36",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/dabaadcc39e3aa42.png",
+                "alt": "Orca's status bar with the plugin's item: Needs you, orca-support",
+                "sha256": "dabaadcc39e3aa4287229071c9810aed6f6452d7b2a393a4a855e005eeba2fb7",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/keltuo/touchbar-claude-orca",
+          "updatedAt": "2026-12-01T14:50:48+01:00"
+        },
         {
           "version": "0.2.4",
           "commit": "fc04f39b5bde05778a770843e4287ec1fb31c0a7",
@@ -51606,8 +51834,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mel0day/agent-auto-recover/1.2.0"
+        "url": "https://github.com/Mel0day/agent-auto-recover.git",
+        "ref": "v1.2.1"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -51616,6 +51844,65 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.2.1",
+          "commit": "00738c6cd158eeb54457c841ffeba464b1c554f7",
+          "contentHash": "b455a36abb57d43e3d170745c217632d10e716ae8606c8cf6820b454dc9f887d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Auto-Recover",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Auto-Recover"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Toggle Enabled"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Show Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Reset All Circuit Breakers"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Hand Off Latest Session to Next Model"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Auto-Recover"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "workspace:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/mel0day.agent-auto-recover/e000193593d04db0.png",
+              "alt": "Agent Auto-Recover icon",
+              "sha256": "e000193593d04db07a6994cdb44fbdfb32dfe94f077d73c285e082784e63eed4",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Mel0day/agent-auto-recover",
+          "updatedAt": "2026-12-01T09:09:15-05:00"
+        },
         {
           "version": "1.2.0",
           "commit": "d66db7f4372fa667c623cd8f35835dd321e4c60b",
@@ -64899,6 +65186,107 @@
           "license": "MIT",
           "repository": "https://github.com/rekanara/fvm-orca-plugin",
           "updatedAt": "2026-11-23T14:35:26+07:00"
+        }
+      ]
+    },
+    {
+      "id": "rekanara.git-source-control",
+      "ownerId": 291965963,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/rekanara/git-source-control-orca-plugin.git",
+        "ref": "v0.1.0"
+      },
+      "description": "VS Code-style Source Control for folders with many Git repositories: every repository's branch, changes and diff in Orca's sidebar, with commit, stage by hunk, sync, branches, stash, tags, history, blame and conflict resolution.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "8354a93f49e7914b0e8a6534f2a616fce5a4c206",
+          "contentHash": "e18419282d3835ce75480d5d8273c20288069b2e36202371c6eced86f609ed53",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Git Source Control",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Repositories"
+            },
+            {
+              "kind": "commands",
+              "name": "Git: Show repository summary"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Git"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rekanara.git-source-control/d5623e034b07997b.png",
+              "alt": "Git Source Control: every Git repository in your folder, right in Orca's sidebar, next to the panel with a diff open",
+              "sha256": "d5623e034b07997b93698f8b0eeb541daa2fab5fb1a12a458f3468e9bfa68fe3",
+              "width": 2560,
+              "height": 1600
+            },
+            "icon": {
+              "path": "assets/rekanara.git-source-control/33711cd02eb1433a.png",
+              "alt": "Git Source Control icon",
+              "sha256": "33711cd02eb1433aeab878dc0f24090713334ab8764dc11cee9202db08fba997",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rekanara.git-source-control/0e316a525c608ff9.png",
+                "alt": "Three repositories in one folder: api open with staged and unstaged changes and a diff with per-hunk Stage and Discard buttons",
+                "sha256": "0e316a525c608ff92117c519fac022d7924d64b7c4f272a9e7ef8325072e7e86",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/rekanara.git-source-control/994a100284f97ab6.png",
+                "alt": "The repository ⋯ menu opened on its Branch submenu: merge, rebase, create, rename, delete and publish branch",
+                "sha256": "994a100284f97ab6284c6a14987b9b8d28bfc8baa93305b823c8086a4d978ae8",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/rekanara.git-source-control/7939df49680c67cc.png",
+                "alt": "Commit history with one commit opened: its message, author, changed files and the diff of one file",
+                "sha256": "7939df49680c67ccd434b2b6ae4ea0730366e4971a679c55c10c13d359cfc734",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/rekanara.git-source-control/8ba4135d9a37c865.png",
+                "alt": "Blame of a Go file: each block of lines shows its commit, date and author; uncommitted lines are marked",
+                "sha256": "8ba4135d9a37c86542774dace3733e17b8b4c5b75e95f055ddc88677d3d5d641",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/rekanara.git-source-control/9e44485b6ec4b55f.png",
+                "alt": "A commit message written by an agent in the commit box, two selected files, and one agent working in the top line",
+                "sha256": "9e44485b6ec4b55f608b4ff6b2537b476214dc6e46c66905415f16040ef42498",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rekanara/git-source-control-orca-plugin",
+          "updatedAt": "2026-12-01T21:12:06+07:00"
         }
       ]
     },

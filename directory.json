@@ -223,7 +223,7 @@
     },
     {
       "id": "1251912798.account-quota",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -846,7 +846,7 @@
     },
     {
       "id": "ddochi-nyang.bot-world",
-      "stars": 6,
+      "stars": 7,
       "stats": null
     },
     {
@@ -1177,7 +1177,7 @@
     },
     {
       "id": "fbqweasd.antigravity-usage",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -1592,7 +1592,7 @@
     },
     {
       "id": "jameslatajan.openspec",
-      "stars": 3,
+      "stars": 4,
       "stats": null
     },
     {
@@ -2379,6 +2379,11 @@
     },
     {
       "id": "rekanara.fvm-manager",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "rekanara.git-source-control",
       "stars": 0,
       "stats": null
     },

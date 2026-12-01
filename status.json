@@ -288,7 +288,7 @@
     },
     "allgorithm/worktree-skills": {
       "state": "listed",
-      "ref": "refs/tags/allgorithm/worktree-skills/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "allgorithm.worktree-skills"
       ]
@@ -843,6 +843,16 @@
       "ref": "refs/tags/cattfan/orca-enhance-prompt/2.8.1",
       "plugins": [
         "cattfan.enhance-prompt"
+      ]
+    },
+    "ccmax-ai/quota-monitor": {
+      "state": "rejected",
+      "ref": "v1.0.1",
+      "reasons": [
+        {
+          "category": "identity-hold",
+          "detail": "moved from 1251912798/account-quota (1251912798.account-quota) to ccmax-ai/quota-monitor (ccmax-ai.quota-monitor); new versions paused until a maintainer confirms the move in identity-moves.json"
+        }
       ]
     },
     "cd3vane/jetbrains-orca": {
@@ -1654,7 +1664,7 @@
     },
     "etheranl/reviewdock": {
       "state": "rejected",
-      "ref": "v1.0.5",
+      "ref": "v1.0.6",
       "reasons": [
         {
           "category": "under-review",
@@ -1671,7 +1681,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.2.0",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -1836,19 +1846,10 @@
     },
     "fbqweasd/orca-antigravity-usage": {
       "state": "listed",
-      "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.4.0",
+      "ref": "v0.5.1",
       "plugins": [
         "fbqweasd.antigravity-usage"
-      ],
-      "update": {
-        "ref": "v0.5.1",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "feifeifeimoon/orca-neo-brutalism": {
       "state": "listed",
@@ -2203,7 +2204,7 @@
     },
     "hackoak/gitscope": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/hackoak/gitscope/0.1.0",
       "plugins": [
         "hackoak.gitscope"
       ]
@@ -2885,7 +2886,7 @@
     },
     "keltuo/touchbar-claude-orca": {
       "state": "listed",
-      "ref": "v0.2.4",
+      "ref": "v0.2.5",
       "plugins": [
         "keltuo.touchbar-claude"
       ]
@@ -3492,7 +3493,7 @@
     },
     "mel0day/agent-auto-recover": {
       "state": "listed",
-      "ref": "refs/tags/mel0day/agent-auto-recover/1.2.0",
+      "ref": "v1.2.1",
       "plugins": [
         "mel0day.agent-auto-recover"
       ]
@@ -4108,6 +4109,15 @@
         }
       ]
     },
+    "pawelkiszczak/harness-switchboard": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "fetch-failed"
+        }
+      ]
+    },
     "pblobp/orca-plugins": {
       "state": "listed",
       "ref": "refs/tags/pblobp/orca-plugins/os-vitals/1.0.0",
@@ -4353,6 +4363,13 @@
       "ref": "refs/tags/rekanara/fvm-orca-plugin/0.1.1",
       "plugins": [
         "rekanara.fvm-manager"
+      ]
+    },
+    "rekanara/git-source-control-orca-plugin": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "rekanara.git-source-control"
       ]
     },
     "rekanara/nvm-orca-plugin": {

@@ -2690,6 +2690,12 @@
     "repository": "rekanara/fvm-orca-plugin",
     "firstSeen": "2026-11-23T07:42:31.383Z"
   },
+  "rekanara.git-source-control": {
+    "repoId": 1479355997,
+    "ownerId": 291965963,
+    "repository": "rekanara/git-source-control-orca-plugin",
+    "firstSeen": "2026-12-01T14:22:18.180Z"
+  },
   "rekanara.nvm-manager": {
     "repoId": 1468441928,
     "ownerId": 291965963,
