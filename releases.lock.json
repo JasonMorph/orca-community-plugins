@@ -4727,6 +4727,12 @@
     "repoId": 1478583828,
     "firstSeen": "2026-12-01T02:51:39.986Z"
   },
+  "kaichenqu.multica-inbox@0.1.1": {
+    "commit": "aa3a42883116e56abe2405c2e58f1d49d53020cd",
+    "contentHash": "b778dcc9814ca5522ccc8ff469a5c074f458bceeaa7cc9b590be6057ad7aa4d2",
+    "repoId": 1478583828,
+    "firstSeen": "2026-12-01T03:27:08.505Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -9029,6 +9035,12 @@
     "repoId": 1452191927,
     "firstSeen": "2026-11-10T07:39:33.466Z"
   },
+  "tuna-etech.git-graph@1.0.4": {
+    "commit": "9179c618e81acd5dd74a638c17b523bfc83f5472",
+    "contentHash": "f0e29c1205c444c9922d6521e0a1ad390b66ae4832eb43b5e2a5fee8db0a49aa",
+    "repoId": 1452191927,
+    "firstSeen": "2026-12-01T03:27:08.505Z"
+  },
   "turingfx.omp-usage@0.1.0": {
     "commit": "7e9353ce424b3cadb9f4dcb8bd9f8ed4a310ccdf",
     "contentHash": "a6d3422b07ca17ae70043e9bbbd62ac79e081bea874b25603ebb3e3dd952f573",
@@ -9610,6 +9622,12 @@
     "contentHash": "aaff8d394b58caff3a25613f852f2af521b9be0ec2b45ee1964c708d18e39206",
     "repoId": 1453595219,
     "firstSeen": "2026-11-28T02:21:04.377Z"
+  },
+  "wilsonliu123.token-pulse@0.2.7": {
+    "commit": "c18e45802c0c8b8f6700874a61ccd8e2f134bd48",
+    "contentHash": "c9e61941925215d810c7e1195dc633da1fb90397c89ea95a6c4f9f7e0dae2134",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-01T03:27:08.505Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",

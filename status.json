@@ -1233,9 +1233,15 @@
       "plugins": [
         "dohaidang.vietnamese"
       ],
-      "notes": [
-        "contributes.languagePacks \"vi-VN\" (locales/vi-VN.json): 110 protected strings are ignored; Orca always shows its own text for security dialogs"
-      ]
+      "update": {
+        "ref": "v1.3.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "dohaidang/orca-wallpaper-studio": {
       "state": "listed",
@@ -2755,7 +2761,7 @@
     },
     "kaichenqu/orca-multica": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "kaichenqu.multica-inbox"
       ]
@@ -3144,7 +3150,7 @@
     },
     "lukechu88/orca-weixin": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/lukechu88/orca-weixin/1.0.0",
       "plugins": [
         "lukechu88.weixin-clawbot"
       ]
@@ -5253,7 +5259,7 @@
     },
     "tuna-etech/gitgraph-orca": {
       "state": "listed",
-      "ref": "refs/tags/tuna-etech/gitgraph-orca/1.0.3",
+      "ref": "v1.0.4",
       "plugins": [
         "tuna-etech.git-graph"
       ]
@@ -5654,7 +5660,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.6",
+      "ref": "v0.2.7",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]

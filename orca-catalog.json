@@ -42216,14 +42216,84 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/KaichenQu/orca-multica.git",
-        "ref": "v0.1.0"
+        "ref": "v0.1.1"
       },
-      "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in Chinese. Not affiliated with Multica.",
+      "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in English and Simplified Chinese, following Orca's language. Not affiliated with Multica.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "aa3a42883116e56abe2405c2e58f1d49d53020cd",
+          "contentHash": "b778dcc9814ca5522ccc8ff469a5c074f458bceeaa7cc9b590be6057ad7aa4d2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Multica Inbox",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Multica Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Multica Inbox: Refresh"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Multica Inbox"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/kaichenqu.multica-inbox/d5c4849d8471aa3d.png",
+              "alt": "The Multica Inbox panel: an inbox tree grouped by project, with parent issues, sub-issue progress, unread marks and action badges",
+              "sha256": "d5c4849d8471aa3dbd89869a6d8db40c5b6297eaf3881ceb03af9592beca26a1",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/kaichenqu.multica-inbox/9873a4c37a351b4e.png",
+              "alt": "Multica Inbox icon",
+              "sha256": "9873a4c37a351b4e4cb95374162b539b5f67582c443fe55e0e7ec5e2541d84bd",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/kaichenqu.multica-inbox/557be5c4c326aa2f.png",
+                "alt": "The inbox tree in the light theme",
+                "sha256": "557be5c4c326aa2f84c77acef20a186b71fe2dcdc87a5642f80f4db28fb01063",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/7de9f68ecc5a1958.png",
+                "alt": "An issue detail: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "7de9f68ecc5a195883a959b4fb52ab62b37946125af4bf2d7a10cd5f271f2dff",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/08ba7101e5f4f456.png",
+                "alt": "An issue detail in the light theme: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "08ba7101e5f4f4564cc0e58c687a2a45538297844728803861308d58d8561b8d",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/KaichenQu/orca-multica",
+          "updatedAt": "2026-11-30T19:25:37-08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "60eb33014c3370e562d3232ec5e21089076ad4b6",
@@ -48044,8 +48114,8 @@
       "ownerId": 189251820,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukechu88/orca-weixin.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukechu88/orca-weixin/1.0.0"
       },
       "description": "Connect WeChat ClawBot (official Tencent iLink protocol) directly to your local Orca bots — QR login, multi-bot routing, and media transfer with zero cloud relay.",
       "categories": [
@@ -82505,14 +82575,77 @@
       "ownerId": 70469740,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/tuna-etech/gitgraph-orca/1.0.3"
+        "url": "https://github.com/TuNa-eTech/gitgraph-orca.git",
+        "ref": "v1.0.4"
       },
       "description": "A commit graph for the focused workspace's Git repository: history, diffs, compare, and everyday Git actions.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "1.0.4",
+          "commit": "9179c618e81acd5dd74a638c17b523bfc83f5472",
+          "contentHash": "f0e29c1205c444c9922d6521e0a1ad390b66ae4832eb43b5e2a5fee8db0a49aa",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Git Graph",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git Graph"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/tuna-etech.git-graph/09d04b7efe0ffb17.png",
+              "alt": "Git Graph icon",
+              "sha256": "09d04b7efe0ffb17c76764e81ee8c68a9dd705d0242ec8e7685ceeae1de10946",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/tuna-etech.git-graph/292988ad8e737c11.png",
+                "alt": "Commit graph with coloured branch lanes, branch and tag labels, a stash row and the details of a merge commit on the right",
+                "sha256": "292988ad8e737c11e440b998606aa64fc501fed44a78348e365be1bbc52af7c7",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/tuna-etech.git-graph/5211afcad94aa800.png",
+                "alt": "Side-by-side diff of a changed file inside the commit details pane",
+                "sha256": "5211afcad94aa800e9d206790fa99017b56252cb40c3c99307a40cd121e5b4c1",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/tuna-etech.git-graph/72d2959355ce380c.png",
+                "alt": "Right-click menu on a branch label with checkout, merge, rebase, interactive rebase and push actions",
+                "sha256": "72d2959355ce380c1ee4f497b9537a949ff96a5e395b5dee7bf01a417a53390d",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/tuna-etech.git-graph/0c016688f19dd73e.png",
+                "alt": "The same graph at three panel widths, with columns and labels adapting to the space",
+                "sha256": "0c016688f19dd73e9984e1f66db9866ca9f23a24dd2117350351941c58b912ee",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/TuNa-eTech/gitgraph-orca",
+          "updatedAt": "2026-12-01T10:07:57+07:00"
+        },
         {
           "version": "1.0.3",
           "commit": "c14d1f8006c1822c3611707ffe7ce524300c51be",
@@ -86926,8 +87059,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.6"
+        "url": "https://github.com/wilsonliu123/orca-token-used.git",
+        "ref": "v0.2.7"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [
@@ -86936,6 +87069,87 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.7",
+          "commit": "c18e45802c0c8b8f6700874a61ccd8e2f134bd48",
+          "contentHash": "c9e61941925215d810c7e1195dc633da1fb90397c89ea95a6c4f9f7e0dae2134",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Token Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Token Pulse"
+            },
+            {
+              "kind": "commands",
+              "name": "Token Pulse: Refresh Usage & Live Pricing"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Token Pulse"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
+              "alt": "Token Pulse live token throughput dashboard",
+              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
+              "alt": "Token Pulse icon",
+              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
+                "alt": "Token Pulse live model input and output rates",
+                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
+                "width": 1280,
+                "height": 990
+              },
+              {
+                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
+                "alt": "Token Pulse expanded agent telemetry view",
+                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
+                "width": 1280,
+                "height": 990
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/wilsonliu123/orca-token-used",
+          "updatedAt": "2026-12-01T11:06:12+08:00"
+        },
         {
           "version": "0.2.6",
           "commit": "76a8d1299f082f6f9baa7064f09378e6f36f2150",
@@ -87259,87 +87473,6 @@
           "license": "MIT",
           "repository": "https://github.com/wilsonliu123/orca-token-used",
           "updatedAt": "2026-11-24T15:50:15+08:00"
-        },
-        {
-          "version": "0.2.2",
-          "commit": "824baad15a9d8bbce94c0feef19aff83c50d8028",
-          "contentHash": "b50ed6bad41ca6944f2dc62ee4b5d0804b63ed55acbd6cfde3e43488093e1700",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Token Pulse",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Token Pulse"
-            },
-            {
-              "kind": "commands",
-              "name": "Token Pulse: Refresh Usage & Live Pricing"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Token Pulse"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
-              "alt": "Token Pulse live token throughput dashboard",
-              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
-              "alt": "Token Pulse icon",
-              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
-                "alt": "Token Pulse live model input and output rates",
-                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
-                "width": 1280,
-                "height": 990
-              },
-              {
-                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
-                "alt": "Token Pulse expanded agent telemetry view",
-                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
-                "width": 1280,
-                "height": 990
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/wilsonliu123/orca-token-used",
-          "updatedAt": "2026-11-24T14:42:11+08:00"
         }
       ]
     },
