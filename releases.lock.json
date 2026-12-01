@@ -4829,6 +4829,12 @@
     "repoId": 1460044809,
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "keltuo.touchbar-claude@0.2.1": {
+    "commit": "cd86216e39469bfebd7f83c6f136a28ff9f97415",
+    "contentHash": "27b59255dfb2e87eb8a4b968febeba076f79eba055d357f5641bb44762186eea",
+    "repoId": 1479074319,
+    "firstSeen": "2026-12-01T10:23:17.133Z"
+  },
   "kennedytedesco.wake@0.2.2": {
     "commit": "8e873f45fd79a0a4dd5651fa59485437794ef6da",
     "contentHash": "0f8d789e14524cda2c08302e72053eaf436e6c2fb7b6758f3114054d3435099c",
@@ -4984,6 +4990,12 @@
     "contentHash": "dd01331850af3098cc9873271bf8784782d1ca335c71e0af0f0f82e8e065bd4e",
     "repoId": 1444060793,
     "firstSeen": "2026-11-24T11:42:53.172Z"
+  },
+  "l1155665.project-board@0.2.0": {
+    "commit": "98bde3e3aee5044a882bbfa9391a49a93e9377d9",
+    "contentHash": "d093306f806453a551799a920a6a75b30cc9e3022d25a89d5d0e348cd8b2a40b",
+    "repoId": 1479129515,
+    "firstSeen": "2026-12-01T10:23:17.133Z"
   },
   "lamtuanvu.cv-hub@0.6.1": {
     "commit": "7be469462c7600dd911f6689ec73786c95c1f678",

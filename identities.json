@@ -1844,6 +1844,12 @@
     "repository": "kawamura0807/orca-asana-tasks",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "keltuo.touchbar-claude": {
+    "repoId": 1479074319,
+    "ownerId": 2955345,
+    "repository": "keltuo/touchbar-claude-orca",
+    "firstSeen": "2026-12-01T10:23:17.133Z"
+  },
   "kennedytedesco.wake": {
     "repoId": 1471043244,
     "ownerId": 999232,
@@ -1897,6 +1903,12 @@
     "ownerId": 63436915,
     "repository": "Kyino-Pan/agents-director",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "l1155665.project-board": {
+    "repoId": 1479129515,
+    "ownerId": 58096370,
+    "repository": "l1155665/orca-project-board",
+    "firstSeen": "2026-12-01T10:23:17.133Z"
   },
   "lamtuanvu.cv-hub": {
     "repoId": 1390260454,

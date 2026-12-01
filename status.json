@@ -2806,6 +2806,13 @@
         "kawamura0807.asana-tasks"
       ]
     },
+    "keltuo/touchbar-claude-orca": {
+      "state": "listed",
+      "ref": "v0.2.1",
+      "plugins": [
+        "keltuo.touchbar-claude"
+      ]
+    },
     "kennedytedesco/wake": {
       "state": "listed",
       "ref": "refs/tags/kennedytedesco/wake/0.2.4",
@@ -2926,6 +2933,13 @@
       "ref": "refs/tags/kyino-pan/agents-director/0.2.3",
       "plugins": [
         "kyino-pan.agent-activity"
+      ]
+    },
+    "l1155665/orca-project-board": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "l1155665.project-board"
       ]
     },
     "lamtuanvu/cv-hub-orca-plugin": {
@@ -5781,7 +5795,7 @@
     },
     "x-taqu/orca-japanese": {
       "state": "listed",
-      "ref": "v0.2.3",
+      "ref": "refs/tags/x-taqu/orca-japanese/0.2.3",
       "plugins": [
         "x-taqu.japanese"
       ],

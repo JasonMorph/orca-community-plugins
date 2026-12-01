@@ -1616,7 +1616,7 @@
     },
     {
       "id": "jiang-xiaoxing.quiet-usage",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -1710,6 +1710,11 @@
       "stats": null
     },
     {
+      "id": "keltuo.touchbar-claude",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "kennedytedesco.wake",
       "stars": 0,
       "stats": null
@@ -1746,6 +1751,11 @@
     },
     {
       "id": "kyino-pan.agent-activity",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "l1155665.project-board",
       "stars": 0,
       "stats": null
     },

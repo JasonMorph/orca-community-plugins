@@ -42814,6 +42814,134 @@
       ]
     },
     {
+      "id": "keltuo.touchbar-claude",
+      "ownerId": 2955345,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/keltuo/touchbar-claude-orca.git",
+        "ref": "v0.2.1"
+      },
+      "description": "Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar with the Touchbar Claude app: jump to the agent that needs you, answer its permission prompt, send slash commands.",
+      "categories": [
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "cd86216e39469bfebd7f83c6f136a28ff9f97415",
+          "contentHash": "27b59255dfb2e87eb8a4b968febeba076f79eba055d357f5641bb44762186eea",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Touchbar Claude",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Touchbar Claude: Jump to the agent that needs me"
+            },
+            {
+              "kind": "commands",
+              "name": "Touchbar Claude: Show agent status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+J",
+              "detail": "touchbar-claude.jump"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Ready"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send",
+            "terminal:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/keltuo.touchbar-claude/4374225becdebf39.png",
+              "alt": "Touchbar Claude for Orca: the mascot on a Touch Bar saying Needs you, with Yes, Always and No buttons",
+              "sha256": "4374225becdebf3982b589b2e6d16493ec470394a262f1a366e7375a748b6483",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/keltuo.touchbar-claude/aff17f1107d2b8d8.png",
+              "alt": "Touchbar Claude icon",
+              "sha256": "aff17f1107d2b8d8e570b2bec4b551831bdca07198171bc24f065ad6d682e527",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/keltuo.touchbar-claude/a36472d8e7a2519d.png",
+                "alt": "Touch Bar: the mascot says Needs you, Claude needs you in auth, with Yes, Always and No buttons",
+                "sha256": "a36472d8e7a2519d32bda295ad5bd67ba28af7c462500931345d9cf6bd2a1e99",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/59b34b16570214b6.png",
+                "alt": "Touch Bar agents page: fix-login (Claude, needs you), api (Codex, working), docs (Claude, done), website (Claude, idle)",
+                "sha256": "59b34b16570214b6354cae452de404162f293a8fa7933040c971d9be653959f1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/4e3a52eb75e8456b.png",
+                "alt": "Touch Bar: the mascot hammering, Wrangling, Running a command for 1m 5s across 3 sessions",
+                "sha256": "4e3a52eb75e8456b9a5ab2e209ca1f2651bf5acc13698899662d3768f4cb8430",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/d0fbbf6866f1ee03.png",
+                "alt": "Touch Bar commands page: /compact, /context, /deploy, /review-pr, /model, /simplify",
+                "sha256": "d0fbbf6866f1ee037038e0c856aafc5ff601eca0d60ab38fa55ebcb55595be36",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/keltuo.touchbar-claude/399f00f1be0836d8.png",
+                "alt": "Orca's status bar with the plugin's item: Running a command, 1m 0s",
+                "sha256": "399f00f1be0836d815f8560a52f1cd5da3e65409a62132e982c3e63d34e82bc5",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/keltuo/touchbar-claude-orca",
+          "updatedAt": "2026-12-01T11:12:48+01:00"
+        }
+      ]
+    },
+    {
       "id": "kennedytedesco.wake",
       "ownerId": 999232,
       "source": {
@@ -45068,6 +45196,58 @@
           "license": "MIT",
           "repository": "https://github.com/Kyino-Pan/agents-director",
           "updatedAt": "2026-11-09T15:41:22+08:00"
+        }
+      ]
+    },
+    {
+      "id": "l1155665.project-board",
+      "ownerId": 58096370,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/l1155665/orca-project-board.git",
+        "ref": "v0.2.0"
+      },
+      "description": "A local board for Orca Bot Items: scan project progress, filter cards, and read item activity.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "98bde3e3aee5044a882bbfa9391a49a93e9377d9",
+          "contentHash": "d093306f806453a551799a920a6a75b30cc9e3022d25a89d5d0e348cd8b2a40b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.283",
+          "name": "Project Board · 项目看板",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "项目看板速览"
+            },
+            {
+              "kind": "customEditors",
+              "name": "项目看板",
+              "detail": ".projectboard"
+            },
+            {
+              "kind": "newFiles",
+              "name": "项目看板 · Project Board",
+              "detail": ".projectboard"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own"
+          ],
+          "fileTypes": [
+            "projectboard"
+          ],
+          "editorFileTypes": [
+            "projectboard"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/l1155665/orca-project-board",
+          "updatedAt": "2026-12-01T03:02:59-07:00"
         }
       ]
     },
@@ -89412,8 +89592,8 @@
       "ownerId": 332784777,
       "source": {
         "kind": "git",
-        "url": "https://github.com/x-taqu/orca-japanese.git",
-        "ref": "v0.2.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/x-taqu/orca-japanese/0.2.3"
       },
       "description": "Orca の画面を日本語で表示します。内蔵の日本語訳にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。",
       "categories": [
