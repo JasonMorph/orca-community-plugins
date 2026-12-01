@@ -4721,6 +4721,12 @@
     "repoId": 201760770,
     "firstSeen": "2026-11-30T10:19:13.744Z"
   },
+  "kaichenqu.multica-inbox@0.1.0": {
+    "commit": "60eb33014c3370e562d3232ec5e21089076ad4b6",
+    "contentHash": "8b89f0e0353a5901639ef583ce4be517a8b6fc75c08f6587e6e5085fce9643a1",
+    "repoId": 1478583828,
+    "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -5194,6 +5200,12 @@
     "contentHash": "3dbca6108272e03c0c6179cbcd60a7cd3d01be2a4de36c254a69f01ad0bea6e0",
     "repoId": 1448274479,
     "firstSeen": "2026-11-10T14:15:17.841Z"
+  },
+  "lukechu88.weixin-clawbot@1.0.0": {
+    "commit": "b2e6a6f698da1292879440ef2359f6c4c7f943c7",
+    "contentHash": "707aa228efaa8fc6dfceb4a052013b0494b3e2c3ef18074ecdf463930463aeb1",
+    "repoId": 1478705407,
+    "firstSeen": "2026-12-01T02:51:39.986Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",

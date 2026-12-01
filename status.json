@@ -401,7 +401,7 @@
     },
     "apple-ouyang/orca-ai-tab-rename": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/apple-ouyang/orca-ai-tab-rename/1.0.0",
       "plugins": [
         "apple-ouyang.ai-tab-rename"
       ]
@@ -2753,6 +2753,13 @@
         "k22pr.arctic-night-theme"
       ]
     },
+    "kaichenqu/orca-multica": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "kaichenqu.multica-inbox"
+      ]
+    },
     "karazum/orca-fizz-syntax": {
       "state": "listed",
       "ref": "refs/tags/karazum/orca-fizz-syntax/0.1.0",
@@ -3133,6 +3140,13 @@
           "category": "no-release-tag",
           "detail": "no release tag: push a tag such as v1.0.0"
         }
+      ]
+    },
+    "lukechu88/orca-weixin": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "lukechu88.weixin-clawbot"
       ]
     },
     "luxiangze/plasmid-viewer": {
@@ -4639,7 +4653,7 @@
     },
     "seunghyuns/orca-antigravity-usage": {
       "state": "rejected",
-      "ref": "v0.2.0",
+      "ref": "v0.3.0",
       "reasons": [
         {
           "category": "licence",

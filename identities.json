@@ -1808,6 +1808,12 @@
     "repository": "k22pr/arctic-night-theme",
     "firstSeen": "2026-11-30T10:19:13.744Z"
   },
+  "kaichenqu.multica-inbox": {
+    "repoId": 1478583828,
+    "ownerId": 156231319,
+    "repository": "KaichenQu/orca-multica",
+    "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
   "karazum.fizz-syntax": {
     "repoId": 1455895675,
     "ownerId": 36571184,
@@ -1999,6 +2005,12 @@
     "ownerId": 777984,
     "repository": "llima/craftar-orca",
     "firstSeen": "2026-11-09T01:16:08.445Z"
+  },
+  "lukechu88.weixin-clawbot": {
+    "repoId": 1478705407,
+    "ownerId": 189251820,
+    "repository": "Lukechu88/orca-weixin",
+    "firstSeen": "2026-12-01T02:51:39.986Z"
   },
   "luxiangze.plasmid-viewer": {
     "repoId": 1474437404,

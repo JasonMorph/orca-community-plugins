@@ -5541,8 +5541,8 @@
       "ownerId": 45086632,
       "source": {
         "kind": "git",
-        "url": "https://github.com/apple-ouyang/orca-ai-tab-rename.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/apple-ouyang/orca-ai-tab-rename/1.0.0"
       },
       "description": "Auto-name new Orca chat tabs on their first message, manually retitle any tab from its conversation, switch models live, and undo renames.",
       "categories": [
@@ -42211,6 +42211,53 @@
       ]
     },
     {
+      "id": "kaichenqu.multica-inbox",
+      "ownerId": 156231319,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/KaichenQu/orca-multica.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in Chinese. Not affiliated with Multica.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "60eb33014c3370e562d3232ec5e21089076ad4b6",
+          "contentHash": "8b89f0e0353a5901639ef583ce4be517a8b6fc75c08f6587e6e5085fce9643a1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Multica Inbox",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Multica Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Multica: 刷新"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Multica"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/KaichenQu/orca-multica",
+          "updatedAt": "2026-11-30T18:34:48-08:00"
+        }
+      ]
+    },
+    {
       "id": "karazum.fizz-syntax",
       "ownerId": 36571184,
       "source": {
@@ -47989,6 +48036,60 @@
           "license": "MIT",
           "repository": "https://github.com/llima/craftar-orca",
           "updatedAt": "2026-11-09T07:48:58-03:00"
+        }
+      ]
+    },
+    {
+      "id": "lukechu88.weixin-clawbot",
+      "ownerId": 189251820,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Lukechu88/orca-weixin.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Connect WeChat ClawBot (official Tencent iLink protocol) directly to your local Orca bots — QR login, multi-bot routing, and media transfer with zero cloud relay.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "b2e6a6f698da1292879440ef2359f6c4c7f943c7",
+          "contentHash": "707aa228efaa8fc6dfceb4a052013b0494b3e2c3ef18074ecdf463930463aeb1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "WeChat ClawBot",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "WeChat ClawBot"
+            },
+            {
+              "kind": "commands",
+              "name": "WeChat ClawBot: Show Bridge Status"
+            },
+            {
+              "kind": "commands",
+              "name": "WeChat ClawBot: Start Listener"
+            },
+            {
+              "kind": "commands",
+              "name": "WeChat ClawBot: Stop Listener"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "WeChat"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Lukechu88/orca-weixin",
+          "updatedAt": "2026-12-01T10:32:13+08:00"
         }
       ]
     },
