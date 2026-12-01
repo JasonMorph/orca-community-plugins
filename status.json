@@ -362,19 +362,10 @@
     },
     "andypeters/orca-changes-and-pr": {
       "state": "listed",
-      "ref": "refs/tags/andypeters/orca-changes-and-pr/0.2.0",
+      "ref": "v0.3.0",
       "plugins": [
         "andypeters.changes-and-pr-sidebar"
-      ],
-      "update": {
-        "ref": "v0.3.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "angelcrown24/orca-traffic-light": {
       "state": "listed",
@@ -3720,7 +3711,7 @@
     },
     "mnm-matin/threadex": {
       "state": "rejected",
-      "ref": "v0.22.1",
+      "ref": "v0.22.2",
       "reasons": [
         {
           "category": "under-review",
@@ -4317,7 +4308,7 @@
     },
     "piter75/orca-gruvbox-material-theme": {
       "state": "listed",
-      "ref": "v1.1.0",
+      "ref": "refs/tags/piter75/orca-gruvbox-material-theme/1.1.0",
       "plugins": [
         "piter75.gruvbox-material-theme"
       ],

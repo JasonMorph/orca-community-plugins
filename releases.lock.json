@@ -653,6 +653,12 @@
     "repoId": 1478578028,
     "firstSeen": "2026-12-01T17:22:31.987Z"
   },
+  "andypeters.changes-and-pr-sidebar@0.3.0": {
+    "commit": "41db05a254b94c3e49b3d89eca6a390d8ac612b3",
+    "contentHash": "dc61a31747fd303d9c1bc2d489c5eadda95f9ba24c4daee347b69f4db3481b4d",
+    "repoId": 1478578028,
+    "firstSeen": "2026-12-01T22:44:29.303Z"
+  },
   "angelcrown24.traffic-light@0.1.0": {
     "commit": "afee6ee4a7e4d8b87a0013275c27cc0909c61cb2",
     "contentHash": "be7985c5cb173630e84e39752962c7409f54e46a3c4fe2253f0efe2cb6209598",

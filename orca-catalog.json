@@ -4771,16 +4771,81 @@
       "ownerId": 5821,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/andypeters/orca-changes-and-pr/0.2.0"
+        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
+        "ref": "v0.3.0"
       },
-      "description": "Local changes and GitHub pull requests in one Orca sidebar tab, with workspace titles, issue links, and status at a glance.",
+      "description": "Git changes and GitHub pull requests for local and remote workspaces in one Orca sidebar tab.",
       "categories": [
         "panels",
         "commands",
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "41db05a254b94c3e49b3d89eca6a390d8ac612b3",
+          "contentHash": "dc61a31747fd303d9c1bc2d489c5eadda95f9ba24c4daee347b69f4db3481b4d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.282",
+          "name": "Changes and PR",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Changes and PR"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Changes and PR"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+G",
+              "detail": "changes-and-pr.open"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "terminal:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/andypeters.changes-and-pr-sidebar/a76f7632246e0ed2.png",
+              "alt": "Changes and PR for Orca, with the compact workspace header and pull request overview.",
+              "sha256": "a76f7632246e0ed22f6a21be46f73a077a8a58e50bcf182711c1a27a8ade3983",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/166edbe5c380a212.png",
+                "alt": "The Local tab showing changed files, branch commits, and an inline diff.",
+                "sha256": "166edbe5c380a2123001a622c8aa0c344713cfe848be883aa1707595637893c8",
+                "width": 1440,
+                "height": 2010
+              },
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/d00b2179b6487fdf.png",
+                "alt": "The Remote tab showing workspace name controls, the pull request card, and collapsed sections for checks, description, comments, and commits.",
+                "sha256": "d00b2179b6487fdf462c99a0953055273aac45090acc50ed244602d8b1343aa8",
+                "width": 1440,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/andypeters/orca-changes-and-pr",
+          "updatedAt": "2026-12-01T15:08:48-07:00"
+        },
         {
           "version": "0.2.0",
           "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
@@ -11925,9 +11990,9 @@
             "secrets:own",
             "notifications:show"
           ],
-          "updatedAt": "2026-12-01T21:40:20+08:00",
           "license": "MIT",
-          "repository": "https://github.com/ccmax-ai/quota-monitor"
+          "repository": "https://github.com/ccmax-ai/quota-monitor",
+          "updatedAt": "2026-12-01T21:40:20+08:00"
         }
       ]
     },
@@ -59066,9 +59131,9 @@
               }
             ]
           },
-          "updatedAt": "2026-12-01T14:25:46Z",
           "license": "MIT",
-          "repository": "https://github.com/Ninjars/orca-pr-radar"
+          "repository": "https://github.com/Ninjars/orca-pr-radar",
+          "updatedAt": "2026-12-01T14:25:46Z"
         },
         {
           "version": "0.2.1",
@@ -64343,8 +64408,8 @@
       "ownerId": 639590,
       "source": {
         "kind": "git",
-        "url": "https://github.com/piter75/orca-gruvbox-material-theme.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/piter75/orca-gruvbox-material-theme/1.1.0"
       },
       "description": "Warm Gruvbox Material dark and light themes in Medium contrast, with uniform panel backgrounds, subtle dividers, and matching syntax and terminal colors.",
       "categories": [
