@@ -362,7 +362,7 @@
     },
     "andypeters/orca-changes-and-pr": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/andypeters/orca-changes-and-pr/0.3.0",
       "plugins": [
         "andypeters.changes-and-pr-sidebar"
       ]
@@ -3711,7 +3711,7 @@
     },
     "mnm-matin/threadex": {
       "state": "rejected",
-      "ref": "v0.22.2",
+      "ref": "v0.23.0",
       "reasons": [
         {
           "category": "under-review",
