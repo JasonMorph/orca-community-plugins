@@ -7139,6 +7139,12 @@
     "repoId": 1441284983,
     "firstSeen": "2026-10-31T22:39:22.141Z"
   },
+  "piter75.gruvbox-material-theme@1.1.0": {
+    "commit": "934353adcd111c3209bac0fea50165180802676c",
+    "contentHash": "2e29dd02b99f91821b238516d7e089c361241d35854953a3ef4d3ef925f46276",
+    "repoId": 1441284983,
+    "firstSeen": "2026-12-01T22:22:28.458Z"
+  },
   "plozmun.redmine-tasks@0.1.7": {
     "commit": "de6815dbe7d07366595e87ca5b8f496ab2c1d0c4",
     "contentHash": "89c58dc9ef58ad41249c2974d26fd74e25c5bf5de1e210e76e80aa6ab2821676",
