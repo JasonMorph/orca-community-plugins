@@ -2808,7 +2808,7 @@
     },
     "keltuo/touchbar-claude-orca": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.1",
       "plugins": [
         "keltuo.touchbar-claude"
       ]
@@ -2937,7 +2937,7 @@
     },
     "l1155665/orca-project-board": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/l1155665/orca-project-board/0.2.0",
       "plugins": [
         "l1155665.project-board"
       ]
@@ -4052,7 +4052,7 @@
     },
     "peterhiroshi-hub/cyber-hq-radar": {
       "state": "listed",
-      "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.2",
+      "ref": "v0.5.3",
       "plugins": [
         "peterhiroshi-hub.cyber-hq-radar"
       ]

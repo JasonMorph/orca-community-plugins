@@ -6827,6 +6827,12 @@
     "repoId": 1474078540,
     "firstSeen": "2026-11-30T16:20:16.972Z"
   },
+  "peterhiroshi-hub.cyber-hq-radar@0.5.3": {
+    "commit": "d9158d39302f1ad36a9b63637b685e22081faa36",
+    "contentHash": "c20768f33fdbcb08e69193fd3f09b57123f3daa7e201966db2f4285c8accc4ed",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-01T10:46:59.095Z"
+  },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
     "contentHash": "d944306de98147ceaecfc5a1bb52eda8efc8ff28a1ffb4fc06c8ea658f323ea4",
