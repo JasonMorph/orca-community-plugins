@@ -5537,6 +5537,98 @@
       ]
     },
     {
+      "id": "apple-ouyang.ai-tab-rename",
+      "ownerId": 45086632,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/apple-ouyang/orca-ai-tab-rename.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Auto-name new Orca chat tabs on their first message, manually retitle any tab from its conversation, switch models live, and undo renames.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "bfcc3bc35ba1689c9284fb4caf6dd885ef1a6c25",
+          "contentHash": "50c3092844ef1229ee6c54065af09a92d4e5633f27ed55e2a964a4b21122fde8",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "AI Tab Rename",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AI Titles"
+            },
+            {
+              "kind": "commands",
+              "name": "AI Rename Active Tab"
+            },
+            {
+              "kind": "commands",
+              "name": "Undo Last AI Tab Rename"
+            },
+            {
+              "kind": "commands",
+              "name": "AI Rename All Tabs in Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Toggle First-Message Auto-Title"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Shift+R",
+              "detail": "renameActive"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AI Title"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "settings:own",
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/apple-ouyang.ai-tab-rename/62163b911cb68ae5.png",
+              "alt": "AI Tab Rename sidebar panel for Orca with model selector, active tab rename, undo history, and workspace tab list",
+              "sha256": "62163b911cb68ae5a71670c61d05b76b79fb06e43ce8fec228ea66ee85d1d0b3",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/apple-ouyang.ai-tab-rename/6933f118d8f45378.png",
+              "alt": "AI Tab Rename icon",
+              "sha256": "6933f118d8f4537894bf0f3e0b615990825d12b934fd55c8491210e0f16056b6",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/apple-ouyang/orca-ai-tab-rename",
+          "updatedAt": "2026-12-01T09:57:58+08:00"
+        }
+      ]
+    },
+    {
       "id": "arnaudrinquin.pomodoro",
       "ownerId": 228886,
       "source": {

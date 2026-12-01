@@ -767,6 +767,12 @@
     "repoId": 1464882736,
     "firstSeen": "2026-11-22T15:42:28.664Z"
   },
+  "apple-ouyang.ai-tab-rename@1.0.0": {
+    "commit": "bfcc3bc35ba1689c9284fb4caf6dd885ef1a6c25",
+    "contentHash": "50c3092844ef1229ee6c54065af09a92d4e5633f27ed55e2a964a4b21122fde8",
+    "repoId": 1478677203,
+    "firstSeen": "2026-12-01T02:30:40.856Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
