@@ -2489,8 +2489,9 @@
     },
     {
       "id": "rodrigorodrigo.agent-config-sync",
-      "stars": 1,
-      "stats": null
+      "stars": null,
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "roflochinsky.beads",

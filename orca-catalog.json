@@ -23316,8 +23316,8 @@
       "ownerId": 205441686,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ebbop/orca-italiano.git",
-        "ref": "v1.4.285"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ebbop/orca-italiano/1.4.285"
       },
       "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.902 testi su 23.902 (100%), allineato a Orca 1.4.285. Pacchetto della community, non ufficiale.",
       "categories": [
@@ -54920,8 +54920,8 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/moilolon/orca-sfcc-tools.git",
-        "ref": "v0.4.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/moilolon/orca-sfcc-tools/0.4.3"
       },
       "description": "Salesforce Commerce Cloud work in Orca: ISML, cartridge upload, sandbox status and the new errors of its log, over the official b2c CLI.",
       "categories": [
@@ -68586,7 +68586,8 @@
           },
           "license": "MIT",
           "repository": "https://github.com/rodrigorodrigo/orca-agent-config-sync",
-          "updatedAt": "2026-11-15T12:34:44-05:00"
+          "updatedAt": "2026-11-15T12:34:44-05:00",
+          "sourceUnavailable": true
         }
       ]
     },
