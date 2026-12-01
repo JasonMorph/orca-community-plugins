@@ -17,6 +17,12 @@
     "repoId": 1475166706,
     "firstSeen": "2026-12-01T11:22:18.178Z"
   },
+  "1251912798.account-quota@1.0.0": {
+    "commit": "c9d55369f1bee6e4f9b5a0e6b365eaaae28fce36",
+    "contentHash": "1db3d9c64ae145428a50dac872b90a26fcc70f11c62a0eb481f78330711979be",
+    "repoId": 1479284875,
+    "firstSeen": "2026-12-01T12:54:34.616Z"
+  },
   "1am.agent-deck@0.1.2": {
     "commit": "208668047b563821484dc57309e6bbd89d88339c",
     "contentHash": "732c10824b585c9c5826f7e4d63a401c6d4b01c3228881094a958258c1a9031c",
@@ -2056,6 +2062,12 @@
     "contentHash": "47692561719d361223df1fca8af2da8bb8e3c4e7a4c4e7a2c97e91e9b3a5e56b",
     "repoId": 1472968634,
     "firstSeen": "2026-11-26T10:17:39.403Z"
+  },
+  "davide97g.orchina@1.0.1": {
+    "commit": "c62e7b8bfc737ed7170398d2b89a57ced56adb88",
+    "contentHash": "124a7b3e308e3dfb5271837bdab63743cc9089a3eec5d7c37aa4816bfb6cb2ca",
+    "repoId": 1479213038,
+    "firstSeen": "2026-12-01T12:54:34.616Z"
   },
   "davidseptimus.armada-theme@1.0.1": {
     "commit": "0be84d4ac01eec07bec7d755a58de9d179e86579",
@@ -5638,6 +5650,12 @@
     "contentHash": "34a50f2d58490334d69705d322f570f0a9b02d02adce46a4fc1ad681b09b778c",
     "repoId": 1479216196,
     "firstSeen": "2026-12-01T11:46:41.767Z"
+  },
+  "mel0day.agent-auto-recover@1.2.0": {
+    "commit": "d66db7f4372fa667c623cd8f35835dd321e4c60b",
+    "contentHash": "992a96c14580a7c7a90d1ffb8dda69677d78d3c0f04f0d119b1bab67cb15b5b4",
+    "repoId": 1479216196,
+    "firstSeen": "2026-12-01T12:54:34.616Z"
   },
   "michelvelzr.ork-dbclient@0.1.0": {
     "commit": "0e7ce33aea23bc4bbfd742960a7e369361ea3a12",

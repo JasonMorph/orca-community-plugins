@@ -8,6 +8,13 @@
         "111e111.droid-usage"
       ]
     },
+    "1251912798/account-quota": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "1251912798.account-quota"
+      ]
+    },
     "1am/orca-agent-deck": {
       "state": "listed",
       "ref": "refs/tags/1am/orca-agent-deck/1.0.0",
@@ -416,7 +423,7 @@
         "apple-ouyang.ai-tab-rename"
       ],
       "update": {
-        "ref": "v1.0.2",
+        "ref": "v1.0.3",
         "reasons": [
           {
             "category": "under-review",
@@ -1103,13 +1110,10 @@
       ]
     },
     "davide97g/orchina": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.0.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "davide97g.orchina"
       ]
     },
     "davidseptimus/armada-theme-orca-plugin": {
@@ -1666,7 +1670,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.1.0",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -2023,7 +2027,7 @@
     },
     "geq1fan/orca-chat-reclaim": {
       "state": "rejected",
-      "ref": "v0.2.0",
+      "ref": "v0.2.2",
       "reasons": [
         {
           "category": "under-review",
@@ -3223,6 +3227,16 @@
         "src/worker.ts: calls host method \"editor.open\" from panels, which cannot call it (surfaces: worker)"
       ]
     },
+    "lucasaguiar11/zpl-viewer": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
+      ]
+    },
     "luckury/orca-backlog-md": {
       "state": "rejected",
       "ref": null,
@@ -3447,7 +3461,7 @@
     },
     "mel0day/agent-auto-recover": {
       "state": "listed",
-      "ref": "refs/tags/mel0day/agent-auto-recover/1.1.0",
+      "ref": "v1.2.0",
       "plugins": [
         "mel0day.agent-auto-recover"
       ]
@@ -4830,7 +4844,7 @@
     },
     "shaurgon/conport-orca": {
       "state": "listed",
-      "ref": "v0.11.4",
+      "ref": "refs/tags/shaurgon/conport-orca/0.11.4",
       "plugins": [
         "shaurgon.conport-orca"
       ]

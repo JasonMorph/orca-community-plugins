@@ -101,6 +101,64 @@
       ]
     },
     {
+      "id": "1251912798.account-quota",
+      "ownerId": 127011504,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/1251912798/account-quota.git",
+        "ref": "v1.0.0"
+      },
+      "description": "状态栏按三色显示代理网关当前账号的 5h / 7d / Fable 额度；面板里查看全部账号、切换主席位；越过阈值时推送到桌面与已配对手机。适用于 /api/user/me 同款接口的代理，配置主域名 + SK 即可。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "c9d55369f1bee6e4f9b5a0e6b365eaaae28fce36",
+          "contentHash": "1db3d9c64ae145428a50dac872b90a26fcc70f11c62a0eb481f78330711979be",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "账号额度",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "账号额度"
+            },
+            {
+              "kind": "commands",
+              "name": "账号额度：刷新并查看全部账号"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "w5h"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "w7d"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "fable"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "额度 …"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/1251912798/account-quota",
+          "updatedAt": "2026-12-01T20:30:02+08:00"
+        }
+      ]
+    },
+    {
       "id": "1am.agent-deck",
       "ownerId": 959323,
       "source": {
@@ -16476,6 +16534,97 @@
       ]
     },
     {
+      "id": "davide97g.orchina",
+      "ownerId": 45457304,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/davide97g/orchina.git",
+        "ref": "v1.0.1"
+      },
+      "description": "Kawaii orca dials for your Claude, Codex and Cursor usage windows, your agent sessions and subagents in orbit, and what your subscription is worth at API prices.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "c62e7b8bfc737ed7170398d2b89a57ced56adb88",
+          "contentHash": "124a7b3e308e3dfb5271837bdab63743cc9089a3eec5d7c37aa4816bfb6cb2ca",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Orchina",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Orchina"
+            },
+            {
+              "kind": "commands",
+              "name": "Orchina: Refresh"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Orchina",
+              "detail": ".orchina"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Orchina dashboard",
+              "detail": ".orchina"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Orchina"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "workspace:write",
+            "storage:own",
+            "notifications:show",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "orchina"
+          ],
+          "editorFileTypes": [
+            "orchina"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/davide97g.orchina/d0e97bfbf3567669.png",
+              "alt": "Orchina icon",
+              "sha256": "d0e97bfbf35676698753daeb09daadfaecd408981a5a1d3ac58bbfb023d94176",
+              "width": 160,
+              "height": 160
+            },
+            "screenshots": [
+              {
+                "path": "assets/davide97g.orchina/b3c4b01f7213a747.jpg",
+                "alt": "Kawaii orca dials for Claude, Codex and Cursor usage, agent sessions in orbit, and the Tokenmaxxing card with the subscription multiplier",
+                "sha256": "b3c4b01f7213a747399da37f13a2995e95c09f271379b72519863c47de3b7ce5",
+                "width": 1800,
+                "height": 1125
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/davide97g/orchina",
+          "updatedAt": "2026-12-01T13:13:36+01:00"
+        }
+      ]
+    },
+    {
       "id": "davidseptimus.armada-theme",
       "ownerId": 110404901,
       "source": {
@@ -26152,8 +26301,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.1.0"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -51059,8 +51208,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mel0day/agent-auto-recover/1.1.0"
+        "url": "https://github.com/Mel0day/agent-auto-recover.git",
+        "ref": "v1.2.0"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -51069,6 +51218,65 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "d66db7f4372fa667c623cd8f35835dd321e4c60b",
+          "contentHash": "992a96c14580a7c7a90d1ffb8dda69677d78d3c0f04f0d119b1bab67cb15b5b4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Auto-Recover",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Auto-Recover"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Toggle Enabled"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Show Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Reset All Circuit Breakers"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Hand Off Latest Session to Next Model"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Auto-Recover"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "workspace:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/mel0day.agent-auto-recover/e000193593d04db0.png",
+              "alt": "Agent Auto-Recover icon",
+              "sha256": "e000193593d04db07a6994cdb44fbdfb32dfe94f077d73c285e082784e63eed4",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Mel0day/agent-auto-recover",
+          "updatedAt": "2026-12-01T07:50:41-05:00"
+        },
         {
           "version": "1.1.0",
           "commit": "dbbdb8a86bfc4f8b1ad39cf2bd80a4a49c624293",
@@ -74056,8 +74264,8 @@
       "ownerId": 3669124,
       "source": {
         "kind": "git",
-        "url": "https://github.com/shaurgon/conport-orca.git",
-        "ref": "v0.11.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/shaurgon/conport-orca/0.11.4"
       },
       "description": "Controls a ConPort project from Orca by SDD stage: epics in work with their spec and plan, specs waiting for a plan, ideas and team proposals, and epics outside SDD. Brainstorms an idea, plans and builds a spec, and starts the lead session of an epic in Claude Code, Codex or Cursor.",
       "categories": [
