@@ -287,6 +287,18 @@
     "repository": "apple-ouyang/orca-ai-tab-rename",
     "firstSeen": "2026-12-01T02:30:40.856Z"
   },
+  "apple-ouyang.live-usage": {
+    "repoId": 1478830540,
+    "ownerId": 45086632,
+    "repository": "apple-ouyang/orca-live-usage",
+    "firstSeen": "2026-12-01T05:24:12.188Z"
+  },
+  "apple-ouyang.office-preview": {
+    "repoId": 1478830115,
+    "ownerId": 45086632,
+    "repository": "apple-ouyang/orca-office-preview",
+    "firstSeen": "2026-12-01T05:24:12.188Z"
+  },
   "arnaudrinquin.pomodoro": {
     "repoId": 1452447007,
     "ownerId": 228886,
