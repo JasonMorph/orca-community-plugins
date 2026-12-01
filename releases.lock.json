@@ -2993,6 +2993,12 @@
     "repoId": 1444892043,
     "firstSeen": "2026-11-13T05:38:55.714Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.1.0": {
+    "commit": "f596115b53829333cba9fb4440c0b39e4d6c448c",
+    "contentHash": "c5c90e0532730bb692de118686a438d3d4e2194ac5a2964e5787062ac8f036a2",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-01T12:30:53.106Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -8086,6 +8092,12 @@
     "contentHash": "d056de87d1150813bd6f280f4c926c34f7d5d6b80358b1425760f17a968e0f6a",
     "repoId": 1451239680,
     "firstSeen": "2026-11-26T15:17:09.030Z"
+  },
+  "shaurgon.conport-orca@0.11.4": {
+    "commit": "850632d554a5d2bb4e164a1d36d93e561ce25901",
+    "contentHash": "39b79c9255052d661c23797f42bbd9489ce0e54f0e0d3a41f88cd30f4f4f7063",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-01T12:30:53.106Z"
   },
   "shaurgon.conport-orca@0.2.0": {
     "commit": "4d2cd9f9d21974de62cc36639bb5b9153880721c",

@@ -26148,6 +26148,89 @@
       ]
     },
     {
+      "id": "evanbiz08.feishu-agent-bridge",
+      "ownerId": 214596098,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.1.0"
+      },
+      "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "f596115b53829333cba9fb4440c0b39e4d6c448c",
+          "contentHash": "c5c90e0532730bb692de118686a438d3d4e2194ac5a2964e5787062ac8f036a2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
+              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
+              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
+              "width": 1536,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-01T19:01:31+08:00"
+        }
+      ]
+    },
+    {
       "id": "eveetc.flutter-dart",
       "ownerId": 45205682,
       "source": {
@@ -36427,8 +36510,8 @@
       "ownerId": 49405898,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hygorfragas/sftp-bridge.git",
-        "ref": "v0.3.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hygorfragas/sftp-bridge/0.3.3"
       },
       "description": "Dual-pane and tabbed SFTP browser for Orca SSH hosts and Remote Orca Servers with Remote-to-Remote streaming, pause/resume priority transfer queue, diff/backup conflict guard, live log tail, and quick editor.",
       "categories": [
@@ -42921,8 +43004,8 @@
       "ownerId": 2955345,
       "source": {
         "kind": "git",
-        "url": "https://github.com/keltuo/touchbar-claude-orca.git",
-        "ref": "v0.2.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.3"
       },
       "description": "Follow every agent Orca runs from Orca's status bar, and from the MacBook Touch Bar with the Touchbar Claude app: jump to the agent that needs you, answer its permission prompt, send slash commands.",
       "categories": [
@@ -50976,8 +51059,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mel0day/agent-auto-recover.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mel0day/agent-auto-recover/1.1.0"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -73973,14 +74056,62 @@
       "ownerId": 3669124,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/shaurgon/conport-orca/0.11.3"
+        "url": "https://github.com/shaurgon/conport-orca.git",
+        "ref": "v0.11.4"
       },
       "description": "Controls a ConPort project from Orca by SDD stage: epics in work with their spec and plan, specs waiting for a plan, ideas and team proposals, and epics outside SDD. Brainstorms an idea, plans and builds a spec, and starts the lead session of an epic in Claude Code, Codex or Cursor.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.11.4",
+          "commit": "850632d554a5d2bb4e164a1d36d93e561ce25901",
+          "contentHash": "39b79c9255052d661c23797f42bbd9489ce0e54f0e0d3a41f88cd30f4f4f7063",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.251",
+          "name": "ConPort SDD",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "ConPort SDD"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/shaurgon.conport-orca/5ab7b1d92d814897.png",
+              "alt": "ConPort SDD: an idea becomes a spec, the spec is planned and built as an epic, and its branch is left to merge",
+              "sha256": "5ab7b1d92d81489739373542a773750f7e9a4db16d762bdb8b13e750a3bd27ec",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/shaurgon.conport-orca/f08d621fb2c10500.png",
+              "alt": "ConPort SDD icon",
+              "sha256": "f08d621fb2c105003e412ad38e55be5e60d1dcd0ed691b12c8eca6d23170dbf2",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/shaurgon.conport-orca/e582fa5602df4703.png",
+                "alt": "Three ConPort SDD panels: sections by SDD stage, an epic with its harness, roles and live session, and the Plan & build sheet of a spec",
+                "sha256": "e582fa5602df470326ffbcda4b4329bd0bf235a5a8cc1e124f36736fe3904025",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/shaurgon/conport-orca",
+          "updatedAt": "2026-12-01T12:09:21Z"
+        },
         {
           "version": "0.11.3",
           "commit": "51bf90c7182eddafc0e9d5d8b14f1a10ae75f849",
@@ -74097,29 +74228,6 @@
           "license": "MIT",
           "repository": "https://github.com/shaurgon/conport-orca",
           "updatedAt": "2026-11-25T13:17:24Z"
-        },
-        {
-          "version": "0.9.5",
-          "commit": "d886dfed190dc5ea9e6c5cd8ce2f2e2090124ead",
-          "contentHash": "4545de8e096284bd0c07459a57996f58e594851ab866f4f72d83cce797de361d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.251",
-          "name": "ConPort SDD",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "ConPort SDD"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "terminal:send",
-            "storage:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/shaurgon/conport-orca",
-          "updatedAt": "2026-11-23T16:07:16Z"
         }
       ]
     },

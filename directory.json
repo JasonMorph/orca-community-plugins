@@ -439,7 +439,7 @@
     },
     {
       "id": "apple-ouyang.ai-tab-rename",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -1076,6 +1076,11 @@
     {
       "id": "etherll.usage-insights",
       "stars": 5,
+      "stats": null
+    },
+    {
+      "id": "evanbiz08.feishu-agent-bridge",
+      "stars": 0,
       "stats": null
     },
     {
@@ -2668,7 +2673,7 @@
     },
     {
       "id": "shenkegs.agent-token-monitor",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {

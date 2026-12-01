@@ -235,6 +235,16 @@
         }
       ]
     },
+    "alfianahar/orca-mermaid-sidebar": {
+      "state": "rejected",
+      "ref": "v0.2.1",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
+      ]
+    },
     "aliuda/orca-bot-items-board": {
       "state": "listed",
       "ref": "refs/tags/aliuda/orca-bot-items-board/0.1.7",
@@ -404,7 +414,16 @@
       "ref": "refs/tags/apple-ouyang/orca-ai-tab-rename/1.0.0",
       "plugins": [
         "apple-ouyang.ai-tab-rename"
-      ]
+      ],
+      "update": {
+        "ref": "v1.0.2",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "apple-ouyang/orca-antigravity-usage": {
       "state": "rejected",
@@ -1085,7 +1104,7 @@
     },
     "davide97g/orchina": {
       "state": "rejected",
-      "ref": "v1.0.0",
+      "ref": "v1.0.1",
       "reasons": [
         {
           "category": "under-review",
@@ -1646,13 +1665,10 @@
       ]
     },
     "evanbiz08/feishu-agent-bridge": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "evanbiz08.feishu-agent-bridge"
       ]
     },
     "eveetc/flutter-dart-orca-plugin": {
@@ -2413,7 +2429,7 @@
     },
     "hygorfragas/sftp-bridge": {
       "state": "listed",
-      "ref": "v0.3.3",
+      "ref": "refs/tags/hygorfragas/sftp-bridge/0.3.3",
       "plugins": [
         "hygorfragas.sftp-bridge"
       ]
@@ -2844,7 +2860,7 @@
     },
     "keltuo/touchbar-claude-orca": {
       "state": "listed",
-      "ref": "v0.2.3",
+      "ref": "refs/tags/keltuo/touchbar-claude-orca/0.2.3",
       "plugins": [
         "keltuo.touchbar-claude"
       ]
@@ -3431,7 +3447,7 @@
     },
     "mel0day/agent-auto-recover": {
       "state": "listed",
-      "ref": "v1.1.0",
+      "ref": "refs/tags/mel0day/agent-auto-recover/1.1.0",
       "plugins": [
         "mel0day.agent-auto-recover"
       ]
@@ -4059,6 +4075,23 @@
       "ref": "refs/tags/pcauhi/orca-hairline-theme/1.1.0",
       "plugins": [
         "pcauhi.hairline-theme"
+      ]
+    },
+    "pcmid/orca-plugins": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [],
+      "plugins": [
+        {
+          "path": "plugins/remote-relay",
+          "id": "remote-relay",
+          "reasons": [
+            {
+              "category": "under-review",
+              "detail": "code"
+            }
+          ]
+        }
       ]
     },
     "penguinwokrs/orca-items-board": {
@@ -4797,7 +4830,7 @@
     },
     "shaurgon/conport-orca": {
       "state": "listed",
-      "ref": "refs/tags/shaurgon/conport-orca/0.11.3",
+      "ref": "v0.11.4",
       "plugins": [
         "shaurgon.conport-orca"
       ]
@@ -4845,7 +4878,16 @@
       "ref": "refs/tags/shenkegs/orca-agent-token-monitor/0.5.0",
       "plugins": [
         "shenkegs.agent-token-monitor"
-      ]
+      ],
+      "update": {
+        "ref": "v0.6.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "shu-vro/orca-read-aloud": {
       "state": "listed",
