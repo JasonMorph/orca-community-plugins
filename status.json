@@ -1988,7 +1988,7 @@
     },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
-      "ref": "v0.4.2",
+      "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.2",
       "plugins": [
         "ghxxaqtv.agy-dart-monitor"
       ]
