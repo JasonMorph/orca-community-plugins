@@ -545,6 +545,12 @@
     "repoId": 1472658791,
     "firstSeen": "2026-11-26T06:26:15.295Z"
   },
+  "allgorithm.worktree-skills@0.1.0": {
+    "commit": "09055664ef0d9fbd9b1aafb0924fa1e1154c71f1",
+    "contentHash": "940abce02af8dc73160edef4d69708b75b031f58de3a49a76d966ccc8fb24263",
+    "repoId": 1478610835,
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
   "alterdianne.inspo-board@1.0.0": {
     "commit": "dffa7676c10842aa9c528b9cb8e503f79e14b382",
     "contentHash": "d1f659cb7e3ae589148cb7a3c760de7ce4f46496c67e7a9de271971be55d9f62",
@@ -2555,6 +2561,12 @@
     "repoId": 1474342679,
     "firstSeen": "2026-11-29T23:42:55.756Z"
   },
+  "dustywusty.yak@0.1.0": {
+    "commit": "7c9734f22bce6bbf86566e8925adf64741be8cd2",
+    "contentHash": "e7fc31231f052a2564dd0e4aaf5c3c76c1f7ed76d4e4f4af42c974f9ba2e6bf7",
+    "repoId": 1478602966,
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
   "dwenking.commit-file-tree@0.1.2": {
     "commit": "0b6c27486da863e797a338b53f802c42f70a0d00",
     "contentHash": "08b6ffd23501f03b8255c2320b30622454ea35af708283d75342bac6d13bba76",
@@ -4241,6 +4253,12 @@
     "repoId": 1410848657,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "incompletebiped.localdock@0.2.0": {
+    "commit": "219a4882e8d7fd99204a4d80a0485bfbc911bc4b",
+    "contentHash": "5a6234e2ed18242a6f67612945772fc4377eec3fd3b11d6e322f8055a09c475d",
+    "repoId": 1410848657,
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
   "inody.solarized-dark-theme@0.2.1": {
     "commit": "a49a18a820c2c0de40c659035a2244eecc52ce46",
     "contentHash": "1ba47be352c20bfedf4c1e4b89f3e35cae6c0f24278b04a692b5cd43474452cb",
@@ -4264,6 +4282,12 @@
     "contentHash": "d9462602bce7a7bcdc719fff40cfb7b908b1ef4fbdf743a9ac2567c8f9b6e836",
     "repoId": 1357240862,
     "firstSeen": "2026-11-28T04:42:55.690Z"
+  },
+  "irozuku.backdrop@1.0.1": {
+    "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
+    "contentHash": "378312c8197d391a834f1e925a5c23b37711d3467695844b255d6ca874cccace",
+    "repoId": 1478538308,
+    "firstSeen": "2026-12-01T00:53:04.149Z"
   },
   "ishubhoshaha.apple-reminders@0.2.2": {
     "commit": "9006c8fad4b6e5cce6666d645ead87d5afa2baeb",
@@ -8242,6 +8266,12 @@
     "contentHash": "9a35e9eb8b8f70ed89bf1d36789352630e513c1af172a951b74eed10b9e6ab49",
     "repoId": 1452554647,
     "firstSeen": "2026-11-10T13:39:20.220Z"
+  },
+  "spscream.fairway@0.10.1": {
+    "commit": "8549e3411b9d82c50095c4645cc9e28a3b625b45",
+    "contentHash": "c80466a8b1039912253de453ee4f1f7c516dd4565ace62e413daad4e8fd58d9d",
+    "repoId": 1467078314,
+    "firstSeen": "2026-12-01T00:53:04.149Z"
   },
   "spscream.fairway@0.2.0": {
     "commit": "3b94cebe2da25631d7459f3be6fbebd0f237b731",

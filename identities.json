@@ -167,6 +167,12 @@
     "repository": "aliuda/orca-lark-bot",
     "firstSeen": "2026-11-26T06:26:15.295Z"
   },
+  "allgorithm.worktree-skills": {
+    "repoId": 1478610835,
+    "ownerId": 16024029,
+    "repository": "allgorithm/worktree-skills",
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
   "alterdianne.inspo": {
     "repoId": 1452834147,
     "ownerId": 106173789,
@@ -881,6 +887,12 @@
     "repository": "durumari-cloud/orca-durumari-context",
     "firstSeen": "2026-11-29T23:42:55.756Z"
   },
+  "dustywusty.yak": {
+    "repoId": 1478602966,
+    "ownerId": 389949,
+    "repository": "dustywusty/yak-orca",
+    "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
   "dwenking.commit-file-tree": {
     "repoId": 1356637323,
     "ownerId": 53037214,
@@ -1573,6 +1585,12 @@
     "ownerId": 184130225,
     "repository": "iosrxwy/ChatStamp",
     "firstSeen": "2026-11-27T16:43:00.686Z"
+  },
+  "irozuku.backdrop": {
+    "repoId": 1478538308,
+    "ownerId": 76766154,
+    "repository": "Irozuku/backdrop",
+    "firstSeen": "2026-12-01T00:53:04.149Z"
   },
   "ishubhoshaha.apple-reminders": {
     "repoId": 1466228157,

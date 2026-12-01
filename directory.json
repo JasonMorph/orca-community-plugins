@@ -352,6 +352,11 @@
       "stats": null
     },
     {
+      "id": "allgorithm.worktree-skills",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "alterdianne.inspo-board",
       "stars": 0,
       "stats": null
@@ -625,7 +630,7 @@
     },
     {
       "id": "cattfan.enhance-prompt",
-      "stars": 8,
+      "stars": 9,
       "stats": null
     },
     {
@@ -930,6 +935,11 @@
     },
     {
       "id": "durumari-cloud.durumari-context",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "dustywusty.yak",
       "stars": 0,
       "stats": null
     },
@@ -1321,7 +1331,7 @@
     },
     {
       "id": "hadisd.markdown-colorize",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
@@ -1487,6 +1497,11 @@
     {
       "id": "iosrxwy.chatstamp",
       "stars": 16,
+      "stats": null
+    },
+    {
+      "id": "irozuku.backdrop",
+      "stars": 0,
       "stats": null
     },
     {
