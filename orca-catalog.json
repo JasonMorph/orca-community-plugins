@@ -28811,8 +28811,8 @@
       "ownerId": 31226525,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.2.0"
+        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
+        "ref": "v0.3.0"
       },
       "description": "Status-bar quota meter and usage panel for Google Antigravity (agy): 5-hour and weekly windows, reset countdowns, and a refresh command.",
       "categories": [
@@ -28820,6 +28820,38 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "29e0e186677cd34423067844ac37d73c47f3eed1",
+          "contentHash": "75e3a0cbc8072d7710257121c1de724c55ac8e1e15cf4b756ceb7265dc0fa5f1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.280",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Antigravity Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Refresh usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Antigravity: Show quota details"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AG ..."
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
+          "updatedAt": "2026-12-01T12:46:56+09:00"
+        },
         {
           "version": "0.2.0",
           "commit": "108784eab8783cc1d15ff93ad2a80802b90534a3",
@@ -33605,12 +33637,65 @@
       "ownerId": 125417294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hadisd/markdown-colorize/1.3.4"
+        "url": "https://github.com/Hadisd/markdown-colorize.git",
+        "ref": "v1.3.5"
       },
       "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [],
       "releases": [
+        {
+          "version": "1.3.5",
+          "commit": "fb26c09adb1e09e5c7d2a164643f45aa3b61935e",
+          "contentHash": "7ff0721de124cbb3682d965526cbd52ddeaabed83ca5de06463e51923599d87f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Markdown Colorize",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".md, .markdown"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".mdx"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "editorFileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hadisd.markdown-colorize/2a161fe2e9fdce5c.png",
+              "alt": "Markdown Colorize preview: a README with a pink title, colored badges, a tagline and highlighted code, with Source and Colorized tabs.",
+              "sha256": "2a161fe2e9fdce5c8bc016d7ca2681c4f887c4f78f1310b04abdbef3701d4ffd",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
+              "alt": "Markdown Colorize icon",
+              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Hadisd/markdown-colorize",
+          "updatedAt": "2026-12-01T12:34:46+09:00"
+        },
         {
           "version": "1.3.4",
           "commit": "b8ab5d0c4282904d8aa59e1d9a1a3c0650d7ca19",
@@ -33820,58 +33905,6 @@
           "license": "MIT",
           "repository": "https://github.com/Hadisd/markdown-colorize",
           "updatedAt": "2026-11-16T17:14:03+09:00"
-        },
-        {
-          "version": "1.1.2",
-          "commit": "98600d90e80221c3e87ccf08195c5a35a2945d55",
-          "contentHash": "a765cdb5d9a607599898b599df1be987a42cae1a6f7661c85157c6bd1cde0696",
-          "execution": "sandboxed-ui",
-          "minimumOrca": "1.4.248",
-          "name": "Markdown Colorize",
-          "contributes": [
-            {
-              "kind": "customEditors",
-              "name": "Colorized",
-              "detail": ".md, .markdown"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Colorized",
-              "detail": ".mdx"
-            }
-          ],
-          "capabilities": [
-            "settings:own"
-          ],
-          "fileTypes": [
-            "md",
-            "markdown",
-            "mdx"
-          ],
-          "editorFileTypes": [
-            "md",
-            "markdown",
-            "mdx"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/hadisd.markdown-colorize/2a161fe2e9fdce5c.png",
-              "alt": "Markdown Colorize preview: a README with a pink title, colored badges, a tagline and highlighted code, with Source and Colorized tabs.",
-              "sha256": "2a161fe2e9fdce5c8bc016d7ca2681c4f887c4f78f1310b04abdbef3701d4ffd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
-              "alt": "Markdown Colorize icon",
-              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Hadisd/markdown-colorize",
-          "updatedAt": "2026-11-09T12:16:10+09:00"
         }
       ]
     },
@@ -42215,8 +42248,8 @@
       "ownerId": 156231319,
       "source": {
         "kind": "git",
-        "url": "https://github.com/KaichenQu/orca-multica.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/kaichenqu/orca-multica/0.1.1"
       },
       "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in English and Simplified Chinese, following Orca's language. Not affiliated with Multica.",
       "categories": [
@@ -82575,8 +82608,8 @@
       "ownerId": 70469740,
       "source": {
         "kind": "git",
-        "url": "https://github.com/TuNa-eTech/gitgraph-orca.git",
-        "ref": "v1.0.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/tuna-etech/gitgraph-orca/1.0.4"
       },
       "description": "A commit graph for the focused workspace's Git repository: history, diffs, compare, and everyday Git actions.",
       "categories": [
@@ -87059,8 +87092,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/wilsonliu123/orca-token-used.git",
-        "ref": "v0.2.7"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.7"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [
