@@ -4767,6 +4767,88 @@
       ]
     },
     {
+      "id": "andypeters.changes-and-pr-sidebar",
+      "ownerId": 5821,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Local changes and GitHub pull requests in one Orca sidebar tab, with workspace titles, issue links, and status at a glance.",
+      "categories": [
+        "panels",
+        "commands",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
+          "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.282",
+          "name": "Changes and PR",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Changes and PR"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Changes and PR"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+G",
+              "detail": "changes-and-pr.open"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "terminal:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/andypeters.changes-and-pr-sidebar/a76f7632246e0ed2.png",
+              "alt": "Changes and PR for Orca, with the compact workspace header and pull request overview.",
+              "sha256": "a76f7632246e0ed22f6a21be46f73a077a8a58e50bcf182711c1a27a8ade3983",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/166edbe5c380a212.png",
+                "alt": "The Local tab showing changed files, branch commits, and an inline diff.",
+                "sha256": "166edbe5c380a2123001a622c8aa0c344713cfe848be883aa1707595637893c8",
+                "width": 1440,
+                "height": 2010
+              },
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/d00b2179b6487fdf.png",
+                "alt": "The Remote tab showing workspace name controls, the pull request card, and collapsed sections for checks, description, comments, and commits.",
+                "sha256": "d00b2179b6487fdf462c99a0953055273aac45090acc50ed244602d8b1343aa8",
+                "width": 1440,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/andypeters/orca-changes-and-pr",
+          "updatedAt": "2026-12-01T10:07:44-07:00"
+        }
+      ]
+    },
+    {
       "id": "angelcrown24.traffic-light",
       "ownerId": 22537210,
       "source": {
@@ -52440,7 +52522,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.5.0",
+        "ref": "v0.7.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -52449,6 +52531,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.7.0",
+          "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
+          "contentHash": "bd802cd2d538755a59f2a63d732bb80f92c655ab587fc392060d384e4c65571f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T01:12:07+08:00"
+        },
         {
           "version": "0.5.0",
           "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
