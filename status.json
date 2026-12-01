@@ -362,7 +362,7 @@
     },
     "andypeters/orca-changes-and-pr": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/andypeters/orca-changes-and-pr/0.2.0",
       "plugins": [
         "andypeters.changes-and-pr-sidebar"
       ]
@@ -3590,7 +3590,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.7.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.7.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3958,7 +3958,7 @@
     },
     "nhangen/orca-plugins": {
       "state": "listed",
-      "ref": "refs/tags/nhangen/orca-plugins/git-issues/0.1.8",
+      "ref": "v0.1.9",
       "plugins": [
         "nhangen.git-issues"
       ]

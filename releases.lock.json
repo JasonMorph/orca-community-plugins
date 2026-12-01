@@ -6479,6 +6479,12 @@
     "repoId": 1452251963,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "nhangen.git-issues@0.1.9": {
+    "commit": "3c5eef8d2293a7406998efca59624c2397ae77de",
+    "contentHash": "2ea1db938be4d2f8cb7d19f79c0ae12b96a8ff4c9e0f379c946d127c294397b4",
+    "repoId": 1452251963,
+    "firstSeen": "2026-12-01T17:47:57.340Z"
+  },
   "nik45114.gmail-desk@0.3.0": {
     "commit": "0c9d45467b2df8089e753b2f00d185185f150fd2",
     "contentHash": "bf44e9c4fcbb864087825f2db731ebc7d26e088c4b45a578d414f16eef238c62",

@@ -4771,8 +4771,8 @@
       "ownerId": 5821,
       "source": {
         "kind": "git",
-        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/andypeters/orca-changes-and-pr/0.2.0"
       },
       "description": "Local changes and GitHub pull requests in one Orca sidebar tab, with workspace titles, issue links, and status at a glance.",
       "categories": [
@@ -52521,8 +52521,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.7.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.7.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -58489,8 +58489,8 @@
       "ownerId": 451202,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/nhangen/orca-plugins/git-issues/0.1.8",
+        "url": "https://github.com/nhangen/orca-plugins.git",
+        "ref": "v0.1.9",
         "path": "plugins/git-issues"
       },
       "description": "Show GitHub issues, pull requests, and git branches for the currently loaded repository in Orca's sidebar.",
@@ -58499,6 +58499,61 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.9",
+          "commit": "3c5eef8d2293a7406998efca59624c2397ae77de",
+          "contentHash": "2ea1db938be4d2f8cb7d19f79c0ae12b96a8ff4c9e0f379c946d127c294397b4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Git Issues, PRs & Branches",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git Issues, PRs & Branches"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nhangen.git-issues/9404088cf0265d50.png",
+              "alt": "Git Issues, PRs & Branches for Orca",
+              "sha256": "9404088cf0265d5034cd14e191c3aa8efc9173463ae9e3e00afc535f89bd2980",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/nhangen.git-issues/94af8f3325d7353b.png",
+              "alt": "Git Issues, PRs & Branches icon",
+              "sha256": "94af8f3325d7353bacd1dd8627cd16ce68dc6e49942b01137e53a8db2ff7f0b6",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/nhangen.git-issues/00f5fd78e28559d4.png",
+                "alt": "Git Issues, PRs and Branches panel with synthetic example repository data",
+                "sha256": "00f5fd78e28559d4a003a3cfeaed056c2a74a813ff4cd1db44f4071ddd06b3f6",
+                "width": 1280,
+                "height": 896
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nhangen/orca-plugins",
+          "updatedAt": "2026-12-01T12:36:19-05:00"
+        },
         {
           "version": "0.1.8",
           "commit": "1beb495136e0a5a5235421fa46392665301c81ea",
@@ -58653,31 +58708,6 @@
           "license": "MIT",
           "repository": "https://github.com/nhangen/orca-plugins",
           "updatedAt": "2026-11-10T13:31:15-05:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "0f3cffa5b621503dc7a33dbe3462686d4055977f",
-          "contentHash": "7c5d6b8d32785d801efd0b8373c35f822639fe3eadaccc35158ba6db7e26d678",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Git Issues, PRs & Branches",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Git Issues, PRs & Branches"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/nhangen/orca-plugins",
-          "updatedAt": "2026-11-10T13:11:56-05:00"
         }
       ]
     },
