@@ -15473,8 +15473,8 @@
       "ownerId": 38715806,
       "source": {
         "kind": "git",
-        "url": "https://github.com/cplog/trending-for-orca.git",
-        "ref": "v1.6.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cplog/trending-for-orca/1.6.0"
       },
       "description": "Discover trending GitHub repositories, save projects and copy their Git links.",
       "categories": [
@@ -23867,6 +23867,108 @@
           "license": "MIT",
           "repository": "https://github.com/ehart004/orca-monokai-theme",
           "updatedAt": "2026-11-07T12:36:27-06:00"
+        }
+      ]
+    },
+    {
+      "id": "ehesh.read-aloud",
+      "ownerId": 23515035,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Ehesh/orca-read-aloud.git",
+        "ref": "v0.4.2"
+      },
+      "description": "Reads the markdown, Quarto or text file you are working on out loud, with play, pause and section jumps. Kokoro voices in English and Spanish by default, any local engine by command.",
+      "categories": [
+        "commands",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.4.2",
+          "commit": "5010e31b059cfb99f39db7c0d0c788c0c56d60ba",
+          "contentHash": "4e39d105884f9216e601bf629ca3e3652544eccde12a946d50cc2cb08d329b5d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Read Aloud",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Play / Pause"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Stop"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Restart from the top"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Next section"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Previous section"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+R",
+              "detail": "readAloud.toggle"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Shift+R",
+              "detail": "readAloud.stop"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Period",
+              "detail": "readAloud.nextSection"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Comma",
+              "detail": "readAloud.prevSection"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Listen",
+              "detail": ".md, .markdown, .mdx, .qmd, .rmd, .txt"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Read"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md",
+            "markdown",
+            "mdx",
+            "qmd",
+            "rmd",
+            "txt"
+          ],
+          "editorFileTypes": [
+            "md",
+            "markdown",
+            "mdx",
+            "qmd",
+            "rmd",
+            "txt"
+          ],
+          "updatedAt": "2026-12-01T22:56:35-07:00",
+          "license": "MIT",
+          "repository": "https://github.com/Ehesh/orca-read-aloud"
         }
       ]
     },
@@ -52902,7 +53004,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.15.0",
+        "ref": "v0.16.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -52911,6 +53013,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.16.0",
+          "commit": "df85a38cf4b598f5a5d40c9fa7520584d99ad057",
+          "contentHash": "127bf9ef7b8cab6bf388015a0ebf2f8b314d78292b265602dd1c97f959fa9b3e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T14:43:08+08:00"
+        },
         {
           "version": "0.15.0",
           "commit": "eb49bdbbc43f2d68eea9cee1edd1a3374a42619e",
@@ -53110,56 +53262,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T12:30:01+08:00"
-        },
-        {
-          "version": "0.10.0",
-          "commit": "e649c3205d6f10a3f05ffcc995018da6b4d1c684",
-          "contentHash": "751def35ae17c7d83872ebf8845cb0f07b3d96eccdbfa128a8dfbafdbdef106d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T03:49:11+08:00"
         }
       ]
     },
@@ -64186,8 +64288,8 @@
       "ownerId": 41588107,
       "source": {
         "kind": "git",
-        "url": "https://github.com/phs0901/orca-diff-viewer.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/phs0901/orca-diff-viewer/0.2.0"
       },
       "description": "GitHub-style \"Files changed\" review of a Git branch in an Orca tab: file tree, unified or side-by-side diffs, the commit list, Viewed checkboxes, and a merge conflict view with ours, theirs and the result.",
       "categories": [
@@ -95400,8 +95502,8 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
-        "ref": "v0.1.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.4"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
@@ -96161,8 +96263,8 @@
       "ownerId": 59564582,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/zhanxiaogao/orca-ai-usage/0.1.5"
+        "url": "https://github.com/Zhanxiaogao/orca-ai-usage.git",
+        "ref": "v0.1.6"
       },
       "description": "统计本机 Claude Code、Codex、Antigravity 与 Gemini CLI 的 Token 用量、估算费用与生成速度。",
       "categories": [
@@ -96171,6 +96273,51 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.6",
+          "commit": "cda4f11cf4640041494c1aecf49a51193d96ae8a",
+          "contentHash": "5392a5f18fe75f20de31f6f19d53b1ebc0f1d860866444b811f8e8f4534169ba",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "AI 用量",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AI 用量"
+            },
+            {
+              "kind": "commands",
+              "name": "打开 AI 用量统计面板"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "0 · $0.00"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "ctx 0k"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Zhanxiaogao/orca-ai-usage",
+          "updatedAt": "2026-12-02T14:48:15+08:00"
+        },
         {
           "version": "0.1.5",
           "commit": "6399132a205962bf3eaea1bc9aece6aa7654d56d",
@@ -96320,41 +96467,6 @@
           "license": "MIT",
           "repository": "https://github.com/Zhanxiaogao/orca-ai-usage",
           "updatedAt": "2026-11-26T18:13:30+08:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "039709ba07e39542cfa3df502635faa79576be3c",
-          "contentHash": "609c050c261a3ddf47bbf42a80ab29c5baffefb8b889a8694ff142e37f4a172c",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "AI 用量",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "AI 用量"
-            },
-            {
-              "kind": "commands",
-              "name": "打开 AI 用量统计面板"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "0 · $0.00"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "ctx 0k"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "workspace:read",
-            "workspace:write"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Zhanxiaogao/orca-ai-usage",
-          "updatedAt": "2026-11-26T17:37:23+08:00"
         }
       ]
     },

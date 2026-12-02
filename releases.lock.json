@@ -2813,6 +2813,12 @@
     "repoId": 1449636544,
     "firstSeen": "2026-11-07T19:10:58.378Z"
   },
+  "ehesh.read-aloud@0.4.2": {
+    "commit": "5010e31b059cfb99f39db7c0d0c788c0c56d60ba",
+    "contentHash": "4e39d105884f9216e601bf629ca3e3652544eccde12a946d50cc2cb08d329b5d",
+    "repoId": 1480295566,
+    "firstSeen": "2026-12-02T07:02:00.596Z"
+  },
   "eliasjnior.script-runner@1.2.0": {
     "commit": "83f7f82583a54b1fbf5a1191b0cc1195a1821161",
     "contentHash": "898376a04255b97afcd4e4860b42f04fd9f8ce5bc58b2d88d8e702307cf332f1",
@@ -5890,6 +5896,12 @@
     "contentHash": "6e6db69347836fa4c9c6d62e7b554a1d87bcd084bec178219858f537e7ee399c",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T06:35:26.334Z"
+  },
+  "mike666wq.alma-console@0.16.0": {
+    "commit": "df85a38cf4b598f5a5d40c9fa7520584d99ad057",
+    "contentHash": "127bf9ef7b8cab6bf388015a0ebf2f8b314d78292b265602dd1c97f959fa9b3e",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T07:02:00.596Z"
   },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
@@ -10600,6 +10612,12 @@
     "contentHash": "1c9307bb31a05d7ff211b3357f7077837ee7ca12a1fab05d098521f2add0a135",
     "repoId": 1472951471,
     "firstSeen": "2026-11-27T08:42:53.210Z"
+  },
+  "zhanxiaogao.ai-usage@0.1.6": {
+    "commit": "cda4f11cf4640041494c1aecf49a51193d96ae8a",
+    "contentHash": "5392a5f18fe75f20de31f6f19d53b1ebc0f1d860866444b811f8e8f4534169ba",
+    "repoId": 1472951471,
+    "firstSeen": "2026-12-02T07:02:00.596Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

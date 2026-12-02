@@ -1086,7 +1086,7 @@
     },
     "cplog/trending-for-orca": {
       "state": "listed",
-      "ref": "v1.6.0",
+      "ref": "refs/tags/cplog/trending-for-orca/1.6.0",
       "plugins": [
         "cplog.github-trending"
       ]
@@ -1499,13 +1499,13 @@
       ]
     },
     "ehesh/orca-read-aloud": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.4.2",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "ehesh.read-aloud"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "eliasjnior/orca-script-runner": {
@@ -3651,7 +3651,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.15.0",
+      "ref": "v0.16.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4334,7 +4334,7 @@
     },
     "phs0901/orca-diff-viewer": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/phs0901/orca-diff-viewer/0.2.0",
       "plugins": [
         "phs0901.diff-viewer"
       ]
@@ -6184,7 +6184,7 @@
     },
     "yohaneowo/pstack-orca-sync": {
       "state": "listed",
-      "ref": "v0.1.4",
+      "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.4",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
       ]
@@ -6239,7 +6239,7 @@
     },
     "zhanxiaogao/orca-ai-usage": {
       "state": "listed",
-      "ref": "refs/tags/zhanxiaogao/orca-ai-usage/0.1.5",
+      "ref": "v0.1.6",
       "plugins": [
         "zhanxiaogao.ai-usage"
       ]
