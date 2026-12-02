@@ -500,7 +500,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.3.1",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -1247,7 +1247,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.2.1",
+      "ref": "v1.3.2",
       "reasons": [
         {
           "category": "under-review",
@@ -2147,6 +2147,16 @@
         "geromendez135.pr-review"
       ]
     },
+    "ghoulghoulgo/orca-muse-chat": {
+      "state": "rejected",
+      "ref": "v0.4.14",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
       "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.2",
@@ -2229,6 +2239,13 @@
           "category": "under-review",
           "detail": "code"
         }
+      ]
+    },
+    "guilhermehs2/bot-metrics": {
+      "state": "listed",
+      "ref": "v0.5.0",
+      "plugins": [
+        "guilhermehs2.bot-spend-tracker"
       ]
     },
     "gusainhimanshu/orca-control-room-plugin": {
@@ -2700,7 +2717,7 @@
     },
     "jajaspider/orca-usage-statusbar": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/jajaspider/orca-usage-statusbar/0.3.0",
       "plugins": [
         "jajaspider.usage-statusbar"
       ]
@@ -3021,6 +3038,16 @@
     "kevmansilla/orca-command-deck": {
       "state": "rejected",
       "ref": "v0.4.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
+    "ki-re/orca-agy-accounts-usage": {
+      "state": "rejected",
+      "ref": "v0.1.4",
       "reasons": [
         {
           "category": "under-review",
@@ -3699,7 +3726,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.34.0",
+      "ref": "v0.35.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4281,7 +4308,7 @@
     },
     "peterhiroshi-hub/cyber-hq-radar": {
       "state": "listed",
-      "ref": "v0.5.4",
+      "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.4",
       "plugins": [
         "peterhiroshi-hub.cyber-hq-radar"
       ]
@@ -5052,7 +5079,7 @@
         "shenkegs.agent-token-monitor"
       ],
       "update": {
-        "ref": "v0.7.2",
+        "ref": "v0.8.0",
         "reasons": [
           {
             "category": "under-review",

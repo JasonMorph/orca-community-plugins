@@ -3977,6 +3977,12 @@
     "repoId": 1472025846,
     "firstSeen": "2026-11-25T23:42:23.820Z"
   },
+  "guilhermehs2.bot-spend-tracker@0.5.0": {
+    "commit": "3c73893a6aaadc7252b41ea42071efd9d2c66ad1",
+    "contentHash": "62ef4c8c4ca7fba26dda39d734ca80695a16447c2c29cebe1f21a6d54f6bc0a7",
+    "repoId": 1480711506,
+    "firstSeen": "2026-12-02T12:54:42.605Z"
+  },
   "guillebe.inbox@0.1.0": {
     "commit": "4a2d6c25d8918a580d0d293551e64d74cc3fa663",
     "contentHash": "d58bb044ead7c363e68f32ddbbcd4dc438cba037bc8556c68c3b2db6bb7a3f18",
@@ -6040,6 +6046,12 @@
     "contentHash": "eebca74ad150a5b29fb1fefddab6c514adbd722c6431cb08b5dab747a0d00e06",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T12:30:50.702Z"
+  },
+  "mike666wq.alma-console@0.35.0": {
+    "commit": "fca511e812f32a29f971540064568ecfd2a06c47",
+    "contentHash": "a663ace4ba457a178fce004e3d51c4b034a79b17c1d1c217081ff43683271109",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T12:54:42.605Z"
   },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",

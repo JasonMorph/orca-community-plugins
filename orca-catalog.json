@@ -6199,8 +6199,8 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.3.1"
       },
       "description": "Right-sidebar dashboard that follows the active Orca bot, shows its attached projects/worktrees and launched Agent Sessions (agy/claude/codex), and supports per-bot custom views and session analysis.",
       "categories": [
@@ -34748,6 +34748,82 @@
       ]
     },
     {
+      "id": "guilhermehs2.bot-spend-tracker",
+      "ownerId": 116928454,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
+        "ref": "v0.5.0"
+      },
+      "description": "Cost, time and results of your Orca bots and agents per week or month. Exact cost for Claude Code; token-based estimates for other agents.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "3c73893a6aaadc7252b41ea42071efd9d2c66ad1",
+          "contentHash": "62ef4c8c4ca7fba26dda39d734ca80695a16447c2c29cebe1f21a6d54f6bc0a7",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Bot Spend Tracker",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Spend Tracker"
+            }
+          ],
+          "capabilities": [
+            "history:read",
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/fdf34626ee7a1cb2.png",
+              "alt": "Bot Spend Tracker panels showing cost, Claude Code cache tokens and decisions of demo bots",
+              "sha256": "fdf34626ee7a1cb2079f37f594a871554372dcc26bc5aed8d599a450db932c0d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/4ce56ad61eab7c52.png",
+              "alt": "Bot Spend Tracker icon",
+              "sha256": "4ce56ad61eab7c52f0558ae3b2c2bacdf0f6ad91654551891d96a7de60c6ace3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/72ccbee7941bf52e.png",
+                "alt": "Bot Spend Tracker panel: one bot's week: cost, empty runs and rejections by reason",
+                "sha256": "72ccbee7941bf52ebceb250319497010858e414a3ec838a5dca1a1861502678b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/a5c1bf35d4d35a82.png",
+                "alt": "Bot Spend Tracker panel: every tracked bot in one week, with cost per decision",
+                "sha256": "a5c1bf35d4d35a82b82cdb012d0f7ba7455b6cce26d9e6857257f93ea3f304d5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/0ecf3d260ce07c06.png",
+                "alt": "Bot Spend Tracker panel: monthly summary",
+                "sha256": "0ecf3d260ce07c06ed533157738ed09907c9431956182b9e3c22380e76b9ef96",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/GuilhermeHS2/bot-metrics",
+          "updatedAt": "2026-12-02T09:52:34-03:00"
+        }
+      ]
+    },
+    {
       "id": "gusainhimanshu.control-room",
       "ownerId": 3341820,
       "source": {
@@ -40619,8 +40695,8 @@
       "ownerId": 16714415,
       "source": {
         "kind": "git",
-        "url": "https://github.com/jajaspider/orca-usage-statusbar.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jajaspider/orca-usage-statusbar/0.3.0"
       },
       "description": "Displays remaining Codex, Claude, and Antigravity (agy) usage limits in Orca's bottom status bar, card dashboard panel, and mobile web view.",
       "categories": [
@@ -53580,7 +53656,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.34.0",
+        "ref": "v0.35.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53589,6 +53665,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.35.0",
+          "commit": "fca511e812f32a29f971540064568ecfd2a06c47",
+          "contentHash": "a663ace4ba457a178fce004e3d51c4b034a79b17c1d1c217081ff43683271109",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T20:40:20+08:00"
+        },
         {
           "version": "0.34.0",
           "commit": "aebe536f2da9fa7f9dd01c83d04159d496062c8a",
@@ -53788,56 +53914,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T17:22:39+08:00"
-        },
-        {
-          "version": "0.28.0",
-          "commit": "aca3518cda7c8b4fedfcc57a7712c615be3b581b",
-          "contentHash": "6c049b67a4869b39d6817b900fd5a2b537ff68d2e3ff4b82dc9996f992f71ddf",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T17:00:47+08:00"
         }
       ]
     },
@@ -63264,8 +63340,8 @@
       "ownerId": 361849047,
       "source": {
         "kind": "git",
-        "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
-        "ref": "v0.5.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.4"
       },
       "description": "All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export.",
       "categories": [
