@@ -5687,6 +5687,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-01T07:28:51.812Z"
   },
+  "matteoeusebi.italiano@1.4.286": {
+    "commit": "170922d6350c5e73ae8f1f85939c0ef544c44f2e",
+    "contentHash": "b51198647a9ddd70aa04aa0ec3849e2c10e69bbb01451d1a1371e692c8c44144",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-02T07:28:38.786Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",
@@ -5902,6 +5908,12 @@
     "contentHash": "127bf9ef7b8cab6bf388015a0ebf2f8b314d78292b265602dd1c97f959fa9b3e",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T07:02:00.596Z"
+  },
+  "mike666wq.alma-console@0.18.0": {
+    "commit": "f246056d3e87ea37c8b064be7e53858960f8aef5",
+    "contentHash": "294a13ef062261cd8d42845c0aee3e698c5b326f3008b198bbf488a543c542e9",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T07:28:38.786Z"
   },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
@@ -10265,6 +10277,12 @@
     "repoId": 1473516434,
     "firstSeen": "2026-11-26T18:19:21.715Z"
   },
+  "wujiahu.antigravity-swarm-hive@0.1.0": {
+    "commit": "501b54f38c344ecc4ba2c5a2a801705be1a7c3ab",
+    "contentHash": "ae14a48efe0316dd9e7834ddf85384f16fafc07fa411177152cbb83828c591a6",
+    "repoId": 1480380727,
+    "firstSeen": "2026-12-02T07:28:38.786Z"
+  },
   "wurenrumian.canvas-view@0.1.1": {
     "commit": "be056466a46af63de18ed27af6c95a19aa972e84",
     "contentHash": "958177a53431705385b38f6ef6d9f8db969981c7bab80bf8d171e20fc198b894",
@@ -10582,6 +10600,12 @@
     "contentHash": "b8f668d4f5b4db1ba9a1ab419876019c7d58336d2f0c0e89a17aa668e69b8b64",
     "repoId": 1480050998,
     "firstSeen": "2026-12-02T01:54:49.383Z"
+  },
+  "zb4608656.session-organizer@0.2.2": {
+    "commit": "6893f9112f4538284339738e6d44d033dcdd017e",
+    "contentHash": "afcedeba72e0b23433cdbf471cdd0a619d9f0e4e20c1d3388c03e687ffc48bfd",
+    "repoId": 1480050998,
+    "firstSeen": "2026-12-02T07:28:38.786Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",

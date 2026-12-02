@@ -1500,7 +1500,7 @@
     },
     "ehesh/orca-read-aloud": {
       "state": "listed",
-      "ref": "v0.4.2",
+      "ref": "refs/tags/ehesh/orca-read-aloud/0.4.2",
       "plugins": [
         "ehesh.read-aloud"
       ],
@@ -3511,12 +3511,9 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.284",
+      "ref": "v1.4.286",
       "plugins": [
         "matteoeusebi.italiano"
-      ],
-      "notes": [
-        "contributes.languagePacks \"it\" (locales/it.json): 1 protected string is ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "matteoeusebi/orca-pulse": {
@@ -3651,7 +3648,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.16.0",
+      "ref": "v0.18.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -6096,6 +6093,13 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "wujiahu/antigravity-swarm-hive": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "wujiahu.antigravity-swarm-hive"
+      ]
+    },
     "wurenrumian/canvas-view": {
       "state": "listed",
       "ref": "refs/tags/wurenrumian/canvas-view/1.0.1",
@@ -6232,14 +6236,24 @@
     },
     "zb4608656/orca-session-enhance": {
       "state": "listed",
-      "ref": "refs/tags/zb4608656/orca-session-enhance/0.2.1",
+      "ref": "v0.2.2",
       "plugins": [
         "zb4608656.session-organizer"
       ]
     },
+    "zeiion/orca-pigeon": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "zhanxiaogao/orca-ai-usage": {
       "state": "listed",
-      "ref": "v0.1.6",
+      "ref": "refs/tags/zhanxiaogao/orca-ai-usage/0.1.6",
       "plugins": [
         "zhanxiaogao.ai-usage"
       ]

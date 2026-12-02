@@ -696,7 +696,7 @@
     },
     {
       "id": "chantawatthanyaphattharin.pixel-base",
-      "stars": 2,
+      "stars": 3,
       "stats": null
     },
     {
@@ -3224,6 +3224,11 @@
       "stats": null
     },
     {
+      "id": "wujiahu.antigravity-swarm-hive",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "wurenrumian.canvas-view",
       "stars": 0,
       "stats": null
@@ -3266,7 +3271,7 @@
     },
     {
       "id": "yohaneowo.pstack-orca-sync",
-      "stars": 3,
+      "stars": 4,
       "stats": null
     },
     {

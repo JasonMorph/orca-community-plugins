@@ -23875,8 +23875,8 @@
       "ownerId": 23515035,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ehesh/orca-read-aloud.git",
-        "ref": "v0.4.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ehesh/orca-read-aloud/0.4.2"
       },
       "description": "Reads the markdown, Quarto or text file you are working on out loud, with play, pause and section jumps. Kokoro voices in English and Spanish by default, any local engine by command.",
       "categories": [
@@ -51250,14 +51250,47 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.284"
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "v1.4.286"
       },
-      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.284. Pacchetto della community, non ufficiale.",
+      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.286. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.286",
+          "commit": "170922d6350c5e73ae8f1f85939c0ef544c44f2e",
+          "contentHash": "b51198647a9ddd70aa04aa0ec3849e2c10e69bbb01451d1a1371e692c8c44144",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
+              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
+              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
+              "alt": "Italiano icon",
+              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/matteoeusebi/orca-italiano",
+          "updatedAt": "2026-12-02T08:17:15+01:00"
+        },
         {
           "version": "1.4.284",
           "commit": "b5bb7434282a76d7251390a596d55508ce12c699",
@@ -51389,39 +51422,6 @@
           "license": "MIT",
           "repository": "https://github.com/matteoeusebi/orca-italiano",
           "updatedAt": "2026-11-28T09:50:38+01:00"
-        },
-        {
-          "version": "1.4.279",
-          "commit": "d66b15cf11cc70fe749f8cee349b8cfedf53c0cd",
-          "contentHash": "96fe5e2170a30e4d6bdb6f82bf4a5067d69fde7618e92e28eb243b58c0aabc59",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-11-27T08:18:15+01:00"
         }
       ]
     },
@@ -53004,7 +53004,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.16.0",
+        "ref": "v0.18.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53013,6 +53013,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.18.0",
+          "commit": "f246056d3e87ea37c8b064be7e53858960f8aef5",
+          "contentHash": "294a13ef062261cd8d42845c0aee3e698c5b326f3008b198bbf488a543c542e9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T15:18:25+08:00"
+        },
         {
           "version": "0.16.0",
           "commit": "df85a38cf4b598f5a5d40c9fa7520584d99ad057",
@@ -53212,56 +53262,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T13:17:09+08:00"
-        },
-        {
-          "version": "0.11.0",
-          "commit": "98ef8f397a6805322cb9b5228c84516b29566142",
-          "contentHash": "413b674e897527548d399452cf18961f4e7e7b6b63c819adef17d242d06acf8a",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T12:30:01+08:00"
         }
       ]
     },
@@ -92478,6 +92478,94 @@
       ]
     },
     {
+      "id": "wujiahu.antigravity-swarm-hive",
+      "ownerId": 9441891,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/WuJiahu/antigravity-swarm-hive.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Read-only pixel-art honeycomb visualizer for Google Antigravity Swarms and subagent runs in Orca: animated Hive stage, thread overview, message board, SVG graph with time-travel replay, GIF export, and live member transcript drawer.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "501b54f38c344ecc4ba2c5a2a801705be1a7c3ab",
+          "contentHash": "ae14a48efe0316dd9e7834ddf85384f16fafc07fa411177152cbb83828c591a6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Antigravity Swarm Hive",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Swarm Hive"
+            },
+            {
+              "kind": "commands",
+              "name": "Show Antigravity Swarm Hive Status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Hive"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/wujiahu.antigravity-swarm-hive/1ec8572cea940716.png",
+              "alt": "Pixel-art queen and worker bees arranged in a glowing honeycomb cluster",
+              "sha256": "1ec8572cea9407165b238fb890bc74508c833fee40ee24b6a3a354f868842081",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/wujiahu.antigravity-swarm-hive/e2383167b0290708.png",
+              "alt": "Antigravity Swarm Hive icon",
+              "sha256": "e2383167b0290708f859b437b3fb8335e2648171f71a1751b93cdd6189f8ff6a",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/wujiahu.antigravity-swarm-hive/bdcd82c46209b213.png",
+                "alt": "Antigravity Swarm Hive pixel honeycomb stage alongside thread overview and live agent transcript drawer",
+                "sha256": "bdcd82c46209b2133d117d6d16756c01961a8a2341951f46a6b9cb1ec781951b",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/wujiahu.antigravity-swarm-hive/061f88b9720662e9.png",
+                "alt": "Antigravity Swarm Hive searchable message board alongside interactive SVG topology graph with time-travel replay",
+                "sha256": "061f88b9720662e90cde8e2ad23771d498e5893ce00dc497d80062b3586cd323",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/WuJiahu/antigravity-swarm-hive",
+          "updatedAt": "2026-12-02T15:22:58+08:00"
+        }
+      ]
+    },
+    {
       "id": "wurenrumian.canvas-view",
       "ownerId": 78588705,
       "source": {
@@ -96219,14 +96307,43 @@
       "ownerId": 44523182,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/zb4608656/orca-session-enhance/0.2.1"
+        "url": "https://github.com/zb4608656/orca-session-enhance.git",
+        "ref": "v0.2.2"
       },
       "description": "按项目整理会话，在本机和已配对服务器之间同步项目、接续对话。",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "6893f9112f4538284339738e6d44d033dcdd017e",
+          "contentHash": "afcedeba72e0b23433cdbf471cdd0a619d9f0e4e20c1d3388c03e687ffc48bfd",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Session Enhance for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "orca-session-enhance"
+            },
+            {
+              "kind": "panels",
+              "name": "项目排序"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "history:read",
+            "agent:read",
+            "storage:own",
+            "workspace:write",
+            "agent:launch"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/zb4608656/orca-session-enhance",
+          "updatedAt": "2026-12-02T15:24:46+08:00"
+        },
         {
           "version": "0.2.1",
           "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",
@@ -96263,8 +96380,8 @@
       "ownerId": 59564582,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Zhanxiaogao/orca-ai-usage.git",
-        "ref": "v0.1.6"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zhanxiaogao/orca-ai-usage/0.1.6"
       },
       "description": "统计本机 Claude Code、Codex、Antigravity 与 Gemini CLI 的 Token 用量、估算费用与生成速度。",
       "categories": [
