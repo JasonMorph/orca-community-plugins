@@ -6041,6 +6041,12 @@
     "repoId": 1446885777,
     "firstSeen": "2026-11-09T09:20:10.127Z"
   },
+  "miragon.bpmn-modeler@0.7.0": {
+    "commit": "f643636dcacd119b563ea831aae868b01ededa42",
+    "contentHash": "4d32fb6a9dd4d1f4c82c2f270d088fcb097ef1f1ffbf187ea13e21d7c2e486bb",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-02T10:47:08.365Z"
+  },
   "miragon.business-model-canvas-modeler@0.1.0": {
     "commit": "a48ac12512a8e1919b48f680559a838dd51c6348",
     "contentHash": "df37ee38c9637b3cbcca1c2318aae7873ae18d3b04c0cca87475837b74ea66fb",
@@ -10732,6 +10738,12 @@
     "contentHash": "82f74cbf6530233ac6dfaa23f9cb1e20b6cb5f8da9bfa6d57476b28105972a1a",
     "repoId": 1480369227,
     "firstSeen": "2026-12-02T10:22:41.791Z"
+  },
+  "zeiion.pigeon@0.0.7": {
+    "commit": "3ac1464f5072cdf676e4ec2ae2b0f8e20250762a",
+    "contentHash": "73dd5258e838f0488b1f432ba12ef801fb4781d168ee367b6a65de2c84a65a8a",
+    "repoId": 1480369227,
+    "firstSeen": "2026-12-02T10:47:08.365Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",

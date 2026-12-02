@@ -53613,12 +53613,120 @@
       ]
     },
     {
-      "id": "miragon.business-model-canvas-modeler",
+      "id": "miragon.bpmn-modeler",
       "ownerId": 58698887,
       "source": {
         "kind": "git",
         "url": "https://github.com/Miragon/orca-modelers.git",
         "ref": "v0.1.34",
+        "path": "plugins/bpmn-modeler"
+      },
+      "description": "Experimental. Open .bpmn and .dmn files as diagrams: view, simulate and lightly model BPMN processes and DMN decisions, and see an agent's changes to the file as they happen. No deployment, code links or Form editor yet.",
+      "categories": [],
+      "releases": [
+        {
+          "version": "0.7.0",
+          "commit": "f643636dcacd119b563ea831aae868b01ededa42",
+          "contentHash": "4d32fb6a9dd4d1f4c82c2f270d088fcb097ef1f1ffbf187ea13e21d7c2e486bb",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "BPMN & DMN Modeler (Experimental)",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "BPMN Modeler",
+              "detail": ".bpmn"
+            },
+            {
+              "kind": "customEditors",
+              "name": "DMN Modeler",
+              "detail": ".dmn"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New BPMN process from example",
+              "detail": ".bpmn"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New DMN decision from example",
+              "detail": ".dmn"
+            }
+          ],
+          "fileTypes": [
+            "bpmn",
+            "dmn"
+          ],
+          "editorFileTypes": [
+            "bpmn",
+            "dmn"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/miragon.bpmn-modeler/bb3df4d45d0d335f.webp",
+              "alt": "Miragon Modeler for BPMN, experimental: processes and decisions from plain .bpmn and .dmn files, edited by you and your agents.",
+              "sha256": "bb3df4d45d0d335f492c0b0b87414ef924d0b3d0161986bc30bac4c826ffd707",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/miragon.bpmn-modeler/c0730da4918a86a7.png",
+              "alt": "BPMN & DMN Modeler (Experimental) icon",
+              "sha256": "c0730da4918a86a7354f01668bc0cf4d98086c86abd027f618490000f760cbf4",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/miragon.bpmn-modeler/bb3df4d45d0d335f.webp",
+                "alt": "Miragon Modeler for BPMN, experimental: processes and decisions from plain .bpmn and .dmn files, edited by you and your agents.",
+                "sha256": "bb3df4d45d0d335f492c0b0b87414ef924d0b3d0161986bc30bac4c826ffd707",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/87bba38ee99f7b1f.webp",
+                "alt": "Orca with order-fulfilment.bpmn open, the user task Pack order selected and its implementation, assignment and form groups in the properties panel",
+                "sha256": "87bba38ee99f7b1f83c077f83dfac8e059b24fb06ca87039fd44b1129eea2cb4",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/e1715afa51b0468f.webp",
+                "alt": "The order fulfilment process in token simulation, a token waiting after Pack order and the log listing In stock? and Pack order",
+                "sha256": "e1715afa51b0468fcbace6cab040992e4a13ad3543388c55ed6edc0835eb6c73",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/19b9f221d6d6bee1.webp",
+                "alt": "return-handling.bpmn with red error markers on a service task without a job type and on two flows without a condition, and 3 Errors at the bottom",
+                "sha256": "19b9f221d6d6bee16a2e0e67004c4911083f62dbb1e8fac7dff2b61aac95fc02",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/14470d8ed034f949.webp",
+                "alt": "The Choose carrier decision table from shipping.dmn, simulated for a 3 kg express parcel without a country: rule 8 matches, UPS Express for 39",
+                "sha256": "14470d8ed034f949465296fb68693507c0fb5d61f9dbd18604de742f4a5ecc56",
+                "width": 1919,
+                "height": 1199
+              }
+            ]
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Miragon/orca-modelers",
+          "updatedAt": "2026-12-02T11:08:16+01:00"
+        }
+      ]
+    },
+    {
+      "id": "miragon.business-model-canvas-modeler",
+      "ownerId": 58698887,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/business-model-canvas-modeler/0.1.4",
         "path": "plugins/business-model-canvas-modeler"
       },
       "description": "Open .bmc files as a Business Model Canvas: fill the nine blocks, colour stickies by what matters to your team, write notes on what to test, and keep an agent's changes to the file merged with yours.",
@@ -53706,8 +53814,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.34",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/context-maps-modeler/0.4.5",
         "path": "plugins/context-maps-modeler"
       },
       "description": "Open .cm and .cm.json files as context maps: model bounded contexts and their relationships, and keep an agent's changes to the file merged with yours.",
@@ -53795,8 +53903,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.34",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/event-storming-modeler/0.4.5",
         "path": "plugins/event-storming-modeler"
       },
       "description": "Open .storm files as Event Storming boards: model with stickies, notes and arrows, and keep an agent's changes to the file merged with yours.",
@@ -53884,8 +53992,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.34",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/team-topologies-modeler/0.23.0",
         "path": "plugins/team-topologies-modeler"
       },
       "description": "Open .tt and .ttm.json files as Team Topologies diagrams: model teams, their interactions and the flow of change, and keep an agent's changes to the file merged with yours.",
@@ -53973,8 +54081,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.34",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/value-chain-modeler/0.4.5",
         "path": "plugins/value-chain-modeler"
       },
       "description": "Open .vc and .vc.json files as value chain diagrams: model process steps, org units and their connections, and keep an agent's changes to the file merged with yours.",
@@ -54062,8 +54170,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.34",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/wardley-maps-modeler/0.4.6",
         "path": "plugins/wardley-maps-modeler"
       },
       "description": "Open .wmap and .owm files as Wardley maps: place components on the evolution axis, draw their dependencies, and keep an agent's changes to the file merged with yours.",
@@ -58418,8 +58526,8 @@
       "ownerId": 5053926,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ninjars/orca-pr-radar.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ninjars/orca-pr-radar/0.3.1"
       },
       "description": "Your open pull requests and the reviews asked of you, across every repository, in a section per repository. Flags what needs you: failing checks, conflicts, comments waiting for your reply, re-requested reviews and replies to your review. Reads GitHub through the gh command.",
       "categories": [
@@ -95327,13 +95435,79 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Zeiion/orca-pigeon.git",
-        "ref": "v0.0.5"
+        "ref": "v0.0.7"
       },
       "description": "A LAN messenger and agent inbox for Orca. Invite a teammate to chat peer-to-peer, or send a task over HTTP and follow its receipt while a person, bot or agent handles it.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.0.7",
+          "commit": "3ac1464f5072cdf676e4ec2ae2b0f8e20250762a",
+          "contentHash": "73dd5258e838f0488b1f432ba12ef801fb4781d168ee367b6a65de2c84a65a8a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.283",
+          "name": "Pigeon",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pigeon"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Pigeon"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:launch",
+            "workspace:write",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
+              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
+              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
+              "alt": "Pigeon icon",
+              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/zeiion.pigeon/fbf48391d027be21.png",
+                "alt": "A friend's list of titled topics alongside the messages, replies and timestamps in one topic.",
+                "sha256": "fbf48391d027be21970015b44f7fc303d8cc1f82e7305717cd11caef986de30f",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/44208db2880386dc.png",
+                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
+                "sha256": "44208db2880386dcdfcbbc2ee84cc4a4c4f7c2fe34c1279a99782f055484b6f6",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/3e7b734c8d127a2b.png",
+                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
+                "sha256": "3e7b734c8d127a2ba45fa463209a738df39bb10f6699873ccf87b68d608cee8b",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Zeiion/orca-pigeon",
+          "updatedAt": "2026-12-02T18:43:16+08:00"
+        },
         {
           "version": "0.0.5",
           "commit": "588430d172169ee7d71e8cf2d5f9ba5a994a4dd3",

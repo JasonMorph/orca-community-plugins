@@ -3456,7 +3456,7 @@
     },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
-      "ref": "v0.3.5",
+      "ref": "v0.3.6",
       "reasons": [
         {
           "category": "under-review",
@@ -3698,24 +3698,13 @@
       "state": "listed",
       "ref": "v0.1.34",
       "plugins": [
+        "miragon.bpmn-modeler",
         "miragon.business-model-canvas-modeler",
         "miragon.context-maps-modeler",
         "miragon.event-storming-modeler",
         "miragon.team-topologies-modeler",
         "miragon.value-chain-modeler",
         "miragon.wardley-maps-modeler"
-      ],
-      "rejected": [
-        {
-          "path": "plugins/bpmn-modeler",
-          "id": "bpmn-modeler",
-          "reasons": [
-            {
-              "category": "under-review",
-              "detail": "size"
-            }
-          ]
-        }
       ]
     },
     "mmusa-alacran/orca-context-watch": {
@@ -4015,7 +4004,7 @@
     },
     "ninjars/orca-pr-radar": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/ninjars/orca-pr-radar/0.3.1",
       "plugins": [
         "ninjars.pr-radar"
       ]
@@ -6201,7 +6190,7 @@
     },
     "zeiion/orca-pigeon": {
       "state": "listed",
-      "ref": "v0.0.5",
+      "ref": "v0.0.7",
       "plugins": [
         "zeiion.pigeon"
       ]
