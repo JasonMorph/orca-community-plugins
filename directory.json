@@ -237,6 +237,11 @@
       "stats": null
     },
     {
+      "id": "437204933.agy-swarm-panel",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "4bdullatif.php-syntax",
       "stars": 0,
       "stats": null
@@ -935,11 +940,6 @@
       "stats": null
     },
     {
-      "id": "dohaidang.living-ascii-themes",
-      "stars": 3,
-      "stats": null
-    },
-    {
       "id": "dohaidang.vietnamese",
       "stars": 0,
       "stats": null
@@ -1326,6 +1326,11 @@
       "stats": null
     },
     {
+      "id": "ghoulghoulgo.muse-chat",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "ghxxaqtv.agy-dart-monitor",
       "stars": 1,
       "stats": null
@@ -1377,7 +1382,7 @@
     },
     {
       "id": "guilhermehs2.bot-spend-tracker",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -2109,7 +2114,7 @@
     },
     {
       "id": "moilolon.notes",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -2910,6 +2915,11 @@
     },
     {
       "id": "tagliatti.openapi-preview",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "taplioofficial.taplio-for-linkedin",
       "stars": 0,
       "stats": null
     },

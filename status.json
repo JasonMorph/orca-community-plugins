@@ -38,6 +38,13 @@
         "2589195970.shiftlens"
       ]
     },
+    "437204933/orca-agy-swarm-panel": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "437204933.agy-swarm-panel"
+      ]
+    },
     "4bdullatif/orca-php-syntax": {
       "state": "listed",
       "ref": "refs/tags/4bdullatif/orca-php-syntax/0.1.0",
@@ -500,7 +507,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "v0.4.0",
+      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.0",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -1383,10 +1390,12 @@
       ]
     },
     "dohaidang/orca-theme-plugin": {
-      "state": "listed",
-      "ref": "refs/tags/dohaidang/orca-theme-plugin/1.6.8",
-      "plugins": [
-        "dohaidang.living-ascii-themes"
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "fetch-failed"
+        }
       ]
     },
     "dohaidang/orca-vietnamese-plugin": {
@@ -2148,13 +2157,13 @@
       ]
     },
     "ghoulghoulgo/orca-muse-chat": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.4.15",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "ghoulghoulgo.muse-chat"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "ghxxaqtv/agy-dart-monitor": {
@@ -2246,7 +2255,16 @@
       "ref": "refs/tags/guilhermehs2/bot-metrics/0.5.0",
       "plugins": [
         "guilhermehs2.bot-spend-tracker"
-      ]
+      ],
+      "update": {
+        "ref": "v0.6.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "gusainhimanshu/orca-control-room-plugin": {
       "state": "listed",
@@ -2336,7 +2354,7 @@
     },
     "hanyscz/orca-deepseek-credit": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.1",
       "plugins": [
         "hanyscz.deepseek-credit"
       ]
@@ -3586,12 +3604,9 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.286",
+      "ref": "v1.4.287",
       "plugins": [
         "matteoeusebi.italiano"
-      ],
-      "notes": [
-        "contributes.languagePacks \"it\" (locales/it.json): 2 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "matteoeusebi/orca-pulse": {
@@ -3726,7 +3741,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.36.1",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.36.1",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3786,7 +3801,16 @@
       "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.1",
       "plugins": [
         "moilolon.notes"
-      ]
+      ],
+      "update": {
+        "ref": "v0.4.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "moilolon/orca-sfcc-tools": {
       "state": "listed",
@@ -5389,6 +5413,13 @@
         "tagliatti.openapi-preview"
       ]
     },
+    "taplioofficial/taplio-orca-plugin": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "taplioofficial.taplio-for-linkedin"
+      ]
+    },
     "tauri-epo/pstack-orca": {
       "state": "listed",
       "ref": "refs/tags/tauri-epo/pstack-orca/0.2.3",
@@ -6244,7 +6275,7 @@
     },
     "zeiion/orca-pigeon": {
       "state": "listed",
-      "ref": "refs/tags/zeiion/orca-pigeon/0.0.9",
+      "ref": "v0.1.0",
       "plugins": [
         "zeiion.pigeon"
       ]

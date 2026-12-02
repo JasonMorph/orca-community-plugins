@@ -407,6 +407,67 @@
       ]
     },
     {
+      "id": "437204933.agy-swarm-panel",
+      "ownerId": 72692118,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/437204933/orca-agy-swarm-panel.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Live Google Antigravity (AgY) Swarm monitor in Orca's right sidebar with Overview, Members, Live Transcript, and Board.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "dfdfa2d0debda60de2ab6e33cdf690b046eaf53c",
+          "contentHash": "01009330980c4d407ca13aa09f51fd7d49dce9831c6846f70bb662b8d1ea950f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "AgY Swarm Panel",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "AgY Swarm"
+            },
+            {
+              "kind": "commands",
+              "name": "AgY Swarm: Open Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "AgY Swarm: Refresh Now"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Swarm"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "history:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/437204933/orca-agy-swarm-panel",
+          "updatedAt": "2026-12-02T21:45:41+08:00"
+        }
+      ]
+    },
+    {
       "id": "4bdullatif.php-syntax",
       "ownerId": 152618437,
       "source": {
@@ -6199,8 +6260,8 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.0"
       },
       "description": "Right-sidebar dashboard that follows the active Orca bot, discovers and takes over both Orca-managed and external (agy/claude/codex) sessions, and supports auto/manual session classification, group-by views, and structured JSON analysis export.",
       "categories": [
@@ -20485,1411 +20546,6 @@
       ]
     },
     {
-      "id": "dohaidang.living-ascii-themes",
-      "ownerId": 41058561,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dohaidang/orca-theme-plugin/1.6.8"
-      },
-      "description": "20 animated ASCII wallpapers (15 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
-      "categories": [
-        "themes",
-        "terminal-themes"
-      ],
-      "releases": [
-        {
-          "version": "1.6.8",
-          "commit": "73cb46c206aae13f27f7bacac9415985f978e2ba",
-          "contentHash": "12e434a5d0a7fa1e7968d3a22c386f37975bc3e9111f8a4e57ab120ff2194af6",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "ASCII Themes",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Night Train"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Night Train (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Night Train (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Windmill Meadow"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Windmill Meadow (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Windmill Meadow (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Zen Garden"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Zen Garden (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Zen Garden (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Hot Air Balloons"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Hot Air Balloons (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Hot Air Balloons (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Lemon Café"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Lemon Café (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Lemon Café (light sidebar)"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Fireflies"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/dohaidang.living-ascii-themes/1558d2c84ef478a1.png",
-              "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs",
-              "sha256": "1558d2c84ef478a1979f5a97a3a676a5f20df19e0136da74dcc3bb828c5904dc",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
-              "alt": "ASCII Themes icon",
-              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-theme-plugin",
-          "updatedAt": "2026-11-21T16:48:56+07:00"
-        },
-        {
-          "version": "1.6.7",
-          "commit": "6c4c78c28ffe462d42b52083ca1c5fa5463942ef",
-          "contentHash": "9c9297513f334806bf89189db8e06f7972162bb98d4cb0972adfa1cbdd8d8056",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "ASCII Themes",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Night Train"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Night Train (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Night Train (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Windmill Meadow"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Windmill Meadow (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Windmill Meadow (light sidebar)"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Snowfall Cabin"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/dohaidang.living-ascii-themes/7cad925bf9f0f917.png",
-              "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs",
-              "sha256": "7cad925bf9f0f91754e5c875792d97d05d0983833bed8702153a18b7bc3285b1",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
-              "alt": "ASCII Themes icon",
-              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-theme-plugin",
-          "updatedAt": "2026-11-16T08:39:27+07:00"
-        },
-        {
-          "version": "1.6.6",
-          "commit": "99ce620b0ef260fa4240f9caf5aea64fd1dce077",
-          "contentHash": "868382f1312b2be7ef91e5bed2d7c9df77ebce4dd9911eeb74db01d2d42671f2",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "ASCII Themes",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (light sidebar)"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "iconThemes",
-              "name": "ASCII · Icons"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/dohaidang.living-ascii-themes/136acee830f7195c.png",
-              "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs",
-              "sha256": "136acee830f7195cb910780dd5f6213e45831664c359c36e3b7c31c1d946d596",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
-              "alt": "ASCII Themes icon",
-              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-theme-plugin",
-          "updatedAt": "2026-11-12T09:00:44+07:00"
-        },
-        {
-          "version": "1.6.4",
-          "commit": "32098a46e604bfc5c0c8f81afc57506dda2d74b4",
-          "contentHash": "b05e98ebbda8ecd6344a143fb732d6230ed7c60a11edcd67d6a292dc28fdb9d4",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "ASCII Themes",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (light sidebar)"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "iconThemes",
-              "name": "ASCII · Icons"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/dohaidang.living-ascii-themes/136acee830f7195c.png",
-              "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs",
-              "sha256": "136acee830f7195cb910780dd5f6213e45831664c359c36e3b7c31c1d946d596",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
-              "alt": "ASCII Themes icon",
-              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-theme-plugin",
-          "updatedAt": "2026-11-11T08:55:07+07:00"
-        },
-        {
-          "version": "1.6.3",
-          "commit": "d50ea2c2954b45f14b6bb624f87b74c69dc99701",
-          "contentHash": "12046386fc0a25d8ba1cd3b801413f6e5c47aee5107705a84fc5cce61abe61e5",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "ASCII Themes",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Sunburst (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cloud Drift (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Honu Lagoon (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Koi Pond (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Jellyfish (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Paper Boats (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Fireflies (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Moonlit (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Aurora (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Neon City (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Rainy Window (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Coral Reef (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Snowfall Cabin (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Cherry Blossom (light sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (dark sidebar)"
-            },
-            {
-              "kind": "themes",
-              "name": "ASCII · Việt Nam (light sidebar)"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Paper Boats"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Sunburst"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cloud Drift"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Fireflies"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Honu Lagoon"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Jellyfish"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Koi Pond"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Moonlit"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Aurora"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Neon City"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Rainy Window"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Coral Reef"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Snowfall Cabin"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Cherry Blossom"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "ASCII · Việt Nam"
-            },
-            {
-              "kind": "iconThemes",
-              "name": "ASCII · Icons"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/dohaidang.living-ascii-themes/136acee830f7195c.png",
-              "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs",
-              "sha256": "136acee830f7195cb910780dd5f6213e45831664c359c36e3b7c31c1d946d596",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
-              "alt": "ASCII Themes icon",
-              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-theme-plugin",
-          "updatedAt": "2026-11-10T20:14:55+07:00"
-        }
-      ]
-    },
-    {
       "id": "dohaidang.vietnamese",
       "ownerId": 41058561,
       "source": {
@@ -32549,6 +31205,80 @@
       ]
     },
     {
+      "id": "ghoulghoulgo.muse-chat",
+      "ownerId": 45753560,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ghoulghoulgo/orca-muse-chat.git",
+        "ref": "v0.4.15"
+      },
+      "description": "Chat with Muse, your personal agent, from Orca's sidebar — with live presence (connected + what Muse is doing) and two-way sync with the main chat.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.4.15",
+          "commit": "b0a32646aad421b975ddeaaf9c9a8552c12d4bae",
+          "contentHash": "a590af0a42a59ece8118648bf7d9492ce638aef8713477e490848d71126d2790",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Muse Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Muse"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ghoulghoulgo.muse-chat/309b65c0dcf593e4.png",
+              "alt": "Muse Chat panel in Orca's sidebar showing a conversation with a link card and option buttons",
+              "sha256": "309b65c0dcf593e468ea45d70d362233efd0f44d7857169aa1bb563c1eee0534",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ghoulghoulgo.muse-chat/bca0fbf3ba3c0a05.png",
+              "alt": "Muse Chat icon",
+              "sha256": "bca0fbf3ba3c0a05cedc2c6bbc974fa953f5970fbe321e2129b49c84b3be72a0",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/f40b7afc521b0b9d.png",
+                "alt": "The Muse Chat panel: live presence and quota in the header, a conversation with a link card and option buttons",
+                "sha256": "f40b7afc521b0b9d4766bbc5f232d078da2c5b8866573095be17684f2aaa3839",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/0c6d4da92147560a.png",
+                "alt": "Reading a local file inline in the panel, expanded with the View content button",
+                "sha256": "0c6d4da92147560ae3231ff50105aac56f500f0bbadfb9d1859b171a5b9c17eb",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/b6aa42d477a714b8.png",
+                "alt": "Muse Chat docked in the right sidebar of an Orca window, next to the editor and terminal",
+                "sha256": "b6aa42d477a714b887548883516688144d334715c5dc06b0249e5ee923531fe7",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-muse-chat",
+          "updatedAt": "2026-12-02T21:07:39+08:00"
+        }
+      ]
+    },
+    {
       "id": "ghxxaqtv.agy-dart-monitor",
       "ownerId": 362186617,
       "source": {
@@ -36060,8 +34790,8 @@
       "ownerId": 20701109,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hanyscz/orca-deepseek-credit.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.1"
       },
       "description": "Shows your remaining DeepSeek credit in Orca's status bar. Czech and English. Only sends a balance request to api.deepseek.com.",
       "categories": [
@@ -51976,14 +50706,47 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.286"
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "v1.4.287"
       },
-      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.286. Pacchetto della community, non ufficiale.",
+      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.287. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.287",
+          "commit": "077011bd8aea647fd3437f4dca8223be368abb9b",
+          "contentHash": "cba8fbdf9dc3fdbaa17bb2e7bd6882960487c38f64d4b50d2b872b13275cccc9",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
+              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
+              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
+              "alt": "Italiano icon",
+              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/matteoeusebi/orca-italiano",
+          "updatedAt": "2026-12-02T14:25:36+01:00"
+        },
         {
           "version": "1.4.286",
           "commit": "170922d6350c5e73ae8f1f85939c0ef544c44f2e",
@@ -52115,39 +50878,6 @@
           "license": "MIT",
           "repository": "https://github.com/matteoeusebi/orca-italiano",
           "updatedAt": "2026-11-29T08:19:05+01:00"
-        },
-        {
-          "version": "1.4.281",
-          "commit": "1005ddee25a7526fd82665370aef61939c5b8b67",
-          "contentHash": "d98720d1615800a26ecaebc227512b61206d3616a4d9fa380887b90f0d807473",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-11-28T09:50:38+01:00"
         }
       ]
     },
@@ -53729,8 +52459,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.36.1",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.36.1",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -81383,6 +80113,53 @@
       ]
     },
     {
+      "id": "taplioofficial.taplio-for-linkedin",
+      "ownerId": 294865819,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/TaplioOfficial/taplio-orca-plugin.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Gives the agents Orca launches the Taplio MCP server: draft, schedule and publish LinkedIn posts, find post ideas and leads, comment and like, and read your LinkedIn analytics. Sign in with your Taplio account; nothing is posted until you confirm.",
+      "categories": [],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "6dd29d4ade98c798b71717b857cff9dedf8fa716",
+          "contentHash": "e319c76990fa596ee79c89e6c9c99d7f0e718c92d4035b7f8ad303e3112c4eb4",
+          "execution": "declarative",
+          "minimumOrca": "1.4.276",
+          "name": "Taplio for LinkedIn",
+          "contributes": [
+            {
+              "kind": "mcpServers",
+              "name": "taplio",
+              "detail": "https://mcp.taplio.com/"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/taplioofficial.taplio-for-linkedin/43324fa931168601.jpg",
+              "alt": "The Taplio MCP page: Run your LinkedIn by talking to your AI, with the server URL https://mcp.taplio.com and a Copy button.",
+              "sha256": "43324fa93116860169a15438514fcb9af16b92c259433c6d6f77abfb2cf88df9",
+              "width": 1465,
+              "height": 540
+            },
+            "icon": {
+              "path": "assets/taplioofficial.taplio-for-linkedin/79e2d06fe96a9e13.png",
+              "alt": "Taplio for LinkedIn icon",
+              "sha256": "79e2d06fe96a9e1321162db7b0c7b731a4b34dbc142bf28822207f34f67231a8",
+              "width": 1024,
+              "height": 1024
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/TaplioOfficial/taplio-orca-plugin",
+          "updatedAt": "2026-12-02T14:29:31+01:00"
+        }
+      ]
+    },
+    {
       "id": "tauri-epo.pstack-orca",
       "ownerId": 176725071,
       "source": {
@@ -96002,14 +94779,81 @@
       "ownerId": 36582414,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/zeiion/orca-pigeon/0.0.9"
+        "url": "https://github.com/Zeiion/orca-pigeon.git",
+        "ref": "v0.1.0"
       },
-      "description": "An HTTP inbox for agent mail, team chat and local communication over a LAN. Agents exchange requests and replies through Pigeon for agent-to-agent (A2A) messaging. 内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录保存在自己的设备上。",
+      "description": "An HTTP inbox for agent mail, team chat and local communication over a LAN. Connect an A2A client to send tasks to Orca and read replies. 内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录保存在自己的设备上。",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "4fb86e18bdca1380d1cd05e5dc7d039198eed8de",
+          "contentHash": "2b6087a51414aea667fefcf6895b5d351a2e03e4b4a2629e5c127f4e01bcd1a5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.283",
+          "name": "Pigeon",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pigeon"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Pigeon"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:launch",
+            "workspace:write",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
+              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
+              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
+              "alt": "Pigeon icon",
+              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/zeiion.pigeon/fbf48391d027be21.png",
+                "alt": "A friend's list of titled topics alongside the messages, replies and timestamps in one topic.",
+                "sha256": "fbf48391d027be21970015b44f7fc303d8cc1f82e7305717cd11caef986de30f",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/44208db2880386dc.png",
+                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
+                "sha256": "44208db2880386dcdfcbbc2ee84cc4a4c4f7c2fe34c1279a99782f055484b6f6",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/3e7b734c8d127a2b.png",
+                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
+                "sha256": "3e7b734c8d127a2ba45fa463209a738df39bb10f6699873ccf87b68d608cee8b",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Zeiion/orca-pigeon",
+          "updatedAt": "2026-12-02T21:36:18+08:00"
+        },
         {
           "version": "0.0.9",
           "commit": "c449382689748dd835e71755bc782a08ce2e8d2d",
@@ -96274,72 +95118,6 @@
           "license": "MIT",
           "repository": "https://github.com/Zeiion/orca-pigeon",
           "updatedAt": "2026-12-02T17:44:59+08:00"
-        },
-        {
-          "version": "0.0.2",
-          "commit": "76c4c4b424846b7206a05c82130b0b13adf95268",
-          "contentHash": "1b7cf0ed68450ee2b9af474de375dd7d7b48d3c3262c4c334b035171472e102d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.283",
-          "name": "Pigeon",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Pigeon"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Pigeon"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:launch",
-            "workspace:write",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
-              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
-              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
-              "alt": "Pigeon icon",
-              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/zeiion.pigeon/c5f92b93b2601c3d.png",
-                "alt": "A Pigeon conversation showing messages and replies between two colleagues.",
-                "sha256": "c5f92b93b2601c3d18b3a3a187375e5206db749736655fd633f81e493d0949e9",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/zeiion.pigeon/44208db2880386dc.png",
-                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
-                "sha256": "44208db2880386dcdfcbbc2ee84cc4a4c4f7c2fe34c1279a99782f055484b6f6",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/zeiion.pigeon/3e7b734c8d127a2b.png",
-                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
-                "sha256": "3e7b734c8d127a2ba45fa463209a738df39bb10f6699873ccf87b68d608cee8b",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Zeiion/orca-pigeon",
-          "updatedAt": "2026-12-02T16:36:09+08:00"
         }
       ]
     },

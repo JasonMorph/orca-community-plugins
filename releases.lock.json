@@ -83,6 +83,12 @@
     "repoId": 1452144698,
     "firstSeen": "2026-11-10T03:39:00.491Z"
   },
+  "437204933.agy-swarm-panel@0.1.0": {
+    "commit": "dfdfa2d0debda60de2ab6e33cdf690b046eaf53c",
+    "contentHash": "01009330980c4d407ca13aa09f51fd7d49dce9831c6846f70bb662b8d1ea950f",
+    "repoId": 1480795097,
+    "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
   "4bdullatif.php-syntax@0.1.0": {
     "commit": "9c2f7f378fc6ed2bef0b0a7cdc1dfba9e72708a0",
     "contentHash": "ea21a88b930705092cf5e6f2a541d006f305bd2a73abd0cdfe834c679efc1775",
@@ -3623,6 +3629,12 @@
     "repoId": 1455564960,
     "firstSeen": "2026-11-12T16:40:37.534Z"
   },
+  "ghoulghoulgo.muse-chat@0.4.15": {
+    "commit": "b0a32646aad421b975ddeaaf9c9a8552c12d4bae",
+    "contentHash": "a590af0a42a59ece8118648bf7d9492ce638aef8713477e490848d71126d2790",
+    "repoId": 1480282801,
+    "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
     "contentHash": "ae08c40b9952f5a719ee5a555c444d3a18eb57af4b1d9d7f5fe009237ea7b263",
@@ -5776,6 +5788,12 @@
     "contentHash": "b51198647a9ddd70aa04aa0ec3849e2c10e69bbb01451d1a1371e692c8c44144",
     "repoId": 1455231145,
     "firstSeen": "2026-12-02T07:28:38.786Z"
+  },
+  "matteoeusebi.italiano@1.4.287": {
+    "commit": "077011bd8aea647fd3437f4dca8223be368abb9b",
+    "contentHash": "cba8fbdf9dc3fdbaa17bb2e7bd6882960487c38f64d4b50d2b872b13275cccc9",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-02T13:46:52.752Z"
   },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
@@ -9233,6 +9251,12 @@
     "repoId": 1457071871,
     "firstSeen": "2026-11-17T20:54:18.281Z"
   },
+  "taplioofficial.taplio-for-linkedin@1.0.0": {
+    "commit": "6dd29d4ade98c798b71717b857cff9dedf8fa716",
+    "contentHash": "e319c76990fa596ee79c89e6c9c99d7f0e718c92d4035b7f8ad303e3112c4eb4",
+    "repoId": 1480775048,
+    "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
   "tauri-epo.pstack-orca@0.1.1": {
     "commit": "091c3894b633caa6141f29ffa451cd012db1da6f",
     "contentHash": "683e71d7e49433c928289df756988deddd287c03157b351519a59e3aa94f87b6",
@@ -10852,6 +10876,12 @@
     "contentHash": "fa88bfd8d587ae044d024409b512a15de3e789b59890ae7f695d2955f42e0c3c",
     "repoId": 1480369227,
     "firstSeen": "2026-12-02T11:46:21.687Z"
+  },
+  "zeiion.pigeon@0.1.0": {
+    "commit": "4fb86e18bdca1380d1cd05e5dc7d039198eed8de",
+    "contentHash": "2b6087a51414aea667fefcf6895b5d351a2e03e4b4a2629e5c127f4e01bcd1a5",
+    "repoId": 1480369227,
+    "firstSeen": "2026-12-02T13:46:52.752Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",
