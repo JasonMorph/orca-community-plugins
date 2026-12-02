@@ -2053,6 +2053,36 @@
       "stats": null
     },
     {
+      "id": "miragon.business-model-canvas-modeler",
+      "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "miragon.context-maps-modeler",
+      "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "miragon.event-storming-modeler",
+      "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "miragon.team-topologies-modeler",
+      "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "miragon.value-chain-modeler",
+      "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "miragon.wardley-maps-modeler",
+      "stars": 1,
+      "stats": null
+    },
+    {
       "id": "moilolon.notes",
       "stars": 0,
       "stats": null
