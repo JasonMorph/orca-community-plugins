@@ -18949,6 +18949,62 @@
       ]
     },
     {
+      "id": "devdog-lab.antigravity-usage",
+      "ownerId": 11753339,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Unofficial macOS plugin that shows Antigravity CLI quota usage in Orca.",
+      "categories": [
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "144d83b5ca012506958380e67a20ca0f876a6e5b",
+          "contentHash": "170d1b75c397f0eac8ee376b125af377f66091d626bc614c94160768d2cb0c3b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Antigravity Usage",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Antigravity Quotaを更新"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AGY — — ｜ — —"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "claude"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "refresh"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/devdog-lab.antigravity-usage/f5f3727961a4ab47.png",
+              "alt": "Illustrated Orca status bar layouts for Gemini and the optional Claude/GPT usage display",
+              "sha256": "f5f3727961a4ab478ddb212bae89b4650f18b8644b107764c6ec0a997455f3a0",
+              "width": 1600,
+              "height": 1000
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN",
+          "updatedAt": "2026-12-02T09:30:33+09:00"
+        }
+      ]
+    },
+    {
       "id": "devopsfortunato.auto-compact",
       "ownerId": 57877156,
       "source": {
@@ -34837,12 +34893,65 @@
       "ownerId": 125417294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hadisd/markdown-colorize/1.3.6"
+        "url": "https://github.com/Hadisd/markdown-colorize.git",
+        "ref": "v1.4.0"
       },
       "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [],
       "releases": [
+        {
+          "version": "1.4.0",
+          "commit": "3003b057561a253862f07c7d83819a7de1ea4e57",
+          "contentHash": "9c71634deabc712d06fe3d898e3838cbb7f6004e23c78bd6577357016e9593ce",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Markdown Colorize",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".md, .markdown"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Colorized",
+              "detail": ".mdx"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "editorFileTypes": [
+            "md",
+            "markdown",
+            "mdx"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hadisd.markdown-colorize/348165d7846e2057.png",
+              "alt": "Markdown Colorize: a README with colored headings, badges, tasks and math, a code line open for editing, an icon toolbar and a headings outline.",
+              "sha256": "348165d7846e20573542de9b446924622bff76d91811895b28a63167d381913a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
+              "alt": "Markdown Colorize icon",
+              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Hadisd/markdown-colorize",
+          "updatedAt": "2026-12-02T10:23:33+09:00"
+        },
         {
           "version": "1.3.6",
           "commit": "c63522ea683b35e207008e574790b81bd046e6fc",
@@ -35054,58 +35163,6 @@
           "license": "MIT",
           "repository": "https://github.com/Hadisd/markdown-colorize",
           "updatedAt": "2026-11-26T16:53:35+09:00"
-        },
-        {
-          "version": "1.2.1",
-          "commit": "d91417ce4cac6a9c705c7c8b3eaa448de989ab6c",
-          "contentHash": "6c592788ce505a6a98b5f36854739f780cc440a8054bdcedd61373c24c90db9c",
-          "execution": "sandboxed-ui",
-          "minimumOrca": "1.4.248",
-          "name": "Markdown Colorize",
-          "contributes": [
-            {
-              "kind": "customEditors",
-              "name": "Colorized",
-              "detail": ".md, .markdown"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Colorized",
-              "detail": ".mdx"
-            }
-          ],
-          "capabilities": [
-            "settings:own"
-          ],
-          "fileTypes": [
-            "md",
-            "markdown",
-            "mdx"
-          ],
-          "editorFileTypes": [
-            "md",
-            "markdown",
-            "mdx"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/hadisd.markdown-colorize/2a161fe2e9fdce5c.png",
-              "alt": "Markdown Colorize preview: a README with a pink title, colored badges, a tagline and highlighted code, with Source and Colorized tabs.",
-              "sha256": "2a161fe2e9fdce5c8bc016d7ca2681c4f887c4f78f1310b04abdbef3701d4ffd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/hadisd.markdown-colorize/767cd4f620e1b56a.png",
-              "alt": "Markdown Colorize icon",
-              "sha256": "767cd4f620e1b56af06fa5433d5dd24f4929251a4a0c2c4067ec45bbccc26bf6",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Hadisd/markdown-colorize",
-          "updatedAt": "2026-11-17T08:32:30+09:00"
         }
       ]
     },
@@ -71114,8 +71171,8 @@
       "ownerId": 61009643,
       "source": {
         "kind": "git",
-        "url": "https://github.com/sanchman21/orca-brain-rot-premium.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sanchman21/orca-brain-rot-premium/0.1.0"
       },
       "description": "Read Substack in a side panel: free posts in a clean reader, a For You feed, Explore by category, the newsletters you follow, and a Saved list. Optional sign-in opens Substack in an Orca browser tab, reads only substack.com's session cookie from it through the orca CLI, and keeps that cookie in the ",
       "categories": [

@@ -2291,6 +2291,12 @@
     "repoId": 1473499544,
     "firstSeen": "2026-11-27T20:43:13.953Z"
   },
+  "devdog-lab.antigravity-usage@0.1.0": {
+    "commit": "144d83b5ca012506958380e67a20ca0f876a6e5b",
+    "contentHash": "170d1b75c397f0eac8ee376b125af377f66091d626bc614c94160768d2cb0c3b",
+    "repoId": 1479457031,
+    "firstSeen": "2026-12-02T01:29:16.571Z"
+  },
   "devopsfortunato.auto-compact@0.1.0": {
     "commit": "91e5fc9a12a0f004f14bb7715f3b1155a276771b",
     "contentHash": "cc5a9aa2c407602d65525c15e65a0b05521a9d3c906115c0ff83de7be6f34c4f",
@@ -4006,6 +4012,12 @@
     "contentHash": "5127b9ccda3717ae4d2e7cd2e4bbaaf59de86ae675d1b723e695bac43bd9bbdf",
     "repoId": 1450798059,
     "firstSeen": "2026-12-01T04:49:58.889Z"
+  },
+  "hadisd.markdown-colorize@1.4.0": {
+    "commit": "3003b057561a253862f07c7d83819a7de1ea4e57",
+    "contentHash": "9c71634deabc712d06fe3d898e3838cbb7f6004e23c78bd6577357016e9593ce",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-02T01:29:16.571Z"
   },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
