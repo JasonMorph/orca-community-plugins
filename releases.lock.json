@@ -4775,6 +4775,12 @@
     "repoId": 1450899416,
     "firstSeen": "2026-11-10T01:33:32.031Z"
   },
+  "jiangwanyutao.claude-theme@1.5.2": {
+    "commit": "0300988f5d13c92b954fb157de07353c548f5fce",
+    "contentHash": "cf2ea3701799886c0efd8c151f570b7d88fc922e72cd1c1f29e5058379512172",
+    "repoId": 1450899416,
+    "firstSeen": "2026-12-02T03:03:56.442Z"
+  },
   "jiaonang.zh-cn@1.0.0": {
     "commit": "24057f66e9d692cf605752d767d9ccef75c005f6",
     "contentHash": "3d0bbbd4f21b63cffeb0253fce4501ffa56f9d7e8d1bd22a3fff826d8be86b0a",
@@ -9112,6 +9118,12 @@
     "contentHash": "7b18e6e24f808b8aa32fcba70ee1742c9d4d5e17db4e71f4b90313fb5d813074",
     "repoId": 1467721618,
     "firstSeen": "2026-11-23T03:21:04.225Z"
+  },
+  "thinkjson.worktree-dashboard@0.1.2": {
+    "commit": "2171c04a2eec69bdea9cbdca95ee50abf5d4689e",
+    "contentHash": "8b294d1f6d372394ae672428554bdc15c11d4c980f2942bc822157eea6282087",
+    "repoId": 1467721618,
+    "firstSeen": "2026-12-02T03:03:56.442Z"
   },
   "thirstydevil.rhai-syntax@1.0.1": {
     "commit": "dbe4431a7197507355abda4d0ab099d93187a3a4",

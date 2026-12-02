@@ -3184,8 +3184,8 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
-        "ref": "v1.4.286"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.286"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
@@ -41414,8 +41414,8 @@
       "ownerId": 94118879,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/jiangwanyutao/orca-claude-theme/1.5.1"
+        "url": "https://github.com/jiangwanyutao/orca-claude-theme.git",
+        "ref": "v1.5.2"
       },
       "description": "Authentic Claude Code aesthetic for Orca: warm charcoal and ivory canvases, midnight and pure white variants, signature terracotta accents, full chat suite, terminal themes, and semantic folder icons.",
       "categories": [
@@ -41424,6 +41424,71 @@
         "icons"
       ],
       "releases": [
+        {
+          "version": "1.5.2",
+          "commit": "0300988f5d13c92b954fb157de07353c548f5fce",
+          "contentHash": "cf2ea3701799886c0efd8c151f570b7d88fc922e72cd1c1f29e5058379512172",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Claude Theme for Orca",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Claude Dark"
+            },
+            {
+              "kind": "themes",
+              "name": "Claude Dark (Midnight OLED)"
+            },
+            {
+              "kind": "themes",
+              "name": "Claude Light"
+            },
+            {
+              "kind": "themes",
+              "name": "Claude Light (Pure White)"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Claude Dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Claude Dark (Midnight OLED)"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Claude Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Claude Light (Charcoal Cursor)"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Claude Icons"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/jiangwanyutao.claude-theme/af5ebb9d652bae41.png",
+              "alt": "Claude Theme for Orca preview showing the warm editor, file tree, terminal, and color palette",
+              "sha256": "af5ebb9d652bae4148f4e5bb8f69f1c7a818dd31750ad95598b33ffde59c4ef6",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/jiangwanyutao.claude-theme/23d364670288ba27.png",
+              "alt": "Claude Theme for Orca icon",
+              "sha256": "23d364670288ba270d703a97772bb8e1b14749fda6121f6b541af86ca6d5cd59",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/jiangwanyutao/orca-claude-theme",
+          "updatedAt": "2026-12-01T18:53:55-08:00"
+        },
         {
           "version": "1.5.1",
           "commit": "589a9e113bd618ed070aa10f6fcdc243e1e75aa9",
@@ -41651,48 +41716,6 @@
           "license": "MIT",
           "repository": "https://github.com/jiangwanyutao/orca-claude-theme",
           "updatedAt": "2026-11-09T14:54:24+08:00"
-        },
-        {
-          "version": "1.2.3",
-          "commit": "515335198178fe50b6ec65e16c57a0460cbf0ec9",
-          "contentHash": "2cd77f651faed0a6b535d605085c620641f400c850757576da555b9df809ce15",
-          "execution": "data",
-          "minimumOrca": "1.4.245",
-          "name": "Claude Theme for Orca",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "Claude Dark"
-            },
-            {
-              "kind": "themes",
-              "name": "Claude Light"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "Claude Dark"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "Claude Light"
-            },
-            {
-              "kind": "iconThemes",
-              "name": "Claude Icons"
-            }
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/jiangwanyutao.claude-theme/23d364670288ba27.png",
-              "alt": "Claude Theme for Orca icon",
-              "sha256": "23d364670288ba270d703a97772bb8e1b14749fda6121f6b541af86ca6d5cd59",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/jiangwanyutao/orca-claude-theme",
-          "updatedAt": "2026-11-09T14:20:18+08:00"
         }
       ]
     },
@@ -52265,8 +52288,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mel0day/agent-auto-recover.git",
-        "ref": "v1.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mel0day/agent-auto-recover/1.3.1"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -82817,14 +82840,55 @@
       "ownerId": 200365,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/thinkjson/orca-dashboard/0.1.1"
+        "url": "https://github.com/thinkjson/orca-dashboard.git",
+        "ref": "v0.1.2"
       },
       "description": "A dashboard for worktrees and their agent chats.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "2171c04a2eec69bdea9cbdca95ee50abf5d4689e",
+          "contentHash": "8b294d1f6d372394ae672428554bdc15c11d4c980f2942bc822157eea6282087",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Worktree Dashboard",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dashboard"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/thinkjson.worktree-dashboard/b415df2f167421da.png",
+              "alt": "Worktree Dashboard icon",
+              "sha256": "b415df2f167421daa24216ca3dca2c287f56d30a53f5c53cb8a971102f045e98",
+              "width": 128,
+              "height": 128
+            },
+            "screenshots": [
+              {
+                "path": "assets/thinkjson.worktree-dashboard/2e169d8cd2a43eca.png",
+                "alt": "Worktree Dashboard showing eight repositories with agent chat titles and status dots in a two-column grid.",
+                "sha256": "2e169d8cd2a43ecaa16114dec336a7148a29890d5c21d6e5edb2f3288dcdef93",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/thinkjson/orca-dashboard",
+          "updatedAt": "2026-12-01T21:54:40-05:00"
+        },
         {
           "version": "0.1.1",
           "commit": "5be7c904a7b4eeb74dc1dd024aa58619f801c8fb",
