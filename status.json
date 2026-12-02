@@ -285,6 +285,16 @@
         }
       ]
     },
+    "allanhao1986/orca-skills-dashboard": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "allanpk716/taskboard-orca-plugin": {
       "state": "rejected",
       "ref": "v0.2.0",
@@ -507,7 +517,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.1",
+      "ref": "v0.4.2",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -2166,7 +2176,7 @@
     },
     "ghoulghoulgo/orca-muse-chat": {
       "state": "listed",
-      "ref": "v0.4.19",
+      "ref": "v0.4.20",
       "plugins": [
         "ghoulghoulgo.muse-chat"
       ],
@@ -2263,6 +2273,13 @@
       "ref": "refs/tags/guilhermehs2/bot-metrics/0.7.0",
       "plugins": [
         "guilhermehs2.bot-spend-tracker"
+      ]
+    },
+    "guraur/orca-jira-day-report": {
+      "state": "listed",
+      "ref": "v0.6.0",
+      "plugins": [
+        "guraur.jira-day-report"
       ]
     },
     "gusainhimanshu/orca-control-room-plugin": {
@@ -2479,6 +2496,16 @@
       "ref": "refs/tags/heyfey/vaporview-orca/0.1.1",
       "plugins": [
         "heyfey.vaporview"
+      ]
+    },
+    "hijiri-sec/microsandbox-workspaces": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "hilbana/orca-plugin": {
@@ -3740,7 +3767,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.38.0",
+      "ref": "v0.39.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3764,7 +3791,7 @@
     },
     "miragon/orca-modelers": {
       "state": "listed",
-      "ref": "v0.1.36",
+      "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.1",
       "plugins": [
         "miragon.bpmn-modeler",
         "miragon.business-model-canvas-modeler",
@@ -5658,7 +5685,7 @@
     },
     "unisol1020/sleeping-worktrees": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/unisol1020/sleeping-worktrees/0.1.1",
       "plugins": [
         "unisol1020.sleeping-worktrees"
       ]

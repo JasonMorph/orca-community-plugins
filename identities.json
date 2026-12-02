@@ -1454,6 +1454,12 @@
     "repository": "guillebe/orca-inbox",
     "firstSeen": "2026-11-10T18:15:51.007Z"
   },
+  "guraur.jira-day-report": {
+    "repoId": 1479031801,
+    "ownerId": 90138166,
+    "repository": "GurauR/orca-jira-day-report",
+    "firstSeen": "2026-12-02T15:48:01.159Z"
+  },
   "gusainhimanshu.control-room": {
     "repoId": 1467795697,
     "ownerId": 3341820,

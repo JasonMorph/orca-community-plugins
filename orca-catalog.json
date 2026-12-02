@@ -6260,8 +6260,8 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.1"
+        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
+        "ref": "v0.4.2"
       },
       "description": "Right-sidebar dashboard that follows the active Orca bot, discovers and takes over both Orca-managed and external (agy/claude/codex) sessions, and supports auto/manual session classification, group-by views, and structured JSON analysis export.",
       "categories": [
@@ -6269,6 +6269,40 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.2",
+          "commit": "a37a4db19b5d356b55b4bfba5d65a5cbd4e05bf2",
+          "contentHash": "f3fbfe32e36b431ab2dea9a571deca0ec75897d92b16168e1a4684feb757e985",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bot Projects Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot 项目看板"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aprilvkuo/bot-projects-board",
+          "updatedAt": "2026-12-02T23:43:39+08:00"
+        },
         {
           "version": "0.4.1",
           "commit": "b7dde110e8393ccd2e5986b804233308c3350ffe",
@@ -6404,40 +6438,6 @@
           "license": "MIT",
           "repository": "https://github.com/aprilvkuo/bot-projects-board",
           "updatedAt": "2026-12-02T19:35:14+08:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "8793f2f1ea0e45396996f4043bac1f6f3dd5c854",
-          "contentHash": "bbeb072833c1b860a2cdf65d0c4c3e745d4f41e09efa1907e22c9db5652e0de9",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Bot Projects Board",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Bot 项目看板"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/aprilvkuo/bot-projects-board",
-          "updatedAt": "2026-12-02T19:20:39+08:00"
         }
       ]
     },
@@ -31545,13 +31545,72 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ghoulghoulgo/orca-muse-chat.git",
-        "ref": "v0.4.19"
+        "ref": "v0.4.20"
       },
       "description": "Chat with Muse, your personal agent, from Orca's sidebar — with live presence (connected + what Muse is doing) and two-way sync with the main chat.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.20",
+          "commit": "65672034dbc51c4da21b4cb60e2399acea1e7f17",
+          "contentHash": "80834ecdbf34ca4cd255c5acf326aa2c47199da9c94aa45fb488da8502493ee9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Muse Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Muse"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ghoulghoulgo.muse-chat/309b65c0dcf593e4.png",
+              "alt": "Muse Chat panel in Orca's sidebar showing a conversation with a link card and option buttons",
+              "sha256": "309b65c0dcf593e468ea45d70d362233efd0f44d7857169aa1bb563c1eee0534",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ghoulghoulgo.muse-chat/bca0fbf3ba3c0a05.png",
+              "alt": "Muse Chat icon",
+              "sha256": "bca0fbf3ba3c0a05cedc2c6bbc974fa953f5970fbe321e2129b49c84b3be72a0",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/f40b7afc521b0b9d.png",
+                "alt": "The Muse Chat panel: live presence and quota in the header, a conversation with a link card and option buttons",
+                "sha256": "f40b7afc521b0b9d4766bbc5f232d078da2c5b8866573095be17684f2aaa3839",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/0c6d4da92147560a.png",
+                "alt": "Reading a local file inline in the panel, expanded with the View content button",
+                "sha256": "0c6d4da92147560ae3231ff50105aac56f500f0bbadfb9d1859b171a5b9c17eb",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/b6aa42d477a714b8.png",
+                "alt": "Muse Chat docked in the right sidebar of an Orca window, next to the editor and terminal",
+                "sha256": "b6aa42d477a714b887548883516688144d334715c5dc06b0249e5ee923531fe7",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-muse-chat",
+          "updatedAt": "2026-12-02T23:45:39+08:00"
+        },
         {
           "version": "0.4.19",
           "commit": "db5c72408a3488a7854bd27dc054ac4bc35db9f9",
@@ -34157,6 +34216,77 @@
           "license": "MIT",
           "repository": "https://github.com/GuilhermeHS2/bot-metrics",
           "updatedAt": "2026-12-02T09:52:34-03:00"
+        }
+      ]
+    },
+    {
+      "id": "guraur.jira-day-report",
+      "ownerId": 90138166,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/GurauR/orca-jira-day-report.git",
+        "ref": "v0.6.0"
+      },
+      "description": "Tracks which tickets you worked on from your Orca worktrees (git commits, focused workspace, agent activity) and shows them in a week calendar next to what is already logged, then posts them as worklogs, for Jira and Tempo.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.6.0",
+          "commit": "a38a36801e7bb453eed89c0e139d14aac318538c",
+          "contentHash": "8a101d0d419e17754e9abc921185b3632baaaecf64f98b2fbb0f4b78df218467",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Jira Day Report",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Jira Day Report"
+            },
+            {
+              "kind": "commands",
+              "name": "Jira Day Report: dismiss reminder"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "0m"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/guraur.jira-day-report/fe6f0ddfb845c27e.png",
+              "alt": "A week calendar with logged blocks in blue and suggested blocks in dashed amber, next to the title Jira Day Report",
+              "sha256": "fe6f0ddfb845c27ecd69719acb5e66e561dc2efd719558331d81efb7587e104c",
+              "width": 1600,
+              "height": 1000
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/GurauR/orca-jira-day-report",
+          "updatedAt": "2026-12-02T15:57:05+01:00"
         }
       ]
     },
@@ -53058,7 +53188,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.38.0",
+        "ref": "v0.39.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53067,6 +53197,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.39.0",
+          "commit": "9838b67c902a7a9969107ca5396bb551b1dafe87",
+          "contentHash": "636c689e9fe0b463b60f3a7b568b5fe9468cea1fe75f82a15af2b63b6ba3b702",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T23:26:06+08:00"
+        },
         {
           "version": "0.38.0",
           "commit": "075e765b5225adabaec031d84832d552d214e664",
@@ -53266,56 +53446,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T20:40:20+08:00"
-        },
-        {
-          "version": "0.34.0",
-          "commit": "aebe536f2da9fa7f9dd01c83d04159d496062c8a",
-          "contentHash": "eebca74ad150a5b29fb1fefddab6c514adbd722c6431cb08b5dab747a0d00e06",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T20:18:46+08:00"
         }
       ]
     },
@@ -53419,8 +53549,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.36",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.1",
         "path": "plugins/bpmn-modeler"
       },
       "description": "Experimental. Open .bpmn and .dmn files as diagrams: view, simulate and lightly model BPMN processes and DMN decisions, and see an agent's changes to the file as they happen. No deployment, code links or Form editor yet.",
@@ -85900,8 +86030,8 @@
       "ownerId": 66306912,
       "source": {
         "kind": "git",
-        "url": "https://github.com/unisol1020/sleeping-worktrees.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/unisol1020/sleeping-worktrees/0.1.1"
       },
       "description": "A sidebar tab listing only sleeping worktrees; click one to wake it.",
       "categories": [
