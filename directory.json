@@ -273,7 +273,7 @@
     },
     {
       "id": "ablause.bot-inbox",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -3065,6 +3065,11 @@
     },
     {
       "id": "turingfx.omp-usage",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "unisol1020.sleeping-worktrees",
       "stars": 0,
       "stats": null
     },

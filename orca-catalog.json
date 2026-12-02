@@ -31545,13 +31545,72 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ghoulghoulgo/orca-muse-chat.git",
-        "ref": "v0.4.18"
+        "ref": "v0.4.19"
       },
       "description": "Chat with Muse, your personal agent, from Orca's sidebar — with live presence (connected + what Muse is doing) and two-way sync with the main chat.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.19",
+          "commit": "db5c72408a3488a7854bd27dc054ac4bc35db9f9",
+          "contentHash": "679eefbbc0261b4b84f36e09b4e034379a68a26af0a1c856e991f2a584bf2a69",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Muse Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Muse"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ghoulghoulgo.muse-chat/309b65c0dcf593e4.png",
+              "alt": "Muse Chat panel in Orca's sidebar showing a conversation with a link card and option buttons",
+              "sha256": "309b65c0dcf593e468ea45d70d362233efd0f44d7857169aa1bb563c1eee0534",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ghoulghoulgo.muse-chat/bca0fbf3ba3c0a05.png",
+              "alt": "Muse Chat icon",
+              "sha256": "bca0fbf3ba3c0a05cedc2c6bbc974fa953f5970fbe321e2129b49c84b3be72a0",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/f40b7afc521b0b9d.png",
+                "alt": "The Muse Chat panel: live presence and quota in the header, a conversation with a link card and option buttons",
+                "sha256": "f40b7afc521b0b9d4766bbc5f232d078da2c5b8866573095be17684f2aaa3839",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/0c6d4da92147560a.png",
+                "alt": "Reading a local file inline in the panel, expanded with the View content button",
+                "sha256": "0c6d4da92147560ae3231ff50105aac56f500f0bbadfb9d1859b171a5b9c17eb",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/b6aa42d477a714b8.png",
+                "alt": "Muse Chat docked in the right sidebar of an Orca window, next to the editor and terminal",
+                "sha256": "b6aa42d477a714b887548883516688144d334715c5dc06b0249e5ee923531fe7",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-muse-chat",
+          "updatedAt": "2026-12-02T23:06:54+08:00"
+        },
         {
           "version": "0.4.18",
           "commit": "20730f9473ab30dda418a7e6b79c627645c5263e",
@@ -33969,8 +34028,8 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
-        "ref": "v0.7.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/guilhermehs2/bot-metrics/0.7.0"
       },
       "description": "Cost, time and results of your Orca bots per week or month, where the money goes, and savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
@@ -46922,8 +46981,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.4",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.4",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -52998,8 +53057,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.37.1",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.38.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53008,6 +53067,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.38.0",
+          "commit": "075e765b5225adabaec031d84832d552d214e664",
+          "contentHash": "42d2cb003a2672bbdefe2a4bc909f36242a36c9889c4d76a60534d29c5cb07c5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T22:49:44+08:00"
+        },
         {
           "version": "0.37.1",
           "commit": "5b7e514115e6ac9e5fecb112a5570aa0b3d92da3",
@@ -53207,56 +53316,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T20:18:46+08:00"
-        },
-        {
-          "version": "0.32.1",
-          "commit": "910885b91301ad960615fe558580a6fae96d9a5e",
-          "contentHash": "9c2644fb7c578fa74f55dd8e9dc510f4e9693bb947f24e6f60e8cd9b1c62ed56",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T19:44:25+08:00"
         }
       ]
     },
@@ -53360,13 +53419,107 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.0",
+        "url": "https://github.com/Miragon/orca-modelers.git",
+        "ref": "v0.1.36",
         "path": "plugins/bpmn-modeler"
       },
       "description": "Experimental. Open .bpmn and .dmn files as diagrams: view, simulate and lightly model BPMN processes and DMN decisions, and see an agent's changes to the file as they happen. No deployment, code links or Form editor yet.",
       "categories": [],
       "releases": [
+        {
+          "version": "0.8.1",
+          "commit": "0a1268149517e1fde21e618e90279975ebcaf57b",
+          "contentHash": "a6cc58a9eeda61523d11ffc33a6e25a295abe4679af72c10070111b7b33fcf99",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "BPMN & DMN Modeler (Experimental)",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "BPMN Modeler",
+              "detail": ".bpmn"
+            },
+            {
+              "kind": "customEditors",
+              "name": "DMN Modeler",
+              "detail": ".dmn"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New BPMN process from example",
+              "detail": ".bpmn"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New DMN decision from example",
+              "detail": ".dmn"
+            }
+          ],
+          "fileTypes": [
+            "bpmn",
+            "dmn"
+          ],
+          "editorFileTypes": [
+            "bpmn",
+            "dmn"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/miragon.bpmn-modeler/e6a465851f8f8442.webp",
+              "alt": "Miragon Modeler for BPMN, experimental: processes and decisions from plain .bpmn and .dmn files, edited by you and your agents.",
+              "sha256": "e6a465851f8f8442eeedf0f98397b1290e25dc90b7a70838487922520aa6171e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/miragon.bpmn-modeler/c0730da4918a86a7.png",
+              "alt": "BPMN & DMN Modeler (Experimental) icon",
+              "sha256": "c0730da4918a86a7354f01668bc0cf4d98086c86abd027f618490000f760cbf4",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/miragon.bpmn-modeler/e6a465851f8f8442.webp",
+                "alt": "Miragon Modeler for BPMN, experimental: processes and decisions from plain .bpmn and .dmn files, edited by you and your agents.",
+                "sha256": "e6a465851f8f8442eeedf0f98397b1290e25dc90b7a70838487922520aa6171e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/42f683f0c28339bf.webp",
+                "alt": "Orca with order-fulfilment.bpmn open, the user task Pack order selected and its implementation, assignment and form groups in the properties panel",
+                "sha256": "42f683f0c28339bf1c8019788310f25ff408265abe1dfe219dbc8ec6acfc1be6",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/e4ecda4c2ea8e3c9.webp",
+                "alt": "The order fulfilment process in token simulation, a token waiting after Pack order and the log listing In stock? and Pack order",
+                "sha256": "e4ecda4c2ea8e3c9a5470cecca79db27aaca4d5474e31a1b7de97f34f0f3914c",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/4998ddcfb9b3e37f.webp",
+                "alt": "return-handling.bpmn with red error markers on a service task without a job type and on two flows without a condition, and 3 Errors at the bottom",
+                "sha256": "4998ddcfb9b3e37fd395511151923a2ec59f70bce429c40aad804be46d32fcdf",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/d666e2db85acb3ab.webp",
+                "alt": "The Choose carrier decision table from shipping.dmn, simulated for a 3 kg express parcel without a country: rule 8 matches, UPS Express for 39",
+                "sha256": "d666e2db85acb3ab2c6b2c4548ac54e609f07a7b9c370ea84f968ecac99a13d7",
+                "width": 1919,
+                "height": 1199
+              }
+            ]
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Miragon/orca-modelers",
+          "updatedAt": "2026-12-02T15:20:02Z"
+        },
         {
           "version": "0.8.0",
           "commit": "8b22f3cafd2776f093dd5e9fdeaa51a97c9e71e5",
@@ -54098,8 +54251,8 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
-        "ref": "v0.4.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.1"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
@@ -85739,6 +85892,55 @@
           "license": "MIT",
           "repository": "https://github.com/turingfx/omp-stats",
           "updatedAt": "2026-11-09T20:47:57+08:00"
+        }
+      ]
+    },
+    {
+      "id": "unisol1020.sleeping-worktrees",
+      "ownerId": 66306912,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/unisol1020/sleeping-worktrees.git",
+        "ref": "v0.1.1"
+      },
+      "description": "A sidebar tab listing only sleeping worktrees; click one to wake it.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "d09b1bd9e8bd2f1869249a2dc22065354f4999dc",
+          "contentHash": "65329812168815622411e018b79ff9c58849d7a92a97bf97efd67b578ac9a318",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Sleeping Worktrees",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Sleeping"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/unisol1020/sleeping-worktrees",
+          "updatedAt": "2026-12-02T16:01:22+01:00"
         }
       ]
     },

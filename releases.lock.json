@@ -3653,6 +3653,12 @@
     "repoId": 1480282801,
     "firstSeen": "2026-12-02T14:48:47.272Z"
   },
+  "ghoulghoulgo.muse-chat@0.4.19": {
+    "commit": "db5c72408a3488a7854bd27dc054ac4bc35db9f9",
+    "contentHash": "679eefbbc0261b4b84f36e09b4e034379a68a26af0a1c856e991f2a584bf2a69",
+    "repoId": 1480282801,
+    "firstSeen": "2026-12-02T15:21:59.109Z"
+  },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
     "contentHash": "ae08c40b9952f5a719ee5a555c444d3a18eb57af4b1d9d7f5fe009237ea7b263",
@@ -6125,6 +6131,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T14:24:20.770Z"
   },
+  "mike666wq.alma-console@0.38.0": {
+    "commit": "075e765b5225adabaec031d84832d552d214e664",
+    "contentHash": "42d2cb003a2672bbdefe2a4bc909f36242a36c9889c4d76a60534d29c5cb07c5",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T15:21:59.109Z"
+  },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
     "contentHash": "b35044267b951972abe5ca874d6bb8e3ee464845d6cca8b504bbc3d24426ee7b",
@@ -6196,6 +6208,12 @@
     "contentHash": "7041e6d12a4b767144cf6c7e988d9059f093f1ac998b0777c98f0f0e23e9abac",
     "repoId": 1446885777,
     "firstSeen": "2026-12-02T11:46:21.687Z"
+  },
+  "miragon.bpmn-modeler@0.8.1": {
+    "commit": "0a1268149517e1fde21e618e90279975ebcaf57b",
+    "contentHash": "a6cc58a9eeda61523d11ffc33a6e25a295abe4679af72c10070111b7b33fcf99",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-02T15:21:59.109Z"
   },
   "miragon.business-model-canvas-modeler@0.1.0": {
     "commit": "a48ac12512a8e1919b48f680559a838dd51c6348",
@@ -9844,6 +9862,12 @@
     "contentHash": "9db276966e2daeab16a585625cf8b45978bf3f2ed21b752c4c66addaf6ce5507",
     "repoId": 1451354007,
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "unisol1020.sleeping-worktrees@0.1.1": {
+    "commit": "d09b1bd9e8bd2f1869249a2dc22065354f4999dc",
+    "contentHash": "65329812168815622411e018b79ff9c58849d7a92a97bf97efd67b578ac9a318",
+    "repoId": 1480883826,
+    "firstSeen": "2026-12-02T15:21:59.109Z"
   },
   "unisol1020.t3code-theme@1.0.6": {
     "commit": "caee91fe0d7167c4d53d94091039f8ba8656ca6f",

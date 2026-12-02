@@ -2166,7 +2166,7 @@
     },
     "ghoulghoulgo/orca-muse-chat": {
       "state": "listed",
-      "ref": "v0.4.18",
+      "ref": "v0.4.19",
       "plugins": [
         "ghoulghoulgo.muse-chat"
       ],
@@ -2260,7 +2260,7 @@
     },
     "guilhermehs2/bot-metrics": {
       "state": "listed",
-      "ref": "v0.7.0",
+      "ref": "refs/tags/guilhermehs2/bot-metrics/0.7.0",
       "plugins": [
         "guilhermehs2.bot-spend-tracker"
       ]
@@ -3194,7 +3194,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.3.4",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.4",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3740,7 +3740,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.37.1",
+      "ref": "v0.38.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3764,7 +3764,7 @@
     },
     "miragon/orca-modelers": {
       "state": "listed",
-      "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.0",
+      "ref": "v0.1.36",
       "plugins": [
         "miragon.bpmn-modeler",
         "miragon.business-model-canvas-modeler",
@@ -3797,7 +3797,7 @@
     },
     "moilolon/orca-obsidian-notes": {
       "state": "listed",
-      "ref": "v0.4.1",
+      "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.1",
       "plugins": [
         "moilolon.notes"
       ]
@@ -5654,6 +5654,13 @@
       "ref": "refs/tags/unisol1020/orca-t3code-theme/1.0.6",
       "plugins": [
         "unisol1020.t3code-theme"
+      ]
+    },
+    "unisol1020/sleeping-worktrees": {
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "unisol1020.sleeping-worktrees"
       ]
     },
     "unitea1992/orca-extensions": {
