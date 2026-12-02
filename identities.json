@@ -2624,6 +2624,12 @@
     "repository": "peterurban/orca-graphite-theme",
     "firstSeen": "2026-11-18T11:39:09.837Z"
   },
+  "phs0901.diff-viewer": {
+    "repoId": 1480264113,
+    "ownerId": 41588107,
+    "repository": "phs0901/orca-diff-viewer",
+    "firstSeen": "2026-12-02T05:23:29.571Z"
+  },
   "pidack.trace-viewer": {
     "repoId": 1449939451,
     "ownerId": 104877312,

@@ -911,7 +911,7 @@
     },
     {
       "id": "divlook.sidenote",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -1006,7 +1006,7 @@
     },
     {
       "id": "eliasjnior.script-runner",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {
@@ -1056,7 +1056,7 @@
     },
     {
       "id": "erom.agent-network",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {
@@ -2319,6 +2319,11 @@
     },
     {
       "id": "peterurban.graphite",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "phs0901.diff-viewer",
       "stars": 0,
       "stats": null
     },

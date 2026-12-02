@@ -5483,6 +5483,12 @@
     "repoId": 1474437404,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "luxiangze.plasmid-viewer@0.2.1": {
+    "commit": "1be5a9b83c5fa1fac73be1ffabd62e13ad6cacbc",
+    "contentHash": "b23c596e28b11bce5c3089f50f5c8dae4bc87e1f884384869132a7e5ec42271a",
+    "repoId": 1474437404,
+    "firstSeen": "2026-12-02T05:23:29.571Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -5860,6 +5866,12 @@
     "contentHash": "413b674e897527548d399452cf18961f4e7e7b6b63c819adef17d242d06acf8a",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T04:50:36.486Z"
+  },
+  "mike666wq.alma-console@0.13.0": {
+    "commit": "abf0c7e88a6e180c4e83742d55ae0890aa06ea08",
+    "contentHash": "97e6ce86b721d874b252f8dac1f50e6eae07d28218c137ee231359d5383fdf79",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T05:23:29.571Z"
   },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
@@ -7121,6 +7133,12 @@
     "repoId": 1462702976,
     "firstSeen": "2026-11-18T17:55:27.417Z"
   },
+  "phs0901.diff-viewer@0.1.0": {
+    "commit": "bc2f7d0fb91c3b021936336162d56c026638568d",
+    "contentHash": "4065ae8df95f52ce380f159f1d1cf04ff4ed417f3a28acd1e2db60e530ba7a90",
+    "repoId": 1480264113,
+    "firstSeen": "2026-12-02T05:23:29.571Z"
+  },
   "pidack.trace-viewer@0.1.1": {
     "commit": "d4f8f5429e871c6e86ad4982d18b19e999092d74",
     "contentHash": "e8ca91f63c76d8f8510da83f7b67d4ad9a20d3f46813fb7d16c28630e06a0253",
@@ -7912,6 +7930,12 @@
     "contentHash": "990ddc9b051d9523322dae1468f1d137ac3f019f152a1dfa5cd0d019d633aa22",
     "repoId": 1446721393,
     "firstSeen": "2026-11-22T09:16:38.770Z"
+  },
+  "satangbudsai.git-control@0.13.0": {
+    "commit": "3d35b53dfdd387078b2601748cab7877ba3dfcd4",
+    "contentHash": "3df9e431d645352299c302ee1ab8ab5ec2eedc48b8b5e565ed3cbe8191c01e73",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-02T05:23:29.571Z"
   },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
