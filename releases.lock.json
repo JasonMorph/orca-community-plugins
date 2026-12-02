@@ -797,6 +797,12 @@
     "repoId": 1472904996,
     "firstSeen": "2026-11-26T09:18:51.967Z"
   },
+  "aorz.prism-ricochet@1.0.0": {
+    "commit": "63fb9539783ce1e7b1353ca80e600e7a675c768f",
+    "contentHash": "93f8e60009bd03a498fae868881a4a919d8bbb7687cc688e16ca5c5637cbd29f",
+    "repoId": 1480471982,
+    "firstSeen": "2026-12-02T09:08:03.626Z"
+  },
   "aoyamashou.workflowy-sidebar@0.1.1": {
     "commit": "7d4fe2d1978dfeb21f0f76096eab7e889094829c",
     "contentHash": "8417ceb954098a3606b65df200b4bf8c52096ea59ba4e3cddbae9e634fc8182c",
@@ -5944,6 +5950,12 @@
     "contentHash": "911d6dc39ee13c172ac15d453f46bb8f091dedc30fca4376595732cca5c38bc2",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T08:47:59.057Z"
+  },
+  "mike666wq.alma-console@0.28.0": {
+    "commit": "aca3518cda7c8b4fedfcc57a7712c615be3b581b",
+    "contentHash": "6c049b67a4869b39d6817b900fd5a2b537ff68d2e3ff4b82dc9996f992f71ddf",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T09:08:03.626Z"
   },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",

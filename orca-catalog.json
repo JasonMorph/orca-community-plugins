@@ -5747,6 +5747,68 @@
       ]
     },
     {
+      "id": "aorz.prism-ricochet",
+      "ownerId": 6347990,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/aOrz/orca-prism-ricochet.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Original optical physics roguelite ricochet game for the Orca sidebar. Aim glowing photons through geometric prisms, build synergies, and pause anytime.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "63fb9539783ce1e7b1353ca80e600e7a675c768f",
+          "contentHash": "93f8e60009bd03a498fae868881a4a919d8bbb7687cc688e16ca5c5637cbd29f",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.274",
+          "name": "Prism Ricochet",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Prism Ricochet"
+            },
+            {
+              "kind": "commands",
+              "name": "Prism Ricochet: Open Sidebar"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/aorz.prism-ricochet/1c3e483dfde7101d.png",
+              "alt": "Prism Ricochet optical physics roguelite sidebar game for Orca",
+              "sha256": "1c3e483dfde7101d451bfbdf84a3b3bd75e34d33df4eb9760803ad1dff6b5b88",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/aorz.prism-ricochet/c147f28593553b3b.png",
+              "alt": "Prism Ricochet icon",
+              "sha256": "c147f28593553b3bdac044655bb547a182ebc59fe9defa7053863b20e055586f",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/aorz.prism-ricochet/240584b71aa9612c.png",
+                "alt": "Prism Ricochet running in the Orca sidebar with starter cores and live photon ricochet gameplay",
+                "sha256": "240584b71aa9612cc2184c81a482c9f3696a63ed8c65bf598e9ba84d8709da73",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/aOrz/orca-prism-ricochet",
+          "updatedAt": "2026-12-02T08:57:12Z"
+        }
+      ]
+    },
+    {
       "id": "aoyamashou.workflowy-sidebar",
       "ownerId": 88479502,
       "source": {
@@ -12660,8 +12722,8 @@
       "ownerId": 6385430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/chiduk/orca-canvas.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/chiduk/orca-canvas/1.0.0"
       },
       "description": "See your projects as avatars on a free-form canvas: drag, group, and watch what each agent is doing.",
       "categories": [
@@ -53148,7 +53210,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.27.0",
+        "ref": "v0.28.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53157,6 +53219,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.28.0",
+          "commit": "aca3518cda7c8b4fedfcc57a7712c615be3b581b",
+          "contentHash": "6c049b67a4869b39d6817b900fd5a2b537ff68d2e3ff4b82dc9996f992f71ddf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T17:00:47+08:00"
+        },
         {
           "version": "0.27.0",
           "commit": "6de877133ea07a56f8ceee2419607d0bb2b1cc41",
@@ -53356,56 +53468,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T15:18:25+08:00"
-        },
-        {
-          "version": "0.16.0",
-          "commit": "df85a38cf4b598f5a5d40c9fa7520584d99ad057",
-          "contentHash": "127bf9ef7b8cab6bf388015a0ebf2f8b314d78292b265602dd1c97f959fa9b3e",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T14:43:08+08:00"
         }
       ]
     },
@@ -96524,8 +96586,8 @@
       "ownerId": 36582414,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Zeiion/orca-pigeon.git",
-        "ref": "v0.0.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zeiion/orca-pigeon/0.0.2"
       },
       "description": "A LAN messenger and agent inbox for Orca. Invite a teammate to chat peer-to-peer, or send a task over HTTP and follow its receipt while a person, bot or agent handles it.",
       "categories": [
