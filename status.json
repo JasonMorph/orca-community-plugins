@@ -1544,12 +1544,9 @@
     },
     "ebbop/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/ebbop/orca-italiano/1.4.285",
+      "ref": "v1.4.287",
       "plugins": [
         "ebbop.italiano"
-      ],
-      "notes": [
-        "contributes.languagePacks \"it\" (locales/it.json): 2 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -3774,7 +3771,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.40.0",
+      "ref": "v0.41.0",
       "plugins": [
         "mike666wq.alma-console"
       ]

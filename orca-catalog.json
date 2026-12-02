@@ -22918,14 +22918,47 @@
       "ownerId": 205441686,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ebbop/orca-italiano/1.4.285"
+        "url": "https://github.com/Ebbop/orca-italiano.git",
+        "ref": "v1.4.287"
       },
-      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.902 testi su 23.902 (100%), allineato a Orca 1.4.285. Pacchetto della community, non ufficiale.",
+      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.959 testi su 23.959 (100%), allineato a Orca 1.4.287. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.287",
+          "commit": "4a28c3a87c95302f3cc34a1145ec7e6da7e8a2e4",
+          "contentHash": "0d1b115fbc95d233b0985a2131176f8bbee7cffe06ac200e345410521c27e66e",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
+              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
+              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
+              "width": 3200,
+              "height": 2000
+            },
+            "icon": {
+              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
+              "alt": "Italiano icon",
+              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Ebbop/orca-italiano",
+          "updatedAt": "2026-12-02T18:04:55+01:00"
+        },
         {
           "version": "1.4.285",
           "commit": "2811bf448c210a1f5e2555dc334b1de9073fa927",
@@ -23057,39 +23090,6 @@
           "license": "MIT",
           "repository": "https://github.com/Ebbop/orca-italiano",
           "updatedAt": "2026-11-27T17:09:26+01:00"
-        },
-        {
-          "version": "1.4.279",
-          "commit": "e4bc4c0f969fc9f9b5781cc9a710053d0268fc24",
-          "contentHash": "b2a03f9a69f89b4e50c802855c8ecfc52edcc1717b0d9b1c02f58773b41a13a0",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-11-27T11:44:34+01:00"
         }
       ]
     },
@@ -53231,8 +53231,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.40.0",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.41.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53241,6 +53241,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.41.0",
+          "commit": "a3b286c914ea05ea6ab8d06165637428a09431a4",
+          "contentHash": "ce72caabd94ebfd0bc82a017614e618873c013f28612d85ee2d43db522699de1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T01:17:46+08:00"
+        },
         {
           "version": "0.40.0",
           "commit": "53be042e03c80f18cfa9058f3d01073e65d993c6",
@@ -53440,56 +53490,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T22:04:17+08:00"
-        },
-        {
-          "version": "0.36.1",
-          "commit": "bc5f705f0868eb904b4c4c248ac06b07ef679576",
-          "contentHash": "c6faf8a2db816cb9503155a9fbb3e9a12c3c659166c41a3c4e512f52ee56f4b0",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T21:18:04+08:00"
         }
       ]
     },

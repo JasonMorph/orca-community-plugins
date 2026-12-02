@@ -2861,6 +2861,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-01T21:22:04.564Z"
   },
+  "ebbop.italiano@1.4.287": {
+    "commit": "4a28c3a87c95302f3cc34a1145ec7e6da7e8a2e4",
+    "contentHash": "0d1b115fbc95d233b0985a2131176f8bbee7cffe06ac200e345410521c27e66e",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-02T17:21:29.550Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -6172,6 +6178,12 @@
     "contentHash": "e9ecb5c2f33a62ea5dc7194a7261d9564edac5259606ab43a8a6c723859473d2",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T16:25:24.857Z"
+  },
+  "mike666wq.alma-console@0.41.0": {
+    "commit": "a3b286c914ea05ea6ab8d06165637428a09431a4",
+    "contentHash": "ce72caabd94ebfd0bc82a017614e618873c013f28612d85ee2d43db522699de1",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T17:21:29.550Z"
   },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
