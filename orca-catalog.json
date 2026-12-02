@@ -51250,8 +51250,8 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/matteoeusebi/orca-italiano.git",
-        "ref": "v1.4.286"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.286"
       },
       "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.286. Pacchetto della community, non ufficiale.",
       "categories": [
@@ -53004,7 +53004,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.18.0",
+        "ref": "v0.20.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53013,6 +53013,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.20.0",
+          "commit": "019dff3049420a5f329173ec57f04ff018256eea",
+          "contentHash": "2bd9951dff9bc7cff4adaa4afdb1bca685cb85cd6529ff7361162d8f9420673d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T15:49:55+08:00"
+        },
         {
           "version": "0.18.0",
           "commit": "f246056d3e87ea37c8b064be7e53858960f8aef5",
@@ -53212,56 +53262,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T13:45:12+08:00"
-        },
-        {
-          "version": "0.13.0",
-          "commit": "abf0c7e88a6e180c4e83742d55ae0890aa06ea08",
-          "contentHash": "97e6ce86b721d874b252f8dac1f50e6eae07d28218c137ee231359d5383fdf79",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T13:17:09+08:00"
         }
       ]
     },
@@ -92482,8 +92482,8 @@
       "ownerId": 9441891,
       "source": {
         "kind": "git",
-        "url": "https://github.com/WuJiahu/antigravity-swarm-hive.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/wujiahu/antigravity-swarm-hive/0.1.0"
       },
       "description": "Read-only pixel-art honeycomb visualizer for Google Antigravity Swarms and subagent runs in Orca: animated Hive stage, thread overview, message board, SVG graph with time-travel replay, GIF export, and live member transcript drawer.",
       "categories": [
@@ -96307,8 +96307,8 @@
       "ownerId": 44523182,
       "source": {
         "kind": "git",
-        "url": "https://github.com/zb4608656/orca-session-enhance.git",
-        "ref": "v0.2.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zb4608656/orca-session-enhance/0.2.2"
       },
       "description": "按项目整理会话，在本机和已配对服务器之间同步项目、接续对话。",
       "categories": [
@@ -96372,6 +96372,87 @@
           "license": "MIT",
           "repository": "https://github.com/zb4608656/orca-session-enhance",
           "updatedAt": "2026-12-02T09:46:50+08:00"
+        }
+      ]
+    },
+    {
+      "id": "zeiion.pigeon",
+      "ownerId": 36582414,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Zeiion/orca-pigeon.git",
+        "ref": "v0.0.1"
+      },
+      "description": "A LAN messenger and agent inbox for Orca. Invite a teammate to chat peer-to-peer, or send a task over HTTP and follow its receipt while a person, bot or agent handles it.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.0.1",
+          "commit": "2804b2938944c108d0d763f766477a4d28ae48a9",
+          "contentHash": "1d4c5d0f3eb42803d74abb267e4bf718ad09de76eab61e90097a44aca2287b7b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.283",
+          "name": "Pigeon",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pigeon"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Pigeon"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:launch",
+            "workspace:write",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
+              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
+              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
+              "alt": "Pigeon icon",
+              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/zeiion.pigeon/c5f92b93b2601c3d.png",
+                "alt": "A Pigeon conversation showing messages and replies between two colleagues.",
+                "sha256": "c5f92b93b2601c3d18b3a3a187375e5206db749736655fd633f81e493d0949e9",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/ed7ca21af5ea837e.png",
+                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
+                "sha256": "ed7ca21af5ea837ef650a92e3d75ea2af1d387ffbb6198297199f3b646c8e2a1",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/6f95ca5ae3399dcc.png",
+                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
+                "sha256": "6f95ca5ae3399dccaa013965a44a826237f2e1722252efaa50aebf246f1252bd",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Zeiion/orca-pigeon",
+          "updatedAt": "2026-12-02T15:32:08+08:00"
         }
       ]
     },
