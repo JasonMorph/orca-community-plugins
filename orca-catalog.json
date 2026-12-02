@@ -5751,8 +5751,8 @@
       "ownerId": 6347990,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aOrz/orca-prism-ricochet.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aorz/orca-prism-ricochet/1.0.0"
       },
       "description": "Original optical physics roguelite ricochet game for the Orca sidebar. Aim glowing photons through geometric prisms, build synergies, and pause anytime.",
       "categories": [
@@ -53210,7 +53210,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.28.0",
+        "ref": "v0.31.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53219,6 +53219,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.31.0",
+          "commit": "20fca7bb6b0d6c1257a37fc4334ab199d14b4944",
+          "contentHash": "b6b9327b766295cf3f1e40aee8de45cd01fd117e60311b806a0d9d8d842141ac",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T17:22:39+08:00"
+        },
         {
           "version": "0.28.0",
           "commit": "aca3518cda7c8b4fedfcc57a7712c615be3b581b",
@@ -53418,56 +53468,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T15:49:55+08:00"
-        },
-        {
-          "version": "0.18.0",
-          "commit": "f246056d3e87ea37c8b064be7e53858960f8aef5",
-          "contentHash": "294a13ef062261cd8d42845c0aee3e698c5b326f3008b198bbf488a543c542e9",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T15:18:25+08:00"
         }
       ]
     },
