@@ -851,6 +851,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-02T11:23:14.643Z"
   },
+  "aprilvkuo.bot-projects-board@0.2.0": {
+    "commit": "ac8c3bd5834f1b411cae30b3c02656dcc8d28c3f",
+    "contentHash": "025289bc76bbbee41efcf28356e0b0a061ea5ee7da0ec520364026614dc6fa74",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-02T11:46:21.687Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -3388,6 +3394,12 @@
     "contentHash": "b8f9bf5ff3271fe74f8ada5fe9ebf67e68a4f9a0f993c7dc2cbbab2f39d8e0a5",
     "repoId": 1476184864,
     "firstSeen": "2026-12-01T14:22:18.180Z"
+  },
+  "fbqweasd.antigravity-usage@0.8.1": {
+    "commit": "456e66347a40bed22ddb69d982af259c5473c763",
+    "contentHash": "347854ce2acdd6998742da3dc43e3364e29e31fd609eb1866dad9723b4bf2d13",
+    "repoId": 1476184864,
+    "firstSeen": "2026-12-02T11:46:21.687Z"
   },
   "feifeifeimoon.neo-brutalism@1.0.0": {
     "commit": "c504db1878ac0b35921b4283793ccd34cb01a44c",
@@ -6005,6 +6017,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T11:23:14.643Z"
   },
+  "mike666wq.alma-console@0.32.1": {
+    "commit": "910885b91301ad960615fe558580a6fae96d9a5e",
+    "contentHash": "9c2644fb7c578fa74f55dd8e9dc510f4e9693bb947f24e6f60e8cd9b1c62ed56",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T11:46:21.687Z"
+  },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
     "contentHash": "b35044267b951972abe5ca874d6bb8e3ee464845d6cca8b504bbc3d24426ee7b",
@@ -6070,6 +6088,12 @@
     "contentHash": "4d32fb6a9dd4d1f4c82c2f270d088fcb097ef1f1ffbf187ea13e21d7c2e486bb",
     "repoId": 1446885777,
     "firstSeen": "2026-12-02T10:47:08.365Z"
+  },
+  "miragon.bpmn-modeler@0.8.0": {
+    "commit": "8b22f3cafd2776f093dd5e9fdeaa51a97c9e71e5",
+    "contentHash": "7041e6d12a4b767144cf6c7e988d9059f093f1ac998b0777c98f0f0e23e9abac",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-02T11:46:21.687Z"
   },
   "miragon.business-model-canvas-modeler@0.1.0": {
     "commit": "a48ac12512a8e1919b48f680559a838dd51c6348",
@@ -10768,6 +10792,12 @@
     "contentHash": "73dd5258e838f0488b1f432ba12ef801fb4781d168ee367b6a65de2c84a65a8a",
     "repoId": 1480369227,
     "firstSeen": "2026-12-02T10:47:08.365Z"
+  },
+  "zeiion.pigeon@0.0.9": {
+    "commit": "c449382689748dd835e71755bc782a08ce2e8d2d",
+    "contentHash": "fa88bfd8d587ae044d024409b512a15de3e789b59890ae7f695d2955f42e0c3c",
+    "repoId": 1480369227,
+    "firstSeen": "2026-12-02T11:46:21.687Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",
