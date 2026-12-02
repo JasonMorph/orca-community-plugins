@@ -211,7 +211,7 @@
         "alexander-64.agent-pipeline"
       ],
       "update": {
-        "ref": "v0.4.0",
+        "ref": "v0.5.0",
         "reasons": [
           {
             "category": "under-review",
@@ -2407,6 +2407,13 @@
         "hds-vdomingos.github-explorer"
       ]
     },
+    "heartinsert/topology-dispatch": {
+      "state": "listed",
+      "ref": "v0.1.3",
+      "plugins": [
+        "heartinsert.topology-dispatch"
+      ]
+    },
     "heath0xff/stillwater": {
       "state": "listed",
       "ref": "refs/tags/heath0xff/stillwater/1.1.0",
@@ -2496,13 +2503,10 @@
       ]
     },
     "hijiri-sec/microsandbox-workspaces": {
-      "state": "rejected",
-      "ref": null,
-      "reasons": [
-        {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
-        }
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "hijiri-sec.microsandbox-workspaces"
       ]
     },
     "hilbana/orca-plugin": {
@@ -3771,7 +3775,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.44.0",
+      "ref": "v0.46.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4285,7 +4289,7 @@
     },
     "patrickschababerle/orca-plugins": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/patrickschababerle/orca-plugins/0.1.0",
       "plugins": [
         "patrickschababerle.workflow-progress"
       ]
@@ -6310,7 +6314,7 @@
     },
     "yyxxd/orca-theme-onyx": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/yyxxd/orca-theme-onyx/0.1.0",
       "plugins": [
         "yyxxd.onyx"
       ]

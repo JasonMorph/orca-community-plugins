@@ -36186,6 +36186,49 @@
       ]
     },
     {
+      "id": "heartinsert.topology-dispatch",
+      "ownerId": 16183829,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/heartInsert/topology-dispatch.git",
+        "ref": "v0.1.3"
+      },
+      "description": "Visualize task-card dependencies, dispatch queues, and execution slots from local snapshots.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "a1b2070ae11f3f9b7769c68b94464d4fb4ea8bd2",
+          "contentHash": "b3e73b735baa049ba381a3867a35a9c8b3d40d27c53a67fec03725e700e02611",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.246",
+          "name": "Topology Dispatch",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Topology Dispatch"
+            }
+          ],
+          "images": {
+            "screenshots": [
+              {
+                "path": "assets/heartinsert.topology-dispatch/3a21de233da53722.png",
+                "alt": "从左到右的合成任务依赖图，已展开 Windows 验收节点的详情",
+                "sha256": "3a21de233da53722be5c43978c86ad31f469d36d960f13cbdfbab4f0084d159d",
+                "width": 1280,
+                "height": 860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/heartInsert/topology-dispatch",
+          "updatedAt": "2026-12-03T03:01:46+08:00"
+        }
+      ]
+    },
+    {
       "id": "heath0xff.stillwater",
       "ownerId": 35548666,
       "source": {
@@ -36446,6 +36489,54 @@
           "license": "GPL-3.0-only",
           "repository": "https://github.com/heyfey/vaporview-orca",
           "updatedAt": "2026-11-16T03:48:01-05:00"
+        }
+      ]
+    },
+    {
+      "id": "hijiri-sec.microsandbox-workspaces",
+      "ownerId": 251079815,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hijiri-sec/microsandbox-workspaces.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Run each Orca workspace in its own microsandbox microVM: own kernel, own Docker Engine, deny-by-default network. No Docker needed on the host.",
+      "categories": [
+        "vm-recipes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "efcb086ae4da21ed55c20d897ba88d054e564978",
+          "contentHash": "426345a096fde633d60a851b506a068e5e399cf08d535793512bece45378a13e",
+          "execution": "declarative",
+          "minimumOrca": "1.4.246",
+          "name": "microsandbox workspaces",
+          "contributes": [
+            {
+              "kind": "vmRecipes",
+              "name": "recipes/microsandbox.json"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hijiri-sec.microsandbox-workspaces/33d02976a22b7ef0.webp",
+              "alt": "microsandbox workspaces: isolated, local, own kernel. Three microVM cubes, each in its own glass shell, on a shared host platform.",
+              "sha256": "33d02976a22b7ef0f044caac0c695a0a2d4108ecfc74c945e4485dd6e0e55570",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hijiri-sec.microsandbox-workspaces/92a6deaa40e50492.png",
+              "alt": "microsandbox workspaces icon",
+              "sha256": "92a6deaa40e504925bc0d12a601c101e99d5a2489fdf07ac4fe5687e98e0c32f",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hijiri-sec/microsandbox-workspaces",
+          "updatedAt": "2026-12-02T20:18:07+01:00"
         }
       ]
     },
@@ -53259,8 +53350,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.44.0",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.46.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53269,6 +53360,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.46.0",
+          "commit": "06f1618ccc08d2a5f16b0f7a9e54fdcd1c5c18a2",
+          "contentHash": "2a1784a2d0058c067c7f63a77e9c936ed54818d8c494b02d54cdb68c09252b26",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T03:21:03+08:00"
+        },
         {
           "version": "0.44.0",
           "commit": "1aba382e96c27486b1f4cdc103812f247cc31936",
@@ -53468,56 +53609,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T00:01:28+08:00"
-        },
-        {
-          "version": "0.39.0",
-          "commit": "9838b67c902a7a9969107ca5396bb551b1dafe87",
-          "contentHash": "636c689e9fe0b463b60f3a7b568b5fe9468cea1fe75f82a15af2b63b6ba3b702",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T23:26:06+08:00"
         }
       ]
     },
@@ -62447,8 +62538,8 @@
       "ownerId": 60884971,
       "source": {
         "kind": "git",
-        "url": "https://github.com/patrickschababerle/orca-plugins.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/patrickschababerle/orca-plugins/0.1.0"
       },
       "description": "Fortschritt laufender Claude-Code-Workflows nach Tasks statt Agent-Aufrufen: Phasen, Laufzeit, Restzeit, Modelle, Tokens, Mitlesen einzelner Agents und Sprung in die Session.",
       "categories": [
@@ -95849,8 +95940,8 @@
       "ownerId": 62706229,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yyxxd/orca-theme-onyx.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yyxxd/orca-theme-onyx/0.1.0"
       },
       "description": "A dark and light app theme suite for Orca: Obsidian, Ember, Crystal and Alabaster.",
       "categories": [
