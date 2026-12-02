@@ -3647,6 +3647,12 @@
     "repoId": 1480282801,
     "firstSeen": "2026-12-02T14:24:20.770Z"
   },
+  "ghoulghoulgo.muse-chat@0.4.18": {
+    "commit": "20730f9473ab30dda418a7e6b79c627645c5263e",
+    "contentHash": "cf79d0f13dd0757d60c84c4085bcf0035be4eba763b77955d5b11c9a1a6412a6",
+    "repoId": 1480282801,
+    "firstSeen": "2026-12-02T14:48:47.272Z"
+  },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
     "contentHash": "ae08c40b9952f5a719ee5a555c444d3a18eb57af4b1d9d7f5fe009237ea7b263",
@@ -4012,6 +4018,12 @@
     "contentHash": "62ef4c8c4ca7fba26dda39d734ca80695a16447c2c29cebe1f21a6d54f6bc0a7",
     "repoId": 1480711506,
     "firstSeen": "2026-12-02T12:54:42.605Z"
+  },
+  "guilhermehs2.bot-spend-tracker@0.7.0": {
+    "commit": "20b84a0e68dde6bb348d6af598050300bce86d16",
+    "contentHash": "71889708b751a2bd31d692b80527b3d7f02bedfa67248d281617cfb135ae5812",
+    "repoId": 1480711506,
+    "firstSeen": "2026-12-02T14:48:47.272Z"
   },
   "guillebe.inbox@0.1.0": {
     "commit": "4a2d6c25d8918a580d0d293551e64d74cc3fa663",
@@ -5333,6 +5345,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-12-01T14:45:53.983Z"
   },
+  "lazy9sascha.p-999k@0.3.4": {
+    "commit": "d79de8da497ef91de32b87cfa573aa10ffac151b",
+    "contentHash": "92a11d4c257dd2717f17a8b43109dd4a3ad95e461789747f66a8565c97bced6a",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-02T14:48:47.272Z"
+  },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",
     "contentHash": "ad39432b62b1eb7a49d346b59c53c0c0685d9c1cdd87c3c22b6b45a6762861c6",
@@ -6418,6 +6436,12 @@
     "contentHash": "740d509c451f1e7a752334379550dbf7f9d25fc15025b1450acbff603654ba39",
     "repoId": 1472009063,
     "firstSeen": "2026-11-30T11:43:10.991Z"
+  },
+  "moilolon.notes@0.4.1": {
+    "commit": "7c56c09b7a0df974ca4bd8ab3725bf4d242ee5e8",
+    "contentHash": "077692b038081455f70e90dfcfe50e1afe319516e1f1b0efb6fc0b836ca27f8a",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-02T14:48:47.272Z"
   },
   "moilolon.sfcc-tools@0.4.3": {
     "commit": "1f75063eb0c338db072560226f4c8ad46b553710",

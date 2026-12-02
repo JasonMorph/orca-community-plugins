@@ -6260,8 +6260,8 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
-        "ref": "v0.4.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.1"
       },
       "description": "Right-sidebar dashboard that follows the active Orca bot, discovers and takes over both Orca-managed and external (agy/claude/codex) sessions, and supports auto/manual session classification, group-by views, and structured JSON analysis export.",
       "categories": [
@@ -20580,6 +20580,307 @@
       ]
     },
     {
+      "id": "dohaidang.living-ascii-themes",
+      "ownerId": 41058561,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dohaidang/orca-theme-plugin/1.6.8"
+      },
+      "description": "20 animated ASCII wallpapers (15 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.6.8",
+          "commit": "73cb46c206aae13f27f7bacac9415985f978e2ba",
+          "contentHash": "12e434a5d0a7fa1e7968d3a22c386f37975bc3e9111f8a4e57ab120ff2194af6",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "ASCII Themes",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Sunburst"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Sunburst (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Sunburst (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cloud Drift"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cloud Drift (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cloud Drift (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Honu Lagoon"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Honu Lagoon (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Honu Lagoon (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Koi Pond"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Koi Pond (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Koi Pond (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Jellyfish"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Jellyfish (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Jellyfish (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Paper Boats"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Paper Boats (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Paper Boats (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Fireflies"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Fireflies (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Fireflies (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Moonlit"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Moonlit (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Moonlit (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Aurora"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Aurora (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Aurora (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Neon City"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Neon City (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Neon City (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Rainy Window"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Rainy Window (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Rainy Window (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Reef"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Reef (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Reef (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Snowfall Cabin"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Snowfall Cabin (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Snowfall Cabin (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cherry Blossom"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cherry Blossom (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cherry Blossom (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Việt Nam"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Việt Nam (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Việt Nam (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Night Train"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Night Train (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Night Train (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Windmill Meadow"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Windmill Meadow (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Windmill Meadow (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Zen Garden"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Zen Garden (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Zen Garden (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Hot Air Balloons"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Hot Air Balloons (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Hot Air Balloons (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Lemon Café"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Lemon Café (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Lemon Café (light sidebar)"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "ASCII · Paper Boats"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "ASCII · Coral Sunburst"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "ASCII · Cloud Drift"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "ASCII · Fireflies"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dohaidang.living-ascii-themes/1558d2c84ef478a1.png",
+              "alt": "ASCII Themes: an Orca window with a turtle wallpaper beside the title, above a row of the fifteen pixel-art designs",
+              "sha256": "1558d2c84ef478a1979f5a97a3a676a5f20df19e0136da74dcc3bb828c5904dc",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
+              "alt": "ASCII Themes icon",
+              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/dohaidang/orca-theme-plugin",
+          "updatedAt": "2026-11-21T16:48:56+07:00"
+        }
+      ]
+    },
+    {
       "id": "dohaidang.vietnamese",
       "ownerId": 41058561,
       "source": {
@@ -31244,13 +31545,72 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ghoulghoulgo/orca-muse-chat.git",
-        "ref": "v0.4.17"
+        "ref": "v0.4.18"
       },
       "description": "Chat with Muse, your personal agent, from Orca's sidebar — with live presence (connected + what Muse is doing) and two-way sync with the main chat.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.18",
+          "commit": "20730f9473ab30dda418a7e6b79c627645c5263e",
+          "contentHash": "cf79d0f13dd0757d60c84c4085bcf0035be4eba763b77955d5b11c9a1a6412a6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Muse Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Muse"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ghoulghoulgo.muse-chat/309b65c0dcf593e4.png",
+              "alt": "Muse Chat panel in Orca's sidebar showing a conversation with a link card and option buttons",
+              "sha256": "309b65c0dcf593e468ea45d70d362233efd0f44d7857169aa1bb563c1eee0534",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ghoulghoulgo.muse-chat/bca0fbf3ba3c0a05.png",
+              "alt": "Muse Chat icon",
+              "sha256": "bca0fbf3ba3c0a05cedc2c6bbc974fa953f5970fbe321e2129b49c84b3be72a0",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/f40b7afc521b0b9d.png",
+                "alt": "The Muse Chat panel: live presence and quota in the header, a conversation with a link card and option buttons",
+                "sha256": "f40b7afc521b0b9d4766bbc5f232d078da2c5b8866573095be17684f2aaa3839",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/0c6d4da92147560a.png",
+                "alt": "Reading a local file inline in the panel, expanded with the View content button",
+                "sha256": "0c6d4da92147560ae3231ff50105aac56f500f0bbadfb9d1859b171a5b9c17eb",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/ghoulghoulgo.muse-chat/b6aa42d477a714b8.png",
+                "alt": "Muse Chat docked in the right sidebar of an Orca window, next to the editor and terminal",
+                "sha256": "b6aa42d477a714b887548883516688144d334715c5dc06b0249e5ee923531fe7",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-muse-chat",
+          "updatedAt": "2026-12-02T22:42:36+08:00"
+        },
         {
           "version": "0.4.17",
           "commit": "b0262d420e5556e65c2efe9d693fabb09efc6d10",
@@ -33609,14 +33969,75 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/guilhermehs2/bot-metrics/0.5.0"
+        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
+        "ref": "v0.7.0"
       },
-      "description": "Cost, time and results of your Orca bots and agents per week or month. Exact cost for Claude Code; token-based estimates for other agents.",
+      "description": "Cost, time and results of your Orca bots per week or month, where the money goes, and savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.7.0",
+          "commit": "20b84a0e68dde6bb348d6af598050300bce86d16",
+          "contentHash": "71889708b751a2bd31d692b80527b3d7f02bedfa67248d281617cfb135ae5812",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Bot Spend Tracker",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Spend Tracker"
+            }
+          ],
+          "capabilities": [
+            "history:read",
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/fdf34626ee7a1cb2.png",
+              "alt": "Bot Spend Tracker panels showing cost, Claude Code cache tokens and decisions of demo bots",
+              "sha256": "fdf34626ee7a1cb2079f37f594a871554372dcc26bc5aed8d599a450db932c0d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/4ce56ad61eab7c52.png",
+              "alt": "Bot Spend Tracker icon",
+              "sha256": "4ce56ad61eab7c52f0558ae3b2c2bacdf0f6ad91654551891d96a7de60c6ace3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/72ccbee7941bf52e.png",
+                "alt": "Bot Spend Tracker panel: one bot's week: cost, empty runs and rejections by reason",
+                "sha256": "72ccbee7941bf52ebceb250319497010858e414a3ec838a5dca1a1861502678b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/a5c1bf35d4d35a82.png",
+                "alt": "Bot Spend Tracker panel: every tracked bot in one week, with cost per decision",
+                "sha256": "a5c1bf35d4d35a82b82cdb012d0f7ba7455b6cce26d9e6857257f93ea3f304d5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/0ecf3d260ce07c06.png",
+                "alt": "Bot Spend Tracker panel: monthly summary",
+                "sha256": "0ecf3d260ce07c06ed533157738ed09907c9431956182b9e3c22380e76b9ef96",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-12-02T11:12:29-03:00",
+          "license": "MIT",
+          "repository": "https://github.com/GuilhermeHS2/bot-metrics"
+        },
         {
           "version": "0.5.0",
           "commit": "3c73893a6aaadc7252b41ea42071efd9d2c66ad1",
@@ -46501,8 +46922,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.3",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.4",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -46510,6 +46931,52 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.4",
+          "commit": "d79de8da497ef91de32b87cfa573aa10ffac151b",
+          "contentHash": "92a11d4c257dd2717f17a8b43109dd4a3ad95e461789747f66a8565c97bced6a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-02T23:31:35+09:00"
+        },
         {
           "version": "0.3.3",
           "commit": "10281d254bdb03ac2b3601c339847b2f9a88472c",
@@ -46643,27 +47110,6 @@
           "license": "MIT",
           "repository": "https://github.com/lazy9sascha/p-999k",
           "updatedAt": "2026-11-30T09:15:14+09:00"
-        },
-        {
-          "version": "0.2.5",
-          "commit": "ff7ee53feb71ee814b7af4130f3c1e96329bf3c2",
-          "contentHash": "7f2251d7348475efbfefdabecfcd4db9de4ce9bd73767cd3a49ef49c578da467",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-11-30T08:23:58+09:00"
         }
       ]
     },
@@ -52552,8 +52998,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.37.1",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.37.1",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53652,14 +54098,50 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.3.1"
+        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
+        "ref": "v0.4.1"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.1",
+          "commit": "7c56c09b7a0df974ca4bd8ab3725bf4d242ee5e8",
+          "contentHash": "077692b038081455f70e90dfcfe50e1afe319516e1f1b0efb6fc0b836ca27f8a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Obsidian Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Obsidian"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/moilolon.notes/11fb2c4a096df931.png",
+              "alt": "The plugin name beside a sidebar panel showing a note with its tags, colored section bands, an image and the notes that link to it",
+              "sha256": "11fb2c4a096df9311a0f1a089ac25269f3d0bfda89bfd4360d436c771ddf878c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/moilolon.notes/8aae2eeb9c970605.png",
+              "alt": "Obsidian Notes icon",
+              "sha256": "8aae2eeb9c9706057f644c62d0255168ed2c04d96a16461c594114e10bb0bced",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "updatedAt": "2026-12-02T14:47:42+01:00",
+          "license": "MIT",
+          "repository": "https://github.com/moilolon/orca-obsidian-notes"
+        },
         {
           "version": "0.3.1",
           "commit": "e16bb9797f5b2ddfefa529582e4a7eff4630ba5f",

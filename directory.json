@@ -940,6 +940,11 @@
       "stats": null
     },
     {
+      "id": "dohaidang.living-ascii-themes",
+      "stars": 3,
+      "stats": null
+    },
+    {
       "id": "dohaidang.vietnamese",
       "stars": 0,
       "stats": null
@@ -1382,7 +1387,7 @@
     },
     {
       "id": "guilhermehs2.bot-spend-tracker",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -2114,7 +2119,7 @@
     },
     {
       "id": "moilolon.notes",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -3265,7 +3270,7 @@
     },
     {
       "id": "wujiahu.antigravity-swarm-hive",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
