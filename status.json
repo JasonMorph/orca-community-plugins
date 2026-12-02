@@ -3812,7 +3812,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.57.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.57.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4521,7 +4521,7 @@
     },
     "prakashmaheshwaran/scheduled-scripts": {
       "state": "rejected",
-      "ref": "v0.3.1",
+      "ref": "v0.4.0",
       "reasons": [
         {
           "category": "licence",
