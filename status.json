@@ -2449,7 +2449,16 @@
       "ref": "refs/tags/hseunghwan/orca-coordinator-board/0.10.2",
       "plugins": [
         "hseunghwan.coordinator-board"
-      ]
+      ],
+      "update": {
+        "ref": "v0.11.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "hsnils/orca-github-notifications": {
       "state": "listed",
@@ -2764,7 +2773,7 @@
     },
     "jiangwanyutao/orca-claude-theme": {
       "state": "listed",
-      "ref": "v1.5.2",
+      "ref": "refs/tags/jiangwanyutao/orca-claude-theme/1.5.2",
       "plugins": [
         "jiangwanyutao.claude-theme"
       ],
@@ -5158,18 +5167,11 @@
     },
     "sokpisethnhoeun/agent-flow": {
       "state": "rejected",
-      "ref": "v0.2.0",
-      "reasons": [],
-      "plugins": [
+      "ref": "v0.2.1",
+      "reasons": [
         {
-          "path": "plugin",
-          "id": "agent-flow",
-          "reasons": [
-            {
-              "category": "under-review",
-              "detail": "code, size"
-            }
-          ]
+          "category": "under-review",
+          "detail": "code, size"
         }
       ]
     },
@@ -5432,7 +5434,7 @@
     },
     "thinkjson/orca-dashboard": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/thinkjson/orca-dashboard/0.1.2",
       "plugins": [
         "thinkjson.worktree-dashboard"
       ]
