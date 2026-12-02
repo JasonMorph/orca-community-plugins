@@ -665,6 +665,12 @@
     "repoId": 1477301641,
     "firstSeen": "2026-11-30T18:43:43.147Z"
   },
+  "ancletoceo.ancleto-sdd@0.1.2": {
+    "commit": "bef1333c0d5c9b65ec639e2c47046810a84d404a",
+    "contentHash": "ccb41871f1da742c482175d84249f39a173598755f294039ecba4d195c7f4b9f",
+    "repoId": 1477301641,
+    "firstSeen": "2026-12-02T23:45:45.130Z"
+  },
   "and3r817.codegraph@0.1.0": {
     "commit": "ff9f90472043736cc608bfaad365fb6ec9e84167",
     "contentHash": "fb375700a98c1ae8cd489082c956473da765636da4b12cfc91a23e416522e8a5",
@@ -3706,6 +3712,12 @@
     "contentHash": "80834ecdbf34ca4cd255c5acf326aa2c47199da9c94aa45fb488da8502493ee9",
     "repoId": 1480282801,
     "firstSeen": "2026-12-02T15:48:01.159Z"
+  },
+  "ghoulghoulgo.muse-chat@0.4.21": {
+    "commit": "3d55c69e0df5834afb3bb9ac581f44f70c7c7396",
+    "contentHash": "904761f335a581377e31832b28bf962da845c8dcfd089cd8c7ff7e6f0a8b4d6e",
+    "repoId": 1480282801,
+    "firstSeen": "2026-12-02T23:45:45.130Z"
   },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
