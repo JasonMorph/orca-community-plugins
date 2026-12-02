@@ -33248,8 +33248,8 @@
       "ownerId": 319692094,
       "source": {
         "kind": "git",
-        "url": "https://github.com/gook-lab/orca-agent-scheduler.git",
-        "ref": "v0.14.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/gook-lab/orca-agent-scheduler/0.14.1"
       },
       "description": "Sends a prompt to a Claude Code, Codex or Gemini CLI terminal in Orca at set times — every day, on weekdays, on picked days or dates, or every N minutes. It waits until the terminal is idle, can ask a command first whether to send, fills in the last run's result, sends through the Orca CLI, and reco",
       "categories": [
@@ -52772,8 +52772,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.10.0",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.11.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -52782,6 +52782,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.11.0",
+          "commit": "98ef8f397a6805322cb9b5228c84516b29566142",
+          "contentHash": "413b674e897527548d399452cf18961f4e7e7b6b63c819adef17d242d06acf8a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T12:30:01+08:00"
+        },
         {
           "version": "0.10.0",
           "commit": "e649c3205d6f10a3f05ffcc995018da6b4d1c684",
@@ -52981,56 +53031,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T01:12:07+08:00"
-        },
-        {
-          "version": "0.5.0",
-          "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
-          "contentHash": "b35044267b951972abe5ca874d6bb8e3ee464845d6cca8b504bbc3d24426ee7b",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T00:48:21+08:00"
         }
       ]
     },
@@ -58545,8 +58545,8 @@
       "ownerId": 55199882,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.2.1"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call. Reads Claude Code and Codex transcripts on this machine; sends nothing anywhere.",
       "categories": [

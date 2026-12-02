@@ -2140,7 +2140,7 @@
     },
     "gook-lab/orca-agent-scheduler": {
       "state": "listed",
-      "ref": "v0.14.1",
+      "ref": "refs/tags/gook-lab/orca-agent-scheduler/0.14.1",
       "plugins": [
         "gook-lab.agent-scheduler"
       ]
@@ -3402,6 +3402,24 @@
         "manomilano.mascots"
       ]
     },
+    "manzoliw/orca.koplugin": {
+      "state": "rejected",
+      "ref": "v2.2.0",
+      "reasons": [
+        {
+          "category": "no-manifest",
+          "detail": "no readable orca-plugin.json at the release"
+        },
+        {
+          "category": "no-manifest",
+          "detail": "no orca-plugin.json or orca-catalog.json"
+        },
+        {
+          "category": "binary-files",
+          "detail": "bundles binary files (orca.koplugin/fonts/DejaVuSansMono.ttf, orca.koplugin/lib/libtweetnacl.so)"
+        }
+      ]
+    },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
       "ref": "v0.3.3",
@@ -3623,7 +3641,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.10.0",
+      "ref": "v0.11.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3975,7 +3993,7 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.2.1",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
       ]
