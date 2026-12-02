@@ -3184,14 +3184,31 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.284"
+        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
+        "ref": "v1.4.286"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.286",
+          "commit": "15c2ca64908083615227d48332e575d8255223a2",
+          "contentHash": "96ace8dd73c9dcf4374bf2cb522899b83d1c1eb6a4dd78bc5e5f27e9c6717497",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "繁體中文（台灣）完整修補",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "zh-Hant"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ainlee/Orca_zh-Hant",
+          "updatedAt": "2026-12-02T10:12:56+08:00"
+        },
         {
           "version": "1.4.284",
           "commit": "7be4dae6b6b257b5bbf5c515498e7f7b0d248647",
@@ -23316,8 +23333,8 @@
       "ownerId": 389949,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dustywusty/yak-orca.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dustywusty/yak-orca/0.4.0"
       },
       "description": "Read tasks and follow conversations on your Yak board from the workspace sidebar.",
       "categories": [
@@ -52248,8 +52265,8 @@
       "ownerId": 3293883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mel0day/agent-auto-recover/1.3.0"
+        "url": "https://github.com/Mel0day/agent-auto-recover.git",
+        "ref": "v1.3.1"
       },
       "description": "Zero-polling automatic recovery for stalled AI coding sessions: detects API disconnects and false-positive safety filter blocks across Gemini, Kimi, Claude, GLM, DeepSeek, and Codex, retries with escalating neutral prompts, restarts once with a fresh context, then hands off down your fallback model ",
       "categories": [
@@ -52258,6 +52275,65 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.3.1",
+          "commit": "0eb80ffdcd85bc7f7344f62e717f9a3bfe6365e3",
+          "contentHash": "193bbb2bc84e7ed5687af51b6fb1570d16fbade267e19a01597b3ff262001cd3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Auto-Recover",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Auto-Recover"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Toggle Enabled"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Show Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Reset All Circuit Breakers"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Auto-Recover: Hand Off Latest Session to Next Model"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Auto-Recover"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "workspace:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/mel0day.agent-auto-recover/e000193593d04db0.png",
+              "alt": "Agent Auto-Recover icon",
+              "sha256": "e000193593d04db07a6994cdb44fbdfb32dfe94f077d73c285e082784e63eed4",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Mel0day/agent-auto-recover",
+          "updatedAt": "2026-12-01T21:18:32-05:00"
+        },
         {
           "version": "1.3.0",
           "commit": "28411660abeb39bd995e501f32ad73a40f470b1e",
@@ -95522,8 +95598,8 @@
       "ownerId": 44523182,
       "source": {
         "kind": "git",
-        "url": "https://github.com/zb4608656/orca-session-enhance.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zb4608656/orca-session-enhance/0.2.1"
       },
       "description": "按项目整理会话，在本机和已配对服务器之间同步项目、接续对话。",
       "categories": [

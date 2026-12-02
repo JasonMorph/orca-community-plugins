@@ -455,6 +455,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-01T04:25:29.788Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.286": {
+    "commit": "15c2ca64908083615227d48332e575d8255223a2",
+    "contentHash": "96ace8dd73c9dcf4374bf2cb522899b83d1c1eb6a4dd78bc5e5f27e9c6717497",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-02T02:31:17.210Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -5788,6 +5794,12 @@
     "contentHash": "9cde8b414b71ead875a2799b96e300048273cb234cafbaebfbdeed3692140019",
     "repoId": 1479216196,
     "firstSeen": "2026-12-01T14:45:53.983Z"
+  },
+  "mel0day.agent-auto-recover@1.3.1": {
+    "commit": "0eb80ffdcd85bc7f7344f62e717f9a3bfe6365e3",
+    "contentHash": "193bbb2bc84e7ed5687af51b6fb1570d16fbade267e19a01597b3ff262001cd3",
+    "repoId": 1479216196,
+    "firstSeen": "2026-12-02T02:31:17.210Z"
   },
   "michelvelzr.ork-dbclient@0.1.0": {
     "commit": "0e7ce33aea23bc4bbfd742960a7e369361ea3a12",
