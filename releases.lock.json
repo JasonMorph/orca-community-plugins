@@ -4391,6 +4391,12 @@
     "repoId": 1480971037,
     "firstSeen": "2026-12-02T16:25:24.857Z"
   },
+  "houdunwang.droid-usage@0.2.1": {
+    "commit": "2f435c688cf607c4da6a3ac315aba8b75375a24a",
+    "contentHash": "224c497ea2844bdc38c9ecf6d113917c892b9579d78f97506d3077541740afe7",
+    "repoId": 1480971037,
+    "firstSeen": "2026-12-02T17:45:30.205Z"
+  },
   "hseunghwan.coordinator-board@0.10.2": {
     "commit": "f3d66107458cfa311bc03b450ed6129c7d4ec530",
     "contentHash": "0ea5c9c0f29d84700b5eb468d24f11d5e7dd451c085fb2d3101c84b86d634690",
@@ -6185,6 +6191,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T17:21:29.550Z"
   },
+  "mike666wq.alma-console@0.42.0": {
+    "commit": "e82fc8109d6ed9d72fe3cb7e8811610d50ab11f9",
+    "contentHash": "dd44156235990d084f9279bb6030f799eb514b9d5490a0f85a3bf7d486c2fe28",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T17:45:30.205Z"
+  },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
     "contentHash": "b35044267b951972abe5ca874d6bb8e3ee464845d6cca8b504bbc3d24426ee7b",
@@ -7924,6 +7936,12 @@
     "contentHash": "621d50e3ee4465ea43e87ff7adae155be236bd99cc5cc90d351156b8fe5d8ac5",
     "repoId": 1474683181,
     "firstSeen": "2026-11-30T22:43:27.879Z"
+  },
+  "rickyking.agent-tasks@0.9.0": {
+    "commit": "7d8351dc6fd5cf7ee47c8dc9bbdd975d9345982b",
+    "contentHash": "27ec8c3aebde378225952e1eb65f89f6d0612c95f638eff79e19bdc36ee64aae",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-02T17:45:30.205Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",
