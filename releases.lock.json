@@ -2687,6 +2687,12 @@
     "repoId": 1478602966,
     "firstSeen": "2026-12-01T07:51:26.972Z"
   },
+  "dustywusty.yak@0.4.0": {
+    "commit": "ac85923bf88426722e7c0b649f01548be50fcaa6",
+    "contentHash": "689f2e2308696007ceb9de2e0d431e084d09df5cc0aff13f28fca58530fce250",
+    "repoId": 1478602966,
+    "firstSeen": "2026-12-02T01:54:49.383Z"
+  },
   "dwenking.commit-file-tree@0.1.2": {
     "commit": "0b6c27486da863e797a338b53f802c42f70a0d00",
     "contentHash": "08b6ffd23501f03b8255c2320b30622454ea35af708283d75342bac6d13bba76",
@@ -10450,6 +10456,12 @@
     "contentHash": "7e0daad4065ae4c589492b69d6db6d21704b39cfa5253494c23086ae864d6a85",
     "repoId": 1454613664,
     "firstSeen": "2026-11-11T23:39:41.127Z"
+  },
+  "zb4608656.session-organizer@0.2.1": {
+    "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",
+    "contentHash": "b8f668d4f5b4db1ba9a1ab419876019c7d58336d2f0c0e89a17aa668e69b8b64",
+    "repoId": 1480050998,
+    "firstSeen": "2026-12-02T01:54:49.383Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",

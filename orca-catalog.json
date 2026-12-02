@@ -18953,8 +18953,8 @@
       "ownerId": 11753339,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/devdog-lab/antigravity_usage_plugin/0.1.0"
       },
       "description": "Unofficial macOS plugin that shows Antigravity CLI quota usage in Orca.",
       "categories": [
@@ -23316,14 +23316,36 @@
       "ownerId": 389949,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dustywusty/yak-orca/0.3.0"
+        "url": "https://github.com/dustywusty/yak-orca.git",
+        "ref": "v0.4.0"
       },
       "description": "Read tasks and follow conversations on your Yak board from the workspace sidebar.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "ac85923bf88426722e7c0b649f01548be50fcaa6",
+          "contentHash": "689f2e2308696007ceb9de2e0d431e084d09df5cc0aff13f28fca58530fce250",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.281",
+          "name": "Yak",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Yak"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "license": "Apache-2.0",
+          "repository": "https://github.com/dustywusty/yak-orca",
+          "updatedAt": "2026-12-01T17:53:36-08:00"
+        },
         {
           "version": "0.3.0",
           "commit": "583041a52e9fb50c7c67a1b1bc8daf6ccef969f1",
@@ -34893,8 +34915,8 @@
       "ownerId": 125417294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Hadisd/markdown-colorize.git",
-        "ref": "v1.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hadisd/markdown-colorize/1.4.0"
       },
       "description": "A colorful, editable view for Markdown and MDX files: colored headings, code, math, diagrams, images, badges and an outline. Click a block to edit it.",
       "categories": [],
@@ -95492,6 +95514,50 @@
           "license": "MIT",
           "repository": "https://github.com/yuribodo/neon-horizon",
           "updatedAt": "2026-11-11T20:39:45-03:00"
+        }
+      ]
+    },
+    {
+      "id": "zb4608656.session-organizer",
+      "ownerId": 44523182,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/zb4608656/orca-session-enhance.git",
+        "ref": "v0.2.1"
+      },
+      "description": "按项目整理会话，在本机和已配对服务器之间同步项目、接续对话。",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",
+          "contentHash": "b8f668d4f5b4db1ba9a1ab419876019c7d58336d2f0c0e89a17aa668e69b8b64",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Session Enhance for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "orca-session-enhance"
+            },
+            {
+              "kind": "panels",
+              "name": "项目排序"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "history:read",
+            "agent:read",
+            "storage:own",
+            "workspace:write",
+            "agent:launch"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/zb4608656/orca-session-enhance",
+          "updatedAt": "2026-12-02T09:46:50+08:00"
         }
       ]
     },
