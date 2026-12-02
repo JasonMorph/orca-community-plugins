@@ -6299,6 +6299,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T21:47:11.244Z"
   },
+  "mike666wq.alma-console@0.57.0": {
+    "commit": "29997312369f2a4a84cc7019363c9d63fde7dc73",
+    "contentHash": "09d6d86d7947850d57a2cae107d36dd390e9ee4b853c3329e1194c58b9a2530b",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T22:21:36.208Z"
+  },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
     "contentHash": "bd802cd2d538755a59f2a63d732bb80f92c655ab587fc392060d384e4c65571f",
