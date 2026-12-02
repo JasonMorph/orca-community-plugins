@@ -683,6 +683,12 @@
     "repoId": 1478578028,
     "firstSeen": "2026-12-01T22:44:29.303Z"
   },
+  "andypeters.changes-and-pr-sidebar@0.4.0": {
+    "commit": "b35973404f2c495f75c270bcb9d2095b7174b6d5",
+    "contentHash": "190b5c39f8e52f73e3946a05b3e4d316425c55da9a51572f8e1a6b4a91f47ad7",
+    "repoId": 1478578028,
+    "firstSeen": "2026-12-02T21:23:10.439Z"
+  },
   "angelcrown24.traffic-light@0.1.0": {
     "commit": "afee6ee4a7e4d8b87a0013275c27cc0909c61cb2",
     "contentHash": "be7985c5cb173630e84e39752962c7409f54e46a3c4fe2253f0efe2cb6209598",
@@ -6269,6 +6275,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T20:45:41.300Z"
   },
+  "mike666wq.alma-console@0.54.0": {
+    "commit": "15db78cafd588e08735c7d1dd5d1a5599794c363",
+    "contentHash": "f21d30acec8d3d019dc389fd094f7d422a33fbf6d20d933808ed74915d73d773",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T21:23:10.439Z"
+  },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
     "contentHash": "bd802cd2d538755a59f2a63d732bb80f92c655ab587fc392060d384e4c65571f",
@@ -8033,6 +8045,12 @@
     "repoId": 1474683181,
     "firstSeen": "2026-12-02T20:45:41.300Z"
   },
+  "rickyking.agent-tasks@0.9.3": {
+    "commit": "550265aba9969b437d294ec37ca268722a4e9b94",
+    "contentHash": "4c74fd989e86beba93b2a570cb63ca5a7da80d40dce41a0364ff0782d10824ea",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-02T21:23:10.439Z"
+  },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",
     "contentHash": "f553a02e5819ea6560dee024e109b95e0e98b530cd56f192b5fcbb829ce7bbe8",
@@ -9161,6 +9179,12 @@
     "repoId": 1471523796,
     "firstSeen": "2026-12-01T05:24:12.188Z"
   },
+  "sleet1k.quota-panel@1.4.0": {
+    "commit": "54320e966004fe5be1b4c6ba235a34a7512c81ca",
+    "contentHash": "fc4b80238ed951f58e153eb6079b46a1b76cdcf50dcbd9784c4911e775d59472",
+    "repoId": 1471523796,
+    "firstSeen": "2026-12-02T21:23:10.439Z"
+  },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
     "contentHash": "d62f265adb4f8d18b7cba38cd48377e3b1f60a89040e3ef20fdf7d26323645ec",
@@ -10168,6 +10192,12 @@
     "contentHash": "71f98b2e04d711f45c3916a6504afb61a73114c3c9d54910cf62802cb5b83306",
     "repoId": 1467371231,
     "firstSeen": "2026-11-22T11:42:26.139Z"
+  },
+  "vann-dev.indonesian@0.11.0": {
+    "commit": "73278b006380a08723da2bbbfa4d2200f2e2c014",
+    "contentHash": "b9882253315f2cda8b33649e2ea725c15a5a194c9c804b41ac40094180166908",
+    "repoId": 1467371231,
+    "firstSeen": "2026-12-02T21:23:10.439Z"
   },
   "vann-dev.indonesian@0.2.0": {
     "commit": "36687cd0b0e9350417d293537b7ba113507c1e83",

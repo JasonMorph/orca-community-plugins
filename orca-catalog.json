@@ -9,8 +9,8 @@
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/0xskars/todo-kanso.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/0xskars/todo-kanso/0.2.0"
       },
       "description": "To-do list and kanban board for Orca, with projects, labels, priorities, markdown notes and tasks you can hand to your coding agents.",
       "categories": [
@@ -5062,8 +5062,8 @@
       "ownerId": 5821,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/andypeters/orca-changes-and-pr/0.3.0"
+        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
+        "ref": "v0.4.0"
       },
       "description": "Git changes and GitHub pull requests for local and remote workspaces in one Orca sidebar tab.",
       "categories": [
@@ -5072,6 +5072,71 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "b35973404f2c495f75c270bcb9d2095b7174b6d5",
+          "contentHash": "190b5c39f8e52f73e3946a05b3e4d316425c55da9a51572f8e1a6b4a91f47ad7",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.282",
+          "name": "Changes and PR",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Changes and PR"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Changes and PR"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+G",
+              "detail": "changes-and-pr.open"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "terminal:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/andypeters.changes-and-pr-sidebar/a76f7632246e0ed2.png",
+              "alt": "Changes and PR for Orca, with the compact workspace header and pull request overview.",
+              "sha256": "a76f7632246e0ed22f6a21be46f73a077a8a58e50bcf182711c1a27a8ade3983",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/166edbe5c380a212.png",
+                "alt": "The Local tab showing changed files, branch commits, and an inline diff.",
+                "sha256": "166edbe5c380a2123001a622c8aa0c344713cfe848be883aa1707595637893c8",
+                "width": 1440,
+                "height": 2010
+              },
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/d00b2179b6487fdf.png",
+                "alt": "The Remote tab showing workspace name controls, the pull request card, and collapsed sections for checks, description, comments, and commits.",
+                "sha256": "d00b2179b6487fdf462c99a0953055273aac45090acc50ed244602d8b1343aa8",
+                "width": 1440,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/andypeters/orca-changes-and-pr",
+          "updatedAt": "2026-12-02T14:12:01-07:00"
+        },
         {
           "version": "0.3.0",
           "commit": "41db05a254b94c3e49b3d89eca6a390d8ac612b3",
@@ -21771,8 +21836,8 @@
       "ownerId": 5439830,
       "source": {
         "kind": "git",
-        "url": "https://github.com/drecchia/orca-telegram-bridge.git",
-        "ref": "v0.17.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/drecchia/orca-telegram-bridge/0.17.3"
       },
       "description": "Chat with your Orca bots from Telegram, on any device: one Telegram bot per Orca bot, access lists and roles, groups, voice messages, files both ways and an audit trail. No server or webhook.",
       "categories": [
@@ -53703,7 +53768,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.51.0",
+        "ref": "v0.54.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53712,6 +53777,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.54.0",
+          "commit": "15db78cafd588e08735c7d1dd5d1a5599794c363",
+          "contentHash": "f21d30acec8d3d019dc389fd094f7d422a33fbf6d20d933808ed74915d73d773",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T05:23:41+08:00"
+        },
         {
           "version": "0.51.0",
           "commit": "8bfd809b4f833c9ad6baddcb7e68331b0b1afc21",
@@ -53911,56 +54026,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T03:21:03+08:00"
-        },
-        {
-          "version": "0.44.0",
-          "commit": "1aba382e96c27486b1f4cdc103812f247cc31936",
-          "contentHash": "1a94f7a45868bb804be32406ff062074908fbf5f001be8c81703aec70e44a5fd",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T02:27:43+08:00"
         }
       ]
     },
@@ -68023,7 +68088,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v0.9.2"
+        "ref": "v0.9.3"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -68032,6 +68097,132 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.9.3",
+          "commit": "550265aba9969b437d294ec37ca268722a4e9b94",
+          "contentHash": "4c74fd989e86beba93b2a570cb63ca5a7da80d40dce41a0364ff0782d10824ea",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/aefa54a2cd37b9d9.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "aefa54a2cd37b9d94a2bc8d2964d12d2be7f17c42a4d314c7f97df8d5f6e1914",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/66921993635e26ff.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "66921993635e26ff31bf5fa2688a798c799344826603c5173c98c4a0d3d23b79",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/2dfd2d5d155e76c0.png",
+                "alt": "Triage with AI review: changes as before → after with reasons; Accept, Edit, Skip, Done, Delete, each with its key; one row edited by keys.",
+                "sha256": "2dfd2d5d155e76c02ff6bad6cd4c65d0fb5e0a2ee4610fb251df4ac5e20e0d81",
+                "width": 1280,
+                "height": 1180
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/c3ba70d4487f1009.png",
+                "alt": "The board's To Do column offering the closed review's waiting rows: Review (5 waiting).",
+                "sha256": "c3ba70d4487f10098a7bd82a77a5b356c54484320e35c847b7be143feccea4ff",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/0401ca3e1756dc1a.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "0401ca3e1756dc1a1d9d37297b589086f63898b75d47088fd9255a457916769c",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-02T13:40:12-07:00"
+        },
         {
           "version": "0.9.2",
           "commit": "cb01476dd43fb2e561f13d66ddb5f7a4fe3e05e5",
@@ -68514,125 +68705,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-11-30T14:48:58-07:00"
-        },
-        {
-          "version": "0.7.1",
-          "commit": "0b232b4ce9a1524fd09e989a294541675b40a566",
-          "contentHash": "2d2d47ae1fb0ba9be7a7d65c262773128d7eab63f898260f3e7e52c96746d1c6",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/2c3aa650f3dedb2c.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "2c3aa650f3dedb2cd870e8e009d1654c58f73a43910076bee131e8ba1cdb64a9",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/99af4077c5696f71.png",
-                "alt": "The list in a dark theme with a task open in the details pane: status, due, priority, project, tags, checklist and notes.",
-                "sha256": "99af4077c5696f716771aaabbc55188d51fe0d4ee685ce78d6e89eb25b1d5a49",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/c9f5fad69041f7ca.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "c9f5fad69041f7ca5e0a0583c2d8dce0d20af39b70b6188627954196d1782723",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/b2d5087817fc1f6d.png",
-                "alt": "The board in a dark theme.",
-                "sha256": "b2d5087817fc1f6d7c76c88900e5405b580de4538304da0f6288cbc92abdff82",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-11-28T21:03:11-07:00"
         }
       ]
     },
@@ -79260,14 +79332,86 @@
       "ownerId": 171479338,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/sleet1k/orca-quota-panel/1.3.1"
+        "url": "https://github.com/sleet1k/orca-quota-panel.git",
+        "ref": "v1.4.0"
       },
-      "description": "Track OpenRouter free-tier RPD & live RPM pace plus paid USD balance, runway, and 30-day model analytics in Orca's sidebar. Works standalone (EN/RU/ZH).",
+      "description": "Track OpenRouter free-tier RPD & live RPM pace plus paid USD balance, runway, and 30m–30d model analytics in Orca's sidebar and status bar. Works standalone (EN/RU/ZH).",
       "categories": [
-        "panels"
+        "panels",
+        "commands"
       ],
       "releases": [
+        {
+          "version": "1.4.0",
+          "commit": "54320e966004fe5be1b4c6ba235a34a7512c81ca",
+          "contentHash": "fc4b80238ed951f58e153eb6079b46a1b76cdcf50dcbd9784c4911e775d59472",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Quota Panel",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quota Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Quota Panel: Open Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Quota Panel: Refresh Quota"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "OR …"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/sleet1k.quota-panel/e3f22ceff408c064.png",
+              "alt": "Quota Panel for Orca showing OpenRouter free-tier RPD & live RPM pace, paid USD balance & runway, and 30-day model analytics",
+              "sha256": "e3f22ceff408c064bcfa9c2c84d0e3358669bf1c7415f4f8db2922294e96e014",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/sleet1k.quota-panel/63f977314754041e.png",
+              "alt": "Quota Panel icon",
+              "sha256": "63f977314754041e3eaad63ed1ed8f169cc90c6dc5beed8407241d555da5458b",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/sleet1k.quota-panel/9f9a73b72b45e24a.png",
+                "alt": "OpenRouter Quota panel in English showing remaining requests, usage statistics, and skill targets",
+                "sha256": "9f9a73b72b45e24a4fb5e6f68d9515b80cd1e30de58d06eb77e601c8b8271e6e",
+                "width": 1280,
+                "height": 1480
+              },
+              {
+                "path": "assets/sleet1k.quota-panel/08bd7ab6a4cdeed4.png",
+                "alt": "OpenRouter Quota panel in Russian showing remaining requests, usage statistics, and skill targets",
+                "sha256": "08bd7ab6a4cdeed4cb79ced036d9a56d9ab58eec216114b7e9cd03f1a01fab90",
+                "width": 1280,
+                "height": 1480
+              },
+              {
+                "path": "assets/sleet1k.quota-panel/6fd20a65f8f4a0bd.png",
+                "alt": "OpenRouter Quota panel in Chinese showing remaining requests, usage statistics, and skill targets",
+                "sha256": "6fd20a65f8f4a0bdb066d8dab6e4a0b4a2f3dfa92e68658616d14ef5da31bf39",
+                "width": 1280,
+                "height": 1480
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/sleet1k/orca-quota-panel",
+          "updatedAt": "2026-12-03T02:00:11+05:00"
+        },
         {
           "version": "1.3.1",
           "commit": "cbc63e5dfa5547cfa316eae7f49ad43f9393f95a",
@@ -88020,13 +88164,46 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Vann-Dev/orca-indonesian-plugin.git",
-        "ref": "v0.9.0"
+        "ref": "v0.11.0"
       },
       "description": "Antarmuka Orca dalam bahasa Indonesia.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "0.11.0",
+          "commit": "73278b006380a08723da2bbbfa4d2200f2e2c014",
+          "contentHash": "b9882253315f2cda8b33649e2ea725c15a5a194c9c804b41ac40094180166908",
+          "execution": "data",
+          "minimumOrca": "1.4.269",
+          "name": "Bahasa Indonesia",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "id"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/vann-dev.indonesian/d4e54ae1f6401c8a.png",
+              "alt": "Jendela bergaya Orca dengan pengaturan tampilan dalam bahasa Indonesia dan pilihan Bahasa Indonesia.",
+              "sha256": "d4e54ae1f6401c8a61669be4a02f26f61dfbddf2cc569104574304ddcd5c96d5",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/vann-dev.indonesian/4cb75d61253160b3.png",
+              "alt": "Bahasa Indonesia icon",
+              "sha256": "4cb75d61253160b3e8da0ea1df44fd9b9021b9dd140a1c0a2e797d9008fb805b",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Vann-Dev/orca-indonesian-plugin",
+          "updatedAt": "2026-12-03T03:49:25+07:00"
+        },
         {
           "version": "0.9.0",
           "commit": "3e5e9d3ed4caff3d1d6ac26fa378f614d7875fe8",

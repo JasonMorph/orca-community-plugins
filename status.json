@@ -3,7 +3,7 @@
   "repos": {
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/0xskars/todo-kanso/0.2.0",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -29,7 +29,16 @@
       "ref": "refs/tags/1am/orca-agent-deck/1.0.0",
       "plugins": [
         "1am.agent-deck"
-      ]
+      ],
+      "update": {
+        "ref": "v1.1.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "2589195970/jumplens": {
       "state": "listed",
@@ -396,7 +405,7 @@
     },
     "andypeters/orca-changes-and-pr": {
       "state": "listed",
-      "ref": "refs/tags/andypeters/orca-changes-and-pr/0.3.0",
+      "ref": "v0.4.0",
       "plugins": [
         "andypeters.changes-and-pr-sidebar"
       ]
@@ -1480,7 +1489,7 @@
     },
     "drecchia/orca-telegram-bridge": {
       "state": "listed",
-      "ref": "v0.17.3",
+      "ref": "refs/tags/drecchia/orca-telegram-bridge/0.17.3",
       "plugins": [
         "drecchia.telegram-bridge"
       ],
@@ -3402,6 +3411,16 @@
         ]
       }
     },
+    "lilykos/orcanvas": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "identity-hold",
+          "detail": "moved from Lilykos/orca-design (lilykos.design-canvas) to Lilykos/orcanvas (lilykos.orcanvas); new versions paused until a maintainer confirms the move in identity-moves.json"
+        }
+      ]
+    },
     "lindoo67/drawio-plugin": {
       "state": "listed",
       "ref": "refs/tags/lindoo67/drawio-plugin/0.1.9",
@@ -3802,7 +3821,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.51.0",
+      "ref": "v0.54.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4206,7 +4225,7 @@
     },
     "oah8-leh/oah": {
       "state": "rejected",
-      "ref": "v0.11.0",
+      "ref": "v0.12.1",
       "reasons": [
         {
           "category": "identity-hold",
@@ -4673,7 +4692,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v0.9.2",
+      "ref": "v0.9.3",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -5273,7 +5292,7 @@
     },
     "sleet1k/orca-quota-panel": {
       "state": "listed",
-      "ref": "refs/tags/sleet1k/orca-quota-panel/1.3.1",
+      "ref": "v1.4.0",
       "plugins": [
         "sleet1k.quota-panel"
       ]
@@ -5864,12 +5883,9 @@
     },
     "vann-dev/orca-indonesian-plugin": {
       "state": "listed",
-      "ref": "v0.9.0",
+      "ref": "v0.11.0",
       "plugins": [
         "vann-dev.indonesian"
-      ],
-      "notes": [
-        "contributes.languagePacks \"id\" (locales/id.json): 3 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "vann-dev/orca-palenight-theme": {
