@@ -6260,8 +6260,8 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
-        "ref": "v0.4.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.2"
       },
       "description": "Right-sidebar dashboard that follows the active Orca bot, discovers and takes over both Orca-managed and external (agy/claude/codex) sessions, and supports auto/manual session classification, group-by views, and structured JSON analysis export.",
       "categories": [
@@ -31544,8 +31544,8 @@
       "ownerId": 45753560,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ghoulghoulgo/orca-muse-chat.git",
-        "ref": "v0.4.20"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ghoulghoulgo/orca-muse-chat/0.4.20"
       },
       "description": "Chat with Muse, your personal agent, from Orca's sidebar — with live presence (connected + what Muse is doing) and two-way sync with the main chat.",
       "categories": [
@@ -34224,8 +34224,8 @@
       "ownerId": 90138166,
       "source": {
         "kind": "git",
-        "url": "https://github.com/GurauR/orca-jira-day-report.git",
-        "ref": "v0.6.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/guraur/orca-jira-day-report/0.6.0"
       },
       "description": "Tracks which tickets you worked on from your Orca worktrees (git commits, focused workspace, agent activity) and shows them in a week calendar next to what is already logged, then posts them as worklogs, for Jira and Tempo.",
       "categories": [
@@ -37126,6 +37126,50 @@
           "license": "MIT",
           "repository": "https://github.com/HMDRAMS-DEV/orca-plugin-alias",
           "updatedAt": "2026-11-19T23:27:28-05:00"
+        }
+      ]
+    },
+    {
+      "id": "houdunwang.droid-usage",
+      "ownerId": 13848593,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/houdunwang/orca-droid-usage.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Track Factory Droid quota windows and reset times in the status bar.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "8191f3f18acb50a7a9f1fe611456ad02d41fbcb7",
+          "contentHash": "fa355cf7011314cc4cea99787649acfe95f417037c5cff2028f90789c40d7467",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Droid Usage for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Droid Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Droid Usage: Toggle quota details"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Droid …"
+            }
+          ],
+          "capabilities": [
+            "secrets:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/houdunwang/orca-droid-usage",
+          "updatedAt": "2026-12-03T00:25:20+08:00"
         }
       ]
     },
@@ -53188,7 +53232,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.39.0",
+        "ref": "v0.40.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53197,6 +53241,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.40.0",
+          "commit": "53be042e03c80f18cfa9058f3d01073e65d993c6",
+          "contentHash": "e9ecb5c2f33a62ea5dc7194a7261d9564edac5259606ab43a8a6c723859473d2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T00:01:28+08:00"
+        },
         {
           "version": "0.39.0",
           "commit": "9838b67c902a7a9969107ca5396bb551b1dafe87",
@@ -53396,56 +53490,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T21:18:04+08:00"
-        },
-        {
-          "version": "0.35.0",
-          "commit": "fca511e812f32a29f971540064568ecfd2a06c47",
-          "contentHash": "a663ace4ba457a178fce004e3d51c4b034a79b17c1d1c217081ff43683271109",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T20:40:20+08:00"
         }
       ]
     },
@@ -54381,14 +54425,50 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.1"
+        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
+        "ref": "v0.4.2"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.2",
+          "commit": "634a8dc54dea3557406f7bed10d182452db17d14",
+          "contentHash": "33df86f57805f62b41c9dbf37f3d9633de47a4a7edfb685159b29caf61c5263e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Obsidian Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Obsidian"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/moilolon.notes/11fb2c4a096df931.png",
+              "alt": "The plugin name beside a sidebar panel showing a note with its tags, colored section bands, an image and the notes that link to it",
+              "sha256": "11fb2c4a096df9311a0f1a089ac25269f3d0bfda89bfd4360d436c771ddf878c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/moilolon.notes/8aae2eeb9c970605.png",
+              "alt": "Obsidian Notes icon",
+              "sha256": "8aae2eeb9c9706057f644c62d0255168ed2c04d96a16461c594114e10bb0bced",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/moilolon/orca-obsidian-notes",
+          "updatedAt": "2026-12-02T17:12:46+01:00"
+        },
         {
           "version": "0.4.1",
           "commit": "7c56c09b7a0df974ca4bd8ab3725bf4d242ee5e8",

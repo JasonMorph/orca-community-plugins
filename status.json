@@ -517,7 +517,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "v0.4.2",
+      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.2",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -1785,7 +1785,7 @@
     },
     "etheranl/reviewdock": {
       "state": "rejected",
-      "ref": "v1.1.1",
+      "ref": "v1.1.2",
       "reasons": [
         {
           "category": "under-review",
@@ -2176,7 +2176,7 @@
     },
     "ghoulghoulgo/orca-muse-chat": {
       "state": "listed",
-      "ref": "v0.4.20",
+      "ref": "refs/tags/ghoulghoulgo/orca-muse-chat/0.4.20",
       "plugins": [
         "ghoulghoulgo.muse-chat"
       ],
@@ -2277,7 +2277,7 @@
     },
     "guraur/orca-jira-day-report": {
       "state": "listed",
-      "ref": "v0.6.0",
+      "ref": "refs/tags/guraur/orca-jira-day-report/0.6.0",
       "plugins": [
         "guraur.jira-day-report"
       ]
@@ -2544,6 +2544,13 @@
       ],
       "notes": [
         "engines.orca: must be at least >=1.4.259, because worker/main.ts calls host method \"terminal.close\", which needs Orca 1.4.259; or guard the call with orca.host.has('terminal.close')"
+      ]
+    },
+    "houdunwang/orca-droid-usage": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "houdunwang.droid-usage"
       ]
     },
     "houskii/orca-magpie-monitor": {
@@ -3767,7 +3774,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.39.0",
+      "ref": "v0.40.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3824,7 +3831,7 @@
     },
     "moilolon/orca-obsidian-notes": {
       "state": "listed",
-      "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.1",
+      "ref": "v0.4.2",
       "plugins": [
         "moilolon.notes"
       ]

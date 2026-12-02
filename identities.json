@@ -1610,6 +1610,12 @@
     "repository": "HMDRAMS-DEV/orca-plugin-alias",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "houdunwang.droid-usage": {
+    "repoId": 1480971037,
+    "ownerId": 13848593,
+    "repository": "houdunwang/orca-droid-usage",
+    "firstSeen": "2026-12-02T16:25:24.857Z"
+  },
   "hseunghwan.coordinator-board": {
     "repoId": 1471120733,
     "ownerId": 47944635,
