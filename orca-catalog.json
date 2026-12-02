@@ -5,6 +5,121 @@
   "owner": "stablyai",
   "plugins": [
     {
+      "id": "0xskars.todo-kanso",
+      "ownerId": 234813250,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/0xskars/todo-kanso.git",
+        "ref": "v0.1.0"
+      },
+      "description": "A to-do list and board for Orca.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
+          "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Kanso",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Kanso"
+            },
+            {
+              "kind": "commands",
+              "name": "Kanso: Toggle sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Kanso: Reload to-dos from files"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "To-dos board",
+              "detail": ".todos, To-dos"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open To-dos board",
+              "detail": ".todos"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "To-dos"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "history:read",
+            "settings:own",
+            "terminal:send"
+          ],
+          "fileTypes": [
+            "todos"
+          ],
+          "editorFileTypes": [
+            "todos"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/0xskars.todo-kanso/a1ad2839290de426.png",
+              "alt": "Kanso: a quiet to-do list, board and notes for Orca, over its board",
+              "sha256": "a1ad2839290de426adc5ea0405327341a58ab43e54e5379bc6f44164cc9d10e1",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/0xskars.todo-kanso/64fbb8df74badfff.png",
+                "alt": "The board with five status columns, projects, labels, priorities and addresses",
+                "sha256": "64fbb8df74badfff0091f7b69cb1cf140bb0ada1fe47b6b5968ef7b403920888",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/3feb4f4855545cee.png",
+                "alt": "The board with five status columns, projects, labels, priorities and addresses",
+                "sha256": "3feb4f4855545cee01b823c3684d8b21071f8415c2d8ea8be458137981e667fa",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/a883b75a560d1dba.png",
+                "alt": "The sidebar list with the notes pane, an open markdown note, and a to-do sent to a running agent",
+                "sha256": "a883b75a560d1dba57e3d7b04140881dadebc12b823209925afd5cc90eaf639c",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/69f063fb052a82d6.png",
+                "alt": "The sidebar list with the notes pane, an open markdown note, and a to-do sent to a running agent",
+                "sha256": "69f063fb052a82d6a749e620ca3254da517f3e3b1f018d4ad61dab1fc597e20a",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/0xskars/todo-kanso",
+          "updatedAt": "2026-12-03T02:34:08+07:00"
+        }
+      ]
+    },
+    {
       "id": "111e111.droid-usage",
       "ownerId": 127002122,
       "source": {
@@ -36190,8 +36305,8 @@
       "ownerId": 16183829,
       "source": {
         "kind": "git",
-        "url": "https://github.com/heartInsert/topology-dispatch.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/heartinsert/topology-dispatch/0.1.3"
       },
       "description": "Visualize task-card dependencies, dispatch queues, and execution slots from local snapshots.",
       "categories": [
@@ -36497,8 +36612,8 @@
       "ownerId": 251079815,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hijiri-sec/microsandbox-workspaces.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hijiri-sec/microsandbox-workspaces/0.1.1"
       },
       "description": "Run each Orca workspace in its own microsandbox microVM: own kernel, own Docker Engine, deny-by-default network. No Docker needed on the host.",
       "categories": [
@@ -53351,7 +53466,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.46.0",
+        "ref": "v0.48.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53360,6 +53475,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.48.0",
+          "commit": "a04e91d0ff44097879e59caa9a8426e8890ff1d9",
+          "contentHash": "6f5b5df3fb04689fe366a844935c0bd1914c712437b8e1fd947688399aa06dd4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T03:52:19+08:00"
+        },
         {
           "version": "0.46.0",
           "commit": "06f1618ccc08d2a5f16b0f7a9e54fdcd1c5c18a2",
@@ -53559,56 +53724,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T01:17:46+08:00"
-        },
-        {
-          "version": "0.40.0",
-          "commit": "53be042e03c80f18cfa9058f3d01073e65d993c6",
-          "contentHash": "e9ecb5c2f33a62ea5dc7194a7261d9564edac5259606ab43a8a6c723859473d2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T00:01:28+08:00"
         }
       ]
     },
