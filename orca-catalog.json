@@ -71110,6 +71110,89 @@
       ]
     },
     {
+      "id": "sanchman21.brain-rot-premium",
+      "ownerId": 61009643,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/sanchman21/orca-brain-rot-premium.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Read Substack in a side panel: free posts in a clean reader, a For You feed, Explore by category, the newsletters you follow, and a Saved list. Optional sign-in opens Substack in an Orca browser tab, reads only substack.com's session cookie from it through the orca CLI, and keeps that cookie in the ",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "0e3720c71e43ed458e270f2f9ed6d11849f25f6e",
+          "contentHash": "5baa82f8cf8a1f34a092c345c307771f4f97ad54b6dfd05b7ed543a5ca03c4ce",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Brain Rot Premium",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Brain Rot Premium"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/sanchman21.brain-rot-premium/13589af12271b0c4.png",
+              "alt": "Brain Rot Premium beside a For You feed and a post open in the reader",
+              "sha256": "13589af12271b0c46cf10b422a59f6d3720612918fb4ce7cb30998df52ea8a92",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/sanchman21.brain-rot-premium/b6aacbbf7c866a33.png",
+              "alt": "Brain Rot Premium icon",
+              "sha256": "b6aacbbf7c866a33f6e5f5d3da15ca679e4c8b173d3bd8c58e1c0263dd7585cd",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/sanchman21.brain-rot-premium/09c34c7f08763de7.png",
+                "alt": "The For You, Explore and Following tabs in the light theme, with posts from demo newsletters",
+                "sha256": "09c34c7f08763de78c7928cb9d66a746643bb303d6b65b3ad78fd980b318e864",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sanchman21.brain-rot-premium/e020d3d443d0a88a.png",
+                "alt": "A post in the reader, its comment thread, and the confirmation shown before a restack, in the dark theme",
+                "sha256": "e020d3d443d0a88a91063cf7c5e57c21a7155fe15a176d93cdcbd0fd1f35f316",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sanchman21.brain-rot-premium/46d2da11bb89622f.png",
+                "alt": "The Saved list, the settings menu and the Following list in the dark theme",
+                "sha256": "46d2da11bb89622fdfec57a574d4cdb9bf18a7705a1802b2667eb563609159fa",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/sanchman21.brain-rot-premium/6d819dc889ac79e5.png",
+                "alt": "Trending posts, Explore and the reader while signed out, in the light theme",
+                "sha256": "6d819dc889ac79e5c6952d075cc0ee9217b0bc9f2579d5d50e8d72e01a0c4245",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/sanchman21/orca-brain-rot-premium",
+          "updatedAt": "2026-12-02T10:27:27+10:30"
+        }
+      ]
+    },
+    {
       "id": "santiagocaprile.chat-board",
       "ownerId": 103329387,
       "source": {

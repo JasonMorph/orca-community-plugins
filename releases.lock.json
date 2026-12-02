@@ -7775,6 +7775,12 @@
     "repoId": 1453962022,
     "firstSeen": "2026-11-28T00:35:31.586Z"
   },
+  "sanchman21.brain-rot-premium@0.1.0": {
+    "commit": "0e3720c71e43ed458e270f2f9ed6d11849f25f6e",
+    "contentHash": "5baa82f8cf8a1f34a092c345c307771f4f97ad54b6dfd05b7ed543a5ca03c4ce",
+    "repoId": 1480018260,
+    "firstSeen": "2026-12-02T00:48:01.833Z"
+  },
   "santiagocaprile.chat-board@1.0.0": {
     "commit": "26ad11b817dc6433db915a9651635b080796e7f0",
     "contentHash": "e564bda424abf984390c1ffd3c3b9a48a4e629d02b792dd9b459355eaa2e9c23",

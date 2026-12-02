@@ -1282,6 +1282,16 @@
         "desk36hq.quotamax"
       ]
     },
+    "devdog-lab/antigravity_usage_plugin": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "devopsfortunato/orca-auto-compact": {
       "state": "listed",
       "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.1.0",
@@ -3554,6 +3564,16 @@
         }
       ]
     },
+    "mgj96/orca-claude-usage-miner": {
+      "state": "rejected",
+      "ref": "v1.0.1",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "mhkang25/orca-bot-bell": {
       "state": "rejected",
       "ref": "v0.4.0",
@@ -3706,6 +3726,16 @@
               "detail": "moved from Miragon/orca-modelers (miragon.business-model-canvas-modeler) to Miragon/orca-plugins (miragon.business-model-canvas-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
             }
           ]
+        }
+      ]
+    },
+    "mmusa-alacran/orca-context-watch": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
         }
       ]
     },
@@ -4724,6 +4754,13 @@
       "ref": "refs/tags/samfaina/orca-kickoff/0.7.0",
       "plugins": [
         "samfaina.kickoff"
+      ]
+    },
+    "sanchman21/orca-brain-rot-premium": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "sanchman21.brain-rot-premium"
       ]
     },
     "santiagocaprile/orca-chat-board": {
