@@ -2548,7 +2548,7 @@
     },
     "houdunwang/orca-droid-usage": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/houdunwang/orca-droid-usage/0.2.0",
       "plugins": [
         "houdunwang.droid-usage"
       ]
@@ -3774,7 +3774,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.40.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.40.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3831,7 +3831,7 @@
     },
     "moilolon/orca-obsidian-notes": {
       "state": "listed",
-      "ref": "v0.4.2",
+      "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.2",
       "plugins": [
         "moilolon.notes"
       ]
