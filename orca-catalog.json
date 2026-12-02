@@ -33248,8 +33248,8 @@
       "ownerId": 319692094,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/gook-lab/orca-agent-scheduler/0.14.0"
+        "url": "https://github.com/gook-lab/orca-agent-scheduler.git",
+        "ref": "v0.14.1"
       },
       "description": "Sends a prompt to a Claude Code, Codex or Gemini CLI terminal in Orca at set times — every day, on weekdays, on picked days or dates, or every N minutes. It waits until the terminal is idle, can ask a command first whether to send, fills in the last run's result, sends through the Orca CLI, and reco",
       "categories": [
@@ -33257,6 +33257,70 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.14.1",
+          "commit": "d1e2c5302556f2342961175295f44bc684f1547f",
+          "contentHash": "43169e907ba4faadea11c785d18e0d36aa54eb6048e6ea3515fdefa4d2d768de",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Scheduler",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Scheduler"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Schedules"
+            }
+          ],
+          "capabilities": [
+            "terminal:read",
+            "agent:read",
+            "workspace:read",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/gook-lab.agent-scheduler/ff8409bfb9b9a63c.png",
+              "alt": "Agent Scheduler: the Schedules tab with three schedules under their terminals — one done, one running, one waiting — beside the first page of the introduction",
+              "sha256": "ff8409bfb9b9a63ca9722be8faa5c073b7574102040e7ee5897853ccee2ad969",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/gook-lab.agent-scheduler/70a49c92c2d54f00.png",
+              "alt": "Agent Scheduler icon",
+              "sha256": "70a49c92c2d54f00cd386e32395bbe9dd47fb253779760fae8752ae801635420",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/gook-lab.agent-scheduler/743f2b0753e87f11.png",
+                "alt": "The Schedules tab with three schedules under their terminals: one done, one running, a third waiting to send while the agent works",
+                "sha256": "743f2b0753e87f1102c7ca4fd16fd683e5bc871ff67e8891915be90c7c24f5d7",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/gook-lab.agent-scheduler/c05cfd8b4c6ee170.png",
+                "alt": "The same Schedules tab with the panel in Korean",
+                "sha256": "c05cfd8b4c6ee170af0aab1b58e662ca5ef8909bc00b274e6ea14c7e1c0192f8",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/gook-lab/orca-agent-scheduler",
+          "updatedAt": "2026-12-02T13:06:57+09:00"
+        },
         {
           "version": "0.14.0",
           "commit": "d99e156fce86b85606a6c5523e7d1583ce03da0a",
@@ -33512,70 +33576,6 @@
           "license": "MIT",
           "repository": "https://github.com/gook-lab/orca-agent-scheduler",
           "updatedAt": "2026-11-18T13:35:06+09:00"
-        },
-        {
-          "version": "0.12.9",
-          "commit": "ea576ee02d6959c955de2e6e35146f91e46c58ee",
-          "contentHash": "f308d0986e22a843317374f1e24ebb2def2871b05d157f54c2648c53134b976b",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Agent Scheduler",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Scheduler"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Schedules"
-            }
-          ],
-          "capabilities": [
-            "terminal:read",
-            "agent:read",
-            "workspace:read",
-            "storage:own",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/gook-lab.agent-scheduler/bc31a525b4c2782e.png",
-              "alt": "Agent Scheduler: the Schedules tab with three schedules under their terminals — one done, one running, one waiting — beside the first page of the introduction",
-              "sha256": "bc31a525b4c2782eeae2acc7eda306637d183131567e39a9d0ab4d93c1ec75ea",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/gook-lab.agent-scheduler/70a49c92c2d54f00.png",
-              "alt": "Agent Scheduler icon",
-              "sha256": "70a49c92c2d54f00cd386e32395bbe9dd47fb253779760fae8752ae801635420",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/gook-lab.agent-scheduler/b8a94f39c1959f2a.png",
-                "alt": "The Schedules tab with three schedules under their terminals: one done, one running, a third waiting to send while the agent works",
-                "sha256": "b8a94f39c1959f2aa284de1ccb08fc93abb7ad8396dbc3bc7c0f1f157f8ed675",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/gook-lab.agent-scheduler/8cc902c6d32ae7e4.png",
-                "alt": "The same Schedules tab with the panel in Korean",
-                "sha256": "8cc902c6d32ae7e4fd242ba4ec66ab8112dca983255175cefee5c8734ad383ab",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/gook-lab/orca-agent-scheduler",
-          "updatedAt": "2026-11-18T11:19:24+09:00"
         }
       ]
     },
@@ -58545,14 +58545,80 @@
       "ownerId": 55199882,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.1.0"
+        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
+        "ref": "v0.2.1"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call. Reads Claude Code and Codex transcripts on this machine; sends nothing anywhere.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "c459098b5bf3644e57d7bc5a428ab1e5f7b5f10b",
+          "contentHash": "96963928e07f9f9e7dbf14c23640409f0bc56b3fa39b27e9826dc3831445b405",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Metrics",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Metrics"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ngoclinh93qt.bot-metrics/ba07d25710774532.jpg",
+              "alt": "Bot Metrics: a dark console showing 2.03B bot tokens in 7 days, 96% of them re-reading context, with a token timeline and a table of where the tokens went.",
+              "sha256": "ba07d25710774532e49125f70c55dd820eb4d054e4ff05e01db1695f83a44124",
+              "width": 1920,
+              "height": 1200
+            },
+            "screenshots": [
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/0601fea16197ad88.jpg",
+                "alt": "Usage view: tokens, calls, re-read share, start-up context and runs that found no work, with a timeline and top bots, models and runs.",
+                "sha256": "0601fea16197ad8867803aa4a73829860a0e8a7d61c585d0af092f2c1f5d254b",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/2b92d01b250cc56c.jpg",
+                "alt": "Optimize view: saving ideas ranked by tokens saved, each with how hard it is, the steps to take and the bots and stations that pay for it.",
+                "sha256": "2b92d01b250cc56c3041c35ca7a30df5cda8cddcf8f4186659bed18320060eac",
+                "width": 2400,
+                "height": 1980
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/71d6baa6c2e1af63.jpg",
+                "alt": "Canvas view: pipeline stages with their issues and PRs, the moves between them, bots at the stage they work in, and a timeline of every run.",
+                "sha256": "71d6baa6c2e1af634d2941d7a413072d624994d3c9786ecd2bc5c40bf17734b2",
+                "width": 2400,
+                "height": 1650
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/64a227c3ba867b27.jpg",
+                "alt": "Where tokens go: every category of context with the commands, files and lists inside it and how many times each was paid for.",
+                "sha256": "64a227c3ba867b275a689ba66b3e31772ad1c8936d754d51531df807de071e92",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/875f5a019c9facd9.jpg",
+                "alt": "Run replay: one run shown call by call, each bar the context that call re-read, coloured by what it held.",
+                "sha256": "875f5a019c9facd915000202997d8d0193fbd254d86b0a7f8d8e2689d795b1e4",
+                "width": 2400,
+                "height": 1860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ngoclinh93qt/orca-bot-metrics",
+          "updatedAt": "2026-12-02T11:07:26+07:00"
+        },
         {
           "version": "0.1.0",
           "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",

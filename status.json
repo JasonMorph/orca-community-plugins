@@ -2140,7 +2140,7 @@
     },
     "gook-lab/orca-agent-scheduler": {
       "state": "listed",
-      "ref": "refs/tags/gook-lab/orca-agent-scheduler/0.14.0",
+      "ref": "v0.14.1",
       "plugins": [
         "gook-lab.agent-scheduler"
       ]
@@ -3975,12 +3975,9 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.1.0",
+      "ref": "v0.2.1",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
-      ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "ngoohebi/orca-auto-handoff": {

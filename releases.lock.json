@@ -3809,6 +3809,12 @@
     "repoId": 1460739421,
     "firstSeen": "2026-12-01T04:49:58.889Z"
   },
+  "gook-lab.agent-scheduler@0.14.1": {
+    "commit": "d1e2c5302556f2342961175295f44bc684f1547f",
+    "contentHash": "43169e907ba4faadea11c785d18e0d36aa54eb6048e6ea3515fdefa4d2d768de",
+    "repoId": 1460739421,
+    "firstSeen": "2026-12-02T04:25:41.330Z"
+  },
   "gook-lab.agent-scheduler@0.9.11": {
     "commit": "a197a8d0315bbd65b674b6454759994f93e76bb8",
     "contentHash": "fbdbde5831fcce7fa72091975580cf3a251471d942d86ad8a4df8d1ec9937f21",
@@ -6454,6 +6460,12 @@
     "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
     "repoId": 1477653813,
     "firstSeen": "2026-11-30T10:43:10.873Z"
+  },
+  "ngoclinh93qt.bot-metrics@0.2.1": {
+    "commit": "c459098b5bf3644e57d7bc5a428ab1e5f7b5f10b",
+    "contentHash": "96963928e07f9f9e7dbf14c23640409f0bc56b3fa39b27e9826dc3831445b405",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-02T04:25:41.330Z"
   },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
