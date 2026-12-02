@@ -318,8 +318,8 @@
       "ownerId": 959323,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/1am/orca-agent-deck/1.0.0"
+        "url": "https://github.com/1am/orca-agent-deck.git",
+        "ref": "v1.1.0"
       },
       "description": "See at a glance which Orca agent needs you. Each pane gets a Stream Deck key that shows its state and focuses the pane when pressed.",
       "categories": [
@@ -329,6 +329,88 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "c3839dc121bf278aa73ed5f33dc57bbd5a570eed",
+          "contentHash": "587dcf6be039959d46a6e3f5a44bc761a5023458345b08007bffe894d454c650",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Deck for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Deck"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Open panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Show status"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Record events"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Deck: Uninstall"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+K",
+              "detail": "deck.map"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agent Deck"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/1am.agent-deck/f95ea5ff8451ad4e.jpg",
+              "alt": "Your agents, one glance away: see which one needs you, then press its key to jump straight to its pane",
+              "sha256": "f95ea5ff8451ad4ed37dfc886ffdd42f0252236340ce76de79ff77ddb69acdbb",
+              "width": 1920,
+              "height": 960
+            },
+            "icon": {
+              "path": "assets/1am.agent-deck/e9db045d1cf33093.png",
+              "alt": "Agent Deck for Orca icon",
+              "sha256": "e9db045d1cf330937b3774c86cc6af156744f7580dfe05305e8f261f77c4e416",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/1am.agent-deck/e5a8480f97bcbf1d.png",
+                "alt": "A 5x3 Stream Deck of Orca pane keys in the Graphite theme: working, needs you, done, asks you, error, idle and stopped",
+                "sha256": "e5a8480f97bcbf1d27ec08fe27e50a76c680cf9006ab4bf28c3841eb7dc7b947",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/1am.agent-deck/21ec93710f250651.png",
+                "alt": "The same Stream Deck in the Jewel theme, with bright gradient keys",
+                "sha256": "21ec93710f250651ba90faa2e841bb71727da2304a55114b38111fcdb4a92ac6",
+                "width": 1920,
+                "height": 1200
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/1am/orca-agent-deck",
+          "updatedAt": "2026-12-02T22:00:56+01:00"
+        },
         {
           "version": "1.0.0",
           "commit": "19fc197d1d43a8821320af676d797517085c9c05",
@@ -5062,8 +5144,8 @@
       "ownerId": 5821,
       "source": {
         "kind": "git",
-        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/andypeters/orca-changes-and-pr/0.4.0"
       },
       "description": "Git changes and GitHub pull requests for local and remote workspaces in one Orca sidebar tab.",
       "categories": [
@@ -36546,14 +36628,42 @@
       "ownerId": 16183829,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/heartinsert/topology-dispatch/0.1.3"
+        "url": "https://github.com/heartInsert/topology-dispatch.git",
+        "ref": "v0.2.0"
       },
       "description": "Visualize task-card dependencies, dispatch queues, and execution slots from local snapshots.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "6fb299f05e77b2aa558c4099869f040858b814b5",
+          "contentHash": "43e2bf8f46f28753c4cb7cad16565cc792a06c5eda95db5fe97a1daa9bb3ae74",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.246",
+          "name": "Topology Dispatch",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Topology Dispatch"
+            }
+          ],
+          "images": {
+            "screenshots": [
+              {
+                "path": "assets/heartinsert.topology-dispatch/6f9039bd42d9d8bf.png",
+                "alt": "跨卡依赖图、执行中的任务、候选队列和所选卡的槽位阻塞",
+                "sha256": "6f9039bd42d9d8bfdb471426e6043b13aae00c523eb118aea8b7ebda0dac2af6",
+                "width": 1280,
+                "height": 860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/heartInsert/topology-dispatch",
+          "updatedAt": "2026-12-03T05:25:50+08:00"
+        },
         {
           "version": "0.1.3",
           "commit": "a1b2070ae11f3f9b7769c68b94464d4fb4ea8bd2",
@@ -53768,7 +53878,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.54.0",
+        "ref": "v0.55.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53777,6 +53887,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.55.0",
+          "commit": "5a63b75964dcdda4f2818a43ba5f9182c56d500d",
+          "contentHash": "31627cded621719a432a0dfb28425d4db0b2ea1645d65436541732460c4bada3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T05:40:30+08:00"
+        },
         {
           "version": "0.54.0",
           "commit": "15db78cafd588e08735c7d1dd5d1a5599794c363",
@@ -53976,56 +54136,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T03:52:19+08:00"
-        },
-        {
-          "version": "0.46.0",
-          "commit": "06f1618ccc08d2a5f16b0f7a9e54fdcd1c5c18a2",
-          "contentHash": "2a1784a2d0058c067c7f63a77e9c936ed54818d8c494b02d54cdb68c09252b26",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T03:21:03+08:00"
         }
       ]
     },
@@ -68087,8 +68197,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v0.9.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/0.9.3"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -79332,8 +79442,8 @@
       "ownerId": 171479338,
       "source": {
         "kind": "git",
-        "url": "https://github.com/sleet1k/orca-quota-panel.git",
-        "ref": "v1.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sleet1k/orca-quota-panel/1.4.0"
       },
       "description": "Track OpenRouter free-tier RPD & live RPM pace plus paid USD balance, runway, and 30m–30d model analytics in Orca's sidebar and status bar. Works standalone (EN/RU/ZH).",
       "categories": [
@@ -88163,8 +88273,8 @@
       "ownerId": 82990248,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Vann-Dev/orca-indonesian-plugin.git",
-        "ref": "v0.11.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.11.0"
       },
       "description": "Antarmuka Orca dalam bahasa Indonesia.",
       "categories": [
