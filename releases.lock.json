@@ -2003,6 +2003,12 @@
     "repoId": 1469572439,
     "firstSeen": "2026-11-24T08:42:52.411Z"
   },
+  "cplog.github-trending@1.6.0": {
+    "commit": "97c25756759c90120433992e81f90495caff1991",
+    "contentHash": "52a46082bd7c3e25b0257ac5bc470e817ba502b6256f686345b643076d8bd993",
+    "repoId": 1469572439,
+    "firstSeen": "2026-12-02T06:35:26.334Z"
+  },
   "crilofer.streamdeck-bridge@1.0.1": {
     "commit": "8d15793538e169b13c24a658107ea2ac094a9210",
     "contentHash": "6b2b91e1ab95624929ca279d887b3a3104dd8597cad7b6ec315b6e3c69298e40",
@@ -5879,6 +5885,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T05:48:00.512Z"
   },
+  "mike666wq.alma-console@0.15.0": {
+    "commit": "eb49bdbbc43f2d68eea9cee1edd1a3374a42619e",
+    "contentHash": "6e6db69347836fa4c9c6d62e7b554a1d87bcd084bec178219858f537e7ee399c",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T06:35:26.334Z"
+  },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
     "contentHash": "f3ac89a2a97f63aa1badd1e3f1469705660b5a598b0dc9997a84dd8ad3a66bea",
@@ -7144,6 +7156,12 @@
     "contentHash": "4065ae8df95f52ce380f159f1d1cf04ff4ed417f3a28acd1e2db60e530ba7a90",
     "repoId": 1480264113,
     "firstSeen": "2026-12-02T05:23:29.571Z"
+  },
+  "phs0901.diff-viewer@0.2.0": {
+    "commit": "0cb264452776195127604240be371d75443d752d",
+    "contentHash": "575241f4da7f9e62d013c4a786b7255b27110a167a4ec0dab6eecd6aad9229d9",
+    "repoId": 1480264113,
+    "firstSeen": "2026-12-02T06:35:26.334Z"
   },
   "pidack.trace-viewer@0.1.1": {
     "commit": "d4f8f5429e871c6e86ad4982d18b19e999092d74",
@@ -10414,6 +10432,12 @@
     "contentHash": "02e1ece57e854f070fd025cdae6abd690abc2548ff3a6933e76ca414dab60996",
     "repoId": 1470983035,
     "firstSeen": "2026-12-02T05:48:00.512Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.4": {
+    "commit": "7f35f5200732273e7b9e02de4dae3d33ee6cb044",
+    "contentHash": "bafc27ce03c0fe7ce342a23999db4f888710fe25c6a22ee988cc16405436cc92",
+    "repoId": 1470983035,
+    "firstSeen": "2026-12-02T06:35:26.334Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",

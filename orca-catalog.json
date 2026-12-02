@@ -15473,15 +15473,72 @@
       "ownerId": 38715806,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/cplog/trending-for-orca/1.5.0"
+        "url": "https://github.com/cplog/trending-for-orca.git",
+        "ref": "v1.6.0"
       },
-      "description": "Discover trending GitHub repositories without leaving Orca. Filter by language and time, save projects, or try one in a new workspace with an agent.",
+      "description": "Discover trending GitHub repositories, save projects and copy their Git links.",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.6.0",
+          "commit": "97c25756759c90120433992e81f90495caff1991",
+          "contentHash": "52a46082bd7c3e25b0257ac5bc470e817ba502b6256f686345b643076d8bd993",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "GitHub Trending",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "GitHub Trending"
+            },
+            {
+              "kind": "commands",
+              "name": "GitHub Trending: Show or hide side panel"
+            },
+            {
+              "kind": "commands",
+              "name": "GitHub Trending: Refresh"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Trending"
+            }
+          ],
+          "capabilities": [
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/cplog.github-trending/ce21187323817789.png",
+              "alt": "The GitHub Trending panel in Orca's dark theme, listing repositories with their language and stars gained this month.",
+              "sha256": "ce21187323817789bb6116a73f5ae5ef9c32e6855af0f72344417d9558df76b1",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/cplog.github-trending/9be90f50391d3905.png",
+              "alt": "GitHub Trending icon",
+              "sha256": "9be90f50391d39051113d07b51e6dfe9b1e53c10ad6d988ddeefdae6f896eafd",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/cplog.github-trending/133f02b420c449a2.png",
+                "alt": "The GitHub Trending panel with period tabs, a language select, a filter box and a list of repositories.",
+                "sha256": "133f02b420c449a275f073fd33718592a37c7620b0f06e894f6b2dc190fbdb05",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/cplog/trending-for-orca",
+          "updatedAt": "2026-12-02T14:30:08+08:00"
+        },
         {
           "version": "1.5.0",
           "commit": "1b1c5b33eefff2ce749698d812703e33f507acf1",
@@ -52845,7 +52902,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.14.0",
+        "ref": "v0.15.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -52854,6 +52911,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.15.0",
+          "commit": "eb49bdbbc43f2d68eea9cee1edd1a3374a42619e",
+          "contentHash": "6e6db69347836fa4c9c6d62e7b554a1d87bcd084bec178219858f537e7ee399c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T14:10:35+08:00"
+        },
         {
           "version": "0.14.0",
           "commit": "6de2b80b073f41a88223c36bc5d988552ced0de0",
@@ -53053,56 +53160,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T03:49:11+08:00"
-        },
-        {
-          "version": "0.9.0",
-          "commit": "5846ef7da47bf3732b48e70a07cb3fe4535212bd",
-          "contentHash": "3379fc5300cb68252e5b391c77e48f7d537777136cf308bab3466e7a665cc1c7",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T03:19:25+08:00"
         }
       ]
     },
@@ -64129,14 +64186,89 @@
       "ownerId": 41588107,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/phs0901/orca-diff-viewer/0.1.0"
+        "url": "https://github.com/phs0901/orca-diff-viewer.git",
+        "ref": "v0.2.0"
       },
-      "description": "Read-only code-review style diff of a Git worktree in an editor tab: file tree, unified or side-by-side view, and the commits in the range.",
+      "description": "GitHub-style \"Files changed\" review of a Git branch in an Orca tab: file tree, unified or side-by-side diffs, the commit list, Viewed checkboxes, and a merge conflict view with ours, theirs and the result.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "0cb264452776195127604240be371d75443d752d",
+          "contentHash": "575241f4da7f9e62d013c4a786b7255b27110a167a4ec0dab6eecd6aad9229d9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Diff Viewer",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Diff Viewer: Show branch changes (merge-base..HEAD)"
+            },
+            {
+              "kind": "commands",
+              "name": "Diff Viewer: Show branch changes + uncommitted"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Diff",
+              "detail": ".orcadiff"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "orcadiff"
+          ],
+          "editorFileTypes": [
+            "orcadiff"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/phs0901.diff-viewer/4362f6d6c5759450.png",
+              "alt": "Diff Viewer icon",
+              "sha256": "4362f6d6c57594505d36a2bf3397f519680e820298b561a2fbb1046aa644381f",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/phs0901.diff-viewer/acd4b9069402308d.png",
+                "alt": "Side-by-side diff of a feature branch: file tree with +/- counts, the three commits in the range, Kotlin highlighting and Viewed checkboxes",
+                "sha256": "acd4b9069402308d4c437065a9c3315638deb63240bccd434ef5a19230f6adde",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/phs0901.diff-viewer/ff06bed9ae734d71.png",
+                "alt": "Merge conflict view: CONFLICT badges, and each conflict as ours (blue), theirs (purple) and the merge result (green), labeled with how it was resolved",
+                "sha256": "ff06bed9ae734d710067c1cd91d56e288cf4c0a4617864468a8d4e31e9be1315",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/phs0901.diff-viewer/b99cfde1fb8c6875.png",
+                "alt": "Unified diff in the light theme, with three of six files marked as viewed in the file tree",
+                "sha256": "b99cfde1fb8c6875bdf09a6141d95142d70235982d71d5c1dd309b92ba762c44",
+                "width": 1920,
+                "height": 1200
+              },
+              {
+                "path": "assets/phs0901.diff-viewer/692cf01ddbdcb5dd.png",
+                "alt": "The same merge conflict view in the light theme",
+                "sha256": "692cf01ddbdcb5dd7a6f84b714b26cd7ccfd0d31ff3e0f405491639f5e1ffb26",
+                "width": 1920,
+                "height": 1200
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/phs0901/orca-diff-viewer",
+          "updatedAt": "2026-12-02T15:11:56+09:00"
+        },
         {
           "version": "0.1.0",
           "commit": "bc2f7d0fb91c3b021936336162d56c026638568d",
@@ -88093,8 +88225,8 @@
       "ownerId": 206991736,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Vibers-ai/orca-dark-purple-theme.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/vibers-ai/orca-dark-purple-theme/1.0.0"
       },
       "description": "An unofficial Orca port of the Dark Purple theme for JetBrains IDEs: purple-gray panels, a deep editor background and the original code and console colors, plus a light companion.",
       "categories": [
@@ -95269,13 +95401,42 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
-        "ref": "v0.1.3"
+        "ref": "v0.1.4"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "7f35f5200732273e7b9e02de4dae3d33ee6cb044",
+          "contentHash": "bafc27ce03c0fe7ce342a23999db4f888710fe25c6a22ee988cc16405436cc92",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "pstack for Orca (Upstream Sync)",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Install or update skills for my agents"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Show where skills are installed"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Remove skills from my agents"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pstack Sync"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/yohaneowo/pstack-orca-sync",
+          "updatedAt": "2026-12-02T14:13:08+08:00"
+        },
         {
           "version": "0.1.3",
           "commit": "60a99832b98a9bf4e561656c9bc39a8af8ad6d70",
