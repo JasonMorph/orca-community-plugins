@@ -3350,7 +3350,7 @@
     },
     "luxiangze/plasmid-viewer": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/luxiangze/plasmid-viewer/0.2.1",
       "plugins": [
         "luxiangze.plasmid-viewer"
       ]
@@ -3641,7 +3641,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.13.0",
+      "ref": "v0.14.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4324,7 +4324,7 @@
     },
     "phs0901/orca-diff-viewer": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/phs0901/orca-diff-viewer/0.1.0",
       "plugins": [
         "phs0901.diff-viewer"
       ]
@@ -4821,7 +4821,7 @@
     },
     "satangbudsai/orca-git-extension": {
       "state": "listed",
-      "ref": "v0.13.0",
+      "ref": "refs/tags/satangbudsai/orca-git-extension/0.13.0",
       "plugins": [
         "satangbudsai.git-control"
       ]
@@ -5317,6 +5317,16 @@
         "superfly.sprites"
       ]
     },
+    "supperzl/marvis-bot-office": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "surferhalo/orcaopencodetheme": {
       "state": "listed",
       "ref": "refs/tags/surferhalo/orcaopencodetheme/0.1.0",
@@ -5764,6 +5774,13 @@
         }
       ]
     },
+    "vibers-ai/orca-dark-purple-theme": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "vibers-ai.dark-purple"
+      ]
+    },
     "victorfernande/orca-gear-generator": {
       "state": "rejected",
       "ref": "v1.4.4",
@@ -6157,7 +6174,7 @@
     },
     "yohaneowo/pstack-orca-sync": {
       "state": "listed",
-      "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.2",
+      "ref": "v0.1.3",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
       ]

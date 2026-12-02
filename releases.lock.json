@@ -5873,6 +5873,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T05:23:29.571Z"
   },
+  "mike666wq.alma-console@0.14.0": {
+    "commit": "6de2b80b073f41a88223c36bc5d988552ced0de0",
+    "contentHash": "c3585ded7945f48a2c4f5343cc3cd4c89be5b9b83dceca12c1d811ec70bd5869",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T05:48:00.512Z"
+  },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
     "contentHash": "f3ac89a2a97f63aa1badd1e3f1469705660b5a598b0dc9997a84dd8ad3a66bea",
@@ -9701,6 +9707,12 @@
     "repoId": 1461744702,
     "firstSeen": "2026-11-17T17:41:46.765Z"
   },
+  "vibers-ai.dark-purple@1.0.0": {
+    "commit": "0bdcb4071bfaf0348b2658c709c35c2db90865e7",
+    "contentHash": "653369ae152a24df3b649e7e442d01ba48c56a1b92521f47dd9e56a77a0a700c",
+    "repoId": 1480275021,
+    "firstSeen": "2026-12-02T05:48:00.512Z"
+  },
   "victorhmh18713.git-graph-diff@0.1.0": {
     "commit": "ce154ff5b177d725f3ccfac137fd906d72247be1",
     "contentHash": "98d5d7a7484bca3dfeccd23d75e3c8d33682c5d024fa08af95e8c471fc1ae90e",
@@ -10396,6 +10408,12 @@
     "contentHash": "70e2eaf311994afe1c88276f9ef9f7febc0c49fa0e340289e396f29a4d15bdd3",
     "repoId": 1470983035,
     "firstSeen": "2026-12-01T07:28:51.812Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.3": {
+    "commit": "60a99832b98a9bf4e561656c9bc39a8af8ad6d70",
+    "contentHash": "02e1ece57e854f070fd025cdae6abd690abc2548ff3a6933e76ca414dab60996",
+    "repoId": 1470983035,
+    "firstSeen": "2026-12-02T05:48:00.512Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",

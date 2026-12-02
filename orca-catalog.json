@@ -50241,8 +50241,8 @@
       "ownerId": 48643189,
       "source": {
         "kind": "git",
-        "url": "https://github.com/luxiangze/plasmid-viewer.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/luxiangze/plasmid-viewer/0.2.1"
       },
       "description": "View and annotate GenBank (.gb, .gbk) and SnapGene (.dna) plasmid maps with synchronized sequence & circular/linear views, double-click feature editing, feature filtering, qualifiers inspector, unique restriction sites, and live GC%/Tm metrics.",
       "categories": [],
@@ -52845,7 +52845,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.13.0",
+        "ref": "v0.14.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -52854,6 +52854,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.14.0",
+          "commit": "6de2b80b073f41a88223c36bc5d988552ced0de0",
+          "contentHash": "c3585ded7945f48a2c4f5343cc3cd4c89be5b9b83dceca12c1d811ec70bd5869",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T13:45:12+08:00"
+        },
         {
           "version": "0.13.0",
           "commit": "abf0c7e88a6e180c4e83742d55ae0890aa06ea08",
@@ -53053,56 +53103,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T03:19:25+08:00"
-        },
-        {
-          "version": "0.8.0",
-          "commit": "ac4a991944884c66462327554e887f52c0fa3e8e",
-          "contentHash": "25cf06df2c280aa1d7703db510846b7f8e687d948f0cfd71fede1b58723f949e",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T02:05:22+08:00"
         }
       ]
     },
@@ -64129,8 +64129,8 @@
       "ownerId": 41588107,
       "source": {
         "kind": "git",
-        "url": "https://github.com/phs0901/orca-diff-viewer.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/phs0901/orca-diff-viewer/0.1.0"
       },
       "description": "Read-only code-review style diff of a Git worktree in an editor tab: file tree, unified or side-by-side view, and the commits in the range.",
       "categories": [
@@ -72094,8 +72094,8 @@
       "ownerId": 123102920,
       "source": {
         "kind": "git",
-        "url": "https://github.com/SatangBudsai/orca-git-extension.git",
-        "ref": "v0.13.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/satangbudsai/orca-git-extension/0.13.0"
       },
       "description": "A Git client inside Orca, with AI: commit graph, commits, merges with a side-by-side conflict resolver, interactive rebase, stashes and worktrees; GitHub, GitLab and Bitbucket Cloud merge requests (approve, merge in the background, AI review before you open one) and every branch's pipelines (GitHub ",
       "categories": [
@@ -88089,6 +88089,64 @@
       ]
     },
     {
+      "id": "vibers-ai.dark-purple",
+      "ownerId": 206991736,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Vibers-ai/orca-dark-purple-theme.git",
+        "ref": "v1.0.0"
+      },
+      "description": "An unofficial Orca port of the Dark Purple theme for JetBrains IDEs: purple-gray panels, a deep editor background and the original code and console colors, plus a light companion.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "0bdcb4071bfaf0348b2658c709c35c2db90865e7",
+          "contentHash": "653369ae152a24df3b649e7e442d01ba48c56a1b92521f47dd9e56a77a0a700c",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Dark Purple",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Dark Purple"
+            },
+            {
+              "kind": "themes",
+              "name": "Dark Purple Islands"
+            },
+            {
+              "kind": "themes",
+              "name": "Dark Purple Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Dark Purple"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Dark Purple Light"
+            }
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/vibers-ai.dark-purple/0c27ed485535172c.png",
+              "alt": "Dark Purple icon",
+              "sha256": "0c27ed485535172c53ba3449023986d3a97b56795737f5f23defd3490c874975",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT AND Apache-2.0",
+          "repository": "https://github.com/Vibers-ai/orca-dark-purple-theme",
+          "updatedAt": "2026-12-02T14:30:35+09:00"
+        }
+      ]
+    },
+    {
       "id": "victorhmh18713.git-graph-diff",
       "ownerId": 85204399,
       "source": {
@@ -95210,14 +95268,43 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.2"
+        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
+        "ref": "v0.1.3"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "60a99832b98a9bf4e561656c9bc39a8af8ad6d70",
+          "contentHash": "02e1ece57e854f070fd025cdae6abd690abc2548ff3a6933e76ca414dab60996",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "pstack for Orca (Upstream Sync)",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Install or update skills for my agents"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Show where skills are installed"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Remove skills from my agents"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pstack Sync"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/yohaneowo/pstack-orca-sync",
+          "updatedAt": "2026-12-02T13:36:51+08:00"
+        },
         {
           "version": "0.1.2",
           "commit": "f9c5805bf22705cc28d68c033ebb986a4d8041b7",
