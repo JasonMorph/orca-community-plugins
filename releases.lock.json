@@ -803,6 +803,12 @@
     "repoId": 1480471982,
     "firstSeen": "2026-12-02T09:08:03.626Z"
   },
+  "aorz.prism-ricochet@1.1.0": {
+    "commit": "e3e18f90db397c459f485d3f101f15ad8505deb3",
+    "contentHash": "96a687a780bcf6086d146bced5fe129d8977d1c841302ec9eea392ce36de8305",
+    "repoId": 1480471982,
+    "firstSeen": "2026-12-02T09:48:48.780Z"
+  },
   "aoyamashou.workflowy-sidebar@0.1.1": {
     "commit": "7d4fe2d1978dfeb21f0f76096eab7e889094829c",
     "contentHash": "8417ceb954098a3606b65df200b4bf8c52096ea59ba4e3cddbae9e634fc8182c",
@@ -10672,6 +10678,12 @@
     "contentHash": "1b7cf0ed68450ee2b9af474de375dd7d7b48d3c3262c4c334b035171472e102d",
     "repoId": 1480369227,
     "firstSeen": "2026-12-02T08:47:59.057Z"
+  },
+  "zeiion.pigeon@0.0.3": {
+    "commit": "db61ba0c949f893fc17714aba49b18e0f897bb2d",
+    "contentHash": "98fca944b59e756f1ee3e8568a6bd59c4391ef80d72e7ca73e2faf36f9d4876e",
+    "repoId": 1480369227,
+    "firstSeen": "2026-12-02T09:48:48.780Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",

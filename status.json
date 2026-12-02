@@ -439,7 +439,7 @@
     },
     "aorz/orca-prism-ricochet": {
       "state": "listed",
-      "ref": "refs/tags/aorz/orca-prism-ricochet/1.0.0",
+      "ref": "v1.1.0",
       "plugins": [
         "aorz.prism-ricochet"
       ]
@@ -3456,7 +3456,7 @@
     },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
-      "ref": "v0.3.4",
+      "ref": "v0.3.5",
       "reasons": [
         {
           "category": "under-review",
@@ -3672,7 +3672,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.31.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.31.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3695,92 +3695,12 @@
       ]
     },
     "miragon/orca-modelers": {
-      "state": "listed",
-      "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.2.0",
-      "plugins": [
-        "miragon.bpmn-modeler",
-        "miragon.business-model-canvas-modeler",
-        "miragon.context-maps-modeler",
-        "miragon.event-storming-modeler",
-        "miragon.team-topologies-modeler",
-        "miragon.value-chain-modeler",
-        "miragon.wardley-maps-modeler"
-      ]
-    },
-    "miragon/orca-plugins": {
       "state": "rejected",
       "ref": "v0.1.33",
-      "reasons": [],
-      "plugins": [
+      "reasons": [
         {
-          "path": "plugins/value-chain-modeler",
-          "id": "value-chain-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.value-chain-modeler) to Miragon/orca-plugins (miragon.value-chain-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
-        },
-        {
-          "path": "plugins/wardley-maps-modeler",
-          "id": "wardley-maps-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.wardley-maps-modeler) to Miragon/orca-plugins (miragon.wardley-maps-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
-        },
-        {
-          "path": "plugins/event-storming-modeler",
-          "id": "event-storming-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.event-storming-modeler) to Miragon/orca-plugins (miragon.event-storming-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
-        },
-        {
-          "path": "plugins/team-topologies-modeler",
-          "id": "team-topologies-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.team-topologies-modeler) to Miragon/orca-plugins (miragon.team-topologies-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
-        },
-        {
-          "path": "plugins/context-maps-modeler",
-          "id": "context-maps-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.context-maps-modeler) to Miragon/orca-plugins (miragon.context-maps-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
-        },
-        {
-          "path": "plugins/bpmn-modeler",
-          "id": "bpmn-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.bpmn-modeler) to Miragon/orca-plugins (miragon.bpmn-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
-        },
-        {
-          "path": "plugins/business-model-canvas-modeler",
-          "id": "business-model-canvas-modeler",
-          "reasons": [
-            {
-              "category": "identity-hold",
-              "detail": "moved from Miragon/orca-modelers (miragon.business-model-canvas-modeler) to Miragon/orca-plugins (miragon.business-model-canvas-modeler); new versions paused until a maintainer confirms the move in identity-moves.json"
-            }
-          ]
+          "category": "no-manifest",
+          "detail": "no orca-plugin.json at the root; orca-catalog.json lists no plugin folder of Miragon/orca-modelers that holds an orca-plugin.json (set each entry's source.url to this repository and source.path to its folder)"
         }
       ]
     },
@@ -5102,7 +5022,7 @@
         "shenkegs.agent-token-monitor"
       ],
       "update": {
-        "ref": "v0.7.0",
+        "ref": "v0.7.2",
         "reasons": [
           {
             "category": "under-review",
@@ -6267,7 +6187,7 @@
     },
     "zeiion/orca-pigeon": {
       "state": "listed",
-      "ref": "refs/tags/zeiion/orca-pigeon/0.0.2",
+      "ref": "v0.0.3",
       "plugins": [
         "zeiion.pigeon"
       ]

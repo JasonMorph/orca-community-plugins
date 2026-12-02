@@ -2053,41 +2053,6 @@
       "stats": null
     },
     {
-      "id": "miragon.bpmn-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
-      "id": "miragon.business-model-canvas-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
-      "id": "miragon.context-maps-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
-      "id": "miragon.event-storming-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
-      "id": "miragon.team-topologies-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
-      "id": "miragon.value-chain-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
-      "id": "miragon.wardley-maps-modeler",
-      "stars": null,
-      "stats": null
-    },
-    {
       "id": "moilolon.notes",
       "stars": 0,
       "stats": null
