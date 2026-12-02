@@ -5549,6 +5549,12 @@
     "repoId": 1472450433,
     "firstSeen": "2026-11-26T01:44:18.372Z"
   },
+  "lilykos.design-canvas@0.1.1": {
+    "commit": "3db27822e813b31c076bd69514ee07d7b69bf928",
+    "contentHash": "e5dfa7e4d45fd14368bb4d7bded526feb979a871a16b54deed847f0e2124c0ac",
+    "repoId": 1472450433,
+    "firstSeen": "2026-12-02T20:23:17.569Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
@@ -6238,6 +6244,12 @@
     "contentHash": "b35044267b951972abe5ca874d6bb8e3ee464845d6cca8b504bbc3d24426ee7b",
     "repoId": 1479496057,
     "firstSeen": "2026-12-01T16:50:06.320Z"
+  },
+  "mike666wq.alma-console@0.50.0": {
+    "commit": "e012b893d5a82e85023a5e3e035aba0c2d7647fe",
+    "contentHash": "da1e085158b5bc4ab4bd51db5362bb9b86e6170aa20ba54146703160c3d646fd",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T20:23:17.569Z"
   },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
@@ -11026,6 +11038,12 @@
     "contentHash": "4cd3ca159e2a5c4cdadea05240d332c4628a86bc6d9ddc4476d8783efa3a7eee",
     "repoId": 1481113729,
     "firstSeen": "2026-12-02T18:55:30.768Z"
+  },
+  "yyxxd.onyx@0.1.2": {
+    "commit": "b85f326df71637e283c654b531f313d2396f9f5b",
+    "contentHash": "7f89ac33d28f8b2aa6bacd67b95219ef14aa71f199beb2c3e415ac409b0a8135",
+    "repoId": 1481113729,
+    "firstSeen": "2026-12-02T20:23:17.569Z"
   },
   "zb4608656.session-organizer@0.2.1": {
     "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",

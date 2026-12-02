@@ -3,7 +3,7 @@
   "repos": {
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/0xskars/todo-kanso/0.1.0",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -3364,7 +3364,7 @@
     },
     "lilykos/orca-design": {
       "state": "listed",
-      "ref": "refs/tags/lilykos/orca-design/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "lilykos.design-canvas"
       ]
@@ -3374,6 +3374,16 @@
       "ref": "refs/tags/lilykos/orca-openrouter-usage/1.4.0",
       "plugins": [
         "lilykos.openrouter-usage"
+      ]
+    },
+    "lilykos/orca-progress": {
+      "state": "rejected",
+      "ref": "v1.0.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
       ]
     },
     "lilykos/orca-the-lobby": {
@@ -3622,6 +3632,16 @@
         "marcoronline.ballast"
       ]
     },
+    "markup-carve/orca-carve": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "mars-crater/orca-jsonnet-syntax": {
       "state": "listed",
       "ref": "refs/tags/mars-crater/orca-jsonnet-syntax/0.1.0",
@@ -3782,7 +3802,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.48.0",
+      "ref": "v0.50.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4489,6 +4509,16 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "prakashmaheshwaran/scheduled-scripts": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "licence",
+          "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+        }
+      ]
+    },
     "prized-dev/orca-prized-plugin": {
       "state": "listed",
       "ref": "refs/tags/prized-dev/orca-prized-plugin/0.1.0",
@@ -4646,7 +4676,16 @@
       "ref": "refs/tags/rickyking/orca-tasks/0.9.1",
       "plugins": [
         "rickyking.agent-tasks"
-      ]
+      ],
+      "update": {
+        "ref": "v0.9.2",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "rickyoliva/keep-awake": {
       "state": "listed",
@@ -6321,7 +6360,7 @@
     },
     "yyxxd/orca-theme-onyx": {
       "state": "listed",
-      "ref": "refs/tags/yyxxd/orca-theme-onyx/0.1.0",
+      "ref": "v0.1.2",
       "plugins": [
         "yyxxd.onyx"
       ]
