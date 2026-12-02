@@ -863,6 +863,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-02T12:30:50.702Z"
   },
+  "aprilvkuo.bot-projects-board@0.4.0": {
+    "commit": "38ad2f27a9c53b6f067d9d020045623e6b7325fe",
+    "contentHash": "ab99d34f3ec3c6dcdbcafc499c04853fe8074ad08f01c8d86df2989eb7c51e25",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-02T13:23:32.855Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -4157,6 +4163,12 @@
     "repoId": 1471693154,
     "firstSeen": "2026-11-25T12:24:35.681Z"
   },
+  "hanyscz.deepseek-credit@0.1.1": {
+    "commit": "015f41d54c9f8899d545a7f18527b32f0e67cb1f",
+    "contentHash": "572848437cd0b46adc2af801162d8c36f668f5d067b558cc233b782e9c222bcf",
+    "repoId": 1471693154,
+    "firstSeen": "2026-12-02T13:23:32.855Z"
+  },
   "harsh97.agent-awake-display-off@1.1.0": {
     "commit": "40ff8d4cb869bbc1a60128144898f5ce9823c59c",
     "contentHash": "df5582506b95aa965ca25c71b674e2ca768c81a45cc26e1123544347f60976d3",
@@ -6052,6 +6064,12 @@
     "contentHash": "a663ace4ba457a178fce004e3d51c4b034a79b17c1d1c217081ff43683271109",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T12:54:42.605Z"
+  },
+  "mike666wq.alma-console@0.36.1": {
+    "commit": "bc5f705f0868eb904b4c4c248ac06b07ef679576",
+    "contentHash": "c6faf8a2db816cb9503155a9fbb3e9a12c3c659166c41a3c4e512f52ee56f4b0",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T13:23:32.855Z"
   },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",

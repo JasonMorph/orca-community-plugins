@@ -6199,15 +6199,49 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.3.1"
+        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
+        "ref": "v0.4.0"
       },
-      "description": "Right-sidebar dashboard that follows the active Orca bot, shows its attached projects/worktrees and launched Agent Sessions (agy/claude/codex), and supports per-bot custom views and session analysis.",
+      "description": "Right-sidebar dashboard that follows the active Orca bot, discovers and takes over both Orca-managed and external (agy/claude/codex) sessions, and supports auto/manual session classification, group-by views, and structured JSON analysis export.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "38ad2f27a9c53b6f067d9d020045623e6b7325fe",
+          "contentHash": "ab99d34f3ec3c6dcdbcafc499c04853fe8074ad08f01c8d86df2989eb7c51e25",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bot Projects Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot 项目看板"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aprilvkuo/bot-projects-board",
+          "updatedAt": "2026-12-02T21:18:04+08:00"
+        },
         {
           "version": "0.3.1",
           "commit": "6241b0715f54a2de14c6e76f5cb272630e6abbcc",
@@ -34752,8 +34786,8 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/guilhermehs2/bot-metrics/0.5.0"
       },
       "description": "Cost, time and results of your Orca bots and agents per week or month. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
@@ -36026,14 +36060,54 @@
       "ownerId": 20701109,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.0"
+        "url": "https://github.com/hanyscz/orca-deepseek-credit.git",
+        "ref": "v0.1.1"
       },
       "description": "Shows your remaining DeepSeek credit in Orca's status bar. Czech and English. Only sends a balance request to api.deepseek.com.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "015f41d54c9f8899d545a7f18527b32f0e67cb1f",
+          "contentHash": "572848437cd0b46adc2af801162d8c36f668f5d067b558cc233b782e9c222bcf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "DeepSeek Credit",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "DeepSeek Credit: Refresh credit"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "DeepSeek"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hanyscz.deepseek-credit/5e476c853d251230.png",
+              "alt": "DeepSeek Credit for Orca: remaining DeepSeek credit in the status bar, by Hanys",
+              "sha256": "5e476c853d2512300a888ec9cbe9082f4a3aceee4fcffb891a219f7b06ffd852",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hanyscz.deepseek-credit/feb83e233e5cf710.png",
+              "alt": "DeepSeek Credit icon",
+              "sha256": "feb83e233e5cf710c84505f41971065dd69364d6c56c99c94b2cd695857bc38c",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hanyscz/orca-deepseek-credit",
+          "updatedAt": "2026-12-02T14:19:55+01:00"
+        },
         {
           "version": "0.1.0",
           "commit": "adffaa738c73ca5357d2bf4c03fcf29ff0b5c243",
@@ -53656,7 +53730,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.35.0",
+        "ref": "v0.36.1",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53665,6 +53739,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.36.1",
+          "commit": "bc5f705f0868eb904b4c4c248ac06b07ef679576",
+          "contentHash": "c6faf8a2db816cb9503155a9fbb3e9a12c3c659166c41a3c4e512f52ee56f4b0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T21:18:04+08:00"
+        },
         {
           "version": "0.35.0",
           "commit": "fca511e812f32a29f971540064568ecfd2a06c47",
@@ -53864,56 +53988,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T19:07:02+08:00"
-        },
-        {
-          "version": "0.31.0",
-          "commit": "20fca7bb6b0d6c1257a37fc4334ab199d14b4944",
-          "contentHash": "b6b9327b766295cf3f1e40aee8de45cd01fd117e60311b806a0d9d8d842141ac",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T17:22:39+08:00"
         }
       ]
     },

@@ -500,7 +500,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.3.1",
+      "ref": "v0.4.0",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -2149,7 +2149,7 @@
     },
     "ghoulghoulgo/orca-muse-chat": {
       "state": "rejected",
-      "ref": "v0.4.14",
+      "ref": "v0.4.15",
       "reasons": [
         {
           "category": "under-review",
@@ -2243,7 +2243,7 @@
     },
     "guilhermehs2/bot-metrics": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/guilhermehs2/bot-metrics/0.5.0",
       "plugins": [
         "guilhermehs2.bot-spend-tracker"
       ]
@@ -2336,7 +2336,7 @@
     },
     "hanyscz/orca-deepseek-credit": {
       "state": "listed",
-      "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "hanyscz.deepseek-credit"
       ]
@@ -3726,7 +3726,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.35.0",
+      "ref": "v0.36.1",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3740,7 +3740,7 @@
     },
     "minjae9010/weekly-project-budget": {
       "state": "rejected",
-      "ref": "v0.3.0",
+      "ref": "v0.6.0",
       "reasons": [
         {
           "category": "under-review",
