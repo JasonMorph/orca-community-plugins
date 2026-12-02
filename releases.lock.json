@@ -875,6 +875,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-02T13:23:32.855Z"
   },
+  "aprilvkuo.bot-projects-board@0.4.1": {
+    "commit": "b7dde110e8393ccd2e5986b804233308c3350ffe",
+    "contentHash": "0b2d6a7205775147649e16cef546011c7e934587db61eb87fdb2a4fc112601ff",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-02T14:24:20.770Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -3635,6 +3641,12 @@
     "repoId": 1480282801,
     "firstSeen": "2026-12-02T13:46:52.752Z"
   },
+  "ghoulghoulgo.muse-chat@0.4.17": {
+    "commit": "b0262d420e5556e65c2efe9d693fabb09efc6d10",
+    "contentHash": "ae8adfdd94cd17babc05ac57df526ad7353d747c10d30b80503069b5e3bfe14e",
+    "repoId": 1480282801,
+    "firstSeen": "2026-12-02T14:24:20.770Z"
+  },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
     "contentHash": "ae08c40b9952f5a719ee5a555c444d3a18eb57af4b1d9d7f5fe009237ea7b263",
@@ -6088,6 +6100,12 @@
     "contentHash": "c6faf8a2db816cb9503155a9fbb3e9a12c3c659166c41a3c4e512f52ee56f4b0",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T13:23:32.855Z"
+  },
+  "mike666wq.alma-console@0.37.1": {
+    "commit": "5b7e514115e6ac9e5fecb112a5570aa0b3d92da3",
+    "contentHash": "ca85ebd99c0bf03db999a6f3fa9ddec33287cb03f9e6b8e2daddeb6e145b20e5",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T14:24:20.770Z"
   },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
