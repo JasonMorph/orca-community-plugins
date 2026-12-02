@@ -700,6 +700,11 @@
       "stats": null
     },
     {
+      "id": "chiduk.project-canvas",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "chilango74.agent-preflight",
       "stars": 0,
       "stats": null
@@ -951,7 +956,7 @@
     },
     {
       "id": "drecchia.telegram-bridge",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {

@@ -1637,6 +1637,12 @@
     "repoId": 1472122569,
     "firstSeen": "2026-11-30T05:43:07.956Z"
   },
+  "chiduk.project-canvas@1.0.0": {
+    "commit": "9b585deff66205ebf3d22c705668a0f36fe03757",
+    "contentHash": "b2167d48a86b3f17c50947767991deaed86e346b87142bfa36dcc57b021ecf38",
+    "repoId": 1480439235,
+    "firstSeen": "2026-12-02T08:47:59.057Z"
+  },
   "chilango74.agent-preflight@0.1.0": {
     "commit": "7317ee4f7b651a05acbea47d11960c9f69621f62",
     "contentHash": "a9e0dd9f9bd1520136cc5986be6c62ee1abb486124259738bd224c895639d32a",
@@ -5501,6 +5507,12 @@
     "repoId": 1474437404,
     "firstSeen": "2026-12-02T05:23:29.571Z"
   },
+  "luxiangze.plasmid-viewer@0.2.2": {
+    "commit": "d5fc534dfb680c4f565284c7d319d504ae1f70fe",
+    "contentHash": "03ca5cb2160a6820d89e7d0a5aa3e157ff4f9be3a613307f048da87ba1f064ba",
+    "repoId": 1474437404,
+    "firstSeen": "2026-12-02T08:28:32.589Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -5920,6 +5932,18 @@
     "contentHash": "2bd9951dff9bc7cff4adaa4afdb1bca685cb85cd6529ff7361162d8f9420673d",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T07:51:45.466Z"
+  },
+  "mike666wq.alma-console@0.24.0": {
+    "commit": "57520dd92eb3a8b2046fbbba0c43cefc70a0e379",
+    "contentHash": "214f097b47809d8697cac768ff850a8d678f4da9077af5ef536ada43ec83eddb",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T08:28:32.589Z"
+  },
+  "mike666wq.alma-console@0.27.0": {
+    "commit": "6de877133ea07a56f8ceee2419607d0bb2b1cc41",
+    "contentHash": "911d6dc39ee13c172ac15d453f46bb8f091dedc30fca4376595732cca5c38bc2",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T08:47:59.057Z"
   },
   "mike666wq.alma-console@0.3.2": {
     "commit": "95d6e69a2cfe844600e5fde83f30bd701964c0bf",
@@ -8807,6 +8831,12 @@
     "repoId": 1467078314,
     "firstSeen": "2026-12-01T00:53:04.149Z"
   },
+  "spscream.fairway@0.10.3": {
+    "commit": "9ad0c40ae39f954dfbcd5859e86307b32509ef0e",
+    "contentHash": "78f21585365febe0284d6a34fb8e7ade1bede7e96a194b93da32736c7d2308aa",
+    "repoId": 1467078314,
+    "firstSeen": "2026-12-02T08:28:32.589Z"
+  },
   "spscream.fairway@0.2.0": {
     "commit": "3b94cebe2da25631d7459f3be6fbebd0f237b731",
     "contentHash": "62eadf89791d363aad826b548bbcaa02477581cc7a9c45c209a964b62911ea10",
@@ -10618,6 +10648,12 @@
     "contentHash": "1d4c5d0f3eb42803d74abb267e4bf718ad09de76eab61e90097a44aca2287b7b",
     "repoId": 1480369227,
     "firstSeen": "2026-12-02T07:51:45.466Z"
+  },
+  "zeiion.pigeon@0.0.2": {
+    "commit": "76c4c4b424846b7206a05c82130b0b13adf95268",
+    "contentHash": "1b7cf0ed68450ee2b9af474de375dd7d7b48d3c3262c4c334b035171472e102d",
+    "repoId": 1480369227,
+    "firstSeen": "2026-12-02T08:47:59.057Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",

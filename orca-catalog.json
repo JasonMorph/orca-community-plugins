@@ -12656,6 +12656,78 @@
       ]
     },
     {
+      "id": "chiduk.project-canvas",
+      "ownerId": 6385430,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/chiduk/orca-canvas.git",
+        "ref": "v1.0.0"
+      },
+      "description": "See your projects as avatars on a free-form canvas: drag, group, and watch what each agent is doing.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "9b585deff66205ebf3d22c705668a0f36fe03757",
+          "contentHash": "b2167d48a86b3f17c50947767991deaed86e346b87142bfa36dcc57b021ecf38",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Project Canvas",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Project Canvas"
+            },
+            {
+              "kind": "commands",
+              "name": "Project Canvas: Toggle Orca project list"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+B",
+              "detail": "canvas.toggleProjectList"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/chiduk/orca-canvas",
+          "updatedAt": "2026-12-02T17:17:10+09:00"
+        }
+      ]
+    },
+    {
       "id": "chilango74.agent-preflight",
       "ownerId": 29829921,
       "source": {
@@ -50401,11 +50473,83 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/luxiangze/plasmid-viewer/0.2.1"
+        "ref": "refs/tags/luxiangze/plasmid-viewer/0.2.2"
       },
-      "description": "View and annotate GenBank (.gb, .gbk) and SnapGene (.dna) plasmid maps with synchronized sequence & circular/linear views, double-click feature editing, feature filtering, qualifiers inspector, unique restriction sites, and live GC%/Tm metrics.",
+      "description": "View and edit GenBank (.gb, .gbk) and SnapGene (.dna) plasmid maps and DNA sequences with synchronized sequence & circular/linear views, inline sequence & feature editing, Undo/Redo, qualifiers inspector, unique restriction sites, and live GC%/Tm metrics.",
       "categories": [],
       "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "d5fc534dfb680c4f565284c7d319d504ae1f70fe",
+          "contentHash": "03ca5cb2160a6820d89e7d0a5aa3e157ff4f9be3a613307f048da87ba1f064ba",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Plasmid Viewer",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Plasmid Viewer",
+              "detail": ".gb, .gbk"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Plasmid Viewer",
+              "detail": ".dna"
+            }
+          ],
+          "fileTypes": [
+            "gb",
+            "gbk",
+            "dna"
+          ],
+          "editorFileTypes": [
+            "gb",
+            "gbk",
+            "dna"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/luxiangze.plasmid-viewer/4f99f4391ebcad56.png",
+              "alt": "Plasmid Viewer displaying the circular pUC19 GenBank map alongside its double-stranded DNA sequence",
+              "sha256": "4f99f4391ebcad568352279385742c318392d63553e039247ade1a00e0f799d5",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/luxiangze.plasmid-viewer/3c85efc6157fc870.png",
+              "alt": "Plasmid Viewer icon",
+              "sha256": "3c85efc6157fc8706fab8b3b9c01894d4ecd66f0c46eeef13a808593de1778b6",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/luxiangze.plasmid-viewer/5ae1c7901b97fef3.png",
+                "alt": "Plasmid Viewer displaying an 8,016 bp multi-track circular SnapGene (.dna) plasmid map and synchronized sequence",
+                "sha256": "5ae1c7901b97fef31ad78c356e6d1a3f8c8ec6007bec8e5b1792e0d1b3862beb",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/luxiangze.plasmid-viewer/3b813f1b7134dba2.png",
+                "alt": "Plasmid Viewer displaying a 1,280 bp linear SnapGene (.dna) map beside its double-stranded sequence",
+                "sha256": "3b813f1b7134dba217023912780c935595cf28b26dfdbf4ddbcb22c2c9b1c09e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/luxiangze.plasmid-viewer/1c2a907775d88fe9.png",
+                "alt": "Plasmid Viewer showing a multi-record GenBank file with the record switcher dropdown and curved feature labels",
+                "sha256": "1c2a907775d88fe9f2e003911486c7a2a6b513a97b511f3001664fbd44c9a465",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "GPL-3.0-only",
+          "repository": "https://github.com/luxiangze/plasmid-viewer",
+          "updatedAt": "2026-12-02T16:02:53+08:00"
+        },
         {
           "version": "0.2.1",
           "commit": "1be5a9b83c5fa1fac73be1ffabd62e13ad6cacbc",
@@ -53004,7 +53148,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.20.0",
+        "ref": "v0.27.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53013,6 +53157,106 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.27.0",
+          "commit": "6de877133ea07a56f8ceee2419607d0bb2b1cc41",
+          "contentHash": "911d6dc39ee13c172ac15d453f46bb8f091dedc30fca4376595732cca5c38bc2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T16:45:00+08:00"
+        },
+        {
+          "version": "0.24.0",
+          "commit": "57520dd92eb3a8b2046fbbba0c43cefc70a0e379",
+          "contentHash": "214f097b47809d8697cac768ff850a8d678f4da9077af5ef536ada43ec83eddb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T16:25:22+08:00"
+        },
         {
           "version": "0.20.0",
           "commit": "019dff3049420a5f329173ec57f04ff018256eea",
@@ -53162,106 +53406,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T14:43:08+08:00"
-        },
-        {
-          "version": "0.15.0",
-          "commit": "eb49bdbbc43f2d68eea9cee1edd1a3374a42619e",
-          "contentHash": "6e6db69347836fa4c9c6d62e7b554a1d87bcd084bec178219858f537e7ee399c",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T14:10:35+08:00"
-        },
-        {
-          "version": "0.14.0",
-          "commit": "6de2b80b073f41a88223c36bc5d988552ced0de0",
-          "contentHash": "c3585ded7945f48a2c4f5343cc3cd4c89be5b9b83dceca12c1d811ec70bd5869",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T13:45:12+08:00"
         }
       ]
     },
@@ -80336,7 +80480,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/spscream/orca-fairway/0.10.1"
+        "ref": "refs/tags/spscream/orca-fairway/0.10.3"
       },
       "description": "Choose an allowlisted Codex, Cursor, OpenCode Go or Pi profile with JEV, then explicitly launch it through Orca. Shadow mode by default.",
       "categories": [
@@ -80344,6 +80488,43 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.10.3",
+          "commit": "9ad0c40ae39f954dfbcd5859e86307b32509ef0e",
+          "contentHash": "78f21585365febe0284d6a34fb8e7ade1bede7e96a194b93da32736c7d2308aa",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.265",
+          "name": "Fairway for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Fairway"
+            },
+            {
+              "kind": "commands",
+              "name": "Fairway: router status"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "workspace:read",
+            "agent:launch",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/spscream.fairway/b5a2916b427fe8f4.png",
+              "alt": "Fairway for Orca icon",
+              "sha256": "b5a2916b427fe8f4c53854e4a047c1ebdc37500a81569c3a7190252583581005",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/spscream/orca-fairway",
+          "updatedAt": "2026-12-02T05:11:31-03:00"
+        },
         {
           "version": "0.10.1",
           "commit": "8549e3411b9d82c50095c4645cc9e28a3b625b45",
@@ -80491,43 +80672,6 @@
           "license": "MIT",
           "repository": "https://github.com/spscream/orca-fairway",
           "updatedAt": "2026-11-23T14:52:53-03:00"
-        },
-        {
-          "version": "0.8.8",
-          "commit": "bccf0134aa63559f0dc32fea53e5fd0de368de8c",
-          "contentHash": "dac36991d115a7245641db763ebaaeefaab1015bbc7490d4093d7673bc8e777d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.265",
-          "name": "Fairway for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Fairway"
-            },
-            {
-              "kind": "commands",
-              "name": "Fairway: router status"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "workspace:read",
-            "agent:launch",
-            "settings:own"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/spscream.fairway/b5a2916b427fe8f4.png",
-              "alt": "Fairway for Orca icon",
-              "sha256": "b5a2916b427fe8f4c53854e4a047c1ebdc37500a81569c3a7190252583581005",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/spscream/orca-fairway",
-          "updatedAt": "2026-11-22T14:04:08-03:00"
         }
       ]
     },
@@ -96381,13 +96525,79 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Zeiion/orca-pigeon.git",
-        "ref": "v0.0.1"
+        "ref": "v0.0.2"
       },
       "description": "A LAN messenger and agent inbox for Orca. Invite a teammate to chat peer-to-peer, or send a task over HTTP and follow its receipt while a person, bot or agent handles it.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.0.2",
+          "commit": "76c4c4b424846b7206a05c82130b0b13adf95268",
+          "contentHash": "1b7cf0ed68450ee2b9af474de375dd7d7b48d3c3262c4c334b035171472e102d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.283",
+          "name": "Pigeon",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pigeon"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Pigeon"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:launch",
+            "workspace:write",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
+              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
+              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
+              "alt": "Pigeon icon",
+              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/zeiion.pigeon/c5f92b93b2601c3d.png",
+                "alt": "A Pigeon conversation showing messages and replies between two colleagues.",
+                "sha256": "c5f92b93b2601c3d18b3a3a187375e5206db749736655fd633f81e493d0949e9",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/44208db2880386dc.png",
+                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
+                "sha256": "44208db2880386dcdfcbbc2ee84cc4a4c4f7c2fe34c1279a99782f055484b6f6",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/3e7b734c8d127a2b.png",
+                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
+                "sha256": "3e7b734c8d127a2ba45fa463209a738df39bb10f6699873ccf87b68d608cee8b",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Zeiion/orca-pigeon",
+          "updatedAt": "2026-12-02T16:36:09+08:00"
+        },
         {
           "version": "0.0.1",
           "commit": "2804b2938944c108d0d763f766477a4d28ae48a9",
