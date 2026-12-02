@@ -2642,6 +2642,12 @@
     "repository": "palulabs/orca-tycoon",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "patrickschababerle.workflow-progress": {
+    "repoId": 1481081156,
+    "ownerId": 60884971,
+    "repository": "patrickschababerle/orca-plugins",
+    "firstSeen": "2026-12-02T18:55:30.768Z"
+  },
   "pblobp.os-vitals": {
     "repoId": 1461833052,
     "ownerId": 12371798,
@@ -3883,6 +3889,12 @@
     "ownerId": 83407152,
     "repository": "yuribodo/neon-horizon",
     "firstSeen": "2026-11-11T23:39:41.127Z"
+  },
+  "yyxxd.onyx": {
+    "repoId": 1481113729,
+    "ownerId": 62706229,
+    "repository": "yyxxd/orca-theme-onyx",
+    "firstSeen": "2026-12-02T18:55:30.768Z"
   },
   "zb4608656.session-organizer": {
     "repoId": 1480050998,

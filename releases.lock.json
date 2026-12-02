@@ -7391,6 +7391,12 @@
     "repoId": 1446103121,
     "firstSeen": "2026-11-17T16:18:00.553Z"
   },
+  "patrickschababerle.workflow-progress@0.1.0": {
+    "commit": "1e322339f0f7471b13cf407aabe5afcd0633e3cd",
+    "contentHash": "e247b6a63cafdb175547cb254abd4159510093e64464481922ca19ffd79abb18",
+    "repoId": 1481081156,
+    "firstSeen": "2026-12-02T18:55:30.768Z"
+  },
   "pblobp.os-vitals@1.0.0": {
     "commit": "3c95a4aae0df3a44de0040231f185271c1c9e64d",
     "contentHash": "950c7966b4d751360dd8e6caa159bbe1e74f237b8bf51e47bd94b23c5244f0cf",
@@ -10984,6 +10990,12 @@
     "contentHash": "7e0daad4065ae4c589492b69d6db6d21704b39cfa5253494c23086ae864d6a85",
     "repoId": 1454613664,
     "firstSeen": "2026-11-11T23:39:41.127Z"
+  },
+  "yyxxd.onyx@0.1.0": {
+    "commit": "468be96c1c0f7ebfeb3b5b4ebfc32d6088e832ed",
+    "contentHash": "4cd3ca159e2a5c4cdadea05240d332c4628a86bc6d9ddc4476d8783efa3a7eee",
+    "repoId": 1481113729,
+    "firstSeen": "2026-12-02T18:55:30.768Z"
   },
   "zb4608656.session-organizer@0.2.1": {
     "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",

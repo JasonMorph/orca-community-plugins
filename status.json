@@ -3771,7 +3771,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.44.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.44.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4110,7 +4110,7 @@
     },
     "niraj-khatiwada/orca-plugin-git": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/niraj-khatiwada/orca-plugin-git/0.1.0",
       "plugins": [
         "niraj-khatiwada.github-issues"
       ]
@@ -4281,6 +4281,13 @@
           "category": "no-release-tag",
           "detail": "no release tag: push a tag such as v1.0.0"
         }
+      ]
+    },
+    "patrickschababerle/orca-plugins": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "patrickschababerle.workflow-progress"
       ]
     },
     "pawelkiszczak/harness-switchboard": {
@@ -4625,7 +4632,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v0.9.1",
+      "ref": "refs/tags/rickyking/orca-tasks/0.9.1",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -6299,6 +6306,13 @@
           "category": "under-review",
           "detail": "code"
         }
+      ]
+    },
+    "yyxxd/orca-theme-onyx": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "yyxxd.onyx"
       ]
     },
     "zb4608656/orca-session-enhance": {

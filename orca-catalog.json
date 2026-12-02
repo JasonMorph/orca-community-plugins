@@ -53259,8 +53259,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.44.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.44.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -58989,8 +58989,8 @@
       "ownerId": 51436631,
       "source": {
         "kind": "git",
-        "url": "https://github.com/niraj-khatiwada/orca-plugin-git.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/niraj-khatiwada/orca-plugin-git/0.1.0"
       },
       "description": "See the current workspace's GitHub issues in Orca's right sidebar, using your GitHub CLI login.",
       "categories": [
@@ -62439,6 +62439,62 @@
           "license": "MIT",
           "repository": "https://github.com/palulabs/orca-tycoon",
           "updatedAt": "2026-11-17T16:50:51+01:00"
+        }
+      ]
+    },
+    {
+      "id": "patrickschababerle.workflow-progress",
+      "ownerId": 60884971,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/patrickschababerle/orca-plugins.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Fortschritt laufender Claude-Code-Workflows nach Tasks statt Agent-Aufrufen: Phasen, Laufzeit, Restzeit, Modelle, Tokens, Mitlesen einzelner Agents und Sprung in die Session.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "1e322339f0f7471b13cf407aabe5afcd0633e3cd",
+          "contentHash": "e247b6a63cafdb175547cb254abd4159510093e64464481922ca19ffd79abb18",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Workflow-Fortschritt",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Workflow-Fortschritt"
+            },
+            {
+              "kind": "commands",
+              "name": "Workflow-Fortschritt: Rechte Seitenleiste umschalten"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "progress"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/patrickschababerle.workflow-progress/4b66d0a78627e8ce.png",
+              "alt": "Workflow-Fortschritt icon",
+              "sha256": "4b66d0a78627e8cea68e08b1efb1f4b2fe62fff85dcb8105073e7343648623c8",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/patrickschababerle/orca-plugins",
+          "updatedAt": "2026-12-02T17:43:35Z"
         }
       ]
     },
@@ -67523,8 +67579,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v0.9.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/0.9.1"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -95785,6 +95841,67 @@
           "license": "MIT",
           "repository": "https://github.com/yuribodo/neon-horizon",
           "updatedAt": "2026-11-11T20:39:45-03:00"
+        }
+      ]
+    },
+    {
+      "id": "yyxxd.onyx",
+      "ownerId": 62706229,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/yyxxd/orca-theme-onyx.git",
+        "ref": "v0.1.0"
+      },
+      "description": "A dark and light app theme suite for Orca: Obsidian, Ember, Crystal and Alabaster.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "468be96c1c0f7ebfeb3b5b4ebfc32d6088e832ed",
+          "contentHash": "4cd3ca159e2a5c4cdadea05240d332c4628a86bc6d9ddc4476d8783efa3a7eee",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Onyx",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Onyx Obsidian"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Ember"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Crystal"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Alabaster"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Obsidian"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Ember"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Crystal"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Alabaster"
+            }
+          ],
+          "license": "GPL-3.0-only",
+          "repository": "https://github.com/yyxxd/orca-theme-onyx",
+          "updatedAt": "2026-12-03T02:20:35+08:00"
         }
       ]
     },
