@@ -3,7 +3,7 @@
   "repos": {
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "refs/tags/0xskars/todo-kanso/0.1.0",
+      "ref": "v0.2.0",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -1480,7 +1480,7 @@
     },
     "drecchia/orca-telegram-bridge": {
       "state": "listed",
-      "ref": "refs/tags/drecchia/orca-telegram-bridge/0.17.2",
+      "ref": "v0.17.3",
       "plugins": [
         "drecchia.telegram-bridge"
       ],
@@ -3364,7 +3364,7 @@
     },
     "lilykos/orca-design": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/lilykos/orca-design/0.1.1",
       "plugins": [
         "lilykos.design-canvas"
       ]
@@ -3802,7 +3802,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.50.0",
+      "ref": "v0.51.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4082,16 +4082,6 @@
         "ngoclinh93qt.bot-metrics"
       ]
     },
-    "ngoohebi/orca-auto-handoff": {
-      "state": "rejected",
-      "ref": "v0.11.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
-      ]
-    },
     "ngxuancam/orca-backlog": {
       "state": "listed",
       "ref": "refs/tags/ngxuancam/orca-backlog/0.3.11",
@@ -4211,6 +4201,16 @@
         {
           "category": "no-release-tag",
           "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
+    "oah8-leh/oah": {
+      "state": "rejected",
+      "ref": "v0.11.0",
+      "reasons": [
+        {
+          "category": "identity-hold",
+          "detail": "moved from ngoohebi/orca-auto-handoff (ngoohebi.auto-handoff) to oah8-leh/oah (oah8-leh.oah); new versions paused until a maintainer confirms the move in identity-moves.json"
         }
       ]
     },
@@ -4511,7 +4511,7 @@
     },
     "prakashmaheshwaran/scheduled-scripts": {
       "state": "rejected",
-      "ref": "v0.2.0",
+      "ref": "v0.3.1",
       "reasons": [
         {
           "category": "licence",
@@ -4673,19 +4673,10 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/0.9.1",
+      "ref": "v0.9.2",
       "plugins": [
         "rickyking.agent-tasks"
-      ],
-      "update": {
-        "ref": "v0.9.2",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size"
-          }
-        ]
-      }
+      ]
     },
     "rickyoliva/keep-awake": {
       "state": "listed",
@@ -5744,6 +5735,16 @@
         "turingfx.omp-usage"
       ]
     },
+    "tyrbok/http-deck": {
+      "state": "rejected",
+      "ref": "v0.6.1",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "content"
+        }
+      ]
+    },
     "unisol1020/orca-t3code-theme": {
       "state": "listed",
       "ref": "refs/tags/unisol1020/orca-t3code-theme/1.0.6",
@@ -5863,12 +5864,12 @@
     },
     "vann-dev/orca-indonesian-plugin": {
       "state": "listed",
-      "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.7.0",
+      "ref": "v0.9.0",
       "plugins": [
         "vann-dev.indonesian"
       ],
       "notes": [
-        "contributes.languagePacks \"id\" (locales/id.json): 4 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"id\" (locales/id.json): 3 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "vann-dev/orca-palenight-theme": {
@@ -6360,7 +6361,7 @@
     },
     "yyxxd/orca-theme-onyx": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/yyxxd/orca-theme-onyx/0.1.2",
       "plugins": [
         "yyxxd.onyx"
       ]
