@@ -293,6 +293,12 @@
     "repository": "aOrz/orca-prism-ricochet",
     "firstSeen": "2026-12-02T09:08:03.626Z"
   },
+  "aorz.terminal-protocol": {
+    "repoId": 1480630286,
+    "ownerId": 6347990,
+    "repository": "aOrz/orca-terminal-protocol",
+    "firstSeen": "2026-12-02T11:23:14.643Z"
+  },
   "aoyamashou.workflowy-sidebar": {
     "repoId": 1464882736,
     "ownerId": 88479502,
@@ -316,6 +322,12 @@
     "ownerId": 45086632,
     "repository": "apple-ouyang/orca-office-preview",
     "firstSeen": "2026-12-01T05:24:12.188Z"
+  },
+  "aprilvkuo.bot-projects-board": {
+    "repoId": 1480629058,
+    "ownerId": 9441675,
+    "repository": "aprilvkuo/bot-projects-board",
+    "firstSeen": "2026-12-02T11:23:14.643Z"
   },
   "arnaudrinquin.pomodoro": {
     "repoId": 1452447007,

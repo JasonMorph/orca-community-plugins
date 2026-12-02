@@ -443,6 +443,11 @@
       "stats": null
     },
     {
+      "id": "aorz.terminal-protocol",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "aoyamashou.workflowy-sidebar",
       "stars": 0,
       "stats": null
@@ -459,6 +464,11 @@
     },
     {
       "id": "apple-ouyang.office-preview",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "aprilvkuo.bot-projects-board",
       "stars": 0,
       "stats": null
     },
@@ -2054,37 +2064,37 @@
     },
     {
       "id": "miragon.bpmn-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
       "id": "miragon.business-model-canvas-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
       "id": "miragon.context-maps-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
       "id": "miragon.event-storming-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
       "id": "miragon.team-topologies-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
       "id": "miragon.value-chain-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
       "id": "miragon.wardley-maps-modeler",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
@@ -3311,7 +3321,7 @@
     },
     {
       "id": "zeiion.pigeon",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {

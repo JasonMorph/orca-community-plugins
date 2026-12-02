@@ -5855,6 +5855,68 @@
       ]
     },
     {
+      "id": "aorz.terminal-protocol",
+      "ownerId": 6347990,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/aOrz/orca-terminal-protocol.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Original bilingual cyber-terminal card-crawling roguelite for the Orca sidebar. Breach 15 system nodes, stack 16 kernel relics, and pause anytime.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "aada4de8e3c420d96a63873360c6fc3621b46c7f",
+          "contentHash": "c1bcd34dbe7a2273ce2742ccb837ab28ce00625356c33f9ecbc21d64ca34151d",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.274",
+          "name": "Terminal Protocol",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Terminal Protocol"
+            },
+            {
+              "kind": "commands",
+              "name": "Terminal Protocol: Open Sidebar"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/aorz.terminal-protocol/d0fb8f9d523c1c88.png",
+              "alt": "Terminal Protocol cyber-terminal card-crawling roguelite sidebar game for Orca",
+              "sha256": "d0fb8f9d523c1c88b3341c777a8fa320d6d4c48cdd11120e6a0976c56ebebf74",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/aorz.terminal-protocol/f4cce69b9febd2ee.png",
+              "alt": "Terminal Protocol icon",
+              "sha256": "f4cce69b9febd2ee57f67931ea109dead6c103a37ad48e2a8eb54d1633ee9879",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/aorz.terminal-protocol/900188d2cdbd6c17.png",
+                "alt": "Terminal Protocol running in the Orca sidebar with Chinese and English bilingual cyber card-crawling gameplay",
+                "sha256": "900188d2cdbd6c178b07948d655dfebb143b48415413a321f70b77247c84832a",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/aOrz/orca-terminal-protocol",
+          "updatedAt": "2026-12-02T11:20:42Z"
+        }
+      ]
+    },
+    {
       "id": "aoyamashou.workflowy-sidebar",
       "ownerId": 88479502,
       "source": {
@@ -6129,6 +6191,56 @@
           "license": "MIT",
           "repository": "https://github.com/apple-ouyang/orca-office-preview",
           "updatedAt": "2026-12-01T13:06:37+08:00"
+        }
+      ]
+    },
+    {
+      "id": "aprilvkuo.bot-projects-board",
+      "ownerId": 9441675,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Right-sidebar dashboard showing each Orca bot and the projects/worktrees attached under it.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "8793f2f1ea0e45396996f4043bac1f6f3dd5c854",
+          "contentHash": "bbeb072833c1b860a2cdf65d0c4c3e745d4f41e09efa1907e22c9db5652e0de9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bot Projects Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot 项目看板"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aprilvkuo/bot-projects-board",
+          "updatedAt": "2026-12-02T19:20:39+08:00"
         }
       ]
     },
@@ -24146,9 +24258,9 @@
             "rmd",
             "txt"
           ],
-          "updatedAt": "2026-12-01T22:56:35-07:00",
           "license": "MIT",
-          "repository": "https://github.com/Ehesh/orca-read-aloud"
+          "repository": "https://github.com/Ehesh/orca-read-aloud",
+          "updatedAt": "2026-12-01T22:56:35-07:00"
         }
       ]
     },
@@ -27102,8 +27214,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.2.0"
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.3.0"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -27111,6 +27223,73 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "d695a71f1136f6628d89bf1ff54e67ec8c59ecd1",
+          "contentHash": "2fd20f725c440d0a1815982d5d619e69ae2d282fe466a5476fe4a6b6312dbef2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
+              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
+              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
+              "width": 1536,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-02T18:51:03+08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "6145faba2cbda0f2ee5791c96d725002659be0c8",
@@ -53255,8 +53434,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.31.0",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.32.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53265,6 +53444,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.32.0",
+          "commit": "4cad7165c72216744182251b61bb126f255820dc",
+          "contentHash": "5722fecd63b7fd206b1c8a5576c1dcc1ae62f559853abeebea1441e02513d405",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T19:07:02+08:00"
+        },
         {
           "version": "0.31.0",
           "commit": "20fca7bb6b0d6c1257a37fc4334ab199d14b4944",
@@ -53464,56 +53693,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T16:25:22+08:00"
-        },
-        {
-          "version": "0.20.0",
-          "commit": "019dff3049420a5f329173ec57f04ff018256eea",
-          "contentHash": "2bd9951dff9bc7cff4adaa4afdb1bca685cb85cd6529ff7361162d8f9420673d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T15:49:55+08:00"
         }
       ]
     },

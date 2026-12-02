@@ -809,6 +809,12 @@
     "repoId": 1480471982,
     "firstSeen": "2026-12-02T09:48:48.780Z"
   },
+  "aorz.terminal-protocol@1.0.0": {
+    "commit": "aada4de8e3c420d96a63873360c6fc3621b46c7f",
+    "contentHash": "c1bcd34dbe7a2273ce2742ccb837ab28ce00625356c33f9ecbc21d64ca34151d",
+    "repoId": 1480630286,
+    "firstSeen": "2026-12-02T11:23:14.643Z"
+  },
   "aoyamashou.workflowy-sidebar@0.1.1": {
     "commit": "7d4fe2d1978dfeb21f0f76096eab7e889094829c",
     "contentHash": "8417ceb954098a3606b65df200b4bf8c52096ea59ba4e3cddbae9e634fc8182c",
@@ -838,6 +844,12 @@
     "contentHash": "6ee311b79145a7af568f084f1bdf6891c190f3df1f12918c2ddb0f62276ec966",
     "repoId": 1478830115,
     "firstSeen": "2026-12-01T05:24:12.188Z"
+  },
+  "aprilvkuo.bot-projects-board@0.1.0": {
+    "commit": "8793f2f1ea0e45396996f4043bac1f6f3dd5c854",
+    "contentHash": "bbeb072833c1b860a2cdf65d0c4c3e745d4f41e09efa1907e22c9db5652e0de9",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-02T11:23:14.643Z"
   },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
@@ -3118,6 +3130,12 @@
     "contentHash": "2bc874518ffc0486e120e27da6e3b485c2008f4c32019a28ec823fa373a64225",
     "repoId": 1479183952,
     "firstSeen": "2026-12-01T13:47:35.312Z"
+  },
+  "evanbiz08.feishu-agent-bridge@0.3.0": {
+    "commit": "d695a71f1136f6628d89bf1ff54e67ec8c59ecd1",
+    "contentHash": "2fd20f725c440d0a1815982d5d619e69ae2d282fe466a5476fe4a6b6312dbef2",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-02T11:23:14.643Z"
   },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
@@ -5980,6 +5998,12 @@
     "contentHash": "b6b9327b766295cf3f1e40aee8de45cd01fd117e60311b806a0d9d8d842141ac",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T09:25:00.016Z"
+  },
+  "mike666wq.alma-console@0.32.0": {
+    "commit": "4cad7165c72216744182251b61bb126f255820dc",
+    "contentHash": "5722fecd63b7fd206b1c8a5576c1dcc1ae62f559853abeebea1441e02513d405",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T11:23:14.643Z"
   },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
