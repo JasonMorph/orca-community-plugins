@@ -4521,7 +4521,7 @@
     },
     "prakashmaheshwaran/scheduled-scripts": {
       "state": "rejected",
-      "ref": "v0.4.0",
+      "ref": "v0.7.2",
       "reasons": [
         {
           "category": "licence",
