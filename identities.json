@@ -1730,6 +1730,12 @@
     "repository": "j7-dev/orca-gherkin-syntax",
     "firstSeen": "2026-11-10T07:15:44.809Z"
   },
+  "jajaspider.usage-statusbar": {
+    "repoId": 1479428950,
+    "ownerId": 16714415,
+    "repository": "jajaspider/orca-usage-statusbar",
+    "firstSeen": "2026-12-02T12:30:50.702Z"
+  },
   "jake-101.ahakey": {
     "repoId": 1453143696,
     "ownerId": 39825740,

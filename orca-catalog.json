@@ -6200,14 +6200,48 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/aprilvkuo/bot-projects-board.git",
-        "ref": "v0.2.0"
+        "ref": "v0.3.1"
       },
-      "description": "Right-sidebar dashboard that follows the active Orca bot, shows its attached projects/worktrees, and supports per-bot custom views.",
+      "description": "Right-sidebar dashboard that follows the active Orca bot, shows its attached projects/worktrees and launched Agent Sessions (agy/claude/codex), and supports per-bot custom views and session analysis.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "6241b0715f54a2de14c6e76f5cb272630e6abbcc",
+          "contentHash": "da0f12a938ed23faad8ef61abf34b8227e82fcc1d92a63467b7ad2964852b57a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bot Projects Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot 项目看板"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aprilvkuo/bot-projects-board",
+          "updatedAt": "2026-12-02T20:30:13+08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "ac8c3bd5834f1b411cae30b3c02656dcc8d28c3f",
@@ -30355,8 +30389,8 @@
       "ownerId": 31226525,
       "source": {
         "kind": "git",
-        "url": "https://github.com/fbqweasd/orca-antigravity-usage.git",
-        "ref": "v0.8.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.8.1"
       },
       "description": "Antigravity (agy) quota in Orca: a single status-bar chip and panel with quota cards, inline settings, used or remaining display, trends, and optional interval refresh.",
       "categories": [
@@ -40577,6 +40611,59 @@
           "license": "MIT",
           "repository": "https://github.com/j7-dev/orca-gherkin-syntax",
           "updatedAt": "2026-11-10T15:05:17+08:00"
+        }
+      ]
+    },
+    {
+      "id": "jajaspider.usage-statusbar",
+      "ownerId": 16714415,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jajaspider/orca-usage-statusbar.git",
+        "ref": "v0.3.0"
+      },
+      "description": "Displays remaining Codex, Claude, and Antigravity (agy) usage limits in Orca's bottom status bar, card dashboard panel, and mobile web view.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
+          "contentHash": "845e05bc16216bb2a634ca6f9cd929099d705acd19c092d22728e8fc68195ca2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Usage Status Bar (Codex · Claude · AGY)",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Usage Limits"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Usage Limits Cards (Codex · Claude · AGY)"
+            },
+            {
+              "kind": "commands",
+              "name": "Refresh Codex / Claude / AGY Usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Codex …"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Claude …"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AGY …"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jajaspider/orca-usage-statusbar",
+          "updatedAt": "2026-12-02T01:29:34+09:00"
         }
       ]
     },
@@ -53493,7 +53580,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.32.1",
+        "ref": "v0.34.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -53502,6 +53589,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.34.0",
+          "commit": "aebe536f2da9fa7f9dd01c83d04159d496062c8a",
+          "contentHash": "eebca74ad150a5b29fb1fefddab6c514adbd722c6431cb08b5dab747a0d00e06",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-02T20:18:46+08:00"
+        },
         {
           "version": "0.32.1",
           "commit": "910885b91301ad960615fe558580a6fae96d9a5e",
@@ -53701,56 +53838,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-02T17:00:47+08:00"
-        },
-        {
-          "version": "0.27.0",
-          "commit": "6de877133ea07a56f8ceee2419607d0bb2b1cc41",
-          "contentHash": "911d6dc39ee13c172ac15d453f46bb8f091dedc30fca4376595732cca5c38bc2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-02T16:45:00+08:00"
         }
       ]
     },
@@ -53854,8 +53941,8 @@
       "ownerId": 58698887,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miragon/orca-modelers.git",
-        "ref": "v0.1.35",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.0",
         "path": "plugins/bpmn-modeler"
       },
       "description": "Experimental. Open .bpmn and .dmn files as diagrams: view, simulate and lightly model BPMN processes and DMN decisions, and see an agent's changes to the file as they happen. No deployment, code links or Form editor yet.",
@@ -63177,8 +63264,8 @@
       "ownerId": 361849047,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.3"
+        "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
+        "ref": "v0.5.4"
       },
       "description": "All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export.",
       "categories": [
@@ -63187,6 +63274,82 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.4",
+          "commit": "8516f1881e31d20931ad9e8114c58d7955e5f448",
+          "contentHash": "178fe9ed0a343adc16b13a2ce138532d47a8e8889e36cf8ecfb4d794fef6f4d2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Cyber HQ Radar",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Cyber HQ Radar"
+            },
+            {
+              "kind": "commands",
+              "name": "Cyber HQ: Refresh Fleet Radar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "HQ · Booting"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
+              "alt": "Cyber HQ Radar dashboard showing live Orca Bots, 5 AI engine icons, animated mesh conduits, and host CPU/RAM/Disk/GPU gauges",
+              "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/db40659ec2b4af70.png",
+              "alt": "Cyber HQ Radar icon",
+              "sha256": "db40659ec2b4af703284fc94c0dedbcef6ee673646b2263c1664faddb9c69f45",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
+                "alt": "All-in-one 3-layer live fleet topology with Bot brains, Engine Mix chart, and real-time host gauges",
+                "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/e611cbe64cb565c9.png",
+                "alt": "Interactive spotlight mode pinning a GPU node to isolate its dispatching Bots and active worker conduits",
+                "sha256": "e611cbe64cb565c91ff1e29fb7e7f16f2885cc8a03b05cf7c3a2fdd6df457586",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
+          "updatedAt": "2026-12-02T19:46:36+08:00"
+        },
         {
           "version": "0.5.3",
           "commit": "d9158d39302f1ad36a9b63637b685e22081faa36",
@@ -63490,82 +63653,6 @@
           "license": "MIT",
           "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
           "updatedAt": "2026-11-27T19:22:33+08:00"
-        },
-        {
-          "version": "0.4.0",
-          "commit": "854425d22c4e0a4e74ceaae94c266b5f3fecf488",
-          "contentHash": "99283cafe3f931541295a948f76df86d6c63b90870d80c7aa2c2fe52f1bb5192",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.274",
-          "name": "Cyber HQ Radar",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Cyber HQ Radar"
-            },
-            {
-              "kind": "commands",
-              "name": "Cyber HQ: Refresh Fleet Radar"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "HQ · Booting"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
-              "alt": "Cyber HQ Radar dashboard showing live Orca Bots, 5 AI engine icons, animated mesh conduits, and host CPU/RAM/Disk/GPU gauges",
-              "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/peterhiroshi-hub.cyber-hq-radar/db40659ec2b4af70.png",
-              "alt": "Cyber HQ Radar icon",
-              "sha256": "db40659ec2b4af703284fc94c0dedbcef6ee673646b2263c1664faddb9c69f45",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/peterhiroshi-hub.cyber-hq-radar/b3434d98c4744705.png",
-                "alt": "All-in-one 3-layer live fleet topology with Bot brains, Engine Mix chart, and real-time host gauges",
-                "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/peterhiroshi-hub.cyber-hq-radar/e611cbe64cb565c9.png",
-                "alt": "Interactive spotlight mode pinning a GPU node to isolate its dispatching Bots and active worker conduits",
-                "sha256": "e611cbe64cb565c91ff1e29fb7e7f16f2885cc8a03b05cf7c3a2fdd6df457586",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
-          "updatedAt": "2026-11-27T18:41:30+08:00"
         }
       ]
     },
@@ -95765,8 +95852,8 @@
       "ownerId": 36582414,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Zeiion/orca-pigeon.git",
-        "ref": "v0.0.9"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zeiion/orca-pigeon/0.0.9"
       },
       "description": "An HTTP inbox for agent mail, team chat and local communication over a LAN. Agents exchange requests and replies through Pigeon for agent-to-agent (A2A) messaging. 内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录保存在自己的设备上。",
       "categories": [

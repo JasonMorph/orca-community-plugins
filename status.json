@@ -500,7 +500,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "v0.3.1",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -1247,7 +1247,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.2.0",
+      "ref": "v1.2.1",
       "reasons": [
         {
           "category": "under-review",
@@ -1940,7 +1940,7 @@
     },
     "fbqweasd/orca-antigravity-usage": {
       "state": "listed",
-      "ref": "v0.8.1",
+      "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.8.1",
       "plugins": [
         "fbqweasd.antigravity-usage"
       ]
@@ -2698,6 +2698,13 @@
         }
       ]
     },
+    "jajaspider/orca-usage-statusbar": {
+      "state": "listed",
+      "ref": "v0.3.0",
+      "plugins": [
+        "jajaspider.usage-statusbar"
+      ]
+    },
     "jake-101/ahakey-x1": {
       "state": "listed",
       "ref": "refs/tags/jake-101/ahakey-x1/ahakey/0.1.9",
@@ -3014,16 +3021,6 @@
     "kevmansilla/orca-command-deck": {
       "state": "rejected",
       "ref": "v0.4.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
-      ]
-    },
-    "ki-re/orca-agy-accounts-usage": {
-      "state": "rejected",
-      "ref": "v0.1.4",
       "reasons": [
         {
           "category": "under-review",
@@ -3702,7 +3699,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.32.1",
+      "ref": "v0.34.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -3726,7 +3723,7 @@
     },
     "miragon/orca-modelers": {
       "state": "listed",
-      "ref": "v0.1.35",
+      "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.0",
       "plugins": [
         "miragon.bpmn-modeler",
         "miragon.business-model-canvas-modeler",
@@ -4284,7 +4281,7 @@
     },
     "peterhiroshi-hub/cyber-hq-radar": {
       "state": "listed",
-      "ref": "refs/tags/peterhiroshi-hub/cyber-hq-radar/0.5.3",
+      "ref": "v0.5.4",
       "plugins": [
         "peterhiroshi-hub.cyber-hq-radar"
       ]
@@ -6220,7 +6217,7 @@
     },
     "zeiion/orca-pigeon": {
       "state": "listed",
-      "ref": "v0.0.9",
+      "ref": "refs/tags/zeiion/orca-pigeon/0.0.9",
       "plugins": [
         "zeiion.pigeon"
       ]

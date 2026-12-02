@@ -857,6 +857,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-02T11:46:21.687Z"
   },
+  "aprilvkuo.bot-projects-board@0.3.1": {
+    "commit": "6241b0715f54a2de14c6e76f5cb272630e6abbcc",
+    "contentHash": "da0f12a938ed23faad8ef61abf34b8227e82fcc1d92a63467b7ad2964852b57a",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-02T12:30:50.702Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -4649,6 +4655,12 @@
     "repoId": 1452319779,
     "firstSeen": "2026-11-10T07:15:44.809Z"
   },
+  "jajaspider.usage-statusbar@0.3.0": {
+    "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
+    "contentHash": "845e05bc16216bb2a634ca6f9cd929099d705acd19c092d22728e8fc68195ca2",
+    "repoId": 1479428950,
+    "firstSeen": "2026-12-02T12:30:50.702Z"
+  },
   "jake-101.ahakey@0.1.8": {
     "commit": "0a9a1303996b4fa030204b6c66c5d6d4f020e837",
     "contentHash": "8e679a33a3e3a764b4adf43442bb150242a600c5ff61b91aea15b289a4bf3911",
@@ -6023,6 +6035,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T11:46:21.687Z"
   },
+  "mike666wq.alma-console@0.34.0": {
+    "commit": "aebe536f2da9fa7f9dd01c83d04159d496062c8a",
+    "contentHash": "eebca74ad150a5b29fb1fefddab6c514adbd722c6431cb08b5dab747a0d00e06",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-02T12:30:50.702Z"
+  },
   "mike666wq.alma-console@0.5.0": {
     "commit": "2bda446230a2d82e6febd9b77fca6048bdcbca6c",
     "contentHash": "b35044267b951972abe5ca874d6bb8e3ee464845d6cca8b504bbc3d24426ee7b",
@@ -7312,6 +7330,12 @@
     "contentHash": "c20768f33fdbcb08e69193fd3f09b57123f3daa7e201966db2f4285c8accc4ed",
     "repoId": 1474078540,
     "firstSeen": "2026-12-01T10:46:59.095Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar@0.5.4": {
+    "commit": "8516f1881e31d20931ad9e8114c58d7955e5f448",
+    "contentHash": "178fe9ed0a343adc16b13a2ce138532d47a8e8889e36cf8ecfb4d794fef6f4d2",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-02T12:30:50.702Z"
   },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
