@@ -3898,7 +3898,7 @@
     },
     "mathiassol/orca-sweep": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/mathiassol/orca-sweep/1.0.0",
       "plugins": [
         "mathiassol.sweep"
       ]
@@ -4972,7 +4972,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/1.0.1",
+      "ref": "v1.0.2",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -5101,7 +5101,7 @@
     },
     "rusharlabs/party-wave": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/rusharlabs/party-wave/0.1.1",
       "plugins": [
         "rusharlabs.party-wave"
       ]
