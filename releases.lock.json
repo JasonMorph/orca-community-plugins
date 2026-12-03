@@ -5237,6 +5237,12 @@
     "repoId": 1481481792,
     "firstSeen": "2026-12-03T09:48:45.915Z"
   },
+  "jimliu.open-artifact@0.21.1": {
+    "commit": "2d2a689f7a808fe69396d1b667d5371d46c6cfce",
+    "contentHash": "0f1f59fb72f3ff0c92b30134d04dfcad495bc5592a4680daa5a3ef272203cb71",
+    "repoId": 1481481792,
+    "firstSeen": "2026-12-03T20:21:25.159Z"
+  },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",

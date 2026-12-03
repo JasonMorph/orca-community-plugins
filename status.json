@@ -3099,7 +3099,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "refs/tags/jimliu/open-artifact-orca/0.21.0",
+      "ref": "v0.21.1",
       "plugins": [
         "jimliu.open-artifact"
       ]
@@ -6550,6 +6550,16 @@
       ],
       "notes": [
         "contributes.languagePacks \"ja\" (locales/ja.json): 2244 protected strings are ignored; Orca always shows its own text for security dialogs"
+      ]
+    },
+    "xclas721/orca-java-plugin": {
+      "state": "rejected",
+      "ref": "v0.1.4",
+      "reasons": [
+        {
+          "category": "binary-files",
+          "detail": "bundles binary files (dist/assets/codicon-HWILWMUP.ttf)"
+        }
       ]
     },
     "xclas721/xclas721-theme": {

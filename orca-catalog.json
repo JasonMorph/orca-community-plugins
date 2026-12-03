@@ -44334,8 +44334,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/jimliu/open-artifact-orca/0.21.0"
+        "url": "https://github.com/JimLiu/open-artifact-orca.git",
+        "ref": "v0.21.1"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
@@ -44344,6 +44344,63 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.21.1",
+          "commit": "2d2a689f7a808fe69396d1b667d5371d46c6cfce",
+          "contentHash": "0f1f59fb72f3ff0c92b30134d04dfcad495bc5592a4680daa5a3ef272203cb71",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Open Artifact",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Open Artifact"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Show artifacts"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Ask idle agents to read their waiting messages"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "waiting"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "terminal:send",
+            "notifications:show",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/jimliu.open-artifact/ac337e03f1cd3807.png",
+              "alt": "Open Artifact icon",
+              "sha256": "ac337e03f1cd3807ca472e6d8d2f9be03397e8f4a88e198bae6afdc98725bd96",
+              "width": 1024,
+              "height": 1024
+            }
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/JimLiu/open-artifact-orca",
+          "updatedAt": "2026-12-03T19:50:30Z"
+        },
         {
           "version": "0.21.0",
           "commit": "84326b34bd45b3f74a8f5a8708104889f8d93b68",
