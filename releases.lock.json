@@ -1823,6 +1823,12 @@
     "repoId": 1465014253,
     "firstSeen": "2026-11-24T07:43:15.737Z"
   },
+  "choihjin.ps-workbench@1.0.0": {
+    "commit": "45256d33cbae342bfc2514cb948d763928f17585",
+    "contentHash": "f2d63d5c8f43109285834ea2335ec4175e86b664d2970c5b7ecf467edd1c97b5",
+    "repoId": 1480492607,
+    "firstSeen": "2026-12-03T01:55:51.307Z"
+  },
   "chrisluo5311.claude-trajectory@1.0.0": {
     "commit": "c59eb0b69833e07ec0293db81afd5da5019b3507",
     "contentHash": "28312754897ff673c02b128e7c0a8b86fc5b0fdc6796b31666057850fcd555bb",
