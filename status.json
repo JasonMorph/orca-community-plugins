@@ -1104,7 +1104,7 @@
     },
     "cnzgray/orca-mattpocock-workflow": {
       "state": "listed",
-      "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.9.0",
+      "ref": "v0.9.1",
       "plugins": [
         "cnzgray.mattpocock-workflow"
       ]
@@ -1209,7 +1209,16 @@
       "ref": "refs/tags/csic21/finpulse/0.1.5",
       "plugins": [
         "csic21.finpulse"
-      ]
+      ],
+      "update": {
+        "ref": "v0.2.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "ctodarealpro/orca-specsmd": {
       "state": "listed",
@@ -3823,7 +3832,7 @@
     },
     "mcxinyu/jb-git-orca-plugin": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/mcxinyu/jb-git-orca-plugin/0.2.0",
       "plugins": [
         "mcxinyu.jb-git-panel"
       ],
@@ -4285,7 +4294,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "refs/tags/noppu-labs/orca-phpantom/0.4.0",
+      "ref": "v0.5.0",
       "plugins": [
         "noppu-labs.phpantom"
       ]

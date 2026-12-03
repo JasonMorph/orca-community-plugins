@@ -15914,8 +15914,8 @@
       "ownerId": 5411281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.9.0"
+        "url": "https://github.com/cnzgray/orca-mattpocock-workflow.git",
+        "ref": "v0.9.1"
       },
       "description": "Matt Pocock workflow panel: ticket triage, backlog overview, environment checks, one-click prompt copy, and Orca worktree creation.",
       "categories": [
@@ -15924,6 +15924,43 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.9.1",
+          "commit": "5b01fad66d63bbf2a3b93c37aa11d3b0921f64d4",
+          "contentHash": "4b99b34ffff59a96413f220a9f263ad70041c52dd1aef65cbff05af6f1727ad6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "MattWorkflow",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "MattWorkflow"
+            },
+            {
+              "kind": "commands",
+              "name": "MattWorkflow: Refresh tickets"
+            },
+            {
+              "kind": "commands",
+              "name": "MattWorkflow: Open current workspace in Orca"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "agent:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
+          "updatedAt": "2026-12-03T15:58:25+08:00"
+        },
         {
           "version": "0.9.0",
           "commit": "161737a9c694e095f9e2f282d754f2552eeedb68",
@@ -16071,43 +16108,6 @@
           "license": "MIT",
           "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
           "updatedAt": "2026-11-27T09:49:21+08:00"
-        },
-        {
-          "version": "0.6.1",
-          "commit": "c03bd2095b7e84666ba94aced33b383f171e2c42",
-          "contentHash": "a2d83d89a8b50d8015e57e65602a29e7e2c750048861e8131c4d54a838c60ff9",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "MattWorkflow",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "MattWorkflow"
-            },
-            {
-              "kind": "commands",
-              "name": "MattWorkflow: Refresh tickets"
-            },
-            {
-              "kind": "commands",
-              "name": "MattWorkflow: Open current workspace in Orca"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "storage:own",
-            "settings:own",
-            "notifications:show",
-            "agent:read"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/cnzgray/orca-mattpocock-workflow",
-          "updatedAt": "2026-11-26T10:56:20+08:00"
         }
       ]
     },
@@ -54589,8 +54589,8 @@
       "ownerId": 9566116,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mcxinyu/jb-git-orca-plugin.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mcxinyu/jb-git-orca-plugin/0.2.0"
       },
       "description": "IntelliJ IDEA-style Git: commit, Log graph, diffs and blame.",
       "categories": [
@@ -61331,8 +61331,8 @@
       "ownerId": 150813436,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/noppu-labs/orca-phpantom/0.4.0"
+        "url": "https://github.com/noppu-labs/orca-phpantom.git",
+        "ref": "v0.5.0"
       },
       "description": "Syntax highlighting, context and quick fixes on hover, completion and errors as you type, and go to definition for PHP and Blade. Understands Laravel, Symfony, WordPress, Drupal, Yii 3, Tempest, PHPUnit and Pest with nothing to switch on. Powered by PHPantom.",
       "categories": [
@@ -61340,6 +61340,153 @@
         "languages"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "3f79e278db08cc5d7bfb8802f3701a06026a03ec",
+          "contentHash": "fbc44944e9d7763b5e740b4f3dcd31b1c2e6408f3d8f03c9b57f9f05c51b880d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "PHP, Laravel, Symfony, WP",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "PHPantom: Show status"
+            },
+            {
+              "kind": "commands",
+              "name": "PHPantom: Restart language servers"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Blade",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML tags (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "CSS (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JavaScript (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JSON (in Blade)"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "SQL (in Blade)"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".blade.php"
+            },
+            {
+              "kind": "customEditors",
+              "name": "PHPantom",
+              "detail": ".php, .module, .install, .theme, .profile, .inc, .engine"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "PHPantom"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "editorFileTypes": [
+            "php",
+            "module",
+            "install",
+            "theme",
+            "profile",
+            "inc",
+            "engine"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/noppu-labs.phpantom/257591cec5fb2cdc.png",
+              "alt": "PHP Support: a Laravel controller in the editor, with a hover showing a model scope's description and return type",
+              "sha256": "257591cec5fb2cdcba1240984ab1adc738bc9e5f363684cb79e8d4f734be5581",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/noppu-labs.phpantom/12315c8ed83f15ec.png",
+              "alt": "PHP, Laravel, Symfony, WP icon",
+              "sha256": "12315c8ed83f15ec62bb161f0060c416db55c099616ef98e2d561e574a5f35a1",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/noppu-labs.phpantom/fd41be03ac1111e1.png",
+                "alt": "Completion after $product-> in a Laravel controller listing the model's typed properties, with code lenses naming each action's route",
+                "sha256": "fd41be03ac1111e1a88668c50531cf7d94af60d35fa0374cafb7ee690e274d30",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/69059f6270890152.png",
+                "alt": "Hover over a call to the available() scope, showing its description and its return type, Builder<Product>, below code lenses naming each route",
+                "sha256": "69059f6270890152a076217955740ed5ab8f4e34a25876266d5389ef0eee2b30",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/a060eafb9e02aaa5.png",
+                "alt": "Peek view opened from a Blade template, showing the formattedPrice() method of the Product model",
+                "sha256": "a060eafb9e02aaa5db2e0a2f8b3cbf52b5cf2785276fc19d6dbde34b6e80207c",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/0a4b3e5a96ea79b3.png",
+                "alt": "Code lenses above a Product model: 16 references and links to its factory, policy and migration, and reference counts above each member",
+                "sha256": "0a4b3e5a96ea79b35084ef88d1e7287f30d9accb8b3c58f7c05899817fcd0827",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/85f76c38677bcb13.png",
+                "alt": "The 16 references to a Product model listed by file after a click on its lens, with a controller's use of the model open in the peek",
+                "sha256": "85f76c38677bcb13dee616647e8890e32c3be8fdd36f9480862d61ad7113168e",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/noppu-labs.phpantom/dfc3d5800f4cba7c.png",
+                "alt": "A PHP class with a misspelled method and an unknown class underlined, parameter names shown as inlay hints, and reference counts as code lenses",
+                "sha256": "dfc3d5800f4cba7cc1712f4ffe20bd2f93065239b70c5eb4fb44ce4d5236bac7",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/noppu-labs/orca-phpantom",
+          "updatedAt": "2026-12-03T16:28:21+08:00"
+        },
         {
           "version": "0.4.0",
           "commit": "435b8799928fda237030750489749ed664a54d17",
