@@ -1807,7 +1807,7 @@
     },
     {
       "id": "juanpe.pit-wall",
-      "stars": 4,
+      "stars": 5,
       "stats": null
     },
     {
@@ -2380,11 +2380,6 @@
     {
       "id": "pblobp.os-vitals",
       "stars": 6,
-      "stats": null
-    },
-    {
-      "id": "pcauhi.hairline-theme",
-      "stars": 0,
       "stats": null
     },
     {
@@ -3060,7 +3055,7 @@
     },
     {
       "id": "tiagodanin.solarized-plus",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {

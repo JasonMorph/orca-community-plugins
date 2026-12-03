@@ -13605,8 +13605,8 @@
       "ownerId": 6385430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/chiduk/orca-canvas.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/chiduk/orca-canvas/1.0.1"
       },
       "description": "See your projects as avatars on a free-form canvas: drag, group, and watch what each agent is doing.",
       "categories": [
@@ -20417,7 +20417,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/devmrko/choice-pilot.git",
-        "ref": "v0.1.2"
+        "ref": "v0.1.3"
       },
       "description": "에이전트 세션마다 규칙을 정해 터미널의 번호 선택지에 자동 응답합니다.",
       "categories": [
@@ -20426,6 +20426,42 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "65fddad638274ea7d76947daaa88fe60f701f262",
+          "contentHash": "b9d5d4de25829884cb54ad8fb72a455f655138c93ef88b4e5a461e6a7a74e946",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.286",
+          "name": "Choice Pilot",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Choice Pilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Choice Pilot: 중지"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "선택 자동화: 중지"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:read",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/devmrko/choice-pilot",
+          "updatedAt": "2026-12-03T11:58:20+09:00"
+        },
         {
           "version": "0.1.2",
           "commit": "6840fcd6bbe6fb6b2405064a45c462e860947432",
@@ -63958,51 +63994,6 @@
       ]
     },
     {
-      "id": "pcauhi.hairline-theme",
-      "ownerId": 37795823,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/pcauhi/orca-hairline-theme/1.1.0"
-      },
-      "description": "A quiet near-black and gray theme with hairline borders, inspired by the look of modern AI code editors. Light and dark app, code and terminal colors.",
-      "categories": [
-        "themes",
-        "terminal-themes"
-      ],
-      "releases": [
-        {
-          "version": "1.1.0",
-          "commit": "4a889ce3414e6032b45f602f5903ed907675f4ee",
-          "contentHash": "63bdf14fed68ca96940a0aefa58220850c81c1b58329112ea80c4d934010c188",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Hairline",
-          "contributes": [
-            {
-              "kind": "themes",
-              "name": "Hairline Dark"
-            },
-            {
-              "kind": "themes",
-              "name": "Hairline Light"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "Hairline Dark"
-            },
-            {
-              "kind": "terminalThemes",
-              "name": "Hairline Light"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/pcauhi/orca-hairline-theme",
-          "updatedAt": "2026-11-11T13:57:09+11:00"
-        }
-      ]
-    },
-    {
       "id": "penguinwokrs.items-board",
       "ownerId": 6317094,
       "source": {
@@ -85284,7 +85275,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/TiagoDanin/orca-solarized-plus.git",
-        "ref": "v1.0.0"
+        "ref": "v1.1.0"
       },
       "description": "Solarized Light for Orca with softer borders and higher-contrast text, in the app, editor and terminal.",
       "categories": [
@@ -85292,6 +85283,43 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "f6af53a1118aa83dc5caf132f9b7cbd8bc69a5ba",
+          "contentHash": "77033b9e8b6dd6dec5d8a39dc21a33cc8c939d107d30afda2de85dd90347ac78",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Solarized Plus",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Solarized Plus Light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Solarized Plus Light"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/tiagodanin.solarized-plus/40281be47388562c.webp",
+              "alt": "Illustration of Solarized Plus Light: a cream sidebar, a terminal with colored output and the 16 ANSI colors as swatches",
+              "sha256": "40281be47388562c6b78d1b76cb6b26a741f5df25be1ac80c41ebd876ee42387",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/tiagodanin.solarized-plus/3a999d94f9c395c4.png",
+              "alt": "Solarized Plus icon",
+              "sha256": "3a999d94f9c395c435e2dfa9a11fab2c6e92a96e3a21f4909ea5526e2027b22e",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/TiagoDanin/orca-solarized-plus",
+          "updatedAt": "2026-12-03T00:03:01-03:00"
+        },
         {
           "version": "1.0.0",
           "commit": "d2605b890940330ae5339070d4a400a80149541b",
