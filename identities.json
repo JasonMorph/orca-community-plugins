@@ -605,6 +605,12 @@
     "repository": "cd3vane/jetbrains-orca",
     "firstSeen": "2026-11-03T15:13:45.643Z"
   },
+  "cedarloom.cswap": {
+    "repoId": 1477892346,
+    "ownerId": 352180109,
+    "repository": "CedarLoom/orca-cswap",
+    "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
   "cemalkilic.lima-recipes": {
     "repoId": 1441988944,
     "ownerId": 13753694,
@@ -2923,6 +2929,12 @@
     "ownerId": 185668253,
     "repository": "Quanghau123/orca-openvpn-auto",
     "firstSeen": "2026-12-03T11:47:12.584Z"
+  },
+  "quanghau123.vps-manager": {
+    "repoId": 1482244341,
+    "ownerId": 185668253,
+    "repository": "Quanghau123/orca-vps-manager",
+    "firstSeen": "2026-12-03T16:25:53.773Z"
   },
   "quddlr9015.ai-token-ranking": {
     "repoId": 1477619710,

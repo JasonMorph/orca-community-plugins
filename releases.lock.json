@@ -1661,6 +1661,12 @@
     "repoId": 1444412158,
     "firstSeen": "2026-11-03T20:39:21.020Z"
   },
+  "cedarloom.cswap@0.2.0": {
+    "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
+    "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
     "contentHash": "327bb2839c85c49be95523dd10cde7556dd458a96bacb19c1810e25a407f4768",
@@ -4228,6 +4234,12 @@
     "contentHash": "d291744db860a34eeb88d2f2e10d9be75fbe9298dac7cfef513797975686dbb6",
     "repoId": 1480711506,
     "firstSeen": "2026-12-03T11:47:12.584Z"
+  },
+  "guilhermehs2.bot-spend-tracker@0.8.5": {
+    "commit": "35b563fbb7e81b35c51a2374b906a67ba1bbd716",
+    "contentHash": "6524f06cbc99932adf770711329ee0cc84a18fac59dde91fa74749fd67a9ed99",
+    "repoId": 1480711506,
+    "firstSeen": "2026-12-03T16:25:53.773Z"
   },
   "guillebe.inbox@0.1.0": {
     "commit": "4a2d6c25d8918a580d0d293551e64d74cc3fa663",
@@ -8165,6 +8177,12 @@
     "repoId": 1482004313,
     "firstSeen": "2026-12-03T12:55:09.590Z"
   },
+  "quanghau123.vps-manager@0.1.4": {
+    "commit": "9b4cacefbc8bd2065e81f8c7d316def69973964f",
+    "contentHash": "1c96032a7482c33c8806106ac4f6843f166b57b03e953022e5f1d05434daf62b",
+    "repoId": 1482244341,
+    "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
   "quddlr9015.ai-token-ranking@1.0.0": {
     "commit": "2f00c08e60fd2728945ff09098c6b2bba630598f",
     "contentHash": "8e9aae8256e879a6f8820091a622304ce8e814a0a39050d08c63f70f12813044",
@@ -11266,6 +11284,12 @@
     "contentHash": "3d22327c6a067b2bb65c2784ac110c33f8c8ed394c9829352e4824493af8d0f8",
     "repoId": 1475175914,
     "firstSeen": "2026-12-01T09:48:44.260Z"
+  },
+  "x-taqu.japanese@0.2.5": {
+    "commit": "fa8dc54f484ffd55132e31eb836eb31b7d45ad6b",
+    "contentHash": "89fe5c0ba12c9978fdb9d624a3f2244e2be3eba282e5c4edbae3883b9bbe4eea",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-03T16:25:53.773Z"
   },
   "xclas721.xclas721-theme@0.3.1": {
     "commit": "ccacf6176840f7204ec3a25af54ab4906ff216d6",

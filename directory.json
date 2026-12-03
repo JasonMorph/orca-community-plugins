@@ -705,6 +705,11 @@
       "stats": null
     },
     {
+      "id": "cedarloom.cswap",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "cemalkilic.lima-recipes",
       "stars": 1,
       "stats": null
@@ -2555,6 +2560,11 @@
     },
     {
       "id": "quanghau123.openvpn-auto",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "quanghau123.vps-manager",
       "stars": 0,
       "stats": null
     },

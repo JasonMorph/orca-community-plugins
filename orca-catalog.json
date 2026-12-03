@@ -13229,6 +13229,72 @@
       ]
     },
     {
+      "id": "cedarloom.cswap",
+      "ownerId": 352180109,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/CedarLoom/orca-cswap.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Shows the active Claude account and its 5-hour, weekly and per-model usage from claude-swap (cswap).",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
+          "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "cswap",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "cswap"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "cswap"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "settings:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/cedarloom.cswap/461c0812edb98256.png",
+              "alt": "The orca-cswap panel listing three Claude accounts with their plan and usage gauges",
+              "sha256": "461c0812edb98256f5b46827ca63cb875a60cd09d9864cbbca0b33533190e4a2",
+              "width": 1514,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/cedarloom.cswap/e2a6962393511414.png",
+              "alt": "cswap icon",
+              "sha256": "e2a696239351141453f70388fe6b5d3acc3e38c48ed776f7f65ea63bd1e3f8ed",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/cedarloom.cswap/461c0812edb98256.png",
+                "alt": "The orca-cswap panel listing three Claude accounts with their plan and usage gauges",
+                "sha256": "461c0812edb98256f5b46827ca63cb875a60cd09d9864cbbca0b33533190e4a2",
+                "width": 1514,
+                "height": 1024
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/CedarLoom/orca-cswap",
+          "updatedAt": "2026-12-03T17:10:14+01:00"
+        }
+      ]
+    },
+    {
       "id": "cemalkilic.lima-recipes",
       "ownerId": 13753694,
       "source": {
@@ -35481,14 +35547,75 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/guilhermehs2/bot-metrics/0.8.0"
+        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
+        "ref": "v0.8.5"
       },
       "description": "Cost, time and results of your Orca bots and chats per week or month: spend per day, per bot, chat and project, where the money goes, and ranked savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.8.5",
+          "commit": "35b563fbb7e81b35c51a2374b906a67ba1bbd716",
+          "contentHash": "6524f06cbc99932adf770711329ee0cc84a18fac59dde91fa74749fd67a9ed99",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Bot Spend Tracker",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot spend"
+            }
+          ],
+          "capabilities": [
+            "history:read",
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/c567671b68c47d87.png",
+              "alt": "Bot Spend Tracker panels showing cost per day, token kinds and savings ideas of demo bots",
+              "sha256": "c567671b68c47d87f2da7ee4b33fd37367eef83ee466bb6264712e2b39888c4f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/4ce56ad61eab7c52.png",
+              "alt": "Bot Spend Tracker icon",
+              "sha256": "4ce56ad61eab7c52f0558ae3b2c2bacdf0f6ad91654551891d96a7de60c6ace3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/b7557a28afc49642.png",
+                "alt": "Bot Spend Tracker panel: one bot's week: cost, empty runs, cost per decision and savings ideas",
+                "sha256": "b7557a28afc49642bb5aa938b876f4ecc6f2693a4737de85f2483578d0181594",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/e14f6e53a3290d03.png",
+                "alt": "Bot Spend Tracker panel: every bot and chat in one week: cost per day, token kinds, spend by bot, chat, workspace or project",
+                "sha256": "e14f6e53a3290d03485d75d09148a6d6ecbaa6f6602f3948c733d6f2ffa18fe5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/11e404773579de54.png",
+                "alt": "Bot Spend Tracker panel: month by month",
+                "sha256": "11e404773579de5413188191a6d91194f997edac41ab4d92536a613711a60736",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/GuilhermeHS2/bot-metrics",
+          "updatedAt": "2026-12-03T13:20:53-03:00"
+        },
         {
           "version": "0.8.0",
           "commit": "2ff9c5bf8e25bcdc37c7d9cb6f4f0fb80618d505",
@@ -68188,6 +68315,55 @@
       ]
     },
     {
+      "id": "quanghau123.vps-manager",
+      "ownerId": 185668253,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Quanghau123/orca-vps-manager.git",
+        "ref": "v0.1.4"
+      },
+      "description": "Quản lý danh sách VPS, lưu thông tin xác thực an toàn, kết nối SSH 1 chạm trong Terminal Orca, Snippets và Xuất/Nhập cấu hình sạch.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "9b4cacefbc8bd2065e81f8c7d316def69973964f",
+          "contentHash": "1c96032a7482c33c8806106ac4f6843f166b57b03e953022e5f1d05434daf62b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "VPS Manager",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "VPS Manager"
+            },
+            {
+              "kind": "commands",
+              "name": "VPS Manager: Làm mới danh sách VPS & Terminal"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "VPS: 0 máy chủ"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send"
+          ],
+          "updatedAt": "2026-12-03T22:44:21+07:00",
+          "license": "MIT",
+          "repository": "https://github.com/Quanghau123/orca-vps-manager"
+        }
+      ]
+    },
+    {
       "id": "quddlr9015.ai-token-ranking",
       "ownerId": 68423627,
       "source": {
@@ -83335,8 +83511,8 @@
       "ownerId": 107420736,
       "source": {
         "kind": "git",
-        "url": "https://github.com/SunM233/antigravity-usage-win.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sunm233/antigravity-usage-win/0.1.1"
       },
       "description": "Antigravity CLI quotas in the Windows Orca status bar.",
       "categories": [
@@ -95531,14 +95707,47 @@
       "ownerId": 332784777,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/x-taqu/orca-japanese/0.2.3"
+        "url": "https://github.com/x-taqu/orca-japanese.git",
+        "ref": "v0.2.5"
       },
       "description": "Orca の画面を日本語で表示します。内蔵の日本語訳にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "0.2.5",
+          "commit": "fa8dc54f484ffd55132e31eb836eb31b7d45ad6b",
+          "contentHash": "89fe5c0ba12c9978fdb9d624a3f2244e2be3eba282e5c4edbae3883b9bbe4eea",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "日本語（補完）",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "ja"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/x-taqu.japanese/530ef2703a7a3e27.png",
+              "alt": "非公式の日本語（補完）パックの表紙。撮影時の Orca の言語メニューと日本語パックのアイコン",
+              "sha256": "530ef2703a7a3e2742f310e45def86d36e20bece675628e93b0ba92670c875f6",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/x-taqu.japanese/b293bba41ddc4902.png",
+              "alt": "日本語（補完） icon",
+              "sha256": "b293bba41ddc49025573b0a2ab095c18108d7377e9163dcdf46ab4b0efb125d4",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/x-taqu/orca-japanese",
+          "updatedAt": "2026-12-04T01:17:59+09:00"
+        },
         {
           "version": "0.2.3",
           "commit": "165dce12fadc6b53052c21a060b75a9ed4d76c8a",
