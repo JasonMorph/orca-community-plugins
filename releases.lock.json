@@ -5465,6 +5465,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-12-02T14:48:47.272Z"
   },
+  "lazy9sascha.p-999k@0.3.5": {
+    "commit": "b96cb8b288b037a1ae3798d51d0ea8e001e4a90d",
+    "contentHash": "4b62c48407f5a79bfdfd973aa59dd881f1854ae274cba651c1e3e664837755f9",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-03T01:31:29.669Z"
+  },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",
     "contentHash": "ad39432b62b1eb7a49d346b59c53c0c0685d9c1cdd87c3c22b6b45a6762861c6",
@@ -11164,6 +11170,12 @@
     "contentHash": "33e67b3f95ac3bcc7ace9dc24d70be0d811def873b4c0943758067a1b639cddb",
     "repoId": 1481113729,
     "firstSeen": "2026-12-03T00:50:22.760Z"
+  },
+  "yyxxd.onyx@0.1.4": {
+    "commit": "06b33ed4ab704f0e3704fcf6bb614cf0cf4e9666",
+    "contentHash": "e7f0583060caeed05c2326eac34d713df3399dc466c2b6ff449623e3b67ca402",
+    "repoId": 1481113729,
+    "firstSeen": "2026-12-03T01:31:29.669Z"
   },
   "zb4608656.session-organizer@0.2.1": {
     "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",

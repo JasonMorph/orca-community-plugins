@@ -4889,8 +4889,8 @@
       "ownerId": 73726076,
       "source": {
         "kind": "git",
-        "url": "https://github.com/AncletoCEO/orca-ancleto.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ancletoceo/orca-ancleto/0.1.3"
       },
       "description": "Ancleto (@ancleto/spec) en Orca: panel de changes/specs, comandos SDD y memoria.",
       "categories": [
@@ -23866,8 +23866,8 @@
       "ownerId": 23515035,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ehesh/orca-read-aloud.git",
-        "ref": "v0.5.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ehesh/orca-read-aloud/0.5.4"
       },
       "description": "Reads the markdown, Quarto or text file you are working on out loud, with play, pause and section jumps. Kokoro voices in English and Spanish by default, any local engine by command.",
       "categories": [
@@ -48029,8 +48029,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.4",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.5",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -48038,6 +48038,52 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.5",
+          "commit": "b96cb8b288b037a1ae3798d51d0ea8e001e4a90d",
+          "contentHash": "4b62c48407f5a79bfdfd973aa59dd881f1854ae274cba651c1e3e664837755f9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-03T10:10:46+09:00"
+        },
         {
           "version": "0.3.4",
           "commit": "d79de8da497ef91de32b87cfa573aa10ffac151b",
@@ -48196,27 +48242,6 @@
           "license": "MIT",
           "repository": "https://github.com/lazy9sascha/p-999k",
           "updatedAt": "2026-11-30T13:22:25+09:00"
-        },
-        {
-          "version": "0.3.0",
-          "commit": "6f93d9a2e987f19bb3bd47ce8ab8990345b829de",
-          "contentHash": "85ea9df1345cb3a3ee99d491de2207537f19e39d9a04f45b62aeae5675d5126e",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-11-30T09:15:14+09:00"
         }
       ]
     },
@@ -68486,8 +68511,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v0.9.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/0.9.5"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -96916,14 +96941,105 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/yyxxd/orca-theme-onyx.git",
-        "ref": "v0.1.3"
+        "ref": "v0.1.4"
       },
-      "description": "A dark and light app theme suite for Orca: Obsidian, Ember, Crystal and Alabaster.",
+      "description": "A dark and light theme suite for Orca: Obsidian and Ember for the dark slot, Crystal and Alabaster for the light one, each paired with a matching terminal palette. Colours are an unofficial port of Obsidian Prism’s palette values. Data only — no code, so loading it needs no approval.",
       "categories": [
         "themes",
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "06b33ed4ab704f0e3704fcf6bb614cf0cf4e9666",
+          "contentHash": "e7f0583060caeed05c2326eac34d713df3399dc466c2b6ff449623e3b67ca402",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Onyx",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Onyx Obsidian"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Ember"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Crystal"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Alabaster"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Obsidian"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Ember"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Crystal"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Alabaster"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/yyxxd.onyx/ca906320c9a44d5a.png",
+              "alt": "Onyx: four calibrated palettes — Obsidian and Ember dark, Crystal and Alabaster light — over a faceted glass prism",
+              "sha256": "ca906320c9a44d5adee09e90715a255e30ca813b6a921ad1dc69df99b6a44d1a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/yyxxd.onyx/07df335312b34d6c.png",
+              "alt": "Onyx icon",
+              "sha256": "07df335312b34d6c346c08c0c68feb072f6b78c05532beec0a3ebda94ef5330e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/yyxxd.onyx/f515ac575cc5eb0e.png",
+                "alt": "Onyx Obsidian on a Markdown editor with the Orca sidebar and file panel",
+                "sha256": "f515ac575cc5eb0e62029858d34673bd4bb1514e3d4ec57c9ccf355ac2698deb",
+                "width": 1920,
+                "height": 1032
+              },
+              {
+                "path": "assets/yyxxd.onyx/8f19babf22aceb60.png",
+                "alt": "Onyx Ember on the same Markdown editor",
+                "sha256": "8f19babf22aceb606ae4840c16c23453c6fa65f2ee8e96e4e96f06fd54a7c39d",
+                "width": 1920,
+                "height": 1032
+              },
+              {
+                "path": "assets/yyxxd.onyx/488daa234122a65f.png",
+                "alt": "Onyx Crystal on a light Markdown editor",
+                "sha256": "488daa234122a65fb3f629409f009e461fc9eb7bed954b787661b79192a11ded",
+                "width": 1920,
+                "height": 1032
+              },
+              {
+                "path": "assets/yyxxd.onyx/87980f1b112da6d2.png",
+                "alt": "Onyx Alabaster on a warm light Markdown editor",
+                "sha256": "87980f1b112da6d218badd0825760d67a86ea4a865ec8add38e884a60d552022",
+                "width": 1920,
+                "height": 1032
+              }
+            ]
+          },
+          "license": "GPL-3.0-only",
+          "repository": "https://github.com/yyxxd/orca-theme-onyx",
+          "updatedAt": "2026-12-03T08:56:47+08:00"
+        },
         {
           "version": "0.1.3",
           "commit": "68fe4bdd437475a25068e7d790edb335466f8e9f",
