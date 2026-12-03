@@ -1745,6 +1745,12 @@
     "repoId": 1480439235,
     "firstSeen": "2026-12-02T08:47:59.057Z"
   },
+  "chiduk.project-canvas@1.0.1": {
+    "commit": "6c0a7325fddfac30d290982b9886c16c3813c277",
+    "contentHash": "a525a69f256b4030446b56fbe61ad537a4dd7b80fafc628932d64c14fa707f37",
+    "repoId": 1480439235,
+    "firstSeen": "2026-12-03T02:53:41.464Z"
+  },
   "chilango74.agent-preflight@0.1.0": {
     "commit": "7317ee4f7b651a05acbea47d11960c9f69621f62",
     "contentHash": "a9e0dd9f9bd1520136cc5986be6c62ee1abb486124259738bd224c895639d32a",
@@ -2434,6 +2440,12 @@
     "contentHash": "170d1b75c397f0eac8ee376b125af377f66091d626bc614c94160768d2cb0c3b",
     "repoId": 1479457031,
     "firstSeen": "2026-12-02T01:29:16.571Z"
+  },
+  "devmrko.choice-pilot@0.1.2": {
+    "commit": "6840fcd6bbe6fb6b2405064a45c462e860947432",
+    "contentHash": "9d43ba7ea00b5c9955a9ce1f894b529fe0744167b3c50eca08d39dad92378566",
+    "repoId": 1481554719,
+    "firstSeen": "2026-12-03T02:53:41.464Z"
   },
   "devopsfortunato.auto-compact@0.1.0": {
     "commit": "91e5fc9a12a0f004f14bb7715f3b1155a276771b",
@@ -9826,6 +9838,12 @@
     "contentHash": "c6d079c02076377b69e0c6163cd3a4724a22d747a0ae51f6c06c8a48feaf7d0e",
     "repoId": 1460290231,
     "firstSeen": "2026-11-23T15:45:08.858Z"
+  },
+  "tiagodanin.solarized-plus@1.0.0": {
+    "commit": "d2605b890940330ae5339070d4a400a80149541b",
+    "contentHash": "1bec3c1d575a25a18f88fbe5a847ddf569f997ef6be793efe8bbb116584e7dab",
+    "repoId": 1481565323,
+    "firstSeen": "2026-12-03T02:53:41.464Z"
   },
   "tienne.git-logs@0.1.1": {
     "commit": "7376e52be94e0bd512906ffbc4f1f926111590c7",

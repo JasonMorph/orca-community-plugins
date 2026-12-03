@@ -875,6 +875,12 @@
     "repository": "DevDog-Lab/ANTIGRAVITY_USAGE_PLUGIN",
     "firstSeen": "2026-12-02T01:29:16.571Z"
   },
+  "devmrko.choice-pilot": {
+    "repoId": 1481554719,
+    "ownerId": 16549019,
+    "repository": "devmrko/choice-pilot",
+    "firstSeen": "2026-12-03T02:53:41.464Z"
+  },
   "devopsfortunato.auto-compact": {
     "repoId": 1476008552,
     "ownerId": 57877156,
@@ -3499,6 +3505,12 @@
     "ownerId": 5731176,
     "repository": "TiagoDanin/Orca-Flutter",
     "firstSeen": "2026-11-16T19:13:28.723Z"
+  },
+  "tiagodanin.solarized-plus": {
+    "repoId": 1481565323,
+    "ownerId": 5731176,
+    "repository": "TiagoDanin/orca-solarized-plus",
+    "firstSeen": "2026-12-03T02:53:41.464Z"
   },
   "tienne.git-logs": {
     "repoId": 1446153782,

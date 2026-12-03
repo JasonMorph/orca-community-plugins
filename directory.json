@@ -841,7 +841,7 @@
     },
     {
       "id": "csic21.finpulse",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -922,6 +922,11 @@
     {
       "id": "devdog-lab.antigravity-usage",
       "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "devmrko.choice-pilot",
+      "stars": 0,
       "stats": null
     },
     {
@@ -3051,6 +3056,11 @@
     {
       "id": "tiagodanin.flutter",
       "stars": 3,
+      "stats": null
+    },
+    {
+      "id": "tiagodanin.solarized-plus",
+      "stars": 0,
       "stats": null
     },
     {
