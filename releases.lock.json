@@ -4511,6 +4511,12 @@
     "repoId": 1480934563,
     "firstSeen": "2026-12-02T19:26:01.972Z"
   },
+  "hijiri-sec.microsandbox-workspaces@0.1.3": {
+    "commit": "3cdd54d0edf2a856df00acc8a94c7dd1e77a69f6",
+    "contentHash": "29e5540d1c1bf20d4937c95818a33ff215da80f981077126778fee13607598fc",
+    "repoId": 1480934563,
+    "firstSeen": "2026-12-03T10:47:38.581Z"
+  },
   "hilbana.hilbana@0.5.0": {
     "commit": "3071384634e0c7aa99d96f79cbaadfd04543c9f4",
     "contentHash": "037226727c8cf9d20402025bc2c42dc75fdebba4d4158cc8740f6d64411f240d",
@@ -5176,6 +5182,12 @@
     "contentHash": "6a34b1210b342bd412b62725053b01dea584503f1e1347d6470e777e81713d1a",
     "repoId": 1454922581,
     "firstSeen": "2026-11-12T09:11:14.306Z"
+  },
+  "jonah-chan.gitee@0.1.0": {
+    "commit": "9167cbfc665a4ea0b515d556d312f3dcf323d66b",
+    "contentHash": "4b23743a503bf52de5021ea4d4f79e7957b7ee12742d89ef280c5f6843562a37",
+    "repoId": 1481984444,
+    "firstSeen": "2026-12-03T10:47:38.581Z"
   },
   "jondmarien.discord-presence@1.0.1": {
     "commit": "0c79d117f8f7b3a2205703e45176a8e7ffbe2246",
@@ -9184,6 +9196,12 @@
     "contentHash": "39b79c9255052d661c23797f42bbd9489ce0e54f0e0d3a41f88cd30f4f4f7063",
     "repoId": 1451239680,
     "firstSeen": "2026-12-01T12:30:53.106Z"
+  },
+  "shaurgon.conport-orca@0.11.5": {
+    "commit": "bf3ca4f2dd518f29da2e96ed2152eb09d6b50935",
+    "contentHash": "416e8aaa4a7b92cf51efe5656f31fcf978148bb298d821376b5def3c1d09ec1d",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-03T10:47:38.581Z"
   },
   "shaurgon.conport-orca@0.2.0": {
     "commit": "4d2cd9f9d21974de62cc36639bb5b9153880721c",

@@ -618,7 +618,7 @@
     },
     "azenking/pstack": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/azenking/pstack/0.1.0",
       "plugins": [
         "azenking.pstack"
       ]
@@ -1462,7 +1462,7 @@
     },
     "diwakersurya/orca-dwkr-bot": {
       "state": "listed",
-      "ref": "v0.3.2",
+      "ref": "refs/tags/diwakersurya/orca-dwkr-bot/0.3.2",
       "plugins": [
         "diwakersurya.dwkr-bot"
       ]
@@ -2592,7 +2592,7 @@
     },
     "hijiri-sec/microsandbox-workspaces": {
       "state": "listed",
-      "ref": "refs/tags/hijiri-sec/microsandbox-workspaces/0.1.1",
+      "ref": "v0.1.3",
       "plugins": [
         "hijiri-sec.microsandbox-workspaces"
       ]
@@ -3052,6 +3052,16 @@
       "ref": "refs/tags/jolynestarchaser/orca-svg-annotate/0.1.1",
       "plugins": [
         "jolynestarchaser.svg-annotate"
+      ]
+    },
+    "jonah-chan/orca-gitee": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "jonah-chan.gitee"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "jondmarien/orca-discord-presence": {
@@ -5280,7 +5290,7 @@
     },
     "shaurgon/conport-orca": {
       "state": "listed",
-      "ref": "refs/tags/shaurgon/conport-orca/0.11.4",
+      "ref": "v0.11.5",
       "plugins": [
         "shaurgon.conport-orca"
       ]

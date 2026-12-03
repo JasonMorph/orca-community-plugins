@@ -8039,8 +8039,8 @@
       "ownerId": 289546651,
       "source": {
         "kind": "git",
-        "url": "https://github.com/AZenking/pstack.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/azenking/pstack/0.1.0"
       },
       "description": "Manage orca-pstack roles, reasoning budgets, project verification rules, and run checkpoints in Orca.",
       "categories": [
@@ -21752,8 +21752,8 @@
       "ownerId": 7386665,
       "source": {
         "kind": "git",
-        "url": "https://github.com/diwakersurya/orca-dwkr-bot.git",
-        "ref": "v0.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/diwakersurya/orca-dwkr-bot/0.3.2"
       },
       "description": "An Orca bot turns your mail, Jira tickets and Slack mentions into cards. This panel shows them on one screen: accept, snooze or clear each one, and the bot carries out what you accept.",
       "categories": [
@@ -38066,14 +38066,47 @@
       "ownerId": 251079815,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hijiri-sec/microsandbox-workspaces/0.1.1"
+        "url": "https://github.com/hijiri-sec/microsandbox-workspaces.git",
+        "ref": "v0.1.3"
       },
       "description": "Run each Orca workspace in its own microsandbox microVM: own kernel, own Docker Engine, deny-by-default network. No Docker needed on the host.",
       "categories": [
         "vm-recipes"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "3cdd54d0edf2a856df00acc8a94c7dd1e77a69f6",
+          "contentHash": "29e5540d1c1bf20d4937c95818a33ff215da80f981077126778fee13607598fc",
+          "execution": "declarative",
+          "minimumOrca": "1.4.246",
+          "name": "microsandbox workspaces",
+          "contributes": [
+            {
+              "kind": "vmRecipes",
+              "name": "recipes/microsandbox.json"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hijiri-sec.microsandbox-workspaces/33d02976a22b7ef0.webp",
+              "alt": "microsandbox workspaces: isolated, local, own kernel. Three microVM cubes, each in its own glass shell, on a shared host platform.",
+              "sha256": "33d02976a22b7ef0f044caac0c695a0a2d4108ecfc74c945e4485dd6e0e55570",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hijiri-sec.microsandbox-workspaces/92a6deaa40e50492.png",
+              "alt": "microsandbox workspaces icon",
+              "sha256": "92a6deaa40e504925bc0d12a601c101e99d5a2489fdf07ac4fe5687e98e0c32f",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hijiri-sec/microsandbox-workspaces",
+          "updatedAt": "2026-12-03T11:39:11+01:00"
+        },
         {
           "version": "0.1.1",
           "commit": "efcb086ae4da21ed55c20d897ba88d054e564978",
@@ -44156,6 +44189,42 @@
           "license": "MIT",
           "repository": "https://github.com/jolynestarchaser/orca-svg-annotate",
           "updatedAt": "2026-11-12T15:26:32+07:00"
+        }
+      ]
+    },
+    {
+      "id": "jonah-chan.gitee",
+      "ownerId": 80475900,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Jonah-Chan/orca-gitee.git",
+        "ref": "v0.1.0"
+      },
+      "description": "在 Orca 侧栏浏览当前 Gitee 仓库的 Issue 和 Pull Request，支持公开与私有仓库。",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "9167cbfc665a4ea0b515d556d312f3dcf323d66b",
+          "contentHash": "4b23743a503bf52de5021ea4d4f79e7957b7ee12742d89ef280c5f6843562a37",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Gitee 工作台",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Gitee"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "secrets:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Jonah-Chan/orca-gitee",
+          "updatedAt": "2026-12-03T18:36:54+08:00"
         }
       ]
     },
@@ -78466,14 +78535,62 @@
       "ownerId": 3669124,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/shaurgon/conport-orca/0.11.4"
+        "url": "https://github.com/shaurgon/conport-orca.git",
+        "ref": "v0.11.5"
       },
       "description": "Controls a ConPort project from Orca by SDD stage: epics in work with their spec and plan, specs waiting for a plan, ideas and team proposals, and epics outside SDD. Brainstorms an idea, plans and builds a spec, and starts the lead session of an epic in Claude Code, Codex or Cursor.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.11.5",
+          "commit": "bf3ca4f2dd518f29da2e96ed2152eb09d6b50935",
+          "contentHash": "416e8aaa4a7b92cf51efe5656f31fcf978148bb298d821376b5def3c1d09ec1d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.251",
+          "name": "ConPort SDD",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "ConPort SDD"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/shaurgon.conport-orca/5ab7b1d92d814897.png",
+              "alt": "ConPort SDD: an idea becomes a spec, the spec is planned and built as an epic, and its branch is left to merge",
+              "sha256": "5ab7b1d92d81489739373542a773750f7e9a4db16d762bdb8b13e750a3bd27ec",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/shaurgon.conport-orca/f08d621fb2c10500.png",
+              "alt": "ConPort SDD icon",
+              "sha256": "f08d621fb2c105003e412ad38e55be5e60d1dcd0ed691b12c8eca6d23170dbf2",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/shaurgon.conport-orca/e582fa5602df4703.png",
+                "alt": "Three ConPort SDD panels: sections by SDD stage, an epic with its harness, roles and live session, and the Plan & build sheet of a spec",
+                "sha256": "e582fa5602df470326ffbcda4b4329bd0bf235a5a8cc1e124f36736fe3904025",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/shaurgon/conport-orca",
+          "updatedAt": "2026-12-03T10:24:56Z"
+        },
         {
           "version": "0.11.4",
           "commit": "850632d554a5d2bb4e164a1d36d93e561ce25901",
@@ -78615,29 +78732,6 @@
           "license": "MIT",
           "repository": "https://github.com/shaurgon/conport-orca",
           "updatedAt": "2026-11-26T10:04:24Z"
-        },
-        {
-          "version": "0.10.0",
-          "commit": "520a62594209ec3bd2d3c6ff92671432846cb4b2",
-          "contentHash": "5b0a7bb7d6efc66fc0241fb907512184e2b06915e6430e3f528a4070160db911",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.251",
-          "name": "ConPort SDD",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "ConPort SDD"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "terminal:send",
-            "storage:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/shaurgon/conport-orca",
-          "updatedAt": "2026-11-25T13:17:24Z"
         }
       ]
     },
