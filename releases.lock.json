@@ -5651,6 +5651,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-12-03T09:48:45.915Z"
   },
+  "lazy9sascha.p-999k@0.3.8": {
+    "commit": "a2def431cee3f892dc31816812ddf1e9e25112e3",
+    "contentHash": "57b9c0576c7f61cb06d39fd984f309a8946d0f8080d835cf71dd52821b35fb8c",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-03T13:48:14.370Z"
+  },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",
     "contentHash": "ad39432b62b1eb7a49d346b59c53c0c0685d9c1cdd87c3c22b6b45a6762861c6",
@@ -6220,6 +6226,12 @@
     "contentHash": "78ce4b1a9ea0fc512f0fb1e2ded63b7f45242ad3f906e4d37218ea22ce5a0626",
     "repoId": 1450307615,
     "firstSeen": "2026-11-21T18:18:10.322Z"
+  },
+  "mberetvas.dbt-syntax@0.1.0": {
+    "commit": "298d18caa10099494ded4a67c0c78fa44dc453ea",
+    "contentHash": "ba0a90d6e90e2e6c35a2a78ceef1f5d8188e81f995448b64a8a3d712cc865c3a",
+    "repoId": 1482195951,
+    "firstSeen": "2026-12-03T13:48:14.370Z"
   },
   "mbirepinte.asciidoc-viewer@0.1.0": {
     "commit": "00681a638bb154b9c818a348b1f57b687055b286",

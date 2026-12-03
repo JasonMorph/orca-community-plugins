@@ -1176,7 +1176,7 @@
     },
     {
       "id": "evanbiz08.feishu-agent-bridge",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2139,6 +2139,11 @@
     },
     {
       "id": "maximechbt.beads-orca-ui",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "mberetvas.dbt-syntax",
       "stars": 0,
       "stats": null
     },

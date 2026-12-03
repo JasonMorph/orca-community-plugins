@@ -45026,8 +45026,8 @@
       "ownerId": 78654392,
       "source": {
         "kind": "git",
-        "url": "https://github.com/juanikitro/orca-agent-supervisor.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/juanikitro/orca-agent-supervisor/0.1.1"
       },
       "description": "One panel that shows every agent in every Orca project, grouped by project into Needs attention, Working and Completed.",
       "categories": [
@@ -48866,8 +48866,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.7",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.8",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -48875,6 +48875,52 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.8",
+          "commit": "a2def431cee3f892dc31816812ddf1e9e25112e3",
+          "contentHash": "57b9c0576c7f61cb06d39fd984f309a8946d0f8080d835cf71dd52821b35fb8c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-03T22:43:43+09:00"
+        },
         {
           "version": "0.3.7",
           "commit": "457a8063ce7d30a021170df4343e906613920962",
@@ -49058,52 +49104,6 @@
           "license": "MIT",
           "repository": "https://github.com/lazy9sascha/p-999k",
           "updatedAt": "2026-12-02T23:31:35+09:00"
-        },
-        {
-          "version": "0.3.3",
-          "commit": "10281d254bdb03ac2b3601c339847b2f9a88472c",
-          "contentHash": "aadeb249b6b319254406a629e4bf93ed738d04c2c74a8ef8b620687e84bb8e31",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
-              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
-              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
-              "alt": "P-999K icon",
-              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
-                "alt": "Orca project chat showing a peer reply linked to the original question",
-                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-12-01T23:22:20+09:00"
         }
       ]
     },
@@ -54402,6 +54402,42 @@
           "license": "MIT",
           "repository": "https://github.com/maximechbt/beads-orca-ui",
           "updatedAt": "2026-11-08T20:03:04+01:00"
+        }
+      ]
+    },
+    {
+      "id": "mberetvas.dbt-syntax",
+      "ownerId": 100215730,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mberetvas/orca-dbt-syntax.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Syntax highlighting for dbt SQL models (Analytics SQL + Jinja2).",
+      "categories": [
+        "languages"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "298d18caa10099494ded4a67c0c78fa44dc453ea",
+          "contentHash": "ba0a90d6e90e2e6c35a2a78ceef1f5d8188e81f995448b64a8a3d712cc865c3a",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "dbt SQL",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "dbt SQL",
+              "detail": ".sql"
+            }
+          ],
+          "fileTypes": [
+            "sql"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/mberetvas/orca-dbt-syntax",
+          "updatedAt": "2026-12-03T14:44:55+01:00"
         }
       ]
     },

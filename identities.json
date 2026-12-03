@@ -2390,6 +2390,12 @@
     "repository": "maximechbt/beads-orca-ui",
     "firstSeen": "2026-11-08T19:39:07.822Z"
   },
+  "mberetvas.dbt-syntax": {
+    "repoId": 1482195951,
+    "ownerId": 100215730,
+    "repository": "mberetvas/orca-dbt-syntax",
+    "firstSeen": "2026-12-03T13:48:14.370Z"
+  },
   "mbirepinte.asciidoc-viewer": {
     "repoId": 1439885549,
     "ownerId": 113261345,
