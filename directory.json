@@ -965,6 +965,11 @@
       "stats": null
     },
     {
+      "id": "diwakersurya.cards-board",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "dohaidang.living-ascii-themes",
       "stars": 3,
       "stats": null
@@ -2244,7 +2249,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 49,
+      "stars": 50,
       "stats": null
     },
     {

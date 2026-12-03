@@ -1104,7 +1104,7 @@
     },
     "cnzgray/orca-mattpocock-workflow": {
       "state": "listed",
-      "ref": "v0.9.1",
+      "ref": "refs/tags/cnzgray/orca-mattpocock-workflow/0.9.1",
       "plugins": [
         "cnzgray.mattpocock-workflow"
       ]
@@ -1451,6 +1451,13 @@
       "ref": "refs/tags/divlook/orca-sidenote/0.10.2",
       "plugins": [
         "divlook.sidenote"
+      ]
+    },
+    "diwakersurya/orca-dwkr-bot": {
+      "state": "listed",
+      "ref": "v0.2.1",
+      "plugins": [
+        "diwakersurya.cards-board"
       ]
     },
     "dohaidang/orca-theme-plugin": {
@@ -4294,7 +4301,7 @@
     },
     "noppu-labs/orca-phpantom": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/noppu-labs/orca-phpantom/0.5.0",
       "plugins": [
         "noppu-labs.phpantom"
       ]
