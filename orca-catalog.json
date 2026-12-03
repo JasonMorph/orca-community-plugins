@@ -4890,7 +4890,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/AncletoCEO/orca-ancleto.git",
-        "ref": "v0.1.2"
+        "ref": "v0.1.3"
       },
       "description": "Ancleto (@ancleto/spec) en Orca: panel de changes/specs, comandos SDD y memoria.",
       "categories": [
@@ -4899,6 +4899,90 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "3b0924415203a2ee3aebc42bd7832423a0536269",
+          "contentHash": "7daa4947535d780ff74df95c9476b6e838325952a1bf9c435f2591ae7a789306",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.253",
+          "name": "Ancleto SDD",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Ancleto"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: inicializar proyecto"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: estado de memoria"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: technical seed"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: reparar memoria"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: validar specs"
+            },
+            {
+              "kind": "commands",
+              "name": "Ancleto: abrir board"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Ancleto board",
+              "detail": ".ancleto"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Ancleto board",
+              "detail": ".ancleto"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "terminal:read",
+            "notifications:show",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "ancleto"
+          ],
+          "editorFileTypes": [
+            "ancleto"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/ancletoceo.ancleto-sdd/061f69dfa8e22961.png",
+              "alt": "Ancleto SDD icon",
+              "sha256": "061f69dfa8e229613acc0711ba731ad21185b7fbefe12fe83b243806eae704f5",
+              "width": 128,
+              "height": 128
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/AncletoCEO/orca-ancleto",
+          "updatedAt": "2026-12-02T21:27:10-03:00"
+        },
         {
           "version": "0.1.2",
           "commit": "bef1333c0d5c9b65ec639e2c47046810a84d404a",
@@ -23782,8 +23866,8 @@
       "ownerId": 23515035,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ehesh/orca-read-aloud/0.4.2"
+        "url": "https://github.com/Ehesh/orca-read-aloud.git",
+        "ref": "v0.5.4"
       },
       "description": "Reads the markdown, Quarto or text file you are working on out loud, with play, pause and section jumps. Kokoro voices in English and Spanish by default, any local engine by command.",
       "categories": [
@@ -23791,6 +23875,127 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.5.4",
+          "commit": "d3d0aefc51629cd223c16dd2ad71ba4f264f7dc6",
+          "contentHash": "1e1c34235e31ea6e5ae2cc3c6447377680c60a367f462ef1ac038cf6eefd3711",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Read Aloud",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Play / Pause"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Stop"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Restart from the top"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Next section"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Previous section"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Next paragraph"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Previous paragraph"
+            },
+            {
+              "kind": "commands",
+              "name": "Read Aloud: Unload the document"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+R",
+              "detail": "readAloud.toggle"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Shift+R",
+              "detail": "readAloud.stop"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Period",
+              "detail": "readAloud.nextSection"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Comma",
+              "detail": "readAloud.prevSection"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+ArrowRight",
+              "detail": "readAloud.nextChunk"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+ArrowLeft",
+              "detail": "readAloud.prevChunk"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Backspace",
+              "detail": "readAloud.unload"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Listen",
+              "detail": ".md, .markdown, .mdx, .qmd, .rmd, .txt"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "«"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Read"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "»"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md",
+            "markdown",
+            "mdx",
+            "qmd",
+            "rmd",
+            "txt"
+          ],
+          "editorFileTypes": [
+            "md",
+            "markdown",
+            "mdx",
+            "qmd",
+            "rmd",
+            "txt"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Ehesh/orca-read-aloud",
+          "updatedAt": "2026-12-02T17:46:45-07:00"
+        },
         {
           "version": "0.4.2",
           "commit": "5010e31b059cfb99f39db7c0d0c788c0c56d60ba",
@@ -32066,8 +32271,8 @@
       "ownerId": 45753560,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ghoulghoulgo/orca-muse-chat.git",
-        "ref": "v0.4.21"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ghoulghoulgo/orca-muse-chat/0.4.21"
       },
       "description": "Chat with Muse, your personal agent, from Orca's sidebar — with live presence (connected + what Muse is doing) and two-way sync with the main chat.",
       "categories": [
@@ -68281,8 +68486,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rickyking/orca-tasks/0.9.3"
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "v0.9.5"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -68291,6 +68496,132 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.9.5",
+          "commit": "1bc8290bde8622e7617133a1783bae86e1d8b6a1",
+          "contentHash": "fcc5b9d40fdbf891b70ea454d9a71b0e69d4e2ef255ae02ac30a48890c1a6f3f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/aefa54a2cd37b9d9.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "aefa54a2cd37b9d94a2bc8d2964d12d2be7f17c42a4d314c7f97df8d5f6e1914",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/66921993635e26ff.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "66921993635e26ff31bf5fa2688a798c799344826603c5173c98c4a0d3d23b79",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/8cabf196235feebc.png",
+                "alt": "Triage with AI review: changes as before → after with reasons; Accept, Edit, Skip, Done, Delete, each with its key; one row edited by keys.",
+                "sha256": "8cabf196235feebc4c564d0df02ad3cf2c8038656546bbc0031631c1cb29b204",
+                "width": 1280,
+                "height": 1180
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/c3ba70d4487f1009.png",
+                "alt": "The board's To Do column offering the closed review's waiting rows: Review (5 waiting).",
+                "sha256": "c3ba70d4487f10098a7bd82a77a5b356c54484320e35c847b7be143feccea4ff",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/0401ca3e1756dc1a.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "0401ca3e1756dc1a1d9d37297b589086f63898b75d47088fd9255a457916769c",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-02T17:34:15-07:00"
+        },
         {
           "version": "0.9.3",
           "commit": "550265aba9969b437d294ec37ca268722a4e9b94",
@@ -68780,125 +69111,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-12-02T10:43:09-07:00"
-        },
-        {
-          "version": "0.8.0",
-          "commit": "46cf5d6a39775ad81794196b81b8e3f94d67510b",
-          "contentHash": "621d50e3ee4465ea43e87ff7adae155be236bd99cc5cc90d351156b8fe5d8ac5",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/2c3aa650f3dedb2c.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "2c3aa650f3dedb2cd870e8e009d1654c58f73a43910076bee131e8ba1cdb64a9",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/99af4077c5696f71.png",
-                "alt": "The list in a dark theme with a task open in the details pane: status, due, priority, project, tags, checklist and notes.",
-                "sha256": "99af4077c5696f716771aaabbc55188d51fe0d4ee685ce78d6e89eb25b1d5a49",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/c9f5fad69041f7ca.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "c9f5fad69041f7ca5e0a0583c2d8dce0d20af39b70b6188627954196d1782723",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/b2d5087817fc1f6d.png",
-                "alt": "The board in a dark theme.",
-                "sha256": "b2d5087817fc1f6d7c76c88900e5405b580de4538304da0f6288cbc92abdff82",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-11-30T14:48:58-07:00"
         }
       ]
     },
@@ -96703,8 +96915,8 @@
       "ownerId": 62706229,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yyxxd/orca-theme-onyx/0.1.2"
+        "url": "https://github.com/yyxxd/orca-theme-onyx.git",
+        "ref": "v0.1.3"
       },
       "description": "A dark and light app theme suite for Orca: Obsidian, Ember, Crystal and Alabaster.",
       "categories": [
@@ -96712,6 +96924,97 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "68fe4bdd437475a25068e7d790edb335466f8e9f",
+          "contentHash": "33e67b3f95ac3bcc7ace9dc24d70be0d811def873b4c0943758067a1b639cddb",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Onyx",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Onyx Obsidian"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Ember"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Crystal"
+            },
+            {
+              "kind": "themes",
+              "name": "Onyx Alabaster"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Obsidian"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Ember"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Crystal"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Onyx Alabaster"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/yyxxd.onyx/ca906320c9a44d5a.png",
+              "alt": "Onyx: four calibrated palettes — Obsidian and Ember dark, Crystal and Alabaster light — over a faceted glass prism",
+              "sha256": "ca906320c9a44d5adee09e90715a255e30ca813b6a921ad1dc69df99b6a44d1a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/yyxxd.onyx/07df335312b34d6c.png",
+              "alt": "Onyx icon",
+              "sha256": "07df335312b34d6c346c08c0c68feb072f6b78c05532beec0a3ebda94ef5330e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/yyxxd.onyx/f515ac575cc5eb0e.png",
+                "alt": "Onyx Obsidian on a Markdown editor with the Orca sidebar and file panel",
+                "sha256": "f515ac575cc5eb0e62029858d34673bd4bb1514e3d4ec57c9ccf355ac2698deb",
+                "width": 1920,
+                "height": 1032
+              },
+              {
+                "path": "assets/yyxxd.onyx/8f19babf22aceb60.png",
+                "alt": "Onyx Ember on the same Markdown editor",
+                "sha256": "8f19babf22aceb606ae4840c16c23453c6fa65f2ee8e96e4e96f06fd54a7c39d",
+                "width": 1920,
+                "height": 1032
+              },
+              {
+                "path": "assets/yyxxd.onyx/488daa234122a65f.png",
+                "alt": "Onyx Crystal on a light Markdown editor",
+                "sha256": "488daa234122a65fb3f629409f009e461fc9eb7bed954b787661b79192a11ded",
+                "width": 1920,
+                "height": 1032
+              },
+              {
+                "path": "assets/yyxxd.onyx/87980f1b112da6d2.png",
+                "alt": "Onyx Alabaster on a warm light Markdown editor",
+                "sha256": "87980f1b112da6d218badd0825760d67a86ea4a865ec8add38e884a60d552022",
+                "width": 1920,
+                "height": 1032
+              }
+            ]
+          },
+          "license": "GPL-3.0-only",
+          "repository": "https://github.com/yyxxd/orca-theme-onyx",
+          "updatedAt": "2026-12-03T08:40:51+08:00"
+        },
         {
           "version": "0.1.2",
           "commit": "b85f326df71637e283c654b531f313d2396f9f5b",

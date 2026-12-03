@@ -366,7 +366,7 @@
     },
     "ancletoceo/orca-ancleto": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "v0.1.3",
       "plugins": [
         "ancletoceo.ancleto-sdd"
       ]
@@ -1572,12 +1572,9 @@
     },
     "ehesh/orca-read-aloud": {
       "state": "listed",
-      "ref": "refs/tags/ehesh/orca-read-aloud/0.4.2",
+      "ref": "v0.5.4",
       "plugins": [
         "ehesh.read-aloud"
-      ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "eliasjnior/orca-script-runner": {
@@ -2180,7 +2177,7 @@
     },
     "ghoulghoulgo/orca-muse-chat": {
       "state": "listed",
-      "ref": "v0.4.21",
+      "ref": "refs/tags/ghoulghoulgo/orca-muse-chat/0.4.21",
       "plugins": [
         "ghoulghoulgo.muse-chat"
       ],
@@ -4683,7 +4680,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/0.9.3",
+      "ref": "v0.9.5",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -6368,7 +6365,7 @@
     },
     "yyxxd/orca-theme-onyx": {
       "state": "listed",
-      "ref": "refs/tags/yyxxd/orca-theme-onyx/0.1.2",
+      "ref": "v0.1.3",
       "plugins": [
         "yyxxd.onyx"
       ]
