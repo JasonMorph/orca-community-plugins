@@ -6425,6 +6425,12 @@
     "repoId": 1479496057,
     "firstSeen": "2026-12-03T04:49:28.365Z"
   },
+  "mike666wq.alma-console@0.64.0": {
+    "commit": "22da906164d422dbd5147c87d8de610ddf30ffea",
+    "contentHash": "eff40bb5b0ab2b67b646640d4d6de0d639804f964ae32ef2eb658ac749ed13d0",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-03T05:24:42.621Z"
+  },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
     "contentHash": "bd802cd2d538755a59f2a63d732bb80f92c655ab587fc392060d384e4c65571f",
@@ -10822,6 +10828,12 @@
     "contentHash": "a8af442479379e64473857a2170ad2a0b7bb7f89b8b6eeffe4d98aafd3eacc1c",
     "repoId": 1453595219,
     "firstSeen": "2026-12-01T07:51:26.972Z"
+  },
+  "wilsonliu123.token-pulse@0.2.9": {
+    "commit": "6eda4e5617d24ea3d38ea6f327c27e25c8a7a52d",
+    "contentHash": "08f4888a98a95a180335fdc297123ed5e8e843f9852a4d9d020f0f052cd3c0aa",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-03T05:24:42.621Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
