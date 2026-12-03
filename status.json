@@ -1,9 +1,16 @@
 {
   "statusVersion": 1,
   "repos": {
+    "0xskars/agent-monitor-mimamori": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "0xskars.agent-monitor-mimamori"
+      ]
+    },
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "refs/tags/0xskars/todo-kanso/0.2.0",
+      "ref": "v0.2.1",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -760,15 +767,11 @@
     },
     "bollekski/oxolotl": {
       "state": "rejected",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "no catalog release entry: HEAD has no installable plugin here (plugin Git trees cannot contain symlinks, submodules or unknown entries)"
-        },
-        {
-          "category": "binary-files",
-          "detail": "bundles binary files (.agents/skills/create-pipeline (symlink), .agents/skills/map-skills (symlink), .agents/skills/override (symlink), .agents/skills/oxolotl (symlink), .agents/skills/setup (symlink), …)"
+          "category": "under-review",
+          "detail": "code"
         }
       ]
     },
@@ -1244,7 +1247,7 @@
     },
     "crunchysoul/mist-pet": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/crunchysoul/mist-pet/0.1.0",
       "plugins": [
         "crunchysoul.mist-pet"
       ]
@@ -4826,7 +4829,7 @@
     },
     "quanghau123/orca-setup-assistant": {
       "state": "rejected",
-      "ref": "v0.1.0",
+      "ref": "v0.1.2",
       "reasons": [
         {
           "category": "under-review",
@@ -4955,7 +4958,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/1.0.0",
+      "ref": "v1.0.1",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -6092,7 +6095,7 @@
     },
     "vaclavgreif/orca-live-agents": {
       "state": "rejected",
-      "ref": "v0.3.1",
+      "ref": "v0.3.2",
       "reasons": [
         {
           "category": "licence",

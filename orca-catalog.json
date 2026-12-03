@@ -5,12 +5,111 @@
   "owner": "stablyai",
   "plugins": [
     {
+      "id": "0xskars.agent-monitor-mimamori",
+      "ownerId": 234813250,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/0xskars/agent-monitor-mimamori.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Agent monitor for Orca: status, RAM, CPU, tokens and subagents of every session, with charts, alerts and a quick close for stale ones.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "e34bd19fb1a061df2237a581e24002947355f1e7",
+          "contentHash": "2a88286fab01703a9917422dc5795c25d47d2aac7ecc4d7d94b157acb7294f24",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Agent Monitor Mimamori",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Monitor Mimamori"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Monitor Mimamori: Toggle sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Monitor Mimamori: Sample now"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "terminal:send",
+            "notifications:show",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/0xskars.agent-monitor-mimamori/7c1c62ec7a35ad88.png",
+              "alt": "Agent Monitor Mimamori: status, RAM, CPU and subagents of every agent in Orca, beside its panel",
+              "sha256": "7c1c62ec7a35ad88cf54e6bb879206f0d951f0e6da5e375e08c4aeda50794f0f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/0xskars.agent-monitor-mimamori/c8c5e92bb5654448.png",
+              "alt": "Agent Monitor Mimamori icon",
+              "sha256": "c8c5e92bb56544488a463afae33349f2ccf35dff40f1797e045d7ef14503ebfb",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/0xskars.agent-monitor-mimamori/66c215c0f02bf0ed.png",
+                "alt": "The panel three times: the list of agents with memory and CPU charts, one agent's details with its subagents, and agents running outside Orca",
+                "sha256": "66c215c0f02bf0ed5938d151085b44fd3bb334c15641d80443e306f4d96c74fc",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/0xskars.agent-monitor-mimamori/71e5224f58749f4e.png",
+                "alt": "The panel three times: the list of agents with memory and CPU charts, one agent's details with its subagents, and agents running outside Orca",
+                "sha256": "71e5224f58749f4e2dcb7cf6245621b41fab2b1994a05727afa4792962b9a84c",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/0xskars/agent-monitor-mimamori",
+          "updatedAt": "2026-12-03T22:52:00+07:00"
+        }
+      ]
+    },
+    {
       "id": "0xskars.todo-kanso",
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/0xskars/todo-kanso/0.2.0"
+        "url": "https://github.com/0xskars/todo-kanso.git",
+        "ref": "v0.2.1"
       },
       "description": "To-do list and kanban board for Orca, with projects, labels, priorities, markdown notes and tasks you can hand to your coding agents.",
       "categories": [
@@ -19,6 +118,125 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "f21384b1835be82e1b8c640fc84e09a51cf97f3e",
+          "contentHash": "baddf48bdd1434fc4521c704eccc7ebb86fbe62b4ab938e4544d494402503d7b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Todo Kanso",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Todo Kanso"
+            },
+            {
+              "kind": "commands",
+              "name": "Todo Kanso: Toggle sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Todo Kanso: Reload to-dos from files"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "To-dos board",
+              "detail": ".todos, To-dos"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open To-dos board",
+              "detail": ".todos"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "To-dos"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "history:read",
+            "settings:own",
+            "terminal:send"
+          ],
+          "fileTypes": [
+            "todos"
+          ],
+          "editorFileTypes": [
+            "todos"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/0xskars.todo-kanso/1b041b91bc6d0bae.png",
+              "alt": "Todo Kanso: a quiet to-do list, board and notes for Orca, over its board",
+              "sha256": "1b041b91bc6d0baea04e7cea3a0eb30b8b56624034b234cf2e94da9dffaa584f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/0xskars.todo-kanso/f510a7a4f7936605.png",
+              "alt": "Todo Kanso icon",
+              "sha256": "f510a7a4f793660550231bf30d7e05e770c3155bfe0457d99999bf35bd3a1d14",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/0xskars.todo-kanso/1ebd8925e9339250.png",
+                "alt": "The board: five status columns of to-do cards with projects, priorities, labels, links, addresses and a running agent",
+                "sha256": "1ebd8925e93392509c0f5e734271673f3488d156b7fc60a754aa8c8ea29e3116",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/2ac2a3e778371b6a.png",
+                "alt": "The board: five status columns of to-do cards with projects, priorities, labels, links, addresses and a running agent",
+                "sha256": "2ac2a3e778371b6ac1570285d8a54d098bb65ce187ac61696fd02c05a14fa066",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/22f1f9b175d5a4fc.png",
+                "alt": "The sidebar: the list with the notes pane, a markdown note, and a to-do's details with the Send to session menu listing Claude and Codex",
+                "sha256": "22f1f9b175d5a4fcc8163bb1b3a3df43bd79ae2840501adabbfa15dd7166930e",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/ce5e0a5599a4bdbd.png",
+                "alt": "The sidebar: the list with the notes pane, a markdown note, and a to-do's details with the Send to session menu listing Claude and Codex",
+                "sha256": "ce5e0a5599a4bdbd08f83932d513e88347e0de1526b4be0d9fbf3769f72951ba",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/78f8f44c208fbca5.png",
+                "alt": "The sidebar: the Settings page, Manage projects with a project's menu open, and the focus menu with projects and repositories",
+                "sha256": "78f8f44c208fbca5ad900045b0ddad1f90bd4d2e1235cf1bb0d6693267a744d4",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/8d187d1dfd5a66b3.png",
+                "alt": "The sidebar: the Settings page, Manage projects with a project's menu open, and the focus menu with projects and repositories",
+                "sha256": "8d187d1dfd5a66b3ee8e07c4f7b583af5218d2893991897808392a6d7486bb87",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/0xskars/todo-kanso",
+          "updatedAt": "2026-12-03T23:53:16+07:00"
+        },
         {
           "version": "0.2.0",
           "commit": "dc463904211947c2b4ed2f50a3181fdd53e2a917",
@@ -17630,8 +17848,8 @@
       "ownerId": 20638592,
       "source": {
         "kind": "git",
-        "url": "https://github.com/crunchysoul/mist-pet.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/crunchysoul/mist-pet/0.1.0"
       },
       "description": "A floating Pantheon-inspired MIST companion in your Orca sidebar. Pet her, feed her light, and watch her react live to your workspace agents.",
       "categories": [
@@ -70577,8 +70795,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rickyking/orca-tasks/1.0.0"
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "v1.0.1"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -70587,6 +70805,132 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "f9ea65781b1075582de0994e071eae76e24a1449",
+          "contentHash": "32491af3dacb62a62836a961ef688595c4ee482667114018b994c3fb3b42e19b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/c135547f79eae316.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "c135547f79eae316f31dbd9910a09cfae6e04c4e6c2be1b0656bfca13655aed1",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/fa8cf177790f044a.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "fa8cf177790f044a1fc467b6e4e74360f87a391f5503ba8adbf018024fcdc18e",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/af8873e3bb5692a2.png",
+                "alt": "Triage with AI: duplicates to merge first, then changes as before → after with reasons; Merge or Accept, Edit, Skip, Done, Delete, each with its key.",
+                "sha256": "af8873e3bb5692a2792bdb108db5cc4ba347e53dc38cdf4b4318e2e72cb80c6f",
+                "width": 1280,
+                "height": 1500
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/67e439c563d80123.png",
+                "alt": "The board's toolbar in one row, with the ⋯ menu open: the order, Statuses and start reminders, and the keyboard shortcuts.",
+                "sha256": "67e439c563d801230b5c3983b06f3b7cbc532a1a2356574e4b43da871da17fc8",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/be7830afa6c14b38.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "be7830afa6c14b38612f29a316982aa21f68a13ea7e571a6bf6ede077df4b5f5",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-03T10:01:46-07:00"
+        },
         {
           "version": "1.0.0",
           "commit": "ec31aa154fcafa1f184ec3188834415e9b1bc974",
@@ -71090,132 +71434,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-12-02T13:40:12-07:00"
-        },
-        {
-          "version": "0.9.2",
-          "commit": "cb01476dd43fb2e561f13d66ddb5f7a4fe3e05e5",
-          "contentHash": "38a84d7e15e3c8c6c58b9e30f518621d1210f4f4a770da083e74244d2d7191c2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/aefa54a2cd37b9d9.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "aefa54a2cd37b9d94a2bc8d2964d12d2be7f17c42a4d314c7f97df8d5f6e1914",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/66921993635e26ff.png",
-                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
-                "sha256": "66921993635e26ff31bf5fa2688a798c799344826603c5173c98c4a0d3d23b79",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/05ada7e07d141f34.png",
-                "alt": "The Triage with AI review: changes as before → after with reasons; Accept, Edit, Skip, Delete; one accepted, one skipped, one flagged safe to delete.",
-                "sha256": "05ada7e07d141f34912638a2fa7408ca3a0ad98e23a29d075dc7a1d552b44056",
-                "width": 1280,
-                "height": 1180
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/c3ba70d4487f1009.png",
-                "alt": "The board's To Do column offering the closed review's waiting rows: Review (5 waiting).",
-                "sha256": "c3ba70d4487f10098a7bd82a77a5b356c54484320e35c847b7be143feccea4ff",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/0401ca3e1756dc1a.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "0401ca3e1756dc1a1d9d37297b589086f63898b75d47088fd9255a457916769c",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-12-02T12:05:27-07:00"
         }
       ]
     },

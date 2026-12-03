@@ -1,4 +1,10 @@
 {
+  "0xskars.agent-monitor-mimamori@0.1.0": {
+    "commit": "e34bd19fb1a061df2237a581e24002947355f1e7",
+    "contentHash": "2a88286fab01703a9917422dc5795c25d47d2aac7ecc4d7d94b157acb7294f24",
+    "repoId": 1482354591,
+    "firstSeen": "2026-12-03T17:21:53.489Z"
+  },
   "0xskars.todo-kanso@0.1.0": {
     "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
     "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
@@ -10,6 +16,12 @@
     "contentHash": "716e58794834ab97c35a0403cd4b43a40b1d26e8b6092237c4e1872dadbce084",
     "repoId": 1481208379,
     "firstSeen": "2026-12-02T20:45:41.300Z"
+  },
+  "0xskars.todo-kanso@0.2.1": {
+    "commit": "f21384b1835be82e1b8c640fc84e09a51cf97f3e",
+    "contentHash": "baddf48bdd1434fc4521c704eccc7ebb86fbe62b4ab938e4544d494402503d7b",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-03T17:21:53.489Z"
   },
   "111e111.droid-usage@1.1.0": {
     "commit": "45eda4ac668afdeb7cf302bb0435d565a3938087",
@@ -8458,6 +8470,12 @@
     "contentHash": "b91b1fe328edc69709f371423e0218b2a5d89d786aa1ca34591961084c593e42",
     "repoId": 1474683181,
     "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
+  "rickyking.agent-tasks@1.0.1": {
+    "commit": "f9ea65781b1075582de0994e071eae76e24a1449",
+    "contentHash": "32491af3dacb62a62836a961ef688595c4ee482667114018b994c3fb3b42e19b",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-03T17:21:53.489Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",
