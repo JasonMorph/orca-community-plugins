@@ -1530,7 +1530,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.10",
+        "ref": "v0.5.11",
         "reasons": [
           {
             "category": "under-review",
@@ -3576,7 +3576,7 @@
     },
     "luckjokerwang/nightwave-theme": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/luckjokerwang/nightwave-theme/0.2.0",
       "plugins": [
         "luckjokerwang.nightwave-theme"
       ]
@@ -3822,13 +3822,13 @@
       ]
     },
     "mcxinyu/jb-git-orca-plugin": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.2.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "mcxinyu.jb-git-panel"
+      ],
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
       ]
     },
     "mel0day/account-failover": {
@@ -3908,7 +3908,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.69.0",
+      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.69.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4195,7 +4195,7 @@
         "ngxuancam.backlog-tasks"
       ],
       "update": {
-        "ref": "v0.3.17",
+        "ref": "v0.3.18",
         "reasons": [
           {
             "category": "under-review",

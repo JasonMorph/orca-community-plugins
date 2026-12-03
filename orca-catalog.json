@@ -52366,8 +52366,8 @@
       "ownerId": 168917197,
       "source": {
         "kind": "git",
-        "url": "https://github.com/luckjokerwang/nightwave-theme.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/luckjokerwang/nightwave-theme/0.2.0"
       },
       "description": "赛博朋克深色主题：品红与紫色主导，覆盖应用、Chat、编辑器与终端。",
       "categories": [
@@ -54585,6 +54585,115 @@
       ]
     },
     {
+      "id": "mcxinyu.jb-git-panel",
+      "ownerId": 9566116,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mcxinyu/jb-git-orca-plugin.git",
+        "ref": "v0.2.0"
+      },
+      "description": "IntelliJ IDEA-style Git: commit, Log graph, diffs and blame.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "7f7350b26e14f8b69464723792793acca4a677e7",
+          "contentHash": "4a94e346c1773fa091da0b066900152383cd9954d0fb5ffdcb6ab0d8dc6fb028",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "JB Git",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Commit"
+            },
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "commands",
+              "name": "JB Git: Show Git Panel"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "JB Git",
+              "detail": ".gitpanel"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Git",
+              "detail": ".gitpanel"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Git"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write"
+          ],
+          "fileTypes": [
+            "gitpanel"
+          ],
+          "editorFileTypes": [
+            "gitpanel"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mcxinyu.jb-git-panel/a8417060111192a1.webp",
+              "alt": "The commit graph of the Git panel's Log with coloured branch lanes and ref labels, beside the Commit panel's ticked local changes",
+              "sha256": "a8417060111192a1db9bd7e5998f68e67bbaf1b34bcd19b700680bada18b86b3",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mcxinyu.jb-git-panel/fd08e0247070dae9.png",
+              "alt": "JB Git icon",
+              "sha256": "fd08e0247070dae98234408f2cbba856c712c80dac6c2aafb7779f4e78d390aa",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/mcxinyu.jb-git-panel/15f9d10e29ffe8f3.webp",
+                "alt": "Right sidebar panels: Commit with changes ticked and a message; Git with the Log and a selected commit's files; Git with its Branches drawer",
+                "sha256": "15f9d10e29ffe8f3a17e1b57c26eb8ac60892ee4baa33f1910cc934305b78faa",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mcxinyu.jb-git-panel/e8a944afa4bd58f2.webp",
+                "alt": "A commit's change to a TypeScript file, side by side, in a tab of Orca's center area opened from the Git panel",
+                "sha256": "e8a944afa4bd58f206a2f57bce727ef5efafe8eef2884fb3653fa7e4a6c70a10",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mcxinyu.jb-git-panel/0dfd9c76301a737e.webp",
+                "alt": "Right sidebar Commit panel: the Stash tab with two stashes and one's files; the Worktrees list; a linked worktree shown with Back",
+                "sha256": "0dfd9c76301a737ed0f33777f85c283d8807c9a07873fc422bf889badf4b510e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mcxinyu/jb-git-orca-plugin",
+          "updatedAt": "2026-12-03T15:13:44+08:00"
+        }
+      ]
+    },
+    {
       "id": "mel0day.account-failover",
       "ownerId": 3293883,
       "source": {
@@ -55147,8 +55256,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.69.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.69.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",

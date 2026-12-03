@@ -6173,6 +6173,12 @@
     "repoId": 1468254688,
     "firstSeen": "2026-11-25T06:47:57.839Z"
   },
+  "mcxinyu.jb-git-panel@0.2.0": {
+    "commit": "7f7350b26e14f8b69464723792793acca4a677e7",
+    "contentHash": "4a94e346c1773fa091da0b066900152383cd9954d0fb5ffdcb6ab0d8dc6fb028",
+    "repoId": 1472855245,
+    "firstSeen": "2026-12-03T07:51:37.248Z"
+  },
   "mel0day.account-failover@1.0.0": {
     "commit": "9684ed9472af7d70b0de77c51c8cff66ff2fe701",
     "contentHash": "16cacafa1fc56cdfd8b8a6952757970f3dd271ff369ee9ffa0ab1a9f71f05e0f",

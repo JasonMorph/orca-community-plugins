@@ -2360,6 +2360,12 @@
     "repository": "mcxinyu/adb-helper-orca-plugin",
     "firstSeen": "2026-11-23T10:43:26.872Z"
   },
+  "mcxinyu.jb-git-panel": {
+    "repoId": 1472855245,
+    "ownerId": 9566116,
+    "repository": "mcxinyu/jb-git-orca-plugin",
+    "firstSeen": "2026-12-03T07:51:37.248Z"
+  },
   "mel0day.account-failover": {
     "repoId": 1477932974,
     "ownerId": 3293883,
