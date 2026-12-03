@@ -4205,6 +4205,12 @@
     "repoId": 1480711506,
     "firstSeen": "2026-12-02T14:48:47.272Z"
   },
+  "guilhermehs2.bot-spend-tracker@0.8.0": {
+    "commit": "2ff9c5bf8e25bcdc37c7d9cb6f4f0fb80618d505",
+    "contentHash": "d291744db860a34eeb88d2f2e10d9be75fbe9298dac7cfef513797975686dbb6",
+    "repoId": 1480711506,
+    "firstSeen": "2026-12-03T11:47:12.584Z"
+  },
   "guillebe.inbox@0.1.0": {
     "commit": "4a2d6c25d8918a580d0d293551e64d74cc3fa663",
     "contentHash": "d58bb044ead7c363e68f32ddbbcd4dc438cba037bc8556c68c3b2db6bb7a3f18",
@@ -8086,6 +8092,12 @@
     "contentHash": "87294d114dbce0525cb6a8e2a9b9b004fa6fc0190396bdbd144708095abe78e3",
     "repoId": 1347202632,
     "firstSeen": "2026-11-23T11:15:16.323Z"
+  },
+  "quanghau123.openvpn-auto@0.1.1": {
+    "commit": "0a1b149c3f972d1bea9ebfd726c5861481909e7a",
+    "contentHash": "8a9ca93cb3d4d1a9f315aa258d3ca87cf3eeaef29c7f4a8ae9bd455c3292e48b",
+    "repoId": 1482004313,
+    "firstSeen": "2026-12-03T11:47:12.584Z"
   },
   "quddlr9015.ai-token-ranking@1.0.0": {
     "commit": "2f00c08e60fd2728945ff09098c6b2bba630598f",

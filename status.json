@@ -99,7 +99,7 @@
     },
     "acture/orca-tailnet-pair": {
       "state": "listed",
-      "ref": "v0.0.3",
+      "ref": "refs/tags/acture/orca-tailnet-pair/0.0.3",
       "plugins": [
         "acture.tailnet-pair"
       ]
@@ -2339,19 +2339,10 @@
     },
     "guilhermehs2/bot-metrics": {
       "state": "listed",
-      "ref": "refs/tags/guilhermehs2/bot-metrics/0.7.0",
+      "ref": "v0.8.0",
       "plugins": [
         "guilhermehs2.bot-spend-tracker"
-      ],
-      "update": {
-        "ref": "v0.8.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "guraur/orca-jira-day-report": {
       "state": "listed",
@@ -4496,6 +4487,16 @@
         "patrickschababerle.workflow-progress"
       ]
     },
+    "pawelkiszczak/harness-switchboard": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "pblobp/orca-plugins": {
       "state": "listed",
       "ref": "refs/tags/pblobp/orca-plugins/os-vitals/1.0.0",
@@ -4728,13 +4729,10 @@
       ]
     },
     "quanghau123/orca-openvpn-auto": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v0.1.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "plugins": [
+        "quanghau123.openvpn-auto"
       ]
     },
     "quddlr9015/ai-token-ranking": {
@@ -5980,7 +5978,7 @@
     },
     "vaclavgreif/orca-live-agents": {
       "state": "rejected",
-      "ref": "v0.1.12",
+      "ref": "v0.2.0",
       "reasons": [
         {
           "category": "licence",

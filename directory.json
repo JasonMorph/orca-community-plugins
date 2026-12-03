@@ -1427,7 +1427,7 @@
     },
     {
       "id": "guilhermehs2.bot-spend-tracker",
-      "stars": null,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2264,7 +2264,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 51,
+      "stars": 52,
       "stats": null
     },
     {
@@ -2534,6 +2534,11 @@
     },
     {
       "id": "qobyn.s-git",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "quanghau123.openvpn-auto",
       "stars": 0,
       "stats": null
     },

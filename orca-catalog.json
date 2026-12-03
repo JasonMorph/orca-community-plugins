@@ -1378,8 +1378,8 @@
       "ownerId": 11632382,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Acture/orca-tailnet-pair.git",
-        "ref": "v0.0.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/acture/orca-tailnet-pair/0.0.3"
       },
       "description": "Finds the Orca machines on your Tailscale tailnet and pairs them with each other in both directions, after a one-time approval on each machine.",
       "categories": [
@@ -35555,14 +35555,75 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/guilhermehs2/bot-metrics/0.7.0"
+        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
+        "ref": "v0.8.0"
       },
-      "description": "Cost, time and results of your Orca bots per week or month, where the money goes, and savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
+      "description": "Cost, time and results of your Orca bots and chats per week or month: spend per day, per bot, chat and project, where the money goes, and ranked savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.8.0",
+          "commit": "2ff9c5bf8e25bcdc37c7d9cb6f4f0fb80618d505",
+          "contentHash": "d291744db860a34eeb88d2f2e10d9be75fbe9298dac7cfef513797975686dbb6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Bot Spend Tracker",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot spend"
+            }
+          ],
+          "capabilities": [
+            "history:read",
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/c567671b68c47d87.png",
+              "alt": "Bot Spend Tracker panels showing cost per day, token kinds and savings ideas of demo bots",
+              "sha256": "c567671b68c47d87f2da7ee4b33fd37367eef83ee466bb6264712e2b39888c4f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/guilhermehs2.bot-spend-tracker/4ce56ad61eab7c52.png",
+              "alt": "Bot Spend Tracker icon",
+              "sha256": "4ce56ad61eab7c52f0558ae3b2c2bacdf0f6ad91654551891d96a7de60c6ace3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/b7557a28afc49642.png",
+                "alt": "Bot Spend Tracker panel: one bot's week: cost, empty runs, cost per decision and savings ideas",
+                "sha256": "b7557a28afc49642bb5aa938b876f4ecc6f2693a4737de85f2483578d0181594",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/e14f6e53a3290d03.png",
+                "alt": "Bot Spend Tracker panel: every bot and chat in one week: cost per day, token kinds, spend by bot, chat, workspace or project",
+                "sha256": "e14f6e53a3290d03485d75d09148a6d6ecbaa6f6602f3948c733d6f2ffa18fe5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/guilhermehs2.bot-spend-tracker/11e404773579de54.png",
+                "alt": "Bot Spend Tracker panel: month by month",
+                "sha256": "11e404773579de5413188191a6d91194f997edac41ab4d92536a613711a60736",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/GuilhermeHS2/bot-metrics",
+          "updatedAt": "2026-12-03T08:22:28-03:00"
+        },
         {
           "version": "0.7.0",
           "commit": "20b84a0e68dde6bb348d6af598050300bce86d16",
@@ -67813,6 +67874,56 @@
           "license": "PolyForm-Shield-1.0.0",
           "repository": "https://github.com/QOBYN/s-git-extension",
           "updatedAt": "2026-11-23T16:35:09+07:00"
+        }
+      ]
+    },
+    {
+      "id": "quanghau123.openvpn-auto",
+      "ownerId": 185668253,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Quanghau123/orca-openvpn-auto.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Kết nối OpenVPN gọn nhẹ với trình đọc QR & TOTP tự động (pass + OTP) và tự đăng nhập lại khi hết hạn.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "0a1b149c3f972d1bea9ebfd726c5861481909e7a",
+          "contentHash": "8a9ca93cb3d4d1a9f315aa258d3ca87cf3eeaef29c7f4a8ae9bd455c3292e48b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "VPN Auto",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "VPN Auto"
+            },
+            {
+              "kind": "commands",
+              "name": "VPN Auto: Kết nối / Ngắt kết nối profile đang chọn"
+            },
+            {
+              "kind": "commands",
+              "name": "VPN Auto: Ngắt kết nối VPN"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "VPN: Chưa kết nối"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "updatedAt": "2026-12-03T18:20:34+07:00",
+          "license": "MIT",
+          "repository": "https://github.com/Quanghau123/orca-openvpn-auto"
         }
       ]
     },
