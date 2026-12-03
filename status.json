@@ -1349,7 +1349,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.9",
+      "ref": "v1.3.10",
       "reasons": [
         {
           "category": "under-review",
@@ -1509,11 +1509,11 @@
     },
     "dohaidang/orca-theme-plugin": {
       "state": "rejected",
-      "ref": "v1.8.0",
+      "ref": "v1.9.1",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "contributes.themes: must be at most 64 items"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
@@ -1927,7 +1927,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.1",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -3190,7 +3190,7 @@
     },
     "juanikitro/orca-agent-supervisor": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/juanikitro/orca-agent-supervisor/0.1.2",
       "plugins": [
         "juanikitro.agent-supervisor"
       ]
@@ -3554,16 +3554,6 @@
         "lilykos.openrouter-usage"
       ]
     },
-    "lilykos/orca-progress": {
-      "state": "rejected",
-      "ref": "v1.0.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code, size"
-        }
-      ]
-    },
     "lilykos/orca-the-lobby": {
       "state": "listed",
       "ref": "refs/tags/lilykos/orca-the-lobby/1.1.0",
@@ -3579,6 +3569,16 @@
           }
         ]
       }
+    },
+    "lilykos/orca-tidemark": {
+      "state": "rejected",
+      "ref": "v1.0.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
+      ]
     },
     "lilykos/orcanvas": {
       "state": "rejected",
@@ -4794,6 +4794,16 @@
       "ref": "refs/tags/quanghau123/orca-openvpn-auto/0.1.3",
       "plugins": [
         "quanghau123.openvpn-auto"
+      ]
+    },
+    "quanghau123/orca-vps-manager": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "quddlr9015/ai-token-ranking": {
