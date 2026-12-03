@@ -485,6 +485,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-02T02:31:17.210Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.287": {
+    "commit": "ba39f45deaad69f9a381a4e43188aaf94cc1f4c3",
+    "contentHash": "28277e043f705a84e4b478d05b84e64af68fb57a877d375a17f551810c3c94e0",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -1829,6 +1835,12 @@
     "repoId": 1480492607,
     "firstSeen": "2026-12-03T01:55:51.307Z"
   },
+  "choihjin.ps-workbench@1.0.1": {
+    "commit": "269556b05c6cc1771398a6a5a946d530035b3015",
+    "contentHash": "16533bdb9c960ec6a9c990c98ab8d399891daf84d9fbd5f74301fa30075fc130",
+    "repoId": 1480492607,
+    "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
   "chrisluo5311.claude-trajectory@1.0.0": {
     "commit": "c59eb0b69833e07ec0293db81afd5da5019b3507",
     "contentHash": "28312754897ff673c02b128e7c0a8b86fc5b0fdc6796b31666057850fcd555bb",
@@ -2194,6 +2206,12 @@
     "contentHash": "9fbd348446f6d21b304fde02350c991003f43c238211299e3314d9b48836bec5",
     "repoId": 1455967225,
     "firstSeen": "2026-11-13T00:35:20.128Z"
+  },
+  "csic21.finpulse@0.1.0": {
+    "commit": "dfa4384c0dd9a361d1002a4cfae14fa2188df6cb",
+    "contentHash": "14f2185423c37b16a8edf228dcff689b7db62315612f3a1ba061a91cd83cad6f",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-03T02:31:28.099Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -5225,6 +5243,12 @@
     "repoId": 1460044809,
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "kdb-wind.strange-life@0.4.1": {
+    "commit": "2ff3cef98c8d598683bba502f0ec76dbaa718fb0",
+    "contentHash": "9beb22c539eadb807affbe333cfbdd57eb366c2c97ae57a730d9469923073baa",
+    "repoId": 1481537761,
+    "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
   "keltuo.touchbar-claude@0.2.1": {
     "commit": "cd86216e39469bfebd7f83c6f136a28ff9f97415",
     "contentHash": "27b59255dfb2e87eb8a4b968febeba076f79eba055d357f5641bb44762186eea",
@@ -8116,6 +8140,12 @@
     "contentHash": "fcc5b9d40fdbf891b70ea454d9a71b0e69d4e2ef255ae02ac30a48890c1a6f3f",
     "repoId": 1474683181,
     "firstSeen": "2026-12-03T00:50:22.760Z"
+  },
+  "rickyking.agent-tasks@0.9.6": {
+    "commit": "7fdc306943870d93a1cbee42edf0dbe1bf158b8f",
+    "contentHash": "66461fb5b97278aab0cc8f712913ff89e956a13d90a4405a83e53a4c8f2f7f17",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-03T02:31:28.099Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",

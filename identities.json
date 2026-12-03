@@ -767,6 +767,12 @@
     "repository": "csavur/simple-todo",
     "firstSeen": "2026-11-13T00:35:20.128Z"
   },
+  "csic21.finpulse": {
+    "repoId": 1481537197,
+    "ownerId": 99160430,
+    "repository": "csic21/finpulse",
+    "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
   "ctodarealpro.specsmd-fire": {
     "repoId": 1455750079,
     "ownerId": 6902605,
@@ -1993,6 +1999,12 @@
     "ownerId": 110145678,
     "repository": "kawamura0807/orca-asana-tasks",
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "kdb-wind.strange-life": {
+    "repoId": 1481537761,
+    "ownerId": 271925278,
+    "repository": "KDB-Wind/strange-life",
+    "firstSeen": "2026-12-03T02:31:28.099Z"
   },
   "keltuo.touchbar-claude": {
     "repoId": 1479074319,

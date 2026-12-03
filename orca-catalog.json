@@ -3540,14 +3540,31 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.286"
+        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
+        "ref": "v1.4.287"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.287",
+          "commit": "ba39f45deaad69f9a381a4e43188aaf94cc1f4c3",
+          "contentHash": "28277e043f705a84e4b478d05b84e64af68fb57a877d375a17f551810c3c94e0",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "繁體中文（台灣）完整修補",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "zh-Hant"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ainlee/Orca_zh-Hant",
+          "updatedAt": "2026-12-03T10:10:55+08:00"
+        },
         {
           "version": "1.4.286",
           "commit": "15c2ca64908083615227d48332e575d8255223a2",
@@ -3615,23 +3632,6 @@
           "license": "MIT",
           "repository": "https://github.com/ainlee/Orca_zh-Hant",
           "updatedAt": "2026-11-24T12:51:40+08:00"
-        },
-        {
-          "version": "1.4.271",
-          "commit": "f12dcc4bf01e7e2b0095cc3f594a2f9d5778115a",
-          "contentHash": "6c2736c7a8ba0e9b79c8b1093808c29ab2f352c823c4ee887f552c494119a876",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "繁體中文（台灣）完整修補",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "zh-Hant"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/ainlee/Orca_zh-Hant",
-          "updatedAt": "2026-11-23T09:28:52+08:00"
         }
       ]
     },
@@ -14728,7 +14728,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/choihjin/orca-ps-workbench.git",
-        "ref": "v1.0.0"
+        "ref": "v1.0.1"
       },
       "description": "열어 둔 백준·프로그래머스 문제 탭을 기준으로 풀이 파일을 만들고 예제를 로컬에서 돌려 봅니다. 사이트에 요청을 보내거나 제출하지 않습니다. 백준 온라인 저지·프로그래머스가 제공하는 도구가 아닌 제3자 도구입니다.",
       "categories": [
@@ -14737,6 +14737,84 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "269556b05c6cc1771398a6a5a946d530035b3015",
+          "contentHash": "16533bdb9c960ec6a9c990c98ab8d399891daf84d9fbd5f74301fa30075fc130",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.255",
+          "name": "PS Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "PS Workbench"
+            },
+            {
+              "kind": "commands",
+              "name": "PS Workbench: 예제 실행"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Enter",
+              "detail": "ps.run"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/choihjin.ps-workbench/89c26f2c7d26db4d.png",
+              "alt": "PS Workbench 아이콘과 이름, 백준 문제의 실행 결과가 보이는 패널",
+              "sha256": "89c26f2c7d26db4d6664e509b1e57465c7a324491360c24119a1679718119dfc",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/choihjin.ps-workbench/cb5d8483faa5d38d.png",
+              "alt": "PS Workbench icon",
+              "sha256": "cb5d8483faa5d38d6bd07c59c79cb7d2f9223f54ab8557e3b9174e3fd81bed03",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/choihjin.ps-workbench/f3f015b65ee4a5a3.jpg",
+                "alt": "백준 1000번 탭 옆의 PS Workbench 패널. 파일 경로와 저장된 예제가 보이고 문제 페이지는 흐리게 처리됨",
+                "sha256": "f3f015b65ee4a5a312b8cd079efbbe95f7a11669a702d4773996c08787935ecc",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/choihjin.ps-workbench/56ec11ba66509513.jpg",
+                "alt": "풀이 파일 편집기와 1/1 통과가 표시된 패널",
+                "sha256": "56ec11ba66509513f3639b869d0d5474e993700a43f0b18179c1bab9ba6facbf",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/choihjin.ps-workbench/21a70c6a25828d84.jpg",
+                "alt": "새 문제에서 언어 칸으로 Python 3을 고르고 경로가 boj/1001.py로 바뀐 패널",
+                "sha256": "21a70c6a25828d8482fd69c8624f3cd07eef4e938506884caa398be44845347b",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/choihjin.ps-workbench/3a56f536c630b78a.jpg",
+                "alt": "프로그래머스 코딩테스트 연습 탭 옆의 패널. Lv. 1, 직접 넣은 예제 2개가 통과하고 각 예제에서 풀이가 출력한 내용이 보임. 문제 페이지는 흐리게 처리됨",
+                "sha256": "3a56f536c630b78aecedd5968671d700df1d63f3c1e14de7591b786590c3d2fd",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/choihjin/orca-ps-workbench",
+          "updatedAt": "2026-12-03T11:14:45+09:00"
+        },
         {
           "version": "1.0.0",
           "commit": "45256d33cbae342bfc2514cb948d763928f17585",
@@ -17860,6 +17938,63 @@
           "license": "MIT",
           "repository": "https://github.com/csavur/simple-todo",
           "updatedAt": "2026-11-12T16:11:48-08:00"
+        }
+      ]
+    },
+    {
+      "id": "csic21.finpulse",
+      "ownerId": 99160430,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/csic21/finpulse.git",
+        "ref": "v0.1.0"
+      },
+      "description": "多市场实时金融行情插件：支持 A 股、港股、美股、全球大盘指数及黄金原油，提供底部状态栏实时盯盘、自选管理与 K 线技术指标分析（MA / MACD / KDJ）。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "dfa4384c0dd9a361d1002a4cfae14fa2188df6cb",
+          "contentHash": "14f2185423c37b16a8edf228dcff689b7db62315612f3a1ba061a91cd83cad6f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "FinPulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "FinPulse 金融行情"
+            },
+            {
+              "kind": "commands",
+              "name": "FinPulse: 立即刷新行情"
+            },
+            {
+              "kind": "commands",
+              "name": "FinPulse: 切换底部显示标的"
+            },
+            {
+              "kind": "commands",
+              "name": "FinPulse: 切换极简低调模式"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "FinPulse · 加载中"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "金油/大盘"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/csic21/finpulse",
+          "updatedAt": "2026-12-03T08:30:00+08:00"
         }
       ]
     },
@@ -45237,6 +45372,72 @@
       ]
     },
     {
+      "id": "kdb-wind.strange-life",
+      "ownerId": 271925278,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/KDB-Wind/strange-life.git",
+        "ref": "v0.4.1"
+      },
+      "description": "Lyubishchev pure-time ledger & local Orca Bot analytics with daily/weekly Markdown reviews and one-click Bot handoff. 《奇特的一生》纯时间统计与本机 Bot 复盘。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.4.1",
+          "commit": "2ff3cef98c8d598683bba502f0ec76dbaa718fb0",
+          "contentHash": "9beb22c539eadb807affbe333cfbdd57eb366c2c97ae57a730d9469923073baa",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Strange Life · 奇特的一生",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Strange Life · 奇特的一生"
+            },
+            {
+              "kind": "commands",
+              "name": "Strange Life: Toggle Sidebar · 奇特的一生切换右侧栏"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Strange Life"
+            }
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/kdb-wind.strange-life/e1f267df6c9d479e.png",
+              "alt": "Strange Life · 奇特的一生 icon",
+              "sha256": "e1f267df6c9d479e0a95724168e3e1fa20a8451326e029aa131d11cde8ecb2cb",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/kdb-wind.strange-life/3259a8ce2ac61456.png",
+                "alt": "Strange Life Today panel in dark theme with three sample time entries",
+                "sha256": "3259a8ce2ac61456ea4a1c82f89ac99f25b6010f1adc053f4bcffc20e80b9e8d",
+                "width": 1280,
+                "height": 932
+              },
+              {
+                "path": "assets/kdb-wind.strange-life/593e9441697eb842.png",
+                "alt": "Strange Life Today panel in light theme with three sample time entries",
+                "sha256": "593e9441697eb84253474aca60ee60b83b211cd2e25da476a78b0e4214898eb0",
+                "width": 1280,
+                "height": 932
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/KDB-Wind/strange-life",
+          "updatedAt": "2026-12-02T17:58:30-08:00"
+        }
+      ]
+    },
+    {
       "id": "keltuo.touchbar-claude",
       "ownerId": 2955345,
       "source": {
@@ -68606,8 +68807,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rickyking/orca-tasks/0.9.5"
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "v0.9.6"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -68616,6 +68817,132 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.9.6",
+          "commit": "7fdc306943870d93a1cbee42edf0dbe1bf158b8f",
+          "contentHash": "66461fb5b97278aab0cc8f712913ff89e956a13d90a4405a83e53a4c8f2f7f17",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/aefa54a2cd37b9d9.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "aefa54a2cd37b9d94a2bc8d2964d12d2be7f17c42a4d314c7f97df8d5f6e1914",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/66921993635e26ff.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "66921993635e26ff31bf5fa2688a798c799344826603c5173c98c4a0d3d23b79",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/8cabf196235feebc.png",
+                "alt": "Triage with AI review: changes as before → after with reasons; Accept, Edit, Skip, Done, Delete, each with its key; one row edited by keys.",
+                "sha256": "8cabf196235feebc4c564d0df02ad3cf2c8038656546bbc0031631c1cb29b204",
+                "width": 1280,
+                "height": 1180
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/c3ba70d4487f1009.png",
+                "alt": "The board's To Do column offering the closed review's waiting rows: Review (5 waiting).",
+                "sha256": "c3ba70d4487f10098a7bd82a77a5b356c54484320e35c847b7be143feccea4ff",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/0401ca3e1756dc1a.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "0401ca3e1756dc1a1d9d37297b589086f63898b75d47088fd9255a457916769c",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-02T19:20:42-07:00"
+        },
         {
           "version": "0.9.5",
           "commit": "1bc8290bde8622e7617133a1783bae86e1d8b6a1",
@@ -69112,125 +69439,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-12-02T11:19:28-07:00"
-        },
-        {
-          "version": "0.9.0",
-          "commit": "7d8351dc6fd5cf7ee47c8dc9bbdd975d9345982b",
-          "contentHash": "27ec8c3aebde378225952e1eb65f89f6d0612c95f638eff79e19bdc36ee64aae",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/55ebbb52d455a356.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "55ebbb52d455a3564f9ffa9c2d701b781060bd8462948eefab6b18f5068b4d1b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/72d47c8a6e0664f3.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "72d47c8a6e0664f3e04147ea98f9289e33e6b2e27368cd806e93cd09be7a6aea",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/2c3aa650f3dedb2c.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "2c3aa650f3dedb2cd870e8e009d1654c58f73a43910076bee131e8ba1cdb64a9",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/99af4077c5696f71.png",
-                "alt": "The list in a dark theme with a task open in the details pane: status, due, priority, project, tags, checklist and notes.",
-                "sha256": "99af4077c5696f716771aaabbc55188d51fe0d4ee685ce78d6e89eb25b1d5a49",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/c9f5fad69041f7ca.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "c9f5fad69041f7ca5e0a0583c2d8dce0d20af39b70b6188627954196d1782723",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/b2d5087817fc1f6d.png",
-                "alt": "The board in a dark theme.",
-                "sha256": "b2d5087817fc1f6d7c76c88900e5405b580de4538304da0f6288cbc92abdff82",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-12-02T10:43:09-07:00"
         }
       ]
     },

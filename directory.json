@@ -666,7 +666,7 @@
     },
     {
       "id": "carlosmanueldiaz.agent-relay",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -837,6 +837,11 @@
     {
       "id": "csavur.simple-todo",
       "stars": 3,
+      "stats": null
+    },
+    {
+      "id": "csic21.finpulse",
+      "stars": 0,
       "stats": null
     },
     {
@@ -1831,6 +1836,11 @@
       "stats": null
     },
     {
+      "id": "kdb-wind.strange-life",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "keltuo.touchbar-claude",
       "stars": 1,
       "stats": null
@@ -2194,7 +2204,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 48,
+      "stars": 49,
       "stats": null
     },
     {
