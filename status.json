@@ -2034,13 +2034,6 @@
         "favasconcelos.pod"
       ]
     },
-    "fbqweasd/orca-antigravity-usage": {
-      "state": "listed",
-      "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.8.1",
-      "plugins": [
-        "fbqweasd.antigravity-usage"
-      ]
-    },
     "feifeifeimoon/orca-neo-brutalism": {
       "state": "listed",
       "ref": "refs/tags/feifeifeimoon/orca-neo-brutalism/1.0.0",
@@ -2339,7 +2332,7 @@
     },
     "guilhermehs2/bot-metrics": {
       "state": "listed",
-      "ref": "v0.8.0",
+      "ref": "refs/tags/guilhermehs2/bot-metrics/0.8.0",
       "plugins": [
         "guilhermehs2.bot-spend-tracker"
       ]
@@ -3493,7 +3486,7 @@
     },
     "lilykos/orca-openrouter-usage": {
       "state": "listed",
-      "ref": "refs/tags/lilykos/orca-openrouter-usage/1.4.0",
+      "ref": "v1.5.0",
       "plugins": [
         "lilykos.openrouter-usage"
       ]
@@ -4488,13 +4481,10 @@
       ]
     },
     "pawelkiszczak/harness-switchboard": {
-      "state": "rejected",
-      "ref": null,
-      "reasons": [
-        {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
-        }
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "pawelkiszczak.harness-switchboard"
       ]
     },
     "pblobp/orca-plugins": {
@@ -4733,7 +4723,16 @@
       "ref": "v0.1.1",
       "plugins": [
         "quanghau123.openvpn-auto"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.3",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "quddlr9015/ai-token-ranking": {
       "state": "listed",
@@ -4943,7 +4942,7 @@
     },
     "rr235/orca-power-sessions": {
       "state": "listed",
-      "ref": "refs/tags/rr235/orca-power-sessions/0.2.2",
+      "ref": "v0.2.3",
       "plugins": [
         "rr235.power-sessions"
       ]

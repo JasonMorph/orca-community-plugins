@@ -30878,229 +30878,6 @@
       ]
     },
     {
-      "id": "fbqweasd.antigravity-usage",
-      "ownerId": 31226525,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/fbqweasd/orca-antigravity-usage/0.8.1"
-      },
-      "description": "Antigravity (agy) quota in Orca: a single status-bar chip and panel with quota cards, inline settings, used or remaining display, trends, and optional interval refresh.",
-      "categories": [
-        "panels",
-        "commands"
-      ],
-      "releases": [
-        {
-          "version": "0.8.1",
-          "commit": "456e66347a40bed22ddb69d982af259c5473c763",
-          "contentHash": "347854ce2acdd6998742da3dc43e3364e29e31fd609eb1866dad9723b4bf2d13",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.280",
-          "name": "Antigravity Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Antigravity Usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Refresh usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Show quota details"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "AG ..."
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "storage:own",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/fbqweasd.antigravity-usage/da1ba0f6d28b656e.png",
-              "alt": "Antigravity Usage cover: quota panel for Orca",
-              "sha256": "da1ba0f6d28b656e528df803640bf0c383764f0867b072293ac43b8d2e1dbbe2",
-              "width": 1600,
-              "height": 1000
-            },
-            "screenshots": [
-              {
-                "path": "assets/fbqweasd.antigravity-usage/c4c2c741495769a5.png",
-                "alt": "Panel with four Antigravity quota windows, reset countdowns and trends",
-                "sha256": "c4c2c741495769a5ed32ad823569ed3e688920a58f6a4df264d849478810d8cf",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
-          "updatedAt": "2026-12-02T20:43:17+09:00"
-        },
-        {
-          "version": "0.5.1",
-          "commit": "24805ae706173657a1fbaa83d52a82079d30147b",
-          "contentHash": "b8f9bf5ff3271fe74f8ada5fe9ebf67e68a4f9a0f993c7dc2cbbab2f39d8e0a5",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.280",
-          "name": "Antigravity Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Antigravity Usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Refresh usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Show quota details"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "AG ..."
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "storage:own",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/fbqweasd.antigravity-usage/da1ba0f6d28b656e.png",
-              "alt": "Antigravity Usage cover: quota panel for Orca",
-              "sha256": "da1ba0f6d28b656e528df803640bf0c383764f0867b072293ac43b8d2e1dbbe2",
-              "width": 1600,
-              "height": 1000
-            },
-            "screenshots": [
-              {
-                "path": "assets/fbqweasd.antigravity-usage/c4c2c741495769a5.png",
-                "alt": "Panel with four Antigravity quota windows, reset countdowns and trends",
-                "sha256": "c4c2c741495769a5ed32ad823569ed3e688920a58f6a4df264d849478810d8cf",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/fbqweasd.antigravity-usage/b80901e67a900415.png",
-                "alt": "Consent screen shown before the first agy read",
-                "sha256": "b80901e67a90041502ab8075cd8c0e4aebc65f634c3b4ab6af6cbe09696a48cb",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
-          "updatedAt": "2026-12-01T22:45:26+09:00"
-        },
-        {
-          "version": "0.4.0",
-          "commit": "00b1eca1ed76f655704c78cda2914f18fb3ad840",
-          "contentHash": "87b4943757ea5c1798260e271dd424864c80dc744338185f6f61e6413a05f6d7",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.280",
-          "name": "Antigravity Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Antigravity Usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Refresh usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Show quota details"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "AG ..."
-            }
-          ],
-          "capabilities": [
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
-          "updatedAt": "2026-12-01T13:04:16+09:00"
-        },
-        {
-          "version": "0.3.0",
-          "commit": "29e0e186677cd34423067844ac37d73c47f3eed1",
-          "contentHash": "75e3a0cbc8072d7710257121c1de724c55ac8e1e15cf4b756ceb7265dc0fa5f1",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.280",
-          "name": "Antigravity Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Antigravity Usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Refresh usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Show quota details"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "AG ..."
-            }
-          ],
-          "capabilities": [
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
-          "updatedAt": "2026-12-01T12:46:56+09:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "108784eab8783cc1d15ff93ad2a80802b90534a3",
-          "contentHash": "28f890ceacca08f75390292779be8dfe8693bde65f13418a44822d393b361f2c",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.280",
-          "name": "Antigravity Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Antigravity Usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Refresh usage"
-            },
-            {
-              "kind": "commands",
-              "name": "Antigravity: Show quota details"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "AG ..."
-            }
-          ],
-          "capabilities": [
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/fbqweasd/orca-antigravity-usage",
-          "updatedAt": "2026-11-29T12:07:32+09:00"
-        }
-      ]
-    },
-    {
       "id": "feifeifeimoon.neo-brutalism",
       "ownerId": 26476500,
       "source": {
@@ -35555,8 +35332,8 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
-        "ref": "v0.8.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/guilhermehs2/bot-metrics/0.8.0"
       },
       "description": "Cost, time and results of your Orca bots and chats per week or month: spend per day, per bot, chat and project, where the money goes, and ranked savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
@@ -51209,15 +50986,106 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lilykos/orca-openrouter-usage/1.4.0"
+        "url": "https://github.com/Lilykos/orca-openrouter-usage.git",
+        "ref": "v1.5.0"
       },
-      "description": "Track OpenRouter credits and runway in your Orca sidebar: spend and tokens by day, model and token mix, a 26-week activity heatmap, spend and limits per API key, budgets with closable warnings, CSV exports and today's spend in the status bar. Add an optional DeepSeek key to see its balance, today's ",
+      "description": "Track OpenRouter credits and runway in your Orca sidebar: spend and tokens by day, model and token mix, a 26-week activity heatmap, spend and limits per API key, spend by agent, budgets with closable warnings, CSV exports and today's spend in the status bar. Add an optional DeepSeek key to see its b",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.5.0",
+          "commit": "3de95e34f8efa60658153de7c00f5620488f3295",
+          "contentHash": "1492f3459f7519114f1c75edf49682baacf560596132e325db24facd52f62e2c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "OpenRouter Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenRouter Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "OpenRouter Usage: Show or hide the right sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "OpenRouter"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lilykos.openrouter-usage/23957a13d3e5f86e.png",
+              "alt": "OpenRouter Usage: a leaping orca whose tail fans out to models, with chips for Credits & runway, Models & tokens, API keys & limits and DeepSeek balance",
+              "sha256": "23957a13d3e5f86ee22d2a47fb9c0ff89937cb08903e9675f460b7daf154d3eb",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lilykos.openrouter-usage/398034b30f336f71.png",
+              "alt": "OpenRouter Usage icon",
+              "sha256": "398034b30f336f7110962e84dd0255791f8f2f7441c4ae8779e2124d7536a4e9",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/lilykos.openrouter-usage/8833c40242c1e3dd.png",
+                "alt": "Usage with a vivid gold banner: $33.86 credits left and 42 days of runway, three closable warnings, today and November with a budget meter, and a 30-day chart",
+                "sha256": "8833c40242c1e3ddf152e9fb6b39e0703cb0b814b2378d20b83316a08e334a4d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/e373a38c0966cb4d.png",
+                "alt": "A selected day, Mon, Nov 23: the chart dims the other bars while Models and Token mix show that day's $0.96, its six models and 2M tokens",
+                "sha256": "e373a38c0966cb4decc8f52945a3a98807a2e8857854927c10b66c87eb23731b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/63fa00c85544c8bb.png",
+                "alt": "Token mix as four numbers (cached and uncached prompt, completion, reasoning) with 61% cache hit, above a 26-week activity heatmap totalling $52.94",
+                "sha256": "63fa00c85544c8bb130cbc3ca888859a1006f45c3ba6509026ded527af8b9e94",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/c943cbdf8b83cafc.png",
+                "alt": "Keys in light mode: spend by agent (n8n, Claude Code, Codex) as a stacked bar, then each key with its agent label, limit meter and Near limit or Expires badge",
+                "sha256": "c943cbdf8b83cafcc8c41cf5d3c260daeb9222b0d742470e98711eeaaecfbd2b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/7cddf540f62d313b.png",
+                "alt": "Usage in light mode: a DeepSeek chip in the banner, Today adding both accounts ($1.32), and the DeepSeek card with balance, spent today, days left and a trend",
+                "sha256": "7cddf540f62d313be6f6fe051e2a78f012826d8ce6bd5d9fb3d5de39e5701f30",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/b6998bb3b7bfdcb6.png",
+                "alt": "Settings in light mode with OpenRouter and DeepSeek listed as connected accounts, a vivid teal banner with a live preview, and alerts and budgets",
+                "sha256": "b6998bb3b7bfdcb61beca3a54d9e36885f5158839d4666afb916971590de9689",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lilykos/orca-openrouter-usage",
+          "updatedAt": "2026-12-03T12:59:35+01:00"
+        },
         {
           "version": "1.4.0",
           "commit": "92ed7fc5650c3031bb83779e3f63faa32487c07a",
@@ -51548,86 +51416,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lilykos/orca-openrouter-usage",
           "updatedAt": "2026-11-13T19:46:40+01:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
-          "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "OpenRouter Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "OpenRouter Usage"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "OpenRouter"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/lilykos.openrouter-usage/6e8280a1ad04b44f.png",
-              "alt": "OpenRouter Usage: one input fanning out to several models, with the title and the features Credits and burn rate, Models, API keys and Daily ledger",
-              "sha256": "6e8280a1ad04b44f22d1aa747120ae4e3d3e65636dffcfc582659263b9772277",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/lilykos.openrouter-usage/8afcf4398a709ea2.png",
-              "alt": "OpenRouter Usage icon",
-              "sha256": "8afcf4398a709ea2e948ed759cae8a41e035581356b4717103f4fa36c7143acb",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/lilykos.openrouter-usage/746e889771bc0a07.png",
-                "alt": "The Overview tab: a banner with credits left, days left and today's spend, stat tiles and a stacked daily spend chart by model",
-                "sha256": "746e889771bc0a07f29be4066b933e4135547ef7b81d0cc27fa699d1971ba781",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/3c307d505e522ef3.png",
-                "alt": "A model details drawer showing total, share, requests, token breakdown, cache hit rate and a daily sparkline",
-                "sha256": "3c307d505e522ef3f4c0ea2368253bd78065dac10a2c9e5150fd703111b69da4",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/9b4133192a890806.png",
-                "alt": "The Keys tab with a 7d, 30d and All range switch and one compact card per API key with spend, limit meter and last use",
-                "sha256": "9b4133192a890806e124fd66111b3ad0d946b63e64dc7c9f2bb613a69f101d34",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/e5ad0a45954e16c6.png",
-                "alt": "The Ledger tab: a newest-first list of days with a bar and amount, and an activity calendar",
-                "sha256": "e5ad0a45954e16c6a3ab91fc4610bfbcf7d1b33c3e7fd1a9a1e593306a76f7b5",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/18eb268ecc3e7265.png",
-                "alt": "The Settings tab with connection test, key replacement, refresh interval, alert thresholds and toggles",
-                "sha256": "18eb268ecc3e726530392124b955bf7d15ef4e4562b4963f314512f7386a0489",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lilykos/orca-openrouter-usage",
-          "updatedAt": "2026-11-11T03:10:18+01:00"
         }
       ]
     },
@@ -64987,6 +64775,81 @@
       ]
     },
     {
+      "id": "pawelkiszczak.harness-switchboard",
+      "ownerId": 117113911,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/pawelkiszczak/harness-switchboard.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Route local inference engines (oMLX, Ollama, LM Studio, llama.cpp, vLLM, MLX) into any coding agent harness from Orca's right sidebar.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "3b0e42e51a5a5e6738bfb68a036f7da5bb7687f3",
+          "contentHash": "b82668e04fc7465d0b55df675b4f0fbbdfa7c01e21cf6d7ae9489ae5cb19ab82",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Harness Switchboard",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Harness Switchboard"
+            },
+            {
+              "kind": "commands",
+              "name": "Harness Switchboard: Refresh Inference Engines"
+            },
+            {
+              "kind": "commands",
+              "name": "Harness Switchboard: Sync Active Harnesses to Config Files"
+            },
+            {
+              "kind": "commands",
+              "name": "Harness Switchboard: Switch All Harnesses to Cloud / Default"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Harness Switchboard"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/pawelkiszczak.harness-switchboard/dac43f349e3b61f0.jpg",
+              "alt": "Harness Switchboard — Local inference routing for every coding agent in Orca",
+              "sha256": "dac43f349e3b61f0ef7d57d9ad1ac6b0a997270750a0bc6aee915a07a210465d",
+              "width": 1600,
+              "height": 893
+            },
+            "icon": {
+              "path": "assets/pawelkiszczak.harness-switchboard/c164c32979a70fd6.png",
+              "alt": "Harness Switchboard icon",
+              "sha256": "c164c32979a70fd62938fb3dc436c091777c85cbb28b002d432d6b5a2ae9ab92",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/pawelkiszczak/harness-switchboard",
+          "updatedAt": "2026-12-03T12:07:40+01:00"
+        }
+      ]
+    },
+    {
       "id": "pblobp.os-vitals",
       "ownerId": 12371798,
       "source": {
@@ -71915,14 +71778,97 @@
       "ownerId": 24721832,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rr235/orca-power-sessions/0.2.2"
+        "url": "https://github.com/rr235/orca-power-sessions.git",
+        "ref": "v0.2.3"
       },
-      "description": "See what every Claude and Codex agent is doing and how much it has used, compact long terminal sessions, and run your dev scripts.",
+      "description": "A minimal view for your open Claude and Codex sessions and quick actions. Favourite sessions to track their tokens and context, and run several commands in one click.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.3",
+          "commit": "4f7e2e28e99b829a88d99da5249cfa65c18458dd",
+          "contentHash": "ae653d2d3d0adc14ba0e81b8a79cb2e86d1dd0b22c8ef7ec8440291a57ce61b7",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "Power Sessions",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Power Sessions"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rr235.power-sessions/49da4adc39f694d7.png",
+              "alt": "Power Sessions: the Orca side panel with Favourites, Claude and Codex sessions by project, and quick actions with their icons and run buttons",
+              "sha256": "49da4adc39f694d75c06159d5c5790afcd1d7ec68a986588d2b8f9bc9e455f99",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rr235.power-sessions/50dfc3ce79f151c0.png",
+              "alt": "Power Sessions icon",
+              "sha256": "50dfc3ce79f151c0e34d169d69e9b570eceabb3923797e58f541478007306a65",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rr235.power-sessions/222498ea35548052.png",
+                "alt": "The Sessions list in a dark theme: four projects with their Claude and Codex sessions, two marked with a green dot, each with a details chevron",
+                "sha256": "222498ea355480527b5a380092e367db8d121bb8b91ad9a1bba5f6b27c9f2d11",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/0408bee7ce1f9630.png",
+                "alt": "Session details in a dark theme: active, Opus 5.5 High, 3.4M tokens, a context bar at 182k of 1M, turn counts, a branch and two pull requests",
+                "sha256": "0408bee7ce1f9630126a1452e2a96663604aa83b5703ab9fc641ea1aa531c394",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/c90971577b472e4d.png",
+                "alt": "The Favourites section in a dark theme: an active and a failed session with their details open and a red star on each",
+                "sha256": "c90971577b472e4d54755e2ff0529131a80676cf43dbfa770953fe232c694ac0",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/5eb4afa7f4607bd9.png",
+                "alt": "Three session details in a dark theme: 27 turns in the warning colour, Fable 5.2 in the warning colour, and 38 turns in red",
+                "sha256": "5eb4afa7f4607bd9d6c68d9d74f9979a41eea2cbf6d6623027a43918d2ed1dac",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/6c41f417751fe647.png",
+                "alt": "Quick actions in a dark theme: two running actions with terminal, open and stop buttons, and four stopped ones with a run button",
+                "sha256": "6c41f417751fe6473d19e00068059348edb0f2e7eb817854b6ee26acdba12214",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rr235.power-sessions/3f50e354ba49c734.png",
+                "alt": "The Add new action form in a dark theme: the project Mobile App, a rocket icon, the name Release build, three steps and an optional URL",
+                "sha256": "3f50e354ba49c7345bef570dda75dbc9ed24de065485506a8b5e79d86c9807dc",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rr235/orca-power-sessions",
+          "updatedAt": "2026-12-03T13:26:13+01:00"
+        },
         {
           "version": "0.2.2",
           "commit": "d37b15ac7ac4bd323a3468e9f946bcc8baa21ef2",
@@ -72251,88 +72197,6 @@
           "license": "MIT",
           "repository": "https://github.com/rr235/orca-power-sessions",
           "updatedAt": "2026-11-11T20:01:29+01:00"
-        },
-        {
-          "version": "0.1.1",
-          "commit": "cddfe852552ab7f6f4c68164c8565b4bb171f444",
-          "contentHash": "db361395ab3d5147f56a4ac816efde1ec12aedc7dc90f13752ce0e799808acd3",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Power Sessions",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Power Sessions"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "agent:read"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rr235.power-sessions/ff5ac4090a33762e.png",
-              "alt": "Power Sessions: the Orca side panel with sessions by project, session details with model, tokens, context and pull requests, and quick actions",
-              "sha256": "ff5ac4090a33762e31c3768d25cdc39d755cb242f93babc491047d037056ae12",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rr235.power-sessions/331ec5354281e797.png",
-              "alt": "Power Sessions icon",
-              "sha256": "331ec5354281e797f48c44bf90ddf7bac369a6de7a460fa5cba5802a9354e810",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rr235.power-sessions/3438ecd4b9acf341.png",
-                "alt": "The Sessions list in a dark theme: three projects with their Claude and Codex sessions, one marked with a green dot",
-                "sha256": "3438ecd4b9acf3412ffa3b127885038791f059863597691b314ab31f580b2e50",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/2c902b9bdc304a3d.png",
-                "alt": "Session details in a light theme: idle, Opus 5.5 High, 153M tokens, a context bar at 275k of 400k, turn counts, a branch and four pull requests",
-                "sha256": "2c902b9bdc304a3d1c137a8717a42fbcbf595233760b412afad37d518ead89c0",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/480fec58c46d019a.png",
-                "alt": "Two session details in a dark theme: an active session with 27 turns in the warning colour, and an idle one with Fable 5.1 in the warning colour",
-                "sha256": "480fec58c46d019aeae406deeeb1819e34187db7ec4525fbddb23f8cafa9450a",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/1800dfa8d6797737.png",
-                "alt": "Session details in a light theme with the Compact button and its tooltip, Run /compact in this session",
-                "sha256": "1800dfa8d679773708be931db0c5d8aa4731f9bc2f35da20ca317b62c7092610",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/490c415eafd0106a.png",
-                "alt": "Quick actions in a dark theme: two running actions with stop, terminal and open buttons, and two stopped ones with run and edit buttons",
-                "sha256": "490c415eafd0106ac6658f08b92730354aba304b6c5a466f34e47d6af5ff7be7",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/rr235.power-sessions/1981fd23ef340864.png",
-                "alt": "The Add new action form in a light theme, with a project, a name, the command bun run dev and an optional URL",
-                "sha256": "1981fd23ef3408641aee51306a86f92a736e02651f0c7d46fb63b1ed06bdc3a4",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rr235/orca-power-sessions",
-          "updatedAt": "2026-11-11T14:01:10+01:00"
         }
       ]
     },

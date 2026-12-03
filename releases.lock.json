@@ -5813,6 +5813,12 @@
     "repoId": 1453417604,
     "firstSeen": "2026-11-26T17:42:39.686Z"
   },
+  "lilykos.openrouter-usage@1.5.0": {
+    "commit": "3de95e34f8efa60658153de7c00f5620488f3295",
+    "contentHash": "1492f3459f7519114f1c75edf49682baacf560596132e325db24facd52f62e2c",
+    "repoId": 1453417604,
+    "firstSeen": "2026-12-03T12:31:20.816Z"
+  },
   "lilykos.the-lobby@1.0.0": {
     "commit": "2c9d5a4f42ae06849af245ebce3f12b00fe97492",
     "contentHash": "6a1a5ae735e429b11a9d35e64e34181715138d8807f820a2aa6a37f7df1b04a4",
@@ -7763,6 +7769,12 @@
     "repoId": 1481081156,
     "firstSeen": "2026-12-02T18:55:30.768Z"
   },
+  "pawelkiszczak.harness-switchboard@0.1.1": {
+    "commit": "3b0e42e51a5a5e6738bfb68a036f7da5bb7687f3",
+    "contentHash": "b82668e04fc7465d0b55df675b4f0fbbdfa7c01e21cf6d7ae9489ae5cb19ab82",
+    "repoId": 1482047413,
+    "firstSeen": "2026-12-03T12:31:20.816Z"
+  },
   "pblobp.os-vitals@1.0.0": {
     "commit": "3c95a4aae0df3a44de0040231f185271c1c9e64d",
     "contentHash": "950c7966b4d751360dd8e6caa159bbe1e74f237b8bf51e47bd94b23c5244f0cf",
@@ -8512,6 +8524,12 @@
     "contentHash": "a32dbe555dd59646adfb7740cf53ba6faf5ee097085854838fcfa2dc6357a45b",
     "repoId": 1451877372,
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "rr235.power-sessions@0.2.3": {
+    "commit": "4f7e2e28e99b829a88d99da5249cfa65c18458dd",
+    "contentHash": "ae653d2d3d0adc14ba0e81b8a79cb2e86d1dd0b22c8ef7ec8440291a57ce61b7",
+    "repoId": 1451877372,
+    "firstSeen": "2026-12-03T12:31:20.816Z"
   },
   "rr235.task-launcher@0.1.0": {
     "commit": "e0e89ede4e2843e9077eadc5c9fa241fd441e0f3",
