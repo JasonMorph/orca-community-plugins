@@ -18101,8 +18101,8 @@
       "ownerId": 99160430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/csic21/finpulse.git",
-        "ref": "v0.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/csic21/finpulse/0.1.2"
       },
       "description": "多市场实时金融行情插件：支持 A 股、港股、美股、全球大盘指数及黄金原油，提供底部状态栏实时盯盘、自选管理与 K 线技术指标分析（MA / MACD / KDJ）。",
       "categories": [
@@ -36731,8 +36731,8 @@
       "ownerId": 30306097,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hajubal/orca-json-editor.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hajubal/orca-json-editor/0.1.1"
       },
       "description": "View and edit .json and .jsonl files pretty-printed.",
       "categories": [],
@@ -54887,7 +54887,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.61.0",
+        "ref": "v0.62.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -54896,6 +54896,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.62.0",
+          "commit": "8cc5b9876e840d0a1628eff508bab1d64810070d",
+          "contentHash": "8a2470b28555a20e8243bd45994cd81e5d5422a03765b6b8a7293d0365aaae24",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T12:28:29+08:00"
+        },
         {
           "version": "0.61.0",
           "commit": "a90f49babbd93b149f5f786228cd68afb48959e7",
@@ -55095,56 +55145,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T05:40:30+08:00"
-        },
-        {
-          "version": "0.54.0",
-          "commit": "15db78cafd588e08735c7d1dd5d1a5599794c363",
-          "contentHash": "f21d30acec8d3d019dc389fd094f7d422a33fbf6d20d933808ed74915d73d773",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T05:23:41+08:00"
         }
       ]
     },

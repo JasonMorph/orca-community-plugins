@@ -1206,7 +1206,7 @@
     },
     "csic21/finpulse": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/csic21/finpulse/0.1.2",
       "plugins": [
         "csic21.finpulse"
       ]
@@ -2399,7 +2399,7 @@
     },
     "hajubal/orca-json-editor": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/hajubal/orca-json-editor/0.1.1",
       "plugins": [
         "hajubal.json-editor"
       ]
@@ -3858,7 +3858,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.61.0",
+      "ref": "v0.62.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
