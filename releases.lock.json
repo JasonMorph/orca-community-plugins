@@ -1085,6 +1085,12 @@
     "repoId": 1431507996,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "awallsr.beads@0.3.0": {
+    "commit": "29b1f9b49b847a98a5eae293d5e65e74dc24798a",
+    "contentHash": "937ffc7ae65ec979f9ec334e351b88d681c5cbd93abe794d2247bbf7d84fff67",
+    "repoId": 1431507996,
+    "firstSeen": "2026-12-03T18:24:59.545Z"
+  },
   "aywengo.omlx@1.0.1": {
     "commit": "7474ec008b6946f8b858bf3f058032c733d02b6f",
     "contentHash": "c8b49ed45645113039c77fb79d54aba909538cca5c4134268b1161026503e62d",
@@ -5338,6 +5344,12 @@
     "contentHash": "971b5d8030fa43a52fb5a9a65c37a81c73b262413d8172ecd09bda3861e7ba29",
     "repoId": 1482142997,
     "firstSeen": "2026-12-03T14:24:04.351Z"
+  },
+  "juanikitro.agent-supervisor@0.1.3": {
+    "commit": "b0e569fd445e126e0740b70178066af3d3977956",
+    "contentHash": "98d6a3736ee84c7a8b10154cc9970669c0d46df77ebf86274d65577304897e99",
+    "repoId": 1482142997,
+    "firstSeen": "2026-12-03T18:24:59.545Z"
   },
   "juanpe.mobile-launchpad@0.8.1": {
     "commit": "b03b53e1492cdf4b0a4ed450f45028549d8d0156",

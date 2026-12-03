@@ -7915,8 +7915,8 @@
       "ownerId": 79927536,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/awallsr/orca-beads/0.2.1"
+        "url": "https://github.com/awallsr/orca-beads.git",
+        "ref": "v0.3.0"
       },
       "description": "Beads task tracking in Orca's sidebar: browse, create, claim, close and start tasks in their own worktrees.",
       "categories": [
@@ -7924,6 +7924,83 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "29b1f9b49b847a98a5eae293d5e65e74dc24798a",
+          "contentHash": "937ffc7ae65ec979f9ec334e351b88d681c5cbd93abe794d2247bbf7d84fff67",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Beads Side Panel",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Beads"
+            },
+            {
+              "kind": "commands",
+              "name": "Beads: Show Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Beads: Show Ready Work"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "workspace:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/awallsr.beads/8150305d00127b62.png",
+              "alt": "The panel's Ready and In progress tabs, with tasks linked to their worktrees",
+              "sha256": "8150305d00127b62a255dc24997ac4a619fcbf7b82d7d505ee9e509451003487",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/awallsr.beads/2fa8e35fde907a4d.png",
+              "alt": "Beads Side Panel icon",
+              "sha256": "2fa8e35fde907a4d25f88c4f76f76c51da9858d66feb2a71e60a6d08f9ad77e4",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/awallsr.beads/b09601772724301f.png",
+                "alt": "The Ready tab: tasks with priority, type and status tags",
+                "sha256": "b09601772724301fc37e36f98c716ff4c51fc2d32884a65b9d48c0a9616f2977",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/awallsr.beads/eaa2aee0cdac167b.png",
+                "alt": "The Ready tab: tasks with priority, type and status tags",
+                "sha256": "eaa2aee0cdac167bc0ae5562af50f754a899406ff3c2dc4eeaef1e2c50624f2d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/awallsr.beads/b42155e82b91a6bb.png",
+                "alt": "The In progress tab: each task links to the worktree its agent works in",
+                "sha256": "b42155e82b91a6bbf6971a0838a41b7f01d2e5e597ebd653e7c9dcb611f348ac",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/awallsr.beads/730b63d2ac9544a1.png",
+                "alt": "The In progress tab: each task links to the worktree its agent works in",
+                "sha256": "730b63d2ac9544a15099d206dfcff8cce05a086b36afb0ea0cf3f2884f8b2c9c",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/awallsr/orca-beads",
+          "updatedAt": "2026-12-03T11:53:35-06:00"
+        },
         {
           "version": "0.2.1",
           "commit": "d2a527c3231a5a314b7416110329e462569f60d3",
@@ -45808,8 +45885,8 @@
       "ownerId": 78654392,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/juanikitro/orca-agent-supervisor/0.1.2"
+        "url": "https://github.com/juanikitro/orca-agent-supervisor.git",
+        "ref": "v0.1.3"
       },
       "description": "Supervise every coding agent across every Orca project: a board per project (Needs attention, Working, Completed), a needs-me queue, a graph of projects, worktrees and agents, and a feed of agent-to-agent messages.",
       "categories": [
@@ -45819,6 +45896,80 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "b0e569fd445e126e0740b70178066af3d3977956",
+          "contentHash": "98d6a3736ee84c7a8b10154cc9970669c0d46df77ebf86274d65577304897e99",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Supervisor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Supervisor"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Supervisor: Toggle right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+A",
+              "detail": "toggle-sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "terminal:send",
+            "history:read",
+            "storage:own",
+            "notifications:show",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/juanikitro.agent-supervisor/3485d3c465f5bfaf.png",
+              "alt": "Agent Supervisor icon",
+              "sha256": "3485d3c465f5bfaf5d17c859c4de018e4a959c0da5989654ea5ca74f988138c1",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/juanikitro/orca-agent-supervisor",
+          "updatedAt": "2026-12-03T15:07:31-03:00"
+        },
         {
           "version": "0.1.2",
           "commit": "9877e1d516d5ef063d4843bcbec2a04dcaf349a6",
