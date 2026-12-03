@@ -5837,6 +5837,12 @@
     "repoId": 1481682840,
     "firstSeen": "2026-12-03T06:36:39.549Z"
   },
+  "luckjokerwang.nightwave-theme@0.2.0": {
+    "commit": "bf966ccb6249934097d2aff2cad321921c102728",
+    "contentHash": "285c04207037553e4b278bc60d24fd290af549e2c8eb17fcaa71553b3ae3654f",
+    "repoId": 1481783160,
+    "firstSeen": "2026-12-03T07:28:45.285Z"
+  },
   "lukechu88.weixin-clawbot@1.0.0": {
     "commit": "b2e6a6f698da1292879440ef2359f6c4c7f943c7",
     "contentHash": "707aa228efaa8fc6dfceb4a052013b0494b3e2c3ef18074ecdf463930463aeb1",
@@ -6484,6 +6490,12 @@
     "contentHash": "a16a7bd30335604421a17fbbb9930fa2bd18165d32f61472e594081e62b5769a",
     "repoId": 1479496057,
     "firstSeen": "2026-12-03T07:04:18.425Z"
+  },
+  "mike666wq.alma-console@0.69.0": {
+    "commit": "62b6993ba396f85c699f1858c103c9a52588e88f",
+    "contentHash": "3ddb7ea998dc054fe0efe42c9d94aca4fd6d3123ff0c5ccc248cd3ec725e6d60",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-03T07:28:45.285Z"
   },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",

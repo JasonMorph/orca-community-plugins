@@ -52362,6 +52362,58 @@
       ]
     },
     {
+      "id": "luckjokerwang.nightwave-theme",
+      "ownerId": 168917197,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/luckjokerwang/nightwave-theme.git",
+        "ref": "v0.2.0"
+      },
+      "description": "赛博朋克深色主题：品红与紫色主导，覆盖应用、Chat、编辑器与终端。",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "bf966ccb6249934097d2aff2cad321921c102728",
+          "contentHash": "285c04207037553e4b278bc60d24fd290af549e2c8eb17fcaa71553b3ae3654f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.251",
+          "name": "Nightwave",
+          "contributes": [
+            {
+              "kind": "hooks",
+              "name": "workspace.create.after"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V2"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V1"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Nightwave V2"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Nightwave V1"
+            }
+          ],
+          "capabilities": [
+            "appearance:write"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/luckjokerwang/nightwave-theme",
+          "updatedAt": "2026-12-03T14:32:15+08:00"
+        }
+      ]
+    },
+    {
       "id": "lukechu88.weixin-clawbot",
       "ownerId": 189251820,
       "source": {
@@ -55096,7 +55148,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.68.0",
+        "ref": "v0.69.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -55105,6 +55157,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.69.0",
+          "commit": "62b6993ba396f85c699f1858c103c9a52588e88f",
+          "contentHash": "3ddb7ea998dc054fe0efe42c9d94aca4fd6d3123ff0c5ccc248cd3ec725e6d60",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T15:14:33+08:00"
+        },
         {
           "version": "0.68.0",
           "commit": "df3b6e9f19ac58925cfad059a2600e792390c118",
@@ -55304,56 +55406,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T12:59:50+08:00"
-        },
-        {
-          "version": "0.62.0",
-          "commit": "8cc5b9876e840d0a1628eff508bab1d64810070d",
-          "contentHash": "8a2470b28555a20e8243bd45994cd81e5d5422a03765b6b8a7293d0365aaae24",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T12:28:29+08:00"
         }
       ]
     },
@@ -86420,8 +86472,8 @@
       "ownerId": 16596559,
       "source": {
         "kind": "git",
-        "url": "https://github.com/tksuns12/account-token-tracker.git",
-        "ref": "v0.4.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/tksuns12/account-token-tracker/0.4.2"
       },
       "description": "Track per-account quota % vs real API dollar value ($/mo), visualize model cost mix, and detect silent quota nerfs week-over-week.",
       "categories": [

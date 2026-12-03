@@ -3574,6 +3574,13 @@
         }
       ]
     },
+    "luckjokerwang/nightwave-theme": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "luckjokerwang.nightwave-theme"
+      ]
+    },
     "luckury/orca-backlog-md": {
       "state": "rejected",
       "ref": null,
@@ -3814,6 +3821,16 @@
         "mcxinyu.adb-helper"
       ]
     },
+    "mcxinyu/jb-git-orca-plugin": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
+      ]
+    },
     "mel0day/account-failover": {
       "state": "listed",
       "ref": "refs/tags/mel0day/account-failover/1.0.0",
@@ -3891,7 +3908,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.68.0",
+      "ref": "v0.69.0",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -5748,7 +5765,7 @@
     },
     "tksuns12/account-token-tracker": {
       "state": "listed",
-      "ref": "v0.4.2",
+      "ref": "refs/tags/tksuns12/account-token-tracker/0.4.2",
       "plugins": [
         "tksuns12.account-token-tracker"
       ]
