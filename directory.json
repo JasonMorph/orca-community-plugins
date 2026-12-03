@@ -1497,12 +1497,17 @@
     },
     {
       "id": "heartinsert.topology-dispatch",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
       "id": "heath0xff.stillwater",
       "stars": null,
+      "stats": null
+    },
+    {
+      "id": "heibaige123.vscode-icons",
+      "stars": 0,
       "stats": null
     },
     {
@@ -2915,7 +2920,7 @@
     },
     {
       "id": "sonthh.pitwall",
-      "stars": 11,
+      "stars": 12,
       "stats": null
     },
     {

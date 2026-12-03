@@ -2231,6 +2231,12 @@
     "repoId": 1481537197,
     "firstSeen": "2026-12-03T04:24:49.181Z"
   },
+  "csic21.finpulse@0.1.5": {
+    "commit": "aa73c353b3b5700ef1d9973cd98e83ac223e6b51",
+    "contentHash": "0d1b810cafb08f15488e81a264f99cdfce7a713635101cba0d9b1b957f13d50c",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-03T05:49:09.370Z"
+  },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
     "contentHash": "4c18e78204d8603e79704c9c03cb6deb11c753397159184f51232ab39b370873",
@@ -4427,6 +4433,12 @@
     "repoId": 1442181874,
     "firstSeen": "2026-11-04T13:40:05.964Z"
   },
+  "heibaige123.vscode-icons@1.1.1": {
+    "commit": "1247710d021d728eb232d87ae0c16bbba0f752bd",
+    "contentHash": "c103336bf998db9e3a850f75ee066c97444f5b703989d9ea9a96be4994be5cf2",
+    "repoId": 1481110853,
+    "firstSeen": "2026-12-03T05:49:09.370Z"
+  },
   "henryma96.telegram-bridge@0.1.1": {
     "commit": "d093e248d2b00947546cc8ff6af7b10b334bd470",
     "contentHash": "2c1e8f025aa115a600b9f07a7f8e356dc6fbf688c6cda4a8761fce163ad1b050",
@@ -6430,6 +6442,12 @@
     "contentHash": "eff40bb5b0ab2b67b646640d4d6de0d639804f964ae32ef2eb658ac749ed13d0",
     "repoId": 1479496057,
     "firstSeen": "2026-12-03T05:24:42.621Z"
+  },
+  "mike666wq.alma-console@0.66.0": {
+    "commit": "469a98aa013366c6e4974bc9e5a9b86476452852",
+    "contentHash": "44330875503031854d3da7d158f8a0e567745e1316e12ec97e09b79ebedd291a",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-03T05:49:09.370Z"
   },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
