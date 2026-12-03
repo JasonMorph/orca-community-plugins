@@ -2225,6 +2225,12 @@
     "repoId": 1481537197,
     "firstSeen": "2026-12-03T02:31:28.099Z"
   },
+  "csic21.finpulse@0.1.2": {
+    "commit": "83ef7378ca3a59d8e38890e2c9b8440ad6da449d",
+    "contentHash": "cff8874448217ea2da6e02828e909f76814b1a0c9d4f65242681329db11bfa04",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-03T04:24:49.181Z"
+  },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
     "contentHash": "4c18e78204d8603e79704c9c03cb6deb11c753397159184f51232ab39b370873",
@@ -4325,6 +4331,12 @@
     "repoId": 1448951715,
     "firstSeen": "2026-11-26T09:18:51.967Z"
   },
+  "hajubal.json-editor@0.1.1": {
+    "commit": "c6f10b3590ae7b6f10ba2149683dd0655eeb94d1",
+    "contentHash": "43a021735fa76bb4b1b85a08d7490c6b0f211450fc2dcaa358e05ed7d79e4f76",
+    "repoId": 1481615131,
+    "firstSeen": "2026-12-03T04:24:49.181Z"
+  },
   "hanyscz.deepseek-credit@0.1.0": {
     "commit": "adffaa738c73ca5357d2bf4c03fcf29ff0b5c243",
     "contentHash": "10dc4f965f3b3fdb0d0786dd59c62ebdf6aaccf888092bd0bdeb2a2752dc1d1b",
@@ -6400,6 +6412,12 @@
     "contentHash": "a3644156485f17f82c7c1061f1c5e5d4bbb829b34fac719b9cf195e9b4227161",
     "repoId": 1479496057,
     "firstSeen": "2026-12-03T03:51:01.465Z"
+  },
+  "mike666wq.alma-console@0.61.0": {
+    "commit": "a90f49babbd93b149f5f786228cd68afb48959e7",
+    "contentHash": "95699613e8ef7b6461a8a660740e19d934e5157984924bf6f8430bcfa0f681c9",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-03T04:24:49.181Z"
   },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",

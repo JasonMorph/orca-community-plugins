@@ -500,7 +500,7 @@
     },
     "apple-ouyang/orca-antigravity-usage": {
       "state": "rejected",
-      "ref": "v1.2.0",
+      "ref": "v1.2.1",
       "reasons": [
         {
           "category": "under-review",
@@ -1178,7 +1178,7 @@
     },
     "crow-rojas/spyhop": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/crow-rojas/spyhop/spyhop/0.1.1",
       "plugins": [
         "crow-rojas.spyhop"
       ]
@@ -1206,19 +1206,10 @@
     },
     "csic21/finpulse": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.1.2",
       "plugins": [
         "csic21.finpulse"
-      ],
-      "update": {
-        "ref": "v0.1.2",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "ctodarealpro/orca-specsmd": {
       "state": "listed",
@@ -1311,7 +1302,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.4",
+      "ref": "v1.3.5",
       "reasons": [
         {
           "category": "under-review",
@@ -2406,6 +2397,13 @@
         "hadisd.quiet-pastel"
       ]
     },
+    "hajubal/orca-json-editor": {
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "hajubal.json-editor"
+      ]
+    },
     "hanyscz/orca-deepseek-credit": {
       "state": "listed",
       "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.1",
@@ -2968,7 +2966,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "v0.20.0",
+      "ref": "refs/tags/jimliu/open-artifact-orca/0.20.0",
       "plugins": [
         "jimliu.open-artifact"
       ]
@@ -3860,7 +3858,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "v0.59.0",
+      "ref": "v0.61.0",
       "plugins": [
         "mike666wq.alma-console"
       ]

@@ -846,7 +846,7 @@
     },
     {
       "id": "csic21.finpulse",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -1461,6 +1461,11 @@
       "stats": null
     },
     {
+      "id": "hajubal.json-editor",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "hanyscz.deepseek-credit",
       "stars": 1,
       "stats": null
@@ -1762,7 +1767,7 @@
     },
     {
       "id": "jimliu.open-artifact",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
