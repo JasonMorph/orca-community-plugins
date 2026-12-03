@@ -20559,8 +20559,8 @@
       "ownerId": 16549019,
       "source": {
         "kind": "git",
-        "url": "https://github.com/devmrko/choice-pilot.git",
-        "ref": "v0.1.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/devmrko/choice-pilot/0.1.4"
       },
       "description": "에이전트 세션마다 규칙을 정해 터미널의 번호 선택지에 자동 응답합니다.",
       "categories": [
@@ -37653,8 +37653,8 @@
       "ownerId": 58593878,
       "source": {
         "kind": "git",
-        "url": "https://github.com/heibaige123/orca-vscode-icons.git",
-        "ref": "v1.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/heibaige123/orca-vscode-icons/1.1.2"
       },
       "description": "VS Code Icons for Orca's file tree: 300 extensions, 131 special file names and 55 folder names, with expanded-folder variants, in a dark and a light flavour.",
       "categories": [
@@ -48872,8 +48872,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.6",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.6",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -52330,8 +52330,8 @@
       "ownerId": 35633174,
       "source": {
         "kind": "git",
-        "url": "https://github.com/loqiu/Orca-WeChat-Bridge.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/loqiu/orca-wechat-bridge/0.1.1"
       },
       "description": "将本人微信的一对一对话连接到所选 Orca Bot。",
       "categories": [
@@ -55096,7 +55096,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.67.0",
+        "ref": "v0.68.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -55105,6 +55105,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.68.0",
+          "commit": "df3b6e9f19ac58925cfad059a2600e792390c118",
+          "contentHash": "a16a7bd30335604421a17fbbb9930fa2bd18165d32f61472e594081e62b5769a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-03T14:44:19+08:00"
+        },
         {
           "version": "0.67.0",
           "commit": "a4fa1b3f1535dccfd24dfef1d3e4c8e7b3bdca2b",
@@ -55304,56 +55354,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T12:28:29+08:00"
-        },
-        {
-          "version": "0.61.0",
-          "commit": "a90f49babbd93b149f5f786228cd68afb48959e7",
-          "contentHash": "95699613e8ef7b6461a8a660740e19d934e5157984924bf6f8430bcfa0f681c9",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T12:20:56+08:00"
         }
       ]
     },
@@ -69370,8 +69370,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/1.0.0"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -86420,8 +86420,8 @@
       "ownerId": 16596559,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/tksuns12/account-token-tracker/0.4.1"
+        "url": "https://github.com/tksuns12/account-token-tracker.git",
+        "ref": "v0.4.2"
       },
       "description": "Track per-account quota % vs real API dollar value ($/mo), visualize model cost mix, and detect silent quota nerfs week-over-week.",
       "categories": [
@@ -86430,6 +86430,80 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.2",
+          "commit": "ac91e25992870ed812ff03318dc5b95b31e61e26",
+          "contentHash": "14d7010dd30e5a1faf20e82f87de09e77b72422d98a9c9073d268e84aab0a0ca",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Account Token Tracker",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Account Token Tracker"
+            },
+            {
+              "kind": "commands",
+              "name": "Account Token Tracker: Refresh Snapshot"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Token Tracker"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "history:read",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/tksuns12.account-token-tracker/087021b732e090ce.png",
+              "alt": "Account Token Tracker sidebar dashboard showing grouped account quota bars, model cost mix, and weekly dollar value drift SVG chart",
+              "sha256": "087021b732e090ce30f2731e83d5e1df1782d28a80f945cfc9a365ff2501df63",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/tksuns12.account-token-tracker/10d4c34a7ee54bab.png",
+              "alt": "Account Token Tracker icon",
+              "sha256": "10d4c34a7ee54bab16608057b6df0ccdd1440bd93cf874725374ac56f2a1a5b0",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/tksuns12.account-token-tracker/e7521c3e87d05631.png",
+                "alt": "Grouped account cards with quota progress bars, reset countdowns, and color-coded model cost stacked bars in dark and light themes",
+                "sha256": "e7521c3e87d056311d1c2e5cc62efeff903517e012ba33ba472fcf5d569e2814",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/tksuns12.account-token-tracker/9e753fa136ad1711.png",
+                "alt": "Weekly and monthly SVG drift charts tracking estimated monthly dollar value against baseline and -15% alert threshold",
+                "sha256": "9e753fa136ad17112620534347f2bff1d92f0e30eda0336e85a08507f473b141",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/tksuns12.account-token-tracker/0ea3a9f711d454ab.png",
+                "alt": "Expandable percentage jump ledger with per-model Input, Output, and Cache token breakdown and automatic outlier exclusion badges",
+                "sha256": "0ea3a9f711d454abbb76cc3833cdf882786237bdc6206a0df9710d2a935caa2f",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/tksuns12/account-token-tracker",
+          "updatedAt": "2026-12-03T15:27:48+09:00"
+        },
         {
           "version": "0.4.1",
           "commit": "bc3ac702a65c275cc4ed90a5e5a6962259b66183",
@@ -86647,41 +86721,6 @@
           "license": "MIT",
           "repository": "https://github.com/tksuns12/account-token-tracker",
           "updatedAt": "2026-11-23T13:26:03+09:00"
-        },
-        {
-          "version": "0.3.2",
-          "commit": "89ffd7b276d5b993b236a9c58443e793762cd974",
-          "contentHash": "eb40ca1dcefff3c3476c6431de623f10d811b5d20ed3db96b2227920f5898199",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Account Token Tracker",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Account Token Tracker"
-            },
-            {
-              "kind": "commands",
-              "name": "Account Token Tracker: Refresh Snapshot"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Token Tracker"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "history:read",
-            "agent:read"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/tksuns12/account-token-tracker",
-          "updatedAt": "2026-11-23T12:26:57+09:00"
         }
       ]
     },
