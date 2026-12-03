@@ -3,14 +3,14 @@
   "repos": {
     "0xskars/agent-monitor-mimamori": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/0xskars/agent-monitor-mimamori/0.1.0",
       "plugins": [
         "0xskars.agent-monitor-mimamori"
       ]
     },
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/0xskars/todo-kanso/0.2.1",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -3703,11 +3703,11 @@
     },
     "lucasaguiar11/zpl-viewer": {
       "state": "rejected",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "reasons": [
         {
-          "category": "under-review",
-          "detail": "size"
+          "category": "binary-files",
+          "detail": "bundles binary files (vendor/zebrash.wasm.gz)"
         }
       ]
     },
@@ -4958,7 +4958,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "refs/tags/rickyking/orca-tasks/1.0.1",
       "plugins": [
         "rickyking.agent-tasks"
       ]
