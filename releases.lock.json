@@ -5903,6 +5903,12 @@
     "repoId": 1453417604,
     "firstSeen": "2026-12-03T15:22:37.158Z"
   },
+  "lilykos.openrouter-usage@1.5.6": {
+    "commit": "e3c45042230b08e29b775ca2cda8b6200b6ea81a",
+    "contentHash": "1d66bfdd766ad3e3174c4be925d9a43f312175eb63ffaeb9b3a26f74e8f4bcb9",
+    "repoId": 1453417604,
+    "firstSeen": "2026-12-03T18:50:21.180Z"
+  },
   "lilykos.the-lobby@1.0.0": {
     "commit": "2c9d5a4f42ae06849af245ebce3f12b00fe97492",
     "contentHash": "6a1a5ae735e429b11a9d35e64e34181715138d8807f820a2aa6a37f7df1b04a4",

@@ -7915,8 +7915,8 @@
       "ownerId": 79927536,
       "source": {
         "kind": "git",
-        "url": "https://github.com/awallsr/orca-beads.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/awallsr/orca-beads/0.3.0"
       },
       "description": "Beads task tracking in Orca's sidebar: browse, create, claim, close and start tasks in their own worktrees.",
       "categories": [
@@ -51866,8 +51866,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lilykos/orca-openrouter-usage/1.5.5"
+        "url": "https://github.com/Lilykos/orca-openrouter-usage.git",
+        "ref": "v1.5.6"
       },
       "description": "Track OpenRouter credits and runway in your Orca sidebar: spend and tokens by day, model and token mix, a 26-week activity heatmap, spend and limits per API key, spend by agent, budgets with closable warnings, CSV exports and today's spend in the status bar. Add an optional DeepSeek key to see its b",
       "categories": [
@@ -51875,6 +51875,97 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.5.6",
+          "commit": "e3c45042230b08e29b775ca2cda8b6200b6ea81a",
+          "contentHash": "1d66bfdd766ad3e3174c4be925d9a43f312175eb63ffaeb9b3a26f74e8f4bcb9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "OpenRouter Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenRouter Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "OpenRouter Usage: Show or hide the right sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "OpenRouter"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lilykos.openrouter-usage/23957a13d3e5f86e.png",
+              "alt": "OpenRouter Usage: a leaping orca whose tail fans out to models, with chips for Credits & runway, Models & tokens, API keys & limits and DeepSeek balance",
+              "sha256": "23957a13d3e5f86ee22d2a47fb9c0ff89937cb08903e9675f460b7daf154d3eb",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lilykos.openrouter-usage/398034b30f336f71.png",
+              "alt": "OpenRouter Usage icon",
+              "sha256": "398034b30f336f7110962e84dd0255791f8f2f7441c4ae8779e2124d7536a4e9",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/lilykos.openrouter-usage/0d58a2d6ac01d18b.png",
+                "alt": "Usage with a vivid gold banner: the orca and $33.86 credits left, three closable warnings, today and December with a budget meter, and a 30-day chart",
+                "sha256": "0d58a2d6ac01d18b990c3ff658e768c8120a5c0b9e7f571aaaa2b0bf53907d1d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/d3887b878690ea32.png",
+                "alt": "A selected day, Mon, Nov 23: the chart dims the other bars while Models and Token mix show that day's $0.96, its six models and 2M tokens",
+                "sha256": "d3887b878690ea32099cba3690dd620d547f2a49e6eb0d6127dd45104ba188b9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/87d66238c9482883.png",
+                "alt": "Token mix as four numbers (cached and uncached prompt, completion, reasoning) with 61% cache hit, above a 26-week activity heatmap totalling $52.94",
+                "sha256": "87d66238c94828830c0bcb5039b0a216885e6021cdf55108c295235bc04d599e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/eb65d881dded000b.png",
+                "alt": "Keys in light mode: spend by agent (n8n, Claude Code, Codex) as a stacked bar, then each key with its agent label, limit meter and Near limit or Expires badge",
+                "sha256": "eb65d881dded000b0f48869f60ee77547228ee2ee36fdb08992e8d92be6f6068",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/1d709b2a8d751e45.png",
+                "alt": "Usage in light mode: the banner adding both accounts up, Today split by account, and the teal DeepSeek Stats card with daily spend, balance and estimates",
+                "sha256": "1d709b2a8d751e45a1c5543e7a427d35af8b4f70558b16ea502d8c99a6317506",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.openrouter-usage/ff8f6d28b992dadc.png",
+                "alt": "Settings in light mode with OpenRouter and DeepSeek listed as connected accounts, a vivid teal banner with a live preview, and alerts and budgets",
+                "sha256": "ff8f6d28b992dadcbb3fa7654a768cab0629eda9d44cf35bf0f9f8380759b772",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lilykos/orca-openrouter-usage",
+          "updatedAt": "2026-12-03T19:08:10+01:00"
+        },
         {
           "version": "1.5.5",
           "commit": "3c124ef0aec1f0d87730ec84b6e768cd088b3c8a",
@@ -52227,86 +52318,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lilykos/orca-openrouter-usage",
           "updatedAt": "2026-11-26T14:39:06+01:00"
-        },
-        {
-          "version": "1.1.0",
-          "commit": "0d51e9d061f4255d7822793705ba05a640fcb924",
-          "contentHash": "6bfea39bda248661039a2ba6e667ea6e69a76853beaaa2d8e90ead6d0894663f",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "OpenRouter Usage",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "OpenRouter Usage"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "OpenRouter"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/lilykos.openrouter-usage/6e8280a1ad04b44f.png",
-              "alt": "OpenRouter Usage: one input fanning out to several models, with the title and the features Credits and burn rate, Models, API keys and Daily ledger",
-              "sha256": "6e8280a1ad04b44f22d1aa747120ae4e3d3e65636dffcfc582659263b9772277",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/lilykos.openrouter-usage/8afcf4398a709ea2.png",
-              "alt": "OpenRouter Usage icon",
-              "sha256": "8afcf4398a709ea2e948ed759cae8a41e035581356b4717103f4fa36c7143acb",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/lilykos.openrouter-usage/2382c7074b046a10.png",
-                "alt": "The Overview: credits and runway, monthly spend and projection, comparison with the preceding period, budget progress and a daily spend chart",
-                "sha256": "2382c7074b046a10308c8710944b5e567651a45064964aa91ba62047524c4231",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/ea3849614f3f4d22.png",
-                "alt": "A model details drawer showing total, share, requests, token breakdown, cache hit rate and a daily sparkline",
-                "sha256": "ea3849614f3f4d22ecc6f148175c748d6daf589e7df6e6392e51ad769271d893",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/114b6d65dd8224ac.png",
-                "alt": "The Keys tab with per-key spend, expiring and expired key badges, near-limit warnings and UTC reset periods",
-                "sha256": "114b6d65dd8224ac4e183c267182c80a78e43c371e3779ec955d0d6023b621f1",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/776ccf53560077c4.png",
-                "alt": "The Ledger tab: a newest-first list of days with a bar and amount, and an activity calendar",
-                "sha256": "776ccf53560077c430c08a5267d71d1b916b42e49b5697ae96346aa5b939b480",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/lilykos.openrouter-usage/52bca38b74cdd1d2.png",
-                "alt": "The Settings tab with connection test, key replacement, refresh interval, alert thresholds and toggles",
-                "sha256": "52bca38b74cdd1d221b4f261b1aedde839101be7c73af87fe59859d95e67a503",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lilykos/orca-openrouter-usage",
-          "updatedAt": "2026-11-21T21:28:44+01:00"
         }
       ]
     },
