@@ -3335,6 +3335,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-02T11:23:14.643Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.3.1": {
+    "commit": "748d0bd6de461a36699d62fbbd60f2a071cc0658",
+    "contentHash": "f90362d628422c041eaaf9176f3e197240a488e498741df3c2ee30900d5330c3",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-03T14:24:04.351Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -5290,6 +5296,12 @@
     "contentHash": "fc6e0490a684a7a537db086d32456888b536a383e8fff427b9fa079bcb4d33a6",
     "repoId": 1482142997,
     "firstSeen": "2026-12-03T13:24:07.420Z"
+  },
+  "juanikitro.agent-supervisor@0.1.2": {
+    "commit": "9877e1d516d5ef063d4843bcbec2a04dcaf349a6",
+    "contentHash": "971b5d8030fa43a52fb5a9a65c37a81c73b262413d8172ecd09bda3861e7ba29",
+    "repoId": 1482142997,
+    "firstSeen": "2026-12-03T14:24:04.351Z"
   },
   "juanpe.mobile-launchpad@0.8.1": {
     "commit": "b03b53e1492cdf4b0a4ed450f45028549d8d0156",

@@ -27556,8 +27556,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.0"
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.3.1"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -27565,6 +27565,73 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "748d0bd6de461a36699d62fbbd60f2a071cc0658",
+          "contentHash": "f90362d628422c041eaaf9176f3e197240a488e498741df3c2ee30900d5330c3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
+              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
+              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
+              "width": 1536,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-03T22:15:36+08:00"
+        },
         {
           "version": "0.3.0",
           "commit": "d695a71f1136f6628d89bf1ff54e67ec8c59ecd1",
@@ -45026,10 +45093,10 @@
       "ownerId": 78654392,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/juanikitro/orca-agent-supervisor/0.1.1"
+        "url": "https://github.com/juanikitro/orca-agent-supervisor.git",
+        "ref": "v0.1.2"
       },
-      "description": "One panel that shows every agent in every Orca project, grouped by project into Needs attention, Working and Completed.",
+      "description": "Supervise every coding agent across every Orca project: a board per project (Needs attention, Working, Completed), a needs-me queue, a graph of projects, worktrees and agents, and a feed of agent-to-agent messages.",
       "categories": [
         "panels",
         "commands",
@@ -45037,6 +45104,80 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "9877e1d516d5ef063d4843bcbec2a04dcaf349a6",
+          "contentHash": "971b5d8030fa43a52fb5a9a65c37a81c73b262413d8172ecd09bda3861e7ba29",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Supervisor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Supervisor"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Supervisor: Toggle right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+A",
+              "detail": "toggle-sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "terminal:send",
+            "history:read",
+            "storage:own",
+            "notifications:show",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/juanikitro.agent-supervisor/3485d3c465f5bfaf.png",
+              "alt": "Agent Supervisor icon",
+              "sha256": "3485d3c465f5bfaf5d17c859c4de018e4a959c0da5989654ea5ca74f988138c1",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/juanikitro/orca-agent-supervisor",
+          "updatedAt": "2026-12-03T11:00:40-03:00"
+        },
         {
           "version": "0.1.1",
           "commit": "abb2b89b1c2abd46a0faa9e65b061747f3f721a8",
@@ -48866,8 +49007,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.8",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.8",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -54048,7 +54189,8 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/MaximeBeretvas/orca-dbt-syntax",
-          "updatedAt": "2026-11-27T12:14:38+01:00"
+          "updatedAt": "2026-11-27T12:14:38+01:00",
+          "sourceUnavailable": true
         }
       ]
     },
@@ -54410,8 +54552,8 @@
       "ownerId": 100215730,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mberetvas/orca-dbt-syntax.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mberetvas/orca-dbt-syntax/0.1.0"
       },
       "description": "Syntax highlighting for dbt SQL models (Analytics SQL + Jinja2).",
       "categories": [

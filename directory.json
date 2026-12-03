@@ -2134,8 +2134,9 @@
     },
     {
       "id": "maximeberetvas.dbt-syntax",
-      "stars": 0,
-      "stats": null
+      "stars": null,
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "maximechbt.beads-orca-ui",
@@ -2269,7 +2270,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 53,
+      "stars": 54,
       "stats": null
     },
     {
@@ -2700,7 +2701,7 @@
     },
     {
       "id": "rr235.task-launcher",
-      "stars": 2,
+      "stars": 3,
       "stats": null
     },
     {
@@ -2970,7 +2971,7 @@
     },
     {
       "id": "sonthh.pitwall",
-      "stars": 12,
+      "stars": 13,
       "stats": null
     },
     {

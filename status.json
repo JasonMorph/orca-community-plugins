@@ -1349,7 +1349,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.8",
+      "ref": "v1.3.9",
       "reasons": [
         {
           "category": "under-review",
@@ -1548,6 +1548,26 @@
         {
           "category": "reserved-name",
           "detail": "name \"Orca Workflow\" starts with the word \"Orca\", which is reserved for official plugins: rename it, e.g. \"<Name> for Orca\" (a pun such as \"Orcatopia\" is fine)"
+        }
+      ]
+    },
+    "dong4j/orca-magpie": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
+      ]
+    },
+    "dong4j/orca-makefile": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
         }
       ]
     },
@@ -1907,7 +1927,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.0",
+      "ref": "v0.3.1",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -3170,7 +3190,7 @@
     },
     "juanikitro/orca-agent-supervisor": {
       "state": "listed",
-      "ref": "refs/tags/juanikitro/orca-agent-supervisor/0.1.1",
+      "ref": "v0.1.2",
       "plugins": [
         "juanikitro.agent-supervisor"
       ]
@@ -3394,7 +3414,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "v0.3.8",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.8",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3881,7 +3901,8 @@
       "ref": "refs/tags/maximeberetvas/orca-dbt-syntax/0.1.0",
       "plugins": [
         "maximeberetvas.dbt-syntax"
-      ]
+      ],
+      "sourceUnavailable": true
     },
     "maximechbt/beads-orca-ui": {
       "state": "listed",
@@ -3892,7 +3913,7 @@
     },
     "mberetvas/orca-dbt-syntax": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/mberetvas/orca-dbt-syntax/0.1.0",
       "plugins": [
         "mberetvas.dbt-syntax"
       ]
