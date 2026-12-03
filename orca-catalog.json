@@ -21935,8 +21935,8 @@
       "ownerId": 41058561,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dohaidang/orca-theme-plugin.git",
-        "ref": "v1.9.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dohaidang/orca-theme-plugin/1.9.1"
       },
       "description": "23 animated ASCII wallpapers (18 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
       "categories": [
@@ -51301,8 +51301,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lilykos/orca-openrouter-usage.git",
-        "ref": "v1.5.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lilykos/orca-openrouter-usage/1.5.5"
       },
       "description": "Track OpenRouter credits and runway in your Orca sidebar: spend and tokens by day, model and token mix, a 26-week activity heatmap, spend and limits per API key, spend by agent, budgets with closable warnings, CSV exports and today's spend in the status bar. Add an optional DeepSeek key to see its b",
       "categories": [
@@ -83327,6 +83327,53 @@
           "license": "GPL-3.0",
           "repository": "https://github.com/Sumonta056/orca-monokai-midnight",
           "updatedAt": "2026-11-05T18:05:39+06:00"
+        }
+      ]
+    },
+    {
+      "id": "sunm233.antigravity-usage-win",
+      "ownerId": 107420736,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/SunM233/antigravity-usage-win.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Antigravity CLI quotas in the Windows Orca status bar.",
+      "categories": [
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "cf292299682ecf8c441d9493b3e1ba54dc89238d",
+          "contentHash": "1ff55432ad88572c363eb01d7d2e6544eafb23e0891f18ad94ec1af45a02dc82",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Antigravity Usage for Windows",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "刷新 Antigravity 配额"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AGY — — · — —"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "claude"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "refresh"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/SunM233/antigravity-usage-win",
+          "updatedAt": "2026-12-03T23:26:31+08:00"
         }
       ]
     },
