@@ -1717,7 +1717,7 @@
     },
     "eddiejaoude/orca-plugin-oss-health": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/eddiejaoude/orca-plugin-oss-health/0.1.0",
       "plugins": [
         "eddiejaoude.oss-health"
       ],
@@ -3896,6 +3896,13 @@
         "mathiassol.notes"
       ]
     },
+    "mathiassol/orca-sweep": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "mathiassol.sweep"
+      ]
+    },
     "mathiassol/prisjakt-tracker": {
       "state": "listed",
       "ref": "refs/tags/mathiassol/prisjakt-tracker/0.1.1",
@@ -5094,7 +5101,7 @@
     },
     "rusharlabs/party-wave": {
       "state": "listed",
-      "ref": "refs/tags/rusharlabs/party-wave/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "rusharlabs.party-wave"
       ]

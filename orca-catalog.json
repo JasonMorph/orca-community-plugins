@@ -25053,8 +25053,8 @@
       "ownerId": 624760,
       "source": {
         "kind": "git",
-        "url": "https://github.com/eddiejaoude/orca-plugin-oss-health.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/eddiejaoude/orca-plugin-oss-health/0.1.0"
       },
       "description": "Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.",
       "categories": [
@@ -54627,6 +54627,67 @@
       ]
     },
     {
+      "id": "mathiassol.sweep",
+      "ownerId": 114577027,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mathiassol/orca-sweep.git",
+        "ref": "v1.0.0"
+      },
+      "description": "One click in the status bar clears the open project's build output. Deep also clears node_modules, .venv and other dependencies. Never touches git-tracked files.",
+      "categories": [
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "d5d5d241d4405fd97c8191483513d610053e8f93",
+          "contentHash": "4800812fde320f3e903df8bfe0279d7c48226bf3a85c2653a664f3ba6466be66",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Sweep",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Sweep: Clean build output"
+            },
+            {
+              "kind": "commands",
+              "name": "Sweep: Deep clean (build output + dependencies)"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Clean"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Deep"
+            }
+          ],
+          "capabilities": [
+            "workspace:read"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/mathiassol.sweep/be22174c913654c5.png",
+              "alt": "Sweep icon",
+              "sha256": "be22174c913654c5ec1d27037f9c5f5376bb637b08f586bdbf77e03b1634cb0b",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mathiassol/orca-sweep",
+          "updatedAt": "2026-12-03T22:05:34+01:00"
+        }
+      ]
+    },
+    {
       "id": "matteoeusebi.italiano",
       "ownerId": 263868399,
       "source": {
@@ -74314,14 +74375,50 @@
       "ownerId": 332816837,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rusharlabs/party-wave/0.1.0"
+        "url": "https://github.com/rusharlabs/party-wave.git",
+        "ref": "v0.1.1"
       },
       "description": "Shows the House Party Protocol lane board of the focused workspace: its lanes with their heartbeat and the latest state of each item. Read-only.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "8d2e06b47228ab39b3c5506e5bab9d87a961270d",
+          "contentHash": "1ce73ad50746ba99e1e5dfc06bdf490f910c97405854bc5c43fbf30339ef9e5a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.247",
+          "name": "Party Wave",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Party Wave"
+            }
+          ],
+          "capabilities": [
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rusharlabs.party-wave/a1b59bfa99907a2b.png",
+              "alt": "Party Wave: the House Party Protocol lane board, inside Orca. A wave with three riders.",
+              "sha256": "a1b59bfa99907a2b0095d7fc335b4c81fbab11a5c78a10801cea85a77295c840",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rusharlabs.party-wave/d8dc8b1e35b61a66.png",
+              "alt": "Party Wave icon",
+              "sha256": "d8dc8b1e35b61a66014e68f87bce72ec4b2e591ac01c55bc38d16e45b92b620d",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rusharlabs/party-wave",
+          "updatedAt": "2026-12-03T18:08:46-03:00"
+        },
         {
           "version": "0.1.0",
           "commit": "463fd5d90905af0e394f8c983890bdb318026062",

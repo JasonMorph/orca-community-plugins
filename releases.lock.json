@@ -6131,6 +6131,12 @@
     "repoId": 1459805701,
     "firstSeen": "2026-11-16T09:47:12.363Z"
   },
+  "mathiassol.sweep@1.0.0": {
+    "commit": "d5d5d241d4405fd97c8191483513d610053e8f93",
+    "contentHash": "4800812fde320f3e903df8bfe0279d7c48226bf3a85c2653a664f3ba6466be66",
+    "repoId": 1482683148,
+    "firstSeen": "2026-12-03T21:19:32.172Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -8764,6 +8770,12 @@
     "contentHash": "4235b0f835834cc521418c677a88d4a6bbaa9593a7574f19c16762425729ef0b",
     "repoId": 1469627641,
     "firstSeen": "2026-11-26T15:17:09.030Z"
+  },
+  "rusharlabs.party-wave@0.1.1": {
+    "commit": "8d2e06b47228ab39b3c5506e5bab9d87a961270d",
+    "contentHash": "1ce73ad50746ba99e1e5dfc06bdf490f910c97405854bc5c43fbf30339ef9e5a",
+    "repoId": 1469627641,
+    "firstSeen": "2026-12-03T21:19:32.172Z"
   },
   "ryusenkei-inc.hostslot@0.10.0": {
     "commit": "7f5df1d6f25cf6ed7d2ce682e4d4d9c6baa33bd9",

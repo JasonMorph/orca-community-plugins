@@ -2378,6 +2378,12 @@
     "repository": "mathiassol/prisjakt-tracker",
     "firstSeen": "2026-11-16T09:47:12.363Z"
   },
+  "mathiassol.sweep": {
+    "repoId": 1482683148,
+    "ownerId": 114577027,
+    "repository": "mathiassol/orca-sweep",
+    "firstSeen": "2026-12-03T21:19:32.172Z"
+  },
   "matteoeusebi.italiano": {
     "repoId": 1455231145,
     "ownerId": 263868399,

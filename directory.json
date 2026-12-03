@@ -666,7 +666,7 @@
     },
     {
       "id": "callumjmac.talkback",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2134,6 +2134,11 @@
     },
     {
       "id": "mathiassol.prisjakt-tracker",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "mathiassol.sweep",
       "stars": 0,
       "stats": null
     },
