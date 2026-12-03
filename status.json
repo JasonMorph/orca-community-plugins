@@ -1455,9 +1455,9 @@
     },
     "diwakersurya/orca-dwkr-bot": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "v0.3.1",
       "plugins": [
-        "diwakersurya.cards-board"
+        "diwakersurya.dwkr-bot"
       ]
     },
     "dohaidang/orca-theme-plugin": {
@@ -1520,6 +1520,16 @@
       "ref": "refs/tags/dr-xjx/orca-session-progress/0.1.0",
       "plugins": [
         "dr-xjx.session-progress"
+      ]
+    },
+    "dr3ladwyn/orca-mistral-pool": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "drecchia/orca-telegram-bridge": {
@@ -2998,7 +3008,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "refs/tags/jimliu/open-artifact-orca/0.20.0",
+      "ref": "v0.21.0",
       "plugins": [
         "jimliu.open-artifact"
       ]
@@ -3324,7 +3334,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.6",
+      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.7",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -4145,6 +4155,16 @@
       "ref": "refs/tags/nanangprasetya/ascii-glyphscape/1.1.0",
       "plugins": [
         "nanangprasetya.ascii-themes"
+      ]
+    },
+    "nanvon/orca-session-stats": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "naqswell/orca-threadbrief": {
@@ -6533,6 +6553,16 @@
       "ref": "refs/tags/zifengjiang/orca-workspace-namer/0.2.0",
       "plugins": [
         "zifengjiang.workspace-namer"
+      ]
+    },
+    "ziptie-soft/local-decider": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "zwbx/orca-nextcode": {

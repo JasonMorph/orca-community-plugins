@@ -2651,6 +2651,12 @@
     "repoId": 1481872155,
     "firstSeen": "2026-12-03T08:54:27.405Z"
   },
+  "diwakersurya.dwkr-bot@0.3.1": {
+    "commit": "c328b34ff1cde1961b808724c23ca57cb47aff35",
+    "contentHash": "4221510503ccbb97b4abb1af1c862b6ec9494736633a9f3c29956a585d029872",
+    "repoId": 1481872155,
+    "firstSeen": "2026-12-03T09:48:45.915Z"
+  },
   "dohaidang.living-ascii-themes@1.4.0": {
     "commit": "74b035f66f7f1f4559016caebf1b9874673d2af5",
     "contentHash": "db7707297bb09e419e82cfce57dcff344ee17df3544f7c00c1784e4fdda7fbbd",
@@ -5141,6 +5147,12 @@
     "repoId": 1481481792,
     "firstSeen": "2026-12-03T03:51:01.465Z"
   },
+  "jimliu.open-artifact@0.21.0": {
+    "commit": "84326b34bd45b3f74a8f5a8708104889f8d93b68",
+    "contentHash": "6cbe0d538c4aec91640bdcf0752da9f068cabed7d24235ac4df12efc086d51e5",
+    "repoId": 1481481792,
+    "firstSeen": "2026-12-03T09:48:45.915Z"
+  },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",
@@ -5584,6 +5596,12 @@
     "contentHash": "e671e9aef62c232b4758d649f8a322c1266bc4c83a18e023b52344bda253ee43",
     "repoId": 1462856636,
     "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
+  "lazy9sascha.p-999k@0.3.7": {
+    "commit": "457a8063ce7d30a021170df4343e906613920962",
+    "contentHash": "eadf72cca44d4ca0f435b7a3095cfc6d2526c17ea46f899c59fae682ff4cc173",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-03T09:48:45.915Z"
   },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",

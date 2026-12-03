@@ -21692,12 +21692,12 @@
       ]
     },
     {
-      "id": "diwakersurya.cards-board",
+      "id": "diwakersurya.dwkr-bot",
       "ownerId": 7386665,
       "source": {
         "kind": "git",
         "url": "https://github.com/diwakersurya/orca-dwkr-bot.git",
-        "ref": "v0.2.1"
+        "ref": "v0.3.1"
       },
       "description": "An Orca bot turns your mail, Jira tickets and Slack mentions into cards. This panel shows them on one screen: accept, snooze or clear each one, and the bot carries out what you accept.",
       "categories": [
@@ -21705,12 +21705,12 @@
       ],
       "releases": [
         {
-          "version": "0.2.1",
-          "commit": "3b9d3be00b65b25fd1f3512f1a635718a790234d",
-          "contentHash": "9488e6519a28bab2903adee4dc0daf5bdd8bf686adcdfbf0f7ca14524b7c5c15",
+          "version": "0.3.1",
+          "commit": "c328b34ff1cde1961b808724c23ca57cb47aff35",
+          "contentHash": "4221510503ccbb97b4abb1af1c862b6ec9494736633a9f3c29956a585d029872",
           "execution": "trusted-worker",
-          "minimumOrca": "1.4.246",
-          "name": "Cards",
+          "minimumOrca": "1.4.248",
+          "name": "dwkr bot",
           "contributes": [
             {
               "kind": "panels",
@@ -21722,7 +21722,7 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/diwakersurya/orca-dwkr-bot",
-          "updatedAt": "2026-12-03T14:20:10+05:30"
+          "updatedAt": "2026-12-03T15:07:14+05:30"
         }
       ]
     },
@@ -43701,8 +43701,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/jimliu/open-artifact-orca/0.20.0"
+        "url": "https://github.com/JimLiu/open-artifact-orca.git",
+        "ref": "v0.21.0"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
@@ -43711,6 +43711,63 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.21.0",
+          "commit": "84326b34bd45b3f74a8f5a8708104889f8d93b68",
+          "contentHash": "6cbe0d538c4aec91640bdcf0752da9f068cabed7d24235ac4df12efc086d51e5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Open Artifact",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Open Artifact"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Show artifacts"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Ask idle agents to read their waiting messages"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "waiting"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "terminal:send",
+            "notifications:show",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/jimliu.open-artifact/ac337e03f1cd3807.png",
+              "alt": "Open Artifact icon",
+              "sha256": "ac337e03f1cd3807ca472e6d8d2f9be03397e8f4a88e198bae6afdc98725bd96",
+              "width": 1024,
+              "height": 1024
+            }
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/JimLiu/open-artifact-orca",
+          "updatedAt": "2026-12-03T09:37:02Z"
+        },
         {
           "version": "0.20.0",
           "commit": "abf8091b3329f4ba96931db5fc0b9691f9034eb3",
@@ -48908,7 +48965,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.6",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.7",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -48916,6 +48973,52 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.7",
+          "commit": "457a8063ce7d30a021170df4343e906613920962",
+          "contentHash": "eadf72cca44d4ca0f435b7a3095cfc6d2526c17ea46f899c59fae682ff4cc173",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-03T18:13:47+09:00"
+        },
         {
           "version": "0.3.6",
           "commit": "0409d321238576a9a771790e0a7ce37ae7f9f0a0",
@@ -49099,52 +49202,6 @@
           "license": "MIT",
           "repository": "https://github.com/lazy9sascha/p-999k",
           "updatedAt": "2026-12-01T23:22:20+09:00"
-        },
-        {
-          "version": "0.3.2",
-          "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
-          "contentHash": "1718d533f0088ffc1eb4bdd461f35bee46851ddc737872a10d782426251892c2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
-              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
-              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
-              "alt": "P-999K icon",
-              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
-                "alt": "Orca project chat showing a peer reply linked to the original question",
-                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-11-30T16:31:06+09:00"
         }
       ]
     },
