@@ -3218,19 +3218,10 @@
     },
     "juanikitro/orca-agent-supervisor": {
       "state": "listed",
-      "ref": "v0.1.3",
+      "ref": "v0.2.0",
       "plugins": [
         "juanikitro.agent-supervisor"
-      ],
-      "update": {
-        "ref": "v0.2.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "juanpe/orca-mobile-launchpad": {
       "state": "listed",
@@ -3586,7 +3577,7 @@
     },
     "lilykos/orca-openrouter-usage": {
       "state": "listed",
-      "ref": "v1.5.6",
+      "ref": "refs/tags/lilykos/orca-openrouter-usage/1.5.6",
       "plugins": [
         "lilykos.openrouter-usage"
       ]
@@ -3709,11 +3700,11 @@
     },
     "lucasaguiar11/zpl-viewer": {
       "state": "rejected",
-      "ref": "v0.1.1",
+      "ref": "v0.1.2",
       "reasons": [
         {
-          "category": "binary-files",
-          "detail": "bundles binary files (vendor/zebrash.wasm.gz)"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
