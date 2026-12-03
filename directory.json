@@ -228,7 +228,7 @@
     },
     {
       "id": "1am.agent-deck",
-      "stars": 7,
+      "stars": 8,
       "stats": null
     },
     {
@@ -822,6 +822,11 @@
     {
       "id": "crilofer.streamdeck-bridge",
       "stars": 2,
+      "stats": null
+    },
+    {
+      "id": "crow-rojas.spyhop",
+      "stars": 0,
       "stats": null
     },
     {
@@ -1756,6 +1761,11 @@
       "stats": null
     },
     {
+      "id": "jimliu.open-artifact",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "jodac.git-controls",
       "stars": 1,
       "stats": null
@@ -1999,7 +2009,7 @@
     },
     {
       "id": "lukechu88.weixin-clawbot",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {

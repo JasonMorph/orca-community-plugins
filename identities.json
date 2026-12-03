@@ -749,6 +749,12 @@
     "repository": "crilofer/orca-streamdeck",
     "firstSeen": "2026-11-18T05:11:23.926Z"
   },
+  "crow-rojas.spyhop": {
+    "repoId": 1481368944,
+    "ownerId": 53796435,
+    "repository": "crow-rojas/spyhop",
+    "firstSeen": "2026-12-03T03:51:01.465Z"
+  },
   "crsthn-slv.spaces": {
     "repoId": 1469924567,
     "ownerId": 129610227,
@@ -1903,6 +1909,12 @@
     "ownerId": 344299046,
     "repository": "jig-harness/orca-plugin",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "jimliu.open-artifact": {
+    "repoId": 1481481792,
+    "ownerId": 648674,
+    "repository": "JimLiu/open-artifact-orca",
+    "firstSeen": "2026-12-03T03:51:01.465Z"
   },
   "jodac.git-controls": {
     "repoId": 1443512208,

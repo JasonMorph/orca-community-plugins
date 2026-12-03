@@ -2153,6 +2153,12 @@
     "repoId": 1459981524,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "crow-rojas.spyhop@0.1.1": {
+    "commit": "374511420576c74d2b2b8aa0216fa0b10d589e1b",
+    "contentHash": "7e6e9597da34f15f317c4227b23747506b079b65e1243470a175dab0ae4c2e05",
+    "repoId": 1481368944,
+    "firstSeen": "2026-12-03T03:51:01.465Z"
+  },
   "crsthn-slv.spaces@0.1.0": {
     "commit": "67767463ee1c8c3bc4b53bac80961edfc5178860",
     "contentHash": "0390ad51d9aa37b2e23a9ea70c63bb7a041e0ff0714990dbc5e723ff4a5ac5d3",
@@ -5081,6 +5087,12 @@
     "repoId": 1442927570,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "jimliu.open-artifact@0.20.0": {
+    "commit": "abf8091b3329f4ba96931db5fc0b9691f9034eb3",
+    "contentHash": "5def3a9126644e3c4da6dd31273308f4f161709965e76ccb12e4acf949c490e6",
+    "repoId": 1481481792,
+    "firstSeen": "2026-12-03T03:51:01.465Z"
+  },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",
@@ -6382,6 +6394,12 @@
     "contentHash": "09d6d86d7947850d57a2cae107d36dd390e9ee4b853c3329e1194c58b9a2530b",
     "repoId": 1479496057,
     "firstSeen": "2026-12-02T22:21:36.208Z"
+  },
+  "mike666wq.alma-console@0.59.0": {
+    "commit": "1735197f1d76e31ae4ed8c7df2e6ac3dd34f0644",
+    "contentHash": "a3644156485f17f82c7c1061f1c5e5d4bbb829b34fac719b9cf195e9b4227161",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-03T03:51:01.465Z"
   },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
