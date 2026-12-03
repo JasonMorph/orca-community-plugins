@@ -875,6 +875,11 @@
       "stats": null
     },
     {
+      "id": "danisoronellas.dbt-syntax",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "davide97g.orchina",
       "stars": 0,
       "stats": null
@@ -977,11 +982,6 @@
     {
       "id": "diwakersurya.dwkr-bot",
       "stars": 0,
-      "stats": null
-    },
-    {
-      "id": "dohaidang.living-ascii-themes",
-      "stars": 3,
       "stats": null
     },
     {
@@ -2539,7 +2539,7 @@
     },
     {
       "id": "quanghau123.openvpn-auto",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {

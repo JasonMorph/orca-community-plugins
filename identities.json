@@ -815,6 +815,12 @@
     "repository": "DanielCech/OrcaJiraPlugin",
     "firstSeen": "2026-11-26T10:17:39.403Z"
   },
+  "danisoronellas.dbt-syntax": {
+    "repoId": 1481963591,
+    "ownerId": 93079410,
+    "repository": "danisoronellas/orca-dbt-syntax-highlighting",
+    "firstSeen": "2026-12-03T12:55:09.590Z"
+  },
   "davide97g.orchina": {
     "repoId": 1479213038,
     "ownerId": 45457304,

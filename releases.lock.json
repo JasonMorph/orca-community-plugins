@@ -2279,6 +2279,12 @@
     "repoId": 1472968634,
     "firstSeen": "2026-11-26T10:17:39.403Z"
   },
+  "danisoronellas.dbt-syntax@0.1.0": {
+    "commit": "3468936f68c8b2c16785451c58cd5c43e1cfe378",
+    "contentHash": "1b720158e47b6baf6ce8c5bbb8565374d7940ea82592713ef76a0e091e2bcd90",
+    "repoId": 1481963591,
+    "firstSeen": "2026-12-03T12:55:09.590Z"
+  },
   "davide97g.orchina@1.0.1": {
     "commit": "c62e7b8bfc737ed7170398d2b89a57ced56adb88",
     "contentHash": "124a7b3e308e3dfb5271837bdab63743cc9089a3eec5d7c37aa4816bfb6cb2ca",
@@ -8111,6 +8117,12 @@
     "repoId": 1482004313,
     "firstSeen": "2026-12-03T11:47:12.584Z"
   },
+  "quanghau123.openvpn-auto@0.1.3": {
+    "commit": "42c32a34d783601733a2857d8183ef36fe69e3b5",
+    "contentHash": "88862b561cf8a22cb2413d38f3f86e1ba7bd2a81576714e73bc6ff792eaa15c4",
+    "repoId": 1482004313,
+    "firstSeen": "2026-12-03T12:55:09.590Z"
+  },
   "quddlr9015.ai-token-ranking@1.0.0": {
     "commit": "2f00c08e60fd2728945ff09098c6b2bba630598f",
     "contentHash": "8e9aae8256e879a6f8820091a622304ce8e814a0a39050d08c63f70f12813044",
@@ -10972,6 +10984,12 @@
     "contentHash": "1dfd432bb2a2ea97f0acb70b515013e89bb80b99ce024850725f8a58248d34c8",
     "repoId": 1453595219,
     "firstSeen": "2026-11-23T09:42:35.165Z"
+  },
+  "wilsonliu123.token-pulse@0.2.10": {
+    "commit": "ab7a11870a17bc86c2ef72694639612c0b49d352",
+    "contentHash": "65b8898c2f54ab0f324bfcf0b434c3c50b637a05f8f36be7f8404b19931bbb9a",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-03T12:55:09.590Z"
   },
   "wilsonliu123.token-pulse@0.2.2": {
     "commit": "824baad15a9d8bbce94c0feef19aff83c50d8028",

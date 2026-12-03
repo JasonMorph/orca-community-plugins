@@ -1265,6 +1265,16 @@
         "danielcech.jira-branch-link"
       ]
     },
+    "danisoronellas/orca-dbt-syntax-highlighting": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "danisoronellas.dbt-syntax"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
     "davide97g/orchina": {
       "state": "listed",
       "ref": "refs/tags/davide97g/orchina/1.0.1",
@@ -1475,10 +1485,13 @@
       ]
     },
     "dohaidang/orca-theme-plugin": {
-      "state": "listed",
-      "ref": "refs/tags/dohaidang/orca-theme-plugin/1.6.8",
-      "plugins": [
-        "dohaidang.living-ascii-themes"
+      "state": "rejected",
+      "ref": "v1.8.0",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "contributes.themes: must be at most 64 items"
+        }
       ]
     },
     "dohaidang/orca-vietnamese-plugin": {
@@ -3486,7 +3499,7 @@
     },
     "lilykos/orca-openrouter-usage": {
       "state": "listed",
-      "ref": "v1.5.0",
+      "ref": "refs/tags/lilykos/orca-openrouter-usage/1.5.0",
       "plugins": [
         "lilykos.openrouter-usage"
       ]
@@ -4482,7 +4495,7 @@
     },
     "pawelkiszczak/harness-switchboard": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/pawelkiszczak/harness-switchboard/0.1.1",
       "plugins": [
         "pawelkiszczak.harness-switchboard"
       ]
@@ -4720,19 +4733,10 @@
     },
     "quanghau123/orca-openvpn-auto": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "v0.1.3",
       "plugins": [
         "quanghau123.openvpn-auto"
-      ],
-      "update": {
-        "ref": "v0.1.3",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "quddlr9015/ai-token-ranking": {
       "state": "listed",
@@ -4942,7 +4946,7 @@
     },
     "rr235/orca-power-sessions": {
       "state": "listed",
-      "ref": "v0.2.3",
+      "ref": "refs/tags/rr235/orca-power-sessions/0.2.3",
       "plugins": [
         "rr235.power-sessions"
       ]
@@ -5977,7 +5981,7 @@
     },
     "vaclavgreif/orca-live-agents": {
       "state": "rejected",
-      "ref": "v0.2.0",
+      "ref": "v0.3.1",
       "reasons": [
         {
           "category": "licence",
@@ -6344,7 +6348,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.9",
+      "ref": "v0.2.10",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]
