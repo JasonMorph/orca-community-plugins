@@ -13233,8 +13233,8 @@
       "ownerId": 352180109,
       "source": {
         "kind": "git",
-        "url": "https://github.com/CedarLoom/orca-cswap.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cedarloom/orca-cswap/0.2.0"
       },
       "description": "Shows the active Claude account and its 5-hour, weekly and per-model usage from claude-swap (cswap).",
       "categories": [
@@ -17622,6 +17622,75 @@
           "license": "MIT",
           "repository": "https://github.com/crsthn-slv/orca-spaces",
           "updatedAt": "2026-11-24T09:21:52Z"
+        }
+      ]
+    },
+    {
+      "id": "crunchysoul.mist-pet",
+      "ownerId": 20638592,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/crunchysoul/mist-pet.git",
+        "ref": "v0.1.0"
+      },
+      "description": "A floating Pantheon-inspired MIST companion in your Orca sidebar. Pet her, feed her light, and watch her react live to your workspace agents.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "2fd1185ab435a1c4448626e21d7b3ea18007f858",
+          "contentHash": "e5364063377987eb6f4abcf529b47de9a7a5c37ab036666ce150f02bd6a46fdb",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.274",
+          "name": "MIST Pet",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "MIST"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/crunchysoul.mist-pet/2d9f87d6b8789dca.png",
+              "alt": "MIST Pet floating luminous crystal companion next to the interactive Orca sidebar panel",
+              "sha256": "2d9f87d6b8789dcaa6611770dabc15c23f3b4f9404468f9914e4181d86641dd8",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/crunchysoul.mist-pet/00d5a57bbe52e0c9.png",
+              "alt": "MIST Pet icon",
+              "sha256": "00d5a57bbe52e0c9f441be4ef54e94bb21fccb76024b343d454ef1deb5b0e541",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/crunchysoul.mist-pet/5c66c42d44f890bd.png",
+                "alt": "MIST Pet floating in Orca Dark Theme sidebar reacting to a working agent",
+                "sha256": "5c66c42d44f890bdf246820abe490d378ad1054ea57848b1311de307c151cc65",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/crunchysoul.mist-pet/51c3e9d503f10b29.png",
+                "alt": "MIST Pet floating in Orca Light Theme sidebar inside a high-contrast sky portal",
+                "sha256": "51c3e9d503f10b29d478bc93c86324035c0d5d334175ce28b7f1e19590aa018d",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/crunchysoul/mist-pet",
+          "updatedAt": "2026-12-04T03:26:46+11:00"
         }
       ]
     },
@@ -35547,8 +35616,8 @@
       "ownerId": 116928454,
       "source": {
         "kind": "git",
-        "url": "https://github.com/GuilhermeHS2/bot-metrics.git",
-        "ref": "v0.8.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/guilhermehs2/bot-metrics/0.8.5"
       },
       "description": "Cost, time and results of your Orca bots and chats per week or month: spend per day, per bot, chat and project, where the money goes, and ranked savings ideas, in any currency. Exact cost for Claude Code; token-based estimates for other agents.",
       "categories": [
@@ -68319,8 +68388,8 @@
       "ownerId": 185668253,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Quanghau123/orca-vps-manager.git",
-        "ref": "v0.1.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/quanghau123/orca-vps-manager/0.1.4"
       },
       "description": "Quản lý danh sách VPS, lưu thông tin xác thực an toàn, kết nối SSH 1 chạm trong Terminal Orca, Snippets và Xuất/Nhập cấu hình sạch.",
       "categories": [
@@ -83549,7 +83618,8 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/SunM233/antigravity-usage-win",
-          "updatedAt": "2026-12-03T23:26:31+08:00"
+          "updatedAt": "2026-12-03T23:26:31+08:00",
+          "sourceUnavailable": true
         }
       ]
     },
@@ -95707,8 +95777,8 @@
       "ownerId": 332784777,
       "source": {
         "kind": "git",
-        "url": "https://github.com/x-taqu/orca-japanese.git",
-        "ref": "v0.2.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/x-taqu/orca-japanese/0.2.5"
       },
       "description": "Orca の画面を日本語で表示します。内蔵の日本語訳にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。",
       "categories": [

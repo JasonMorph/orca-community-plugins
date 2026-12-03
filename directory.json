@@ -850,6 +850,11 @@
       "stats": null
     },
     {
+      "id": "crunchysoul.mist-pet",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "cryptosecco.regia",
       "stars": 28,
       "stats": null
@@ -2450,7 +2455,7 @@
     },
     {
       "id": "pawelkiszczak.harness-switchboard",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2716,7 +2721,7 @@
     },
     {
       "id": "rr235.task-launcher",
-      "stars": 3,
+      "stars": 4,
       "stats": null
     },
     {
@@ -3036,8 +3041,9 @@
     },
     {
       "id": "sunm233.antigravity-usage-win",
-      "stars": 0,
-      "stats": null
+      "stars": null,
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "superfly.sprites",
