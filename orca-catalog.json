@@ -45885,8 +45885,8 @@
       "ownerId": 78654392,
       "source": {
         "kind": "git",
-        "url": "https://github.com/juanikitro/orca-agent-supervisor.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/juanikitro/orca-agent-supervisor/0.2.0"
       },
       "description": "Supervise every coding agent across every Orca project: a board per project (Needs attention, Working, Completed), a needs-me queue, a graph of projects, worktrees and agents, and a feed of agent-to-agent messages.",
       "categories": [
