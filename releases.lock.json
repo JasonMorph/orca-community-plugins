@@ -2471,6 +2471,12 @@
     "repoId": 1481554719,
     "firstSeen": "2026-12-03T03:26:51.500Z"
   },
+  "devmrko.choice-pilot@0.1.4": {
+    "commit": "87f12d2deceae851d9c04c14f09327ed4b238c34",
+    "contentHash": "d814657a10b046cb8847037b0180a34cee8511921eda0151a4922adfed86f23f",
+    "repoId": 1481554719,
+    "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
   "devopsfortunato.auto-compact@0.1.0": {
     "commit": "91e5fc9a12a0f004f14bb7715f3b1155a276771b",
     "contentHash": "cc5a9aa2c407602d65525c15e65a0b05521a9d3c906115c0ff83de7be6f34c4f",
@@ -4439,6 +4445,12 @@
     "repoId": 1481110853,
     "firstSeen": "2026-12-03T05:49:09.370Z"
   },
+  "heibaige123.vscode-icons@1.1.2": {
+    "commit": "afa125c8741338f9cf46e6c871f89bbbd9be7fbd",
+    "contentHash": "9ee2c0d1d857cf6e118365d01cf1fceed7bda570c7e87736979dd85d3bff23b4",
+    "repoId": 1481110853,
+    "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
   "henryma96.telegram-bridge@0.1.1": {
     "commit": "d093e248d2b00947546cc8ff6af7b10b334bd470",
     "contentHash": "2c1e8f025aa115a600b9f07a7f8e356dc6fbf688c6cda4a8761fce163ad1b050",
@@ -5555,6 +5567,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-12-03T01:31:29.669Z"
   },
+  "lazy9sascha.p-999k@0.3.6": {
+    "commit": "0409d321238576a9a771790e0a7ce37ae7f9f0a0",
+    "contentHash": "e671e9aef62c232b4758d649f8a322c1266bc4c83a18e023b52344bda253ee43",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
   "lazyjerry.forrrk@0.1.0": {
     "commit": "a2a7c422ba769fa618ced36d5137474060c26992",
     "contentHash": "ad39432b62b1eb7a49d346b59c53c0c0685d9c1cdd87c3c22b6b45a6762861c6",
@@ -5812,6 +5830,12 @@
     "contentHash": "3dbca6108272e03c0c6179cbcd60a7cd3d01be2a4de36c254a69f01ad0bea6e0",
     "repoId": 1448274479,
     "firstSeen": "2026-11-10T14:15:17.841Z"
+  },
+  "loqiu.wechat-binding@0.1.1": {
+    "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
+    "contentHash": "e28a427cf9e1fc0d6471a37faeefd5fb08eb3866f4fb673218815cbf8d9bfb67",
+    "repoId": 1481682840,
+    "firstSeen": "2026-12-03T06:36:39.549Z"
   },
   "lukechu88.weixin-clawbot@1.0.0": {
     "commit": "b2e6a6f698da1292879440ef2359f6c4c7f943c7",
@@ -6448,6 +6472,12 @@
     "contentHash": "44330875503031854d3da7d158f8a0e567745e1316e12ec97e09b79ebedd291a",
     "repoId": 1479496057,
     "firstSeen": "2026-12-03T05:49:09.370Z"
+  },
+  "mike666wq.alma-console@0.67.0": {
+    "commit": "a4fa1b3f1535dccfd24dfef1d3e4c8e7b3bdca2b",
+    "contentHash": "5f86fe09733ff75904ce9583143b2ee316db28cf59c0b667b7f831b251972d39",
+    "repoId": 1479496057,
+    "firstSeen": "2026-12-03T06:36:39.549Z"
   },
   "mike666wq.alma-console@0.7.0": {
     "commit": "f842bfd9f684e26e0287b8c803ac811d4694c66a",
@@ -8230,6 +8260,12 @@
     "contentHash": "66461fb5b97278aab0cc8f712913ff89e956a13d90a4405a83e53a4c8f2f7f17",
     "repoId": 1474683181,
     "firstSeen": "2026-12-03T02:31:28.099Z"
+  },
+  "rickyking.agent-tasks@1.0.0": {
+    "commit": "ec31aa154fcafa1f184ec3188834415e9b1bc974",
+    "contentHash": "b91b1fe328edc69709f371423e0218b2a5d89d786aa1ca34591961084c593e42",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-03T06:36:39.549Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",

@@ -2222,6 +2222,12 @@
     "repository": "llima/craftar-orca",
     "firstSeen": "2026-11-09T01:16:08.445Z"
   },
+  "loqiu.wechat-binding": {
+    "repoId": 1481682840,
+    "ownerId": 35633174,
+    "repository": "loqiu/Orca-WeChat-Bridge",
+    "firstSeen": "2026-12-03T06:36:39.549Z"
+  },
   "lukechu88.weixin-clawbot": {
     "repoId": 1478705407,
     "ownerId": 189251820,

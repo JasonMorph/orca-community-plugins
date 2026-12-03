@@ -515,7 +515,7 @@
     },
     {
       "id": "atherrehan.vapi",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {
@@ -2014,6 +2014,11 @@
     },
     {
       "id": "llima.craftar",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "loqiu.wechat-binding",
       "stars": 0,
       "stats": null
     },
