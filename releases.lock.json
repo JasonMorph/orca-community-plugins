@@ -2729,6 +2729,12 @@
     "repoId": 1445009325,
     "firstSeen": "2026-11-21T10:15:12.672Z"
   },
+  "dohaidang.living-ascii-themes@1.9.1": {
+    "commit": "a99e30adf4c8ce023b00cf313918be8fbfc2632d",
+    "contentHash": "ae69692672647981fa6195658ec95513602eb530067295e351dbd02a8d9bfd14",
+    "repoId": 1445009325,
+    "firstSeen": "2026-12-03T15:22:37.158Z"
+  },
   "dohaidang.vietnamese@1.1.0": {
     "commit": "a919eed2d3efdbf8f295bb567a298eab65af8b4d",
     "contentHash": "445f783b1d77bbf7d222296f69fe194708bbec2826c8a18bd9fc21d67612b0af",
@@ -5848,6 +5854,12 @@
     "contentHash": "1492f3459f7519114f1c75edf49682baacf560596132e325db24facd52f62e2c",
     "repoId": 1453417604,
     "firstSeen": "2026-12-03T12:31:20.816Z"
+  },
+  "lilykos.openrouter-usage@1.5.5": {
+    "commit": "3c124ef0aec1f0d87730ec84b6e768cd088b3c8a",
+    "contentHash": "e9180a3431b695c0848211387f498e970e14d55dcbcd1f6a32542767d6a5a874",
+    "repoId": 1453417604,
+    "firstSeen": "2026-12-03T15:22:37.158Z"
   },
   "lilykos.the-lobby@1.0.0": {
     "commit": "2c9d5a4f42ae06849af245ebce3f12b00fe97492",

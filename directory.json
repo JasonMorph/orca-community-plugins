@@ -836,7 +836,7 @@
     },
     {
       "id": "crow-rojas.spyhop",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -982,6 +982,11 @@
     {
       "id": "diwakersurya.dwkr-bot",
       "stars": null,
+      "stats": null
+    },
+    {
+      "id": "dohaidang.living-ascii-themes",
+      "stars": 3,
       "stats": null
     },
     {
@@ -2315,7 +2320,7 @@
     },
     {
       "id": "ngoclinh93qt.bot-metrics",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {

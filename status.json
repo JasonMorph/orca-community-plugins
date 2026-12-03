@@ -1211,6 +1211,23 @@
         "crow-rojas.spyhop"
       ]
     },
+    "crow-rojas/treile": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [],
+      "plugins": [
+        {
+          "path": "plugin",
+          "id": "treile",
+          "reasons": [
+            {
+              "category": "identity-hold",
+              "detail": "moved from crow-rojas/spyhop (crow-rojas.spyhop) to crow-rojas/treile (crow-rojas.treile); new versions paused until a maintainer confirms the move in identity-moves.json"
+            }
+          ]
+        }
+      ]
+    },
     "crsthn-slv/orca-spaces": {
       "state": "listed",
       "ref": "refs/tags/crsthn-slv/orca-spaces/0.1.0",
@@ -1498,7 +1515,7 @@
         "diwakersurya.dwkr-bot"
       ],
       "update": {
-        "ref": "v0.6.0",
+        "ref": "v0.6.1",
         "reasons": [
           {
             "category": "under-review",
@@ -1508,13 +1525,10 @@
       }
     },
     "dohaidang/orca-theme-plugin": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.9.1",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "dohaidang.living-ascii-themes"
       ]
     },
     "dohaidang/orca-vietnamese-plugin": {
@@ -3549,7 +3563,7 @@
     },
     "lilykos/orca-openrouter-usage": {
       "state": "listed",
-      "ref": "refs/tags/lilykos/orca-openrouter-usage/1.5.0",
+      "ref": "v1.5.5",
       "plugins": [
         "lilykos.openrouter-usage"
       ]
@@ -3572,11 +3586,11 @@
     },
     "lilykos/orca-tidemark": {
       "state": "rejected",
-      "ref": "v1.0.0",
+      "ref": null,
       "reasons": [
         {
-          "category": "under-review",
-          "detail": "code, size"
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
         }
       ]
     },
@@ -4798,7 +4812,7 @@
     },
     "quanghau123/orca-vps-manager": {
       "state": "rejected",
-      "ref": "v0.1.0",
+      "ref": "v0.1.3",
       "reasons": [
         {
           "category": "under-review",
@@ -6660,11 +6674,11 @@
     },
     "ziptie-soft/local-decider": {
       "state": "rejected",
-      "ref": null,
+      "ref": "v1.1.1",
       "reasons": [
         {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
+          "category": "under-review",
+          "detail": "code"
         }
       ]
     },
