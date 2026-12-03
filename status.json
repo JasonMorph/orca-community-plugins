@@ -616,6 +616,13 @@
         "aywengo.omlx"
       ]
     },
+    "azenking/pstack": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "azenking.pstack"
+      ]
+    },
     "baboleevan/orca-explorer": {
       "state": "rejected",
       "ref": "v0.2.2",
@@ -1455,7 +1462,7 @@
     },
     "diwakersurya/orca-dwkr-bot": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "v0.3.2",
       "plugins": [
         "diwakersurya.dwkr-bot"
       ]
@@ -3008,7 +3015,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "v0.21.0",
+      "ref": "refs/tags/jimliu/open-artifact-orca/0.21.0",
       "plugins": [
         "jimliu.open-artifact"
       ]

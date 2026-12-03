@@ -1127,6 +1127,12 @@
     "repoId": 1460622659,
     "firstSeen": "2026-11-29T14:43:02.696Z"
   },
+  "azenking.pstack@0.1.0": {
+    "commit": "96e15b3265ca2459cbf56622409f188ae31fa7b3",
+    "contentHash": "064fb3faab7af0f5ddf469779a9b5e77e62787a9b36cf03f06b7397816807089",
+    "repoId": 1481794442,
+    "firstSeen": "2026-12-03T10:23:07.313Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
@@ -2656,6 +2662,12 @@
     "contentHash": "4221510503ccbb97b4abb1af1c862b6ec9494736633a9f3c29956a585d029872",
     "repoId": 1481872155,
     "firstSeen": "2026-12-03T09:48:45.915Z"
+  },
+  "diwakersurya.dwkr-bot@0.3.2": {
+    "commit": "d295f62af415cfbc4d13c06aacc832231c86391f",
+    "contentHash": "ae658869d1a52d39f433c0a8d5a33ee2d8e938f5bfce19357735d1ee3f433dc8",
+    "repoId": 1481872155,
+    "firstSeen": "2026-12-03T10:23:07.313Z"
   },
   "dohaidang.living-ascii-themes@1.4.0": {
     "commit": "74b035f66f7f1f4559016caebf1b9874673d2af5",

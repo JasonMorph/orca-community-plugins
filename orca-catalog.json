@@ -8035,6 +8035,62 @@
       ]
     },
     {
+      "id": "azenking.pstack",
+      "ownerId": 289546651,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/AZenking/pstack.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Manage orca-pstack roles, reasoning budgets, project verification rules, and run checkpoints in Orca.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "96e15b3265ca2459cbf56622409f188ae31fa7b3",
+          "contentHash": "064fb3faab7af0f5ddf469779a9b5e77e62787a9b36cf03f06b7397816807089",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Pstack",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pstack"
+            },
+            {
+              "kind": "commands",
+              "name": "Pstack: Refresh Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Pstack: Check Installation"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pstack"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:launch",
+            "notifications:show",
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/AZenking/pstack",
+          "updatedAt": "2026-12-03T15:28:43+08:00"
+        }
+      ]
+    },
+    {
       "id": "bahachammakhi.kube-panel",
       "ownerId": 44755179,
       "source": {
@@ -21697,13 +21753,33 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/diwakersurya/orca-dwkr-bot.git",
-        "ref": "v0.3.1"
+        "ref": "v0.3.2"
       },
       "description": "An Orca bot turns your mail, Jira tickets and Slack mentions into cards. This panel shows them on one screen: accept, snooze or clear each one, and the bot carries out what you accept.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.2",
+          "commit": "d295f62af415cfbc4d13c06aacc832231c86391f",
+          "contentHash": "ae658869d1a52d39f433c0a8d5a33ee2d8e938f5bfce19357735d1ee3f433dc8",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "dwkr bot",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Cards"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/diwakersurya/orca-dwkr-bot",
+          "updatedAt": "2026-12-03T15:50:33+05:30"
+        },
         {
           "version": "0.3.1",
           "commit": "c328b34ff1cde1961b808724c23ca57cb47aff35",
@@ -43701,8 +43777,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/JimLiu/open-artifact-orca.git",
-        "ref": "v0.21.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jimliu/open-artifact-orca/0.21.0"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
