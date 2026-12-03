@@ -5285,6 +5285,12 @@
     "repoId": 1465664118,
     "firstSeen": "2026-11-20T16:43:33.966Z"
   },
+  "juanikitro.agent-supervisor@0.1.1": {
+    "commit": "abb2b89b1c2abd46a0faa9e65b061747f3f721a8",
+    "contentHash": "fc6e0490a684a7a537db086d32456888b536a383e8fff427b9fa079bcb4d33a6",
+    "repoId": 1482142997,
+    "firstSeen": "2026-12-03T13:24:07.420Z"
+  },
   "juanpe.mobile-launchpad@0.8.1": {
     "commit": "b03b53e1492cdf4b0a4ed450f45028549d8d0156",
     "contentHash": "970015d11ddf387b296e4bcad2545bd667caa45405269556065276f4537dd97d",

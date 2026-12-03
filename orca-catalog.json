@@ -18488,8 +18488,8 @@
       "ownerId": 93079410,
       "source": {
         "kind": "git",
-        "url": "https://github.com/danisoronellas/orca-dbt-syntax-highlighting.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/danisoronellas/orca-dbt-syntax-highlighting/0.1.0"
       },
       "description": "Highlighting for dbt: SQL with Jinja for 11 warehouses, and YAML with Jinja (dbt property files, dbt_project.yml, profiles.yml). Also Databricks metric views. Replaces the Orca highlighting for all .sql, .yml and .yaml files.",
       "categories": [
@@ -45022,6 +45022,98 @@
       ]
     },
     {
+      "id": "juanikitro.agent-supervisor",
+      "ownerId": 78654392,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/juanikitro/orca-agent-supervisor.git",
+        "ref": "v0.1.1"
+      },
+      "description": "One panel that shows every agent in every Orca project, grouped by project into Needs attention, Working and Completed.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "abb2b89b1c2abd46a0faa9e65b061747f3f721a8",
+          "contentHash": "fc6e0490a684a7a537db086d32456888b536a383e8fff427b9fa079bcb4d33a6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Agent Supervisor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Supervisor"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Supervisor: Toggle right sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+A",
+              "detail": "toggle-sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Agents"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write",
+            "terminal:send",
+            "history:read",
+            "storage:own",
+            "notifications:show",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/juanikitro.agent-supervisor/3485d3c465f5bfaf.png",
+              "alt": "Agent Supervisor icon",
+              "sha256": "3485d3c465f5bfaf5d17c859c4de018e4a959c0da5989654ea5ca74f988138c1",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/juanikitro/orca-agent-supervisor",
+          "updatedAt": "2026-12-03T10:18:24-03:00"
+        }
+      ]
+    },
+    {
       "id": "juanpe.mobile-launchpad",
       "ownerId": 1409041,
       "source": {
@@ -67526,8 +67618,8 @@
       "ownerId": 185668253,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Quanghau123/orca-openvpn-auto.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/quanghau123/orca-openvpn-auto/0.1.3"
       },
       "description": "Kết nối OpenVPN gọn nhẹ với trình đọc QR & TOTP tự động (pass + OTP) và tự đăng nhập lại khi hết hạn.",
       "categories": [
@@ -93038,8 +93130,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/wilsonliu123/orca-token-used.git",
-        "ref": "v0.2.10"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.10"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [

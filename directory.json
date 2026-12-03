@@ -981,7 +981,7 @@
     },
     {
       "id": "diwakersurya.dwkr-bot",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -1602,7 +1602,7 @@
     },
     {
       "id": "hygorfragas.sftp-bridge",
-      "stars": 3,
+      "stars": 4,
       "stats": null
     },
     {
@@ -1832,6 +1832,11 @@
     },
     {
       "id": "juancruzc97.parquet-viewer",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "juanikitro.agent-supervisor",
       "stars": 0,
       "stats": null
     },
