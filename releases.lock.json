@@ -167,6 +167,12 @@
     "repoId": 1477476915,
     "firstSeen": "2026-11-30T12:45:35.425Z"
   },
+  "acture.tailnet-pair@0.0.3": {
+    "commit": "3e264d5ed310ea97424f0c1d2aecf343073b1e3c",
+    "contentHash": "41299cd422b7521992f46f2fa3e2238bf029dae2bc23a12cce9a9976eca89aef",
+    "repoId": 1477476687,
+    "firstSeen": "2026-12-03T11:22:12.768Z"
+  },
   "actus7.autocomplete@0.3.1": {
     "commit": "e820e45a05c9ca5725f4bd6a661841d865c396e4",
     "contentHash": "315cd11684b97ea5aba3895c9b2def8a33c446fa90d32549dcaa905ecd290bb3",

@@ -1374,6 +1374,52 @@
       ]
     },
     {
+      "id": "acture.tailnet-pair",
+      "ownerId": 11632382,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Acture/orca-tailnet-pair.git",
+        "ref": "v0.0.3"
+      },
+      "description": "Finds the Orca machines on your Tailscale tailnet and pairs them with each other in both directions, after a one-time approval on each machine.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.0.3",
+          "commit": "3e264d5ed310ea97424f0c1d2aecf343073b1e3c",
+          "contentHash": "41299cd422b7521992f46f2fa3e2238bf029dae2bc23a12cce9a9976eca89aef",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Tailnet Pair",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Tailnet Pair"
+            },
+            {
+              "kind": "commands",
+              "name": "Tailnet Pair: Scan Now"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Tailnet"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Acture/orca-tailnet-pair",
+          "updatedAt": "2026-11-30T23:25:34+08:00"
+        }
+      ]
+    },
+    {
       "id": "actus7.autocomplete",
       "ownerId": 24607590,
       "source": {
@@ -38066,8 +38112,8 @@
       "ownerId": 251079815,
       "source": {
         "kind": "git",
-        "url": "https://github.com/hijiri-sec/microsandbox-workspaces.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/hijiri-sec/microsandbox-workspaces/0.1.3"
       },
       "description": "Run each Orca workspace in its own microsandbox microVM: own kernel, own Docker Engine, deny-by-default network. No Docker needed on the host.",
       "categories": [
@@ -44197,8 +44243,8 @@
       "ownerId": 80475900,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Jonah-Chan/orca-gitee.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jonah-chan/orca-gitee/0.1.0"
       },
       "description": "在 Orca 侧栏浏览当前 Gitee 仓库的 Issue 和 Pull Request，支持公开与私有仓库。",
       "categories": [
@@ -78535,8 +78581,8 @@
       "ownerId": 3669124,
       "source": {
         "kind": "git",
-        "url": "https://github.com/shaurgon/conport-orca.git",
-        "ref": "v0.11.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/shaurgon/conport-orca/0.11.5"
       },
       "description": "Controls a ConPort project from Orca by SDD stage: epics in work with their spec and plan, specs waiting for a plan, ideas and team proposals, and epics outside SDD. Brainstorms an idea, plans and builds a spec, and starts the lead session of an epic in Claude Code, Codex or Cursor.",
       "categories": [

@@ -292,6 +292,11 @@
       "stats": null
     },
     {
+      "id": "acture.tailnet-pair",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "actus7.autocomplete",
       "stars": 2,
       "stats": null
@@ -1422,7 +1427,7 @@
     },
     {
       "id": "guilhermehs2.bot-spend-tracker",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {
@@ -2259,7 +2264,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 50,
+      "stars": 51,
       "stats": null
     },
     {
