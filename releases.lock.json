@@ -3059,6 +3059,12 @@
     "repoId": 1459010071,
     "firstSeen": "2026-11-15T19:39:25.607Z"
   },
+  "eddiejaoude.oss-health@0.1.0": {
+    "commit": "d53174e2b9a2d611ac86d1a130d8129c53707dc4",
+    "contentHash": "5a8d5179deeed5f13b73d71ed0691fb14d6dc3c8bab917981d71234d1a55c770",
+    "repoId": 1481224343,
+    "firstSeen": "2026-12-03T20:47:57.566Z"
+  },
   "ehart004.monokai-theme@1.0.0": {
     "commit": "426be9c56dc98c0ecb9946ea29f79696f92581dd",
     "contentHash": "a3878c25bb4fa404c5695e8b76a8de47d89af8a57f001361463527751f90c02e",

@@ -25049,6 +25049,78 @@
       ]
     },
     {
+      "id": "eddiejaoude.oss-health",
+      "ownerId": 624760,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/eddiejaoude/orca-plugin-oss-health.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "d53174e2b9a2d611ac86d1a130d8129c53707dc4",
+          "contentHash": "5a8d5179deeed5f13b73d71ed0691fb14d6dc3c8bab917981d71234d1a55c770",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Open Source Health",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Open Source Health"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "agent:read",
+            "agent:launch"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/eddiejaoude.oss-health/0ae4256874ff78f5.png",
+              "alt": "Open Source Health dashboard in light and dark mode",
+              "sha256": "0ae4256874ff78f5c23f3630bdbf8d932c3b36d724dabe2eda3ef9dab4fd14d2",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/eddiejaoude.oss-health/686dcc29a0862885.png",
+              "alt": "Open Source Health icon",
+              "sha256": "686dcc29a0862885569c7db52135758a10680422534d69257098a17ece1d6b5c",
+              "width": 128,
+              "height": 128
+            },
+            "screenshots": [
+              {
+                "path": "assets/eddiejaoude.oss-health/9853eacb06287ca4.png",
+                "alt": "Dark panel showing Toolkit's health score, category breakdown and next steps",
+                "sha256": "9853eacb06287ca4f0edacadbe205e5fd720544767d775f779baff162727dc10",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/eddiejaoude.oss-health/4da96bcd12218f9e.png",
+                "alt": "Light panel showing Toolkit's health score, category breakdown and next steps",
+                "sha256": "4da96bcd12218f9ef3305dd94b53589b6bcd9d143903fb910fa07cf1e27caac4",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/eddiejaoude/orca-plugin-oss-health",
+          "updatedAt": "2026-12-03T15:49:44Z"
+        }
+      ]
+    },
+    {
       "id": "ehart004.monokai-theme",
       "ownerId": 7690156,
       "source": {
@@ -44334,8 +44406,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/JimLiu/open-artifact-orca.git",
-        "ref": "v0.21.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jimliu/open-artifact-orca/0.21.1"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [

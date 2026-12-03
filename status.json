@@ -1715,6 +1715,16 @@
         "ebrgr.backlog-md"
       ]
     },
+    "eddiejaoude/orca-plugin-oss-health": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "eddiejaoude.oss-health"
+      ],
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
+      ]
+    },
     "ehart004/orca-monokai-theme": {
       "state": "listed",
       "ref": "refs/tags/ehart004/orca-monokai-theme/1.1.0",
@@ -3099,7 +3109,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "v0.21.1",
+      "ref": "refs/tags/jimliu/open-artifact-orca/0.21.1",
       "plugins": [
         "jimliu.open-artifact"
       ]
@@ -6554,11 +6564,11 @@
     },
     "xclas721/orca-java-plugin": {
       "state": "rejected",
-      "ref": "v0.1.4",
+      "ref": "v0.1.5",
       "reasons": [
         {
-          "category": "binary-files",
-          "detail": "bundles binary files (dist/assets/codicon-HWILWMUP.ttf)"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
