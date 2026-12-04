@@ -33970,8 +33970,8 @@
       "ownerId": 9481723,
       "source": {
         "kind": "git",
-        "url": "https://github.com/frankgraave/orca-sentry.git",
-        "ref": "v0.1.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/frankgraave/orca-sentry/0.1.4"
       },
       "description": "Unofficial plugin, not affiliated with or endorsed by Sentry. Brings Sentry issues into Orca: triage them in a panel, fix them in a worktree, and resolve them when the branch is merged.",
       "categories": [
@@ -41847,8 +41847,8 @@
       "ownerId": 20309515,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ianwelerson/strukt/strukt-dashboards/0.1.4",
+        "url": "https://github.com/ianwelerson/strukt.git",
+        "ref": "v0.1.3",
         "path": "plugins/orca/dashboards"
       },
       "description": "Deploys, errors and incidents in an Orca tab, next to the code that causes them. Describe a dashboard and AI builds it on real data from your MCP servers and HTTP APIs. Read-only by default, saved in your repo. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
@@ -41857,6 +41857,91 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.5",
+          "commit": "0fff26b09059f7dc8a76fd26de795f19df6d987c",
+          "contentHash": "6edb8ac568e99ab0d71515052deeeb3dd74a60ad094a22e1813c85ebe932ba3f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Strukt Dashboards",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dashboards"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dashboard",
+              "detail": ".strukt-dashboard, .dashboard.json"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "storage:own",
+            "secrets:own",
+            "agent:launch",
+            "agent:read",
+            "terminal:send"
+          ],
+          "fileTypes": [
+            "strukt-dashboard"
+          ],
+          "editorFileTypes": [
+            "strukt-dashboard"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ianwelerson.strukt-dashboards/2712ec5437c5c3a1.png",
+              "alt": "Strukt Dashboards for Orca: a repo dashboard in its editor.",
+              "sha256": "2712ec5437c5c3a1f94d892fe0326fddcb2fa01fab18d62883be8150ec195be0",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ianwelerson.strukt-dashboards/d606974e010e5ca1.png",
+              "alt": "Strukt Dashboards icon",
+              "sha256": "d606974e010e5ca112993e5b25ca8b61c816a2b21fd56b2d682a7c7e96a5c0fb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ianwelerson.strukt-dashboards/f499e2f1e603ed40.png",
+                "alt": "A repo dashboard in its own Orca tab, with charts and a table.",
+                "sha256": "f499e2f1e603ed400f7b67936707a2c538ae8e45831fc46ec545644365b742a4",
+                "width": 1320,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt-dashboards/b5f8bac3c5b52a56.png",
+                "alt": "Build with AI’s plan: the dashboard drawn on sampled rows, with the calls it will approve.",
+                "sha256": "b5f8bac3c5b52a56f184311972a151bc096f2bf7663bd531fbbaf6d1189b53e0",
+                "width": 1440,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt-dashboards/88eed81a7e602eb3.png",
+                "alt": "Build with AI at work on a dashboard, with its steps.",
+                "sha256": "88eed81a7e602eb300e435731d26a07e2ad51832f303000ed7b85447c7ecf506",
+                "width": 1440,
+                "height": 820
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ianwelerson/strukt",
+          "updatedAt": "2026-12-04T16:13:55-06:00"
+        },
         {
           "version": "0.1.4",
           "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
@@ -41949,8 +42034,8 @@
       "ownerId": 20309515,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ianwelerson/strukt/strukt-editor/0.1.2",
+        "url": "https://github.com/ianwelerson/strukt.git",
+        "ref": "v0.1.3",
         "path": "plugins/orca/editor"
       },
       "description": "Full VS Code for the workspace you’re in, one shortcut away. ⌘⌥E opens it in an Orca tab beside your agents, in Orca’s theme, with extensions from Open VSX. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
@@ -41960,6 +42045,69 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.1.3",
+          "commit": "0fff26b09059f7dc8a76fd26de795f19df6d987c",
+          "contentHash": "dc1161f574c5d5923452b00c76bb90f77462f657026cbf7eead38537af553dcc",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Strukt Editor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "VS Code"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Open this workspace in VS Code"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Stop every VS Code server"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+E",
+              "detail": "strukt.editor.open"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "VS Code"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ianwelerson.strukt-editor/72d4680bef88ce80.png",
+              "alt": "Strukt Editor for Orca: VS Code in an Orca tab.",
+              "sha256": "72d4680bef88ce80468a35beb12ef67e8b8432f7332a7d892136a6d64acf36de",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ianwelerson.strukt-editor/d606974e010e5ca1.png",
+              "alt": "Strukt Editor icon",
+              "sha256": "d606974e010e5ca112993e5b25ca8b61c816a2b21fd56b2d682a7c7e96a5c0fb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ianwelerson.strukt-editor/b1fb0add04d6d087.png",
+                "alt": "VS Code on an Orca workspace, with a TypeScript file and the repo’s Strukt workflow side by side.",
+                "sha256": "b1fb0add04d6d0870a6c36a1e350fdc8c193bf649526e61bfd05087557521c2a",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ianwelerson/strukt",
+          "updatedAt": "2026-12-04T16:13:55-06:00"
+        },
         {
           "version": "0.1.2",
           "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
@@ -56074,8 +56222,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.18"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.18"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -66526,8 +66674,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nurollinsiii/dorca/0.5.0"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -87156,6 +87304,65 @@
           "license": "MIT",
           "repository": "https://github.com/slg1119/orca-rabbitmq-visualizer",
           "updatedAt": "2026-12-04T17:42:43+09:00"
+        }
+      ]
+    },
+    {
+      "id": "sloweyyy.codex-import-cleanup",
+      "ownerId": 37492460,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/sloweyyy/orca-codex-import-cleanup.git",
+        "ref": "v0.1.0"
+      },
+      "description": "When Orca removes a worktree, archive the Codex chats that Codex desktop imported from it and remove its Codex project entry. Runs after the removal and never blocks it.",
+      "categories": [
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
+          "contentHash": "df32f8948466ee07840104150322a70a01b948da67a19e548441d4e037a84872",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Codex import cleanup",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Codex import cleanup: dry run"
+            },
+            {
+              "kind": "commands",
+              "name": "Codex import cleanup: clean removed worktrees now"
+            },
+            {
+              "kind": "commands",
+              "name": "Codex import cleanup: open log"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "status"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/sloweyyy/orca-codex-import-cleanup",
+          "updatedAt": "2026-12-05T05:01:11+07:00"
         }
       ]
     },

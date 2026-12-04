@@ -1717,7 +1717,7 @@
     },
     {
       "id": "incompletebiped.localdock",
-      "stars": 1,
+      "stars": 4,
       "stats": null
     },
     {
@@ -1862,7 +1862,7 @@
     },
     {
       "id": "jimliu.open-artifact",
-      "stars": 2,
+      "stars": null,
       "stats": null
     },
     {
@@ -1882,7 +1882,7 @@
     },
     {
       "id": "jondmarien.discord-presence",
-      "stars": 4,
+      "stars": 5,
       "stats": null
     },
     {
@@ -3081,6 +3081,11 @@
     },
     {
       "id": "slg1119.rabbitmq-visualizer",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "sloweyyy.codex-import-cleanup",
       "stars": 0,
       "stats": null
     },

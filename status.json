@@ -2289,7 +2289,7 @@
     },
     "frankgraave/orca-sentry": {
       "state": "listed",
-      "ref": "v0.1.4",
+      "ref": "refs/tags/frankgraave/orca-sentry/0.1.4",
       "plugins": [
         "frankgraave.sentry"
       ]
@@ -2909,14 +2909,10 @@
     },
     "ianwelerson/strukt": {
       "state": "listed",
-      "ref": "refs/tags/ianwelerson/strukt/strukt-dashboards/0.1.4",
+      "ref": "v0.1.3",
       "plugins": [
         "ianwelerson.strukt-dashboards",
         "ianwelerson.strukt-editor"
-      ],
-      "notes": [
-        "strukt-dashboards: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner",
-        "strukt-editor: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ],
       "rejected": [
         {
@@ -3888,7 +3884,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.18",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.18",
       "plugins": [
         "lukkaz.autopilot"
       ]
@@ -4659,7 +4655,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/nurollinsiii/dorca/0.5.0",
       "plugins": [
         "nurollinsiii.dorca"
       ]
@@ -4713,6 +4709,16 @@
       ],
       "notes": [
         "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
+      ]
+    },
+    "openartifactsai/open-artifacts-orca": {
+      "state": "rejected",
+      "ref": "v0.22.0",
+      "reasons": [
+        {
+          "category": "identity-hold",
+          "detail": "moved from JimLiu/open-artifact-orca (jimliu.open-artifact) to openartifactsai/open-artifacts-orca (openartifactsai.open-artifact); new versions paused until a maintainer confirms the move in identity-moves.json"
+        }
       ]
     },
     "orvillelim/orca-code-explainer": {
@@ -5797,6 +5803,13 @@
       ],
       "notes": [
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
+    "sloweyyy/orca-codex-import-cleanup": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "sloweyyy.codex-import-cleanup"
       ]
     },
     "sofiacnm/inside-the-blackbox": {
