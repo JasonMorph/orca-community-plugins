@@ -5742,8 +5742,8 @@
       "ownerId": 5821,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/andypeters/orca-changes-and-pr/0.4.0"
+        "url": "https://github.com/andypeters/orca-changes-and-pr.git",
+        "ref": "v0.5.0"
       },
       "description": "Git changes and GitHub pull requests for local and remote workspaces in one Orca sidebar tab.",
       "categories": [
@@ -5752,6 +5752,71 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "8b0fd933f27b266dfb65facf65a899f180d5dea0",
+          "contentHash": "efdda93cfb45197713f7e95e2a57ec473df4286f1b1fac9aead970af34f0a505",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.282",
+          "name": "Changes and PR",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Changes and PR"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Changes and PR"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+G",
+              "detail": "changes-and-pr.open"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "storage:own",
+            "settings:own",
+            "agent:launch",
+            "agent:read",
+            "terminal:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/andypeters.changes-and-pr-sidebar/a76f7632246e0ed2.png",
+              "alt": "Changes and PR for Orca, with the compact workspace header and pull request overview.",
+              "sha256": "a76f7632246e0ed22f6a21be46f73a077a8a58e50bcf182711c1a27a8ade3983",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/166edbe5c380a212.png",
+                "alt": "The Local tab showing changed files, branch commits, and an inline diff.",
+                "sha256": "166edbe5c380a2123001a622c8aa0c344713cfe848be883aa1707595637893c8",
+                "width": 1440,
+                "height": 2010
+              },
+              {
+                "path": "assets/andypeters.changes-and-pr-sidebar/d00b2179b6487fdf.png",
+                "alt": "The Remote tab showing workspace name controls, the pull request card, and collapsed sections for checks, description, comments, and commits.",
+                "sha256": "d00b2179b6487fdf462c99a0953055273aac45090acc50ed244602d8b1343aa8",
+                "width": 1440,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/andypeters/orca-changes-and-pr",
+          "updatedAt": "2026-12-04T10:50:27-07:00"
+        },
         {
           "version": "0.4.0",
           "commit": "b35973404f2c495f75c270bcb9d2095b7174b6d5",
@@ -35079,8 +35144,8 @@
       "ownerId": 45753560,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ghoulghoulgo/orca-openclaw-chat.git",
-        "ref": "v0.2.14"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ghoulghoulgo/orca-openclaw-chat/0.2.14"
       },
       "description": "Chat with your local OpenClaw agent from Orca's sidebar. The panel uses its own dedicated session (switchable in the Sessions tab), with a live model/usage header, a Control UI-style composer (attachments, session permission picker, model picker, effort slider), exec approval cards scoped to the cur",
       "categories": [
@@ -65935,8 +66000,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nurollinsiii/dorca/0.3.1"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -94659,14 +94724,80 @@
       "ownerId": 92390114,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/victorstochero/orca-agent-pool/1.0.17"
+        "url": "https://github.com/VictorStochero/orca-agent-pool.git",
+        "ref": "v1.0.18"
       },
       "description": "Spread agent work across your Claude, Codex and other accounts by the quota each one has left, and run every test through one machine-wide queue so parallel worktrees don't overload the machine or share a test database.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "1.0.18",
+          "commit": "e1de255a20bfc7127344a37876ef729879611227",
+          "contentHash": "790fe5ba5f37ba5e957f2e623a0cbd583e97ffbd477113c8de829ae8791d0d30",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Agent Pool & Test Queue",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Pool"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/victorstochero.agent-pool/48a0d8f2e438fe43.png",
+              "alt": "Agent Pool & Test Queue: the panel with two tests running and two waiting, the pool accounts with their quota, and a test waiting its turn.",
+              "sha256": "48a0d8f2e438fe43f8cd423c2608d3b9793f4bb67091db7e714bf68b20ec15c9",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/victorstochero.agent-pool/02556df5ef6d59c5.png",
+              "alt": "Agent Pool & Test Queue icon",
+              "sha256": "02556df5ef6d59c529c6662ff8cdaf2b30ea9bdac6b20e15c399f5076139eca4",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/victorstochero.agent-pool/066bee9bff0417d1.png",
+                "alt": "Orca with queued test runs in a terminal; the Agent Pool panel shows two tests running, two waiting, and each account's slots and quota.",
+                "sha256": "066bee9bff0417d1ed5f8080578860d7857a3ddca03b44b4c503b1c1931956c4",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/victorstochero.agent-pool/fab622e85f05df55.png",
+                "alt": "Accounts tab with an account's slots, weight, model and roles; in the terminal, agent-pool writer picks the account with the most quota left × its weight.",
+                "sha256": "fab622e85f05df55cc8dbc7eef6d9a7624d1015ff70b1bed82fc6898e3ac76dd",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/victorstochero.agent-pool/6b4bd2dd2cab6c71.png",
+                "alt": "Hooks tab with the Claude and Codex hooks installed, beside a terminal where the Claude hook turns away a bare npm test and prints the queued command.",
+                "sha256": "6b4bd2dd2cab6c713555ad49596a3293aaf90d66be6bf5246ac93480ea80a52a",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/victorstochero.agent-pool/ed4b81677e396f6b.png",
+                "alt": "Installation tab with Orca, both skills, the launcher and the agent hooks installed, above the Uninstall everything button.",
+                "sha256": "ed4b81677e396f6badd2a2e6c5be55aa9140162b946f8d5022a2b53f8b46f26f",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/VictorStochero/orca-agent-pool",
+          "updatedAt": "2026-12-04T14:56:54-03:00"
+        },
         {
           "version": "1.0.17",
           "commit": "56f743c2080cb881134f85e58abe332a526a97a0",
@@ -94930,72 +95061,6 @@
           "license": "MIT",
           "repository": "https://github.com/VictorStochero/orca-agent-pool",
           "updatedAt": "2026-11-12T14:30:27-03:00"
-        },
-        {
-          "version": "1.0.13",
-          "commit": "0305b0f8874228724e5a223c639756dacb24043f",
-          "contentHash": "d616beaf3946f67bad1e3d4713dfbb0b5e1ff7b4cc62d76e1bcaacbcb7461a03",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Agent Pool & Test Queue",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Pool"
-            }
-          ],
-          "capabilities": [
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/victorstochero.agent-pool/48a0d8f2e438fe43.png",
-              "alt": "Agent Pool & Test Queue: the panel with two tests running and two waiting, the pool accounts with their quota, and a test waiting its turn.",
-              "sha256": "48a0d8f2e438fe43f8cd423c2608d3b9793f4bb67091db7e714bf68b20ec15c9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/victorstochero.agent-pool/02556df5ef6d59c5.png",
-              "alt": "Agent Pool & Test Queue icon",
-              "sha256": "02556df5ef6d59c529c6662ff8cdaf2b30ea9bdac6b20e15c399f5076139eca4",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/victorstochero.agent-pool/066bee9bff0417d1.png",
-                "alt": "Orca with queued test runs in a terminal; the Agent Pool panel shows two tests running, two waiting, and each account's slots and quota.",
-                "sha256": "066bee9bff0417d1ed5f8080578860d7857a3ddca03b44b4c503b1c1931956c4",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/victorstochero.agent-pool/fab622e85f05df55.png",
-                "alt": "Accounts tab with an account's slots, weight, model and roles; in the terminal, agent-pool writer picks the account with the most quota left × its weight.",
-                "sha256": "fab622e85f05df55cc8dbc7eef6d9a7624d1015ff70b1bed82fc6898e3ac76dd",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/victorstochero.agent-pool/6b4bd2dd2cab6c71.png",
-                "alt": "Hooks tab with the Claude and Codex hooks installed, beside a terminal where the Claude hook turns away a bare npm test and prints the queued command.",
-                "sha256": "6b4bd2dd2cab6c713555ad49596a3293aaf90d66be6bf5246ac93480ea80a52a",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/victorstochero.agent-pool/ed4b81677e396f6b.png",
-                "alt": "Installation tab with Orca, both skills, the launcher and the agent hooks installed, above the Uninstall everything button.",
-                "sha256": "ed4b81677e396f6badd2a2e6c5be55aa9140162b946f8d5022a2b53f8b46f26f",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/VictorStochero/orca-agent-pool",
-          "updatedAt": "2026-11-11T18:11:47-03:00"
         }
       ]
     },
