@@ -6299,6 +6299,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-04T19:42:24.469Z"
   },
+  "lukkaz.autopilot@0.1.15": {
+    "commit": "c5c074675fb5af2676ebefae03f0441f4ec98797",
+    "contentHash": "3de6844c9e4d8ec082559c9110bedce9698520a04738aff0f81a9c87bd270d02",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-04T20:43:37.325Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -7942,6 +7948,12 @@
     "contentHash": "6d86fdc27bed64a08560e1bb89a32c15e388924440465b34f5193c039e7bc0b3",
     "repoId": 1483639085,
     "firstSeen": "2026-12-04T20:17:29.609Z"
+  },
+  "nurollinsiii.dorca@0.4.4": {
+    "commit": "d64915d82db8d64797575de65a9b819ce5fb0596",
+    "contentHash": "cf962ddbd702b7c8ed9730d5fca6756c110705e60de364a91ed7c6f75c3fbf4b",
+    "repoId": 1483639085,
+    "firstSeen": "2026-12-04T20:43:37.325Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
