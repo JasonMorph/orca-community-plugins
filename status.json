@@ -2212,7 +2212,7 @@
     },
     "fernando24164/vault-secrets": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/fernando24164/vault-secrets/0.1.0",
       "plugins": [
         "fernando24164.vault-secrets"
       ]
@@ -5222,7 +5222,7 @@
     },
     "rr235/orca-task-launcher": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/rr235/orca-task-launcher/0.3.0",
       "plugins": [
         "rr235.task-launcher"
       ]
