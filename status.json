@@ -1430,7 +1430,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.16",
+      "ref": "v1.3.17",
       "reasons": [
         {
           "category": "under-review",
@@ -3375,7 +3375,7 @@
     },
     "k22pr/arctic-night-theme": {
       "state": "listed",
-      "ref": "v1.0.8",
+      "ref": "refs/tags/k22pr/arctic-night-theme/arctic-night-theme/1.0.8",
       "plugins": [
         "k22pr.arctic-night-theme"
       ]
@@ -4399,7 +4399,16 @@
       "ref": "v1.0.0",
       "plugins": [
         "mustafakylmz.git-workbench"
-      ]
+      ],
+      "update": {
+        "ref": "v1.1.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "mz-jy/orca-dbt": {
       "state": "listed",
@@ -5759,7 +5768,7 @@
     },
     "slg1119/orca-database-plugin": {
       "state": "rejected",
-      "ref": "v1.5.1",
+      "ref": "v1.5.3",
       "reasons": [
         {
           "category": "under-review",
@@ -5769,7 +5778,7 @@
     },
     "slg1119/orca-rabbitmq-visualizer": {
       "state": "listed",
-      "ref": "v1.1.0",
+      "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.1.0",
       "plugins": [
         "slg1119.rabbitmq-visualizer"
       ],

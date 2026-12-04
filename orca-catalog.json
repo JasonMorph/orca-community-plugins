@@ -47901,8 +47901,8 @@
       "ownerId": 12038868,
       "source": {
         "kind": "git",
-        "url": "https://github.com/k22pr/arctic-night-theme.git",
-        "ref": "v1.0.8",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/k22pr/arctic-night-theme/arctic-night-theme/1.0.8",
         "path": "orca"
       },
       "description": "A minimal dark theme for Orca with deep charcoal surfaces and cool blue accents. Includes editor syntax highlighting and a matching terminal palette.",
@@ -84455,8 +84455,8 @@
       "ownerId": 3414577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/slg1119/orca-rabbitmq-visualizer.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.1.0"
       },
       "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
       "categories": [
