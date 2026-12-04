@@ -410,7 +410,7 @@
     },
     "andypeters/orca-changes-and-pr": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/andypeters/orca-changes-and-pr/0.5.0",
       "plugins": [
         "andypeters.changes-and-pr-sidebar"
       ]
@@ -3881,11 +3881,12 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.12",
+      "ref": "v0.1.13",
       "plugins": [
         "lukkaz.autopilot"
       ],
       "notes": [
+        "src/tasks-navigation.ts: calls host method \"commands.run\" from panels, which cannot call it (surfaces: worker)",
         "src/project-inventory.ts: calls host method \"project.list\" from panels, which cannot call it (surfaces: worker)",
         "src/project-inventory.ts: calls host method \"workspace.list\" from panels, which cannot call it (surfaces: worker)"
       ]
@@ -4656,7 +4657,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "refs/tags/nurollinsiii/dorca/0.3.1",
+      "ref": "v0.4.0",
       "plugins": [
         "nurollinsiii.dorca"
       ]
@@ -6501,7 +6502,7 @@
     },
     "victorstochero/orca-agent-pool": {
       "state": "listed",
-      "ref": "v1.0.18",
+      "ref": "refs/tags/victorstochero/orca-agent-pool/1.0.18",
       "plugins": [
         "victorstochero.agent-pool"
       ]
