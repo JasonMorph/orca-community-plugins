@@ -4019,6 +4019,12 @@
     "repoId": 1480282801,
     "firstSeen": "2026-12-02T23:45:45.130Z"
   },
+  "ghoulghoulgo.openclaw-chat@0.2.14": {
+    "commit": "bc97bd642c694fa6626bcf0f21244ddfb2daa60f",
+    "contentHash": "f060dc2082b9d2d1118901f91a064190efc6fb06575a9650d6f23872225de50b",
+    "repoId": 1483702052,
+    "firstSeen": "2026-12-04T17:42:42.534Z"
+  },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
     "contentHash": "ae08c40b9952f5a719ee5a555c444d3a18eb57af4b1d9d7f5fe009237ea7b263",
@@ -7882,6 +7888,12 @@
     "contentHash": "ed42f1e8964c6eed3e18659c75f7620ec54f8e4e6c0b9d9f90d656c23c128633",
     "repoId": 1483639085,
     "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
+  "nurollinsiii.dorca@0.3.1": {
+    "commit": "16ed9bbb217e9d53dfc275ee522fd4de404316eb",
+    "contentHash": "4bc9df8193acc57a098a8091c25a9bd9f0c57c8288b3a2889fa22b3413a67cf4",
+    "repoId": 1483639085,
+    "firstSeen": "2026-12-04T17:42:42.534Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",

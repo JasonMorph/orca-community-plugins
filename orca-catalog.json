@@ -35075,6 +35075,38 @@
       ]
     },
     {
+      "id": "ghoulghoulgo.openclaw-chat",
+      "ownerId": 45753560,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ghoulghoulgo/orca-openclaw-chat.git",
+        "ref": "v0.2.14"
+      },
+      "description": "Chat with your local OpenClaw agent from Orca's sidebar. The panel uses its own dedicated session (switchable in the Sessions tab), with a live model/usage header, a Control UI-style composer (attachments, session permission picker, model picker, effort slider), exec approval cards scoped to the cur",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.2.14",
+          "commit": "bc97bd642c694fa6626bcf0f21244ddfb2daa60f",
+          "contentHash": "f060dc2082b9d2d1118901f91a064190efc6fb06575a9650d6f23872225de50b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "OpenClaw Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenClaw Chat"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-openclaw-chat",
+          "updatedAt": "2026-12-04T09:36:16-08:00"
+        }
+      ]
+    },
+    {
       "id": "ghxxaqtv.agy-dart-monitor",
       "ownerId": 362186617,
       "source": {
@@ -41579,8 +41611,8 @@
       "ownerId": 20309515,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ianwelerson/strukt.git",
-        "ref": "v0.1.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ianwelerson/strukt/strukt-dashboards/0.1.4",
         "path": "plugins/orca/dashboards"
       },
       "description": "Deploys, errors and incidents in an Orca tab, next to the code that causes them. Describe a dashboard and AI builds it on real data from your MCP servers and HTTP APIs. Read-only by default, saved in your repo. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
@@ -53953,8 +53985,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lilykos/fishbone-api-usage.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lilykos/fishbone-api-usage/1.0.1"
       },
       "description": "OpenRouter and DeepSeek side by side in Orca's sidebar: what's left on each account and how long it lasts. Spend history, models and keys for OpenRouter; DeepSeek's spend is worked out from its balance. Read-only; keys stay in Orca's encrypted secret store.",
       "categories": [
@@ -55749,8 +55781,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.12"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.12"
       },
       "description": "Coordinate GitHub issues, coding agents, and pull requests in Orca workspaces.",
       "categories": [
@@ -65904,7 +65936,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.2.1"
+        "ref": "v0.3.1"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -65913,6 +65945,132 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "16ed9bbb217e9d53dfc275ee522fd4de404316eb",
+          "contentHash": "4bc9df8193acc57a098a8091c25a9bd9f0c57c8288b3a2889fa22b3413a67cf4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Dorca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dorca"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Focus Pipeline Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Create Relay Contract (.relay.md)"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Implement Phase"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Read-Only Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Convert Counterexample & Fix"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Accept Relay Contract"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Relay Contract",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Relay: Idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md"
+          ],
+          "editorFileTypes": [
+            "md"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
+              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
+              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
+              "alt": "Dorca icon",
+              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/nurollinsiii.dorca/30a44af83954fa72.png",
+                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
+                "sha256": "30a44af83954fa7290732435a4444a72b03c7ad6967b4b437e54480f83f8b9ce",
+                "width": 1372,
+                "height": 1228
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/885ecc071ea53419.png",
+                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
+                "sha256": "885ecc071ea53419c553ba1bc650ea197fb798433f5f0cde6d3a46a6b28dda9f",
+                "width": 1372,
+                "height": 980
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nurollinsiii/dorca",
+          "updatedAt": "2026-12-04T11:00:17-06:00"
+        },
         {
           "version": "0.2.1",
           "commit": "daf47b51eb84182c34209d1537b0b60e056be7cb",

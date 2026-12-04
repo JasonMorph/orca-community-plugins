@@ -2406,6 +2406,13 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "ghoulghoulgo/orca-openclaw-chat": {
+      "state": "listed",
+      "ref": "v0.2.14",
+      "plugins": [
+        "ghoulghoulgo.openclaw-chat"
+      ]
+    },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
       "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.3",
@@ -2895,7 +2902,7 @@
     },
     "ianwelerson/strukt": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/ianwelerson/strukt/strukt-dashboards/0.1.4",
       "plugins": [
         "ianwelerson.strukt-dashboards",
         "ianwelerson.strukt-editor"
@@ -3264,9 +3271,15 @@
       "plugins": [
         "jonah-chan.gitee"
       ],
-      "notes": [
-        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
-      ]
+      "update": {
+        "ref": "v0.2.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "jondmarien/orca-discord-presence": {
       "state": "listed",
@@ -3697,7 +3710,7 @@
     },
     "lilykos/fishbone-api-usage": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "refs/tags/lilykos/fishbone-api-usage/1.0.1",
       "plugins": [
         "lilykos.fishbone-api-usage"
       ]
@@ -3868,7 +3881,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.12",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.12",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -4643,19 +4656,10 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "v0.3.1",
       "plugins": [
         "nurollinsiii.dorca"
-      ],
-      "update": {
-        "ref": "v0.3.1",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "oah8-leh/oah": {
       "state": "rejected",
