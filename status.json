@@ -1253,7 +1253,7 @@
     },
     "crow-rojas/treile": {
       "state": "rejected",
-      "ref": "v0.2.2",
+      "ref": "v0.2.3",
       "reasons": [],
       "plugins": [
         {
@@ -1731,13 +1731,10 @@
       ]
     },
     "ebbop/orca-italiano": {
-      "state": "rejected",
-      "ref": "v1.4.287",
-      "reasons": [
-        {
-          "category": "validation",
-          "detail": "contributes.languagePacks \"it\" (locales/it.json): translation at sourceControl.branchPicker.agentWorking exceeds 116 characters (4x its English text, at least 64)"
-        }
+      "state": "listed",
+      "ref": "v1.4.290",
+      "plugins": [
+        "ebbop.italiano"
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -1811,7 +1808,16 @@
       "ref": "v0.1.0",
       "plugins": [
         "elonzh.fafa"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.0",
+        "reasons": [
+          {
+            "category": "version-locked",
+            "detail": "tag v0.1.0 moved: version 0.1.0 was first listed at commit b42036e11bfee2be3da68be196ff105113c9d644 and stays that release; publish a new version instead"
+          }
+        ]
+      }
     },
     "emamalet/orca-git-log-panel": {
       "state": "listed",
@@ -2888,17 +2894,22 @@
       ]
     },
     "ianwelerson/strukt": {
-      "state": "rejected",
-      "ref": "v1.0.0",
-      "reasons": [],
+      "state": "listed",
+      "ref": "v0.1.0",
       "plugins": [
+        "ianwelerson.strukt-editor"
+      ],
+      "notes": [
+        "strukt-editor: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ],
+      "rejected": [
         {
           "path": "plugins/orca/strukt",
           "id": "strukt",
           "reasons": [
             {
-              "category": "validation",
-              "detail": "version \"0.2.0-alpha.2\" is a prerelease or not x.y.z; the directory lists stable releases only, so publish it as e.g. \"0.2.0\""
+              "category": "under-review",
+              "detail": "code, size"
             }
           ]
         },
@@ -2907,18 +2918,8 @@
           "id": "strukt-dashboards",
           "reasons": [
             {
-              "category": "validation",
-              "detail": "version \"0.1.4-alpha.2\" is a prerelease or not x.y.z; the directory lists stable releases only, so publish it as e.g. \"0.1.4\""
-            }
-          ]
-        },
-        {
-          "path": "plugins/orca/editor",
-          "id": "strukt-editor",
-          "reasons": [
-            {
-              "category": "validation",
-              "detail": "version \"0.1.2-alpha.1\" is a prerelease or not x.y.z; the directory lists stable releases only, so publish it as e.g. \"0.1.2\""
+              "category": "under-review",
+              "detail": "code, size"
             }
           ]
         }
@@ -3875,7 +3876,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.11",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.11",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -4653,7 +4654,16 @@
       "ref": "v0.2.1",
       "plugins": [
         "nurollinsiii.dorca"
-      ]
+      ],
+      "update": {
+        "ref": "v0.3.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "oah8-leh/oah": {
       "state": "rejected",

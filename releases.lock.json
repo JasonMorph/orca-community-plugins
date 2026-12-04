@@ -3143,6 +3143,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-02T17:21:29.550Z"
   },
+  "ebbop.italiano@1.4.290": {
+    "commit": "95b5ce2fdb486aac86d83b8e26bb1ccd38a126b6",
+    "contentHash": "5bdbc5cf29b2398052d16633675b413e89c4602607472f4791d90ecd97a3fb96",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-04T16:42:37.049Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -4870,6 +4876,12 @@
     "contentHash": "c16603680294e8be240ecbef65d68d127234084c28bab7cec136b88fb7cc7660",
     "repoId": 1474503423,
     "firstSeen": "2026-11-27T19:43:17.324Z"
+  },
+  "ianwelerson.strukt-editor@0.1.2": {
+    "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
+    "contentHash": "fa37bb590e4e799eeeac53ec3206efedf14d6d1a0f3b211519aca34adf8c9e15",
+    "repoId": 1471910480,
+    "firstSeen": "2026-12-04T16:42:37.049Z"
   },
   "ias0nas.seaqull@0.1.0": {
     "commit": "23caa20befceb38346f6141c68fa8cbf5ef7c1c9",

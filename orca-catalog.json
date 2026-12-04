@@ -25906,6 +25906,54 @@
       ]
     },
     {
+      "id": "ebbop.italiano",
+      "ownerId": 205441686,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Ebbop/orca-italiano.git",
+        "ref": "v1.4.290"
+      },
+      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 24.208 testi su 24.212 (99.9%), allineato a Orca 1.4.290. Pacchetto della community, non ufficiale.",
+      "categories": [
+        "language-packs"
+      ],
+      "releases": [
+        {
+          "version": "1.4.290",
+          "commit": "95b5ce2fdb486aac86d83b8e26bb1ccd38a126b6",
+          "contentHash": "5bdbc5cf29b2398052d16633675b413e89c4602607472f4791d90ecd97a3fb96",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
+              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
+              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
+              "width": 3200,
+              "height": 2000
+            },
+            "icon": {
+              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
+              "alt": "Italiano icon",
+              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Ebbop/orca-italiano",
+          "updatedAt": "2026-12-04T17:03:55+01:00"
+        }
+      ]
+    },
+    {
       "id": "ebrgr.backlog-md",
       "ownerId": 28059587,
       "source": {
@@ -41527,6 +41575,87 @@
       ]
     },
     {
+      "id": "ianwelerson.strukt-editor",
+      "ownerId": 20309515,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ianwelerson/strukt.git",
+        "ref": "v0.1.0",
+        "path": "plugins/orca/editor"
+      },
+      "description": "Full VS Code for the workspace you’re in, one shortcut away. ⌘⌥E opens it in an Orca tab beside your agents, in Orca’s theme, with extensions from Open VSX. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
+      "categories": [
+        "panels",
+        "commands",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
+          "contentHash": "fa37bb590e4e799eeeac53ec3206efedf14d6d1a0f3b211519aca34adf8c9e15",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Strukt Editor",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "VS Code"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Open this workspace in VS Code"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Stop every VS Code server"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+E",
+              "detail": "strukt.editor.open"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "VS Code"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ianwelerson.strukt-editor/72d4680bef88ce80.png",
+              "alt": "Strukt Editor for Orca: VS Code in an Orca tab.",
+              "sha256": "72d4680bef88ce80468a35beb12ef67e8b8432f7332a7d892136a6d64acf36de",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ianwelerson.strukt-editor/d606974e010e5ca1.png",
+              "alt": "Strukt Editor icon",
+              "sha256": "d606974e010e5ca112993e5b25ca8b61c816a2b21fd56b2d682a7c7e96a5c0fb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ianwelerson.strukt-editor/b1fb0add04d6d087.png",
+                "alt": "VS Code on an Orca workspace, with a TypeScript file and the repo’s Strukt workflow side by side.",
+                "sha256": "b1fb0add04d6d0870a6c36a1e350fdc8c193bf649526e61bfd05087557521c2a",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ianwelerson/strukt",
+          "updatedAt": "2026-12-04T10:27:04-06:00"
+        }
+      ]
+    },
+    {
       "id": "ias0nas.seaqull",
       "ownerId": 9936844,
       "source": {
@@ -55448,8 +55577,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.11"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.11"
       },
       "description": "Coordinate GitHub issues, coding agents, and pull requests in Orca workspaces.",
       "categories": [

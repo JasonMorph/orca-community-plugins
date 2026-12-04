@@ -1095,13 +1095,18 @@
       "stats": null
     },
     {
+      "id": "ebbop.italiano",
+      "stars": 1,
+      "stats": null
+    },
+    {
       "id": "ebrgr.backlog-md",
       "stars": 1,
       "stats": null
     },
     {
       "id": "eddiejaoude.oss-health",
-      "stars": 3,
+      "stars": 4,
       "stats": null
     },
     {
@@ -1136,7 +1141,7 @@
     },
     {
       "id": "elonzh.fafa",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
@@ -1662,6 +1667,11 @@
     },
     {
       "id": "iamfaist.source-control",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "ianwelerson.strukt-editor",
       "stars": 0,
       "stats": null
     },
@@ -2395,7 +2405,7 @@
     },
     {
       "id": "ngoclinh93qt.bot-metrics",
-      "stars": 2,
+      "stars": 3,
       "stats": null
     },
     {
@@ -2455,7 +2465,7 @@
     },
     {
       "id": "nurollinsiii.dorca",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
