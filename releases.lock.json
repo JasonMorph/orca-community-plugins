@@ -4553,6 +4553,12 @@
     "repoId": 1471693154,
     "firstSeen": "2026-12-02T13:23:32.855Z"
   },
+  "hanyscz.deepseek-credit@0.1.2": {
+    "commit": "bf228b00bd87ab0f441849e1b8219b93a99ec20d",
+    "contentHash": "ff15ca39cfd3b7e849bd002477b36c85db064d36e84cb9c8c2370c9d3cac1626",
+    "repoId": 1471693154,
+    "firstSeen": "2026-12-04T11:18:03.707Z"
+  },
   "harsh97.agent-awake-display-off@1.1.0": {
     "commit": "40ff8d4cb869bbc1a60128144898f5ce9823c59c",
     "contentHash": "df5582506b95aa965ca25c71b674e2ca768c81a45cc26e1123544347f60976d3",

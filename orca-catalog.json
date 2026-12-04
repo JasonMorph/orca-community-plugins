@@ -108,8 +108,8 @@
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/0xskars/todo-kanso.git",
-        "ref": "v0.2.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/0xskars/todo-kanso/0.2.2"
       },
       "description": "To-do list and kanban board for Orca, with projects, labels, priorities, markdown notes and tasks you can hand to your coding agents.",
       "categories": [
@@ -1605,8 +1605,8 @@
       "ownerId": 11632382,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Acture/bot-context-sync.git",
-        "ref": "v0.0.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/acture/bot-context-sync/0.0.3"
       },
       "description": "Keeps a shared Git repository of bot context in sync across your computers, mounts each bot's role folder, marks every bot folder with the device it runs on, and offers a small MCP server for reading and writing that context.",
       "categories": [
@@ -3970,8 +3970,8 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
-        "ref": "v1.4.288"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.288"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
@@ -7155,8 +7155,8 @@
       "ownerId": 45086632,
       "source": {
         "kind": "git",
-        "url": "https://github.com/apple-ouyang/orca-office-preview.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/apple-ouyang/orca-office-preview/1.0.1"
       },
       "description": "Preview Word (.docx, .docm), Excel (.xlsx, .xlsm), and PowerPoint (.pptx, .pptm) files offline inside Orca editor tabs.",
       "categories": [],
@@ -14284,8 +14284,8 @@
       "ownerId": 6385430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/chiduk/orca-canvas.git",
-        "ref": "v1.0.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/chiduk/orca-canvas/1.0.2"
       },
       "description": "See your projects as avatars on a free-form canvas: drag, group, and watch what each agent is doing.",
       "categories": [
@@ -18935,8 +18935,8 @@
       "ownerId": 99160430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/csic21/finpulse.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/csic21/finpulse/0.3.0"
       },
       "description": "多市场实时金融行情插件：支持 A 股、港股、美股、全球大盘指数及黄金原油，提供底部状态栏实时盯盘、自选管理与 K 线技术指标分析（MA / MACD / KDJ）。",
       "categories": [
@@ -21282,8 +21282,8 @@
       "ownerId": 13068594,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dennib/finline.git",
-        "ref": "v0.5.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dennib/finline/0.5.1"
       },
       "description": "Git graph for the active worktree: branches, tags and remotes in colored lanes, commit details, and git actions from a right-click.",
       "categories": [
@@ -22863,8 +22863,8 @@
       "ownerId": 41058561,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dohaidang/orca-theme-plugin.git",
-        "ref": "v1.9.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dohaidang/orca-theme-plugin/1.9.2"
       },
       "description": "23 animated ASCII wallpapers (18 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
       "categories": [
@@ -23725,8 +23725,8 @@
       "ownerId": 20341123,
       "source": {
         "kind": "git",
-        "url": "https://github.com/dong4j/orca-makefile.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dong4j/orca-makefile/0.1.1"
       },
       "description": "浏览本机 Orca 项目中的 Makefile，在专用 Orca 终端运行目标。",
       "categories": [
@@ -28907,8 +28907,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
-        "ref": "v0.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.2"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -32766,8 +32766,8 @@
       "ownerId": 9928476,
       "source": {
         "kind": "git",
-        "url": "https://github.com/fernando24164/orca-clippy-companion.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/fernando24164/orca-clippy-companion/0.1.0"
       },
       "description": "A helpful paperclip companion docked in the bottom right of the sidebar, with classic bounce-and-blink animations and a steady stream of reasons Windows and Azure are the best solution for everything.",
       "categories": [
@@ -33274,8 +33274,8 @@
       "ownerId": 91384193,
       "source": {
         "kind": "git",
-        "url": "https://github.com/funnysomething/IdleOrca.git",
-        "ref": "v1.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/funnysomething/idleorca/1.1.0"
       },
       "description": "Dive for shells and grow a tide pool in an Orca tab.",
       "categories": [],
@@ -34448,8 +34448,8 @@
       "ownerId": 362186617,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ghxxaqtv/agy-dart-monitor.git",
-        "ref": "v0.4.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.3"
       },
       "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, estimated token cost, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
       "categories": [
@@ -38253,14 +38253,54 @@
       "ownerId": 20701109,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.1"
+        "url": "https://github.com/hanyscz/orca-deepseek-credit.git",
+        "ref": "v0.1.2"
       },
-      "description": "Shows your remaining DeepSeek credit in Orca's status bar. Czech and English. Only sends a balance request to api.deepseek.com.",
+      "description": "Deprecated: Orca 1.4.290+ shows DeepSeek credit itself (Settings → Accounts → DeepSeek API). No further updates.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "bf228b00bd87ab0f441849e1b8219b93a99ec20d",
+          "contentHash": "ff15ca39cfd3b7e849bd002477b36c85db064d36e84cb9c8c2370c9d3cac1626",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "DeepSeek Credit",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "DeepSeek Credit: Refresh credit"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "DeepSeek"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hanyscz.deepseek-credit/5e476c853d251230.png",
+              "alt": "DeepSeek Credit for Orca: remaining DeepSeek credit in the status bar, by Hanys",
+              "sha256": "5e476c853d2512300a888ec9cbe9082f4a3aceee4fcffb891a219f7b06ffd852",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hanyscz.deepseek-credit/feb83e233e5cf710.png",
+              "alt": "DeepSeek Credit icon",
+              "sha256": "feb83e233e5cf710c84505f41971065dd69364d6c56c99c94b2cd695857bc38c",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hanyscz/orca-deepseek-credit",
+          "updatedAt": "2026-12-04T12:08:17+01:00"
+        },
         {
           "version": "0.1.1",
           "commit": "015f41d54c9f8899d545a7f18527b32f0e67cb1f",
@@ -42859,8 +42899,8 @@
       "ownerId": 11923105,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ivanmunozruiz/orca-claude-autoswitch.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ivanmunozruiz/orca-claude-autoswitch/0.4.0"
       },
       "description": "Switches Orca to another Claude account you added in Orca when the active one nears its 5-hour or weekly limit. It never reads or stores tokens: Orca signs in and switches.",
       "categories": [
@@ -45154,8 +45194,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/JimLiu/open-artifact-orca.git",
-        "ref": "v0.21.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jimliu/open-artifact-orca/0.21.2"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
@@ -47695,8 +47735,8 @@
       "ownerId": 156231319,
       "source": {
         "kind": "git",
-        "url": "https://github.com/KaichenQu/orca-multica.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/kaichenqu/orca-multica/0.2.1"
       },
       "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in English and Simplified Chinese, following Orca's language. Not affiliated with Multica.",
       "categories": [
@@ -51021,8 +51061,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lazy9sascha/p-999k.git",
-        "ref": "v0.3.10",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.10",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -52449,8 +52489,8 @@
       "ownerId": 42560742,
       "source": {
         "kind": "git",
-        "url": "https://github.com/li363920783/orca-tok-speed.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/li363920783/orca-tok-speed/0.1.0"
       },
       "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s）。数据来自本机 magpie 网关：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s for every model request in the Orca panel and status bar, read from the local magpie gateway.",
       "categories": [
@@ -55615,8 +55655,8 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/matteoeusebi/orca-italiano.git",
-        "ref": "v1.4.290"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.290"
       },
       "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.290. Pacchetto della community, non ufficiale.",
       "categories": [
@@ -57210,8 +57250,8 @@
       "ownerId": 8869584,
       "source": {
         "kind": "git",
-        "url": "https://github.com/meteorpark/looknmedam.git",
-        "ref": "v0.8.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/meteorpark/looknmedam/0.8.2"
       },
       "description": "See which agent sessions across all Orca workspaces need your approval or just finished, as character chips in the sidebar and a status bar summary. Click or press a shortcut to jump to that terminal. English, Korean, Chinese and Japanese.",
       "categories": [
@@ -57701,8 +57741,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.69.2",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.69.2",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -58895,8 +58935,8 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.5.0"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
@@ -59090,8 +59130,8 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/moilolon/orca-sfcc-tools.git",
-        "ref": "v0.4.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/moilolon/orca-sfcc-tools/0.4.4"
       },
       "description": "Salesforce Commerce Cloud work in Orca: cartridge upload, sandbox status, the new errors of each log and a debugger, over the official b2c CLI. An editor for ISML and scripts that completes and explains as you type, and a list of what would fail: missing attributes, templates and keys, and refused r",
       "categories": [
@@ -69317,8 +69357,8 @@
       "ownerId": 879675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/plozmun/orca-redmine.git",
-        "ref": "v0.3.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/plozmun/orca-redmine/0.3.3"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
       "categories": [
@@ -72436,8 +72476,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v1.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/1.1.2"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -83056,8 +83096,8 @@
       "ownerId": 25130004,
       "source": {
         "kind": "git",
-        "url": "https://github.com/sim0nj/orca-gemini-quota.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sim0nj/orca-gemini-quota/0.1.0"
       },
       "description": "Live Antigravity Gemini 5-hour and weekly quota in Orca's status bar, powered by agy usage.",
       "categories": [
@@ -84061,8 +84101,8 @@
       "ownerId": 3414577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/slg1119/orca-rabbitmq-visualizer.git",
-        "ref": "v1.0.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.0.2"
       },
       "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
       "categories": [
@@ -90275,8 +90315,8 @@
       "ownerId": 59360883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/TornadoDai/orca-bot-office.git",
-        "ref": "v0.17.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/tornadodai/orca-bot-office/0.17.2"
       },
       "description": "2.5D illustrated office tower + built-in Bot Talent Market (24 official templates, 1-click sanitized bundle sharing, upvotes & native hire), interactive decision replies, and SVG team analytics dashboard.",
       "categories": [
@@ -92210,8 +92250,8 @@
       "ownerId": 310323370,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Valaciel/orca-plugins.git",
-        "ref": "v1.2.8",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.8",
         "path": "plugins/doc-stats"
       },
       "description": "Displays prose word counts and code line counts in the bottom-right status bar with a structured Document & Code Stats panel.",
@@ -96091,8 +96131,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/wilsonliu123/orca-token-used.git",
-        "ref": "v0.2.12"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.12"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [
@@ -100701,8 +100741,8 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
-        "ref": "v0.1.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.5"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
@@ -101779,8 +101819,8 @@
       "ownerId": 36582414,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Zeiion/orca-pigeon.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zeiion/orca-pigeon/0.1.1"
       },
       "description": "An HTTP inbox for agent mail, team chat and local communication over a LAN. Connect an A2A client to send tasks to Orca and read replies. 内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录保存在自己的设备上。",
       "categories": [
