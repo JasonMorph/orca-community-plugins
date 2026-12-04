@@ -32794,6 +32794,62 @@
       ]
     },
     {
+      "id": "fernando24164.vault-secrets",
+      "ownerId": 9928476,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/fernando24164/vault-secrets.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Secret management: an encrypted vault, private 24-hour hand-offs to agents, and opt-in env injection into agent launches.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "29514341a03e5aab66d16996944c0b1cc00352d0",
+          "contentHash": "19df048c7bfcd6978756e5a796ed1a2129d7ac0ab328a2e1590930e84411667d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Vault Secrets",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Secrets"
+            },
+            {
+              "kind": "commands",
+              "name": "Secrets: Show vault status"
+            },
+            {
+              "kind": "commands",
+              "name": "Secrets: Clean up expired hand-offs"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "secrets"
+            }
+          ],
+          "capabilities": [
+            "secrets:own",
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/fernando24164/vault-secrets",
+          "updatedAt": "2026-12-04T13:12:52+01:00"
+        }
+      ]
+    },
+    {
       "id": "fladioarmandika.project-prs",
       "ownerId": 12187126,
       "source": {
@@ -74754,14 +74810,56 @@
       "ownerId": 24721832,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rr235/orca-task-launcher/0.2.2"
+        "url": "https://github.com/rr235/orca-task-launcher.git",
+        "ref": "v0.3.0"
       },
       "description": "Run the GitHub issues from your projects using custom prompts. Start any open issue in its own branch and worktree with your default agent, right from a side panel that shows your board fields, filters and running agents.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "ee6b2bdb5d04d5d0cd6b4d82cd72633724bf17f2",
+          "contentHash": "441251f6bd135fa8b38763bb9be9296602369595b78242f4d8697b45a3921d5e",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Task Launcher",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Task Launcher"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rr235.task-launcher/924b22fddfdb4972.png",
+              "alt": "Task Launcher: the Orca side panel in a dark and a light theme, with a prompt template and open GitHub issues",
+              "sha256": "924b22fddfdb49725a0d37bdf9040277f02a481277fa64ead0baab6b5300aa1a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rr235.task-launcher/a789119ef2ed3cd5.png",
+              "alt": "Task Launcher icon",
+              "sha256": "a789119ef2ed3cd5d21bd707356629a44ff0a13db4ad158d85715ede23132352",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rr235/orca-task-launcher",
+          "updatedAt": "2026-12-04T12:38:29+01:00"
+        },
         {
           "version": "0.2.2",
           "commit": "083c02b9fd71ad7db7fa8687aba4fed9026b7d35",
@@ -74925,47 +75023,6 @@
           "license": "MIT",
           "repository": "https://github.com/rr235/orca-task-launcher",
           "updatedAt": "2026-11-08T12:15:45+01:00"
-        },
-        {
-          "version": "0.1.1",
-          "commit": "3a6d1c86b70fc986540594b9b0265ef2d88ac4a0",
-          "contentHash": "9fa8725c5aea3b4a2add27fed8f37f640ca636930b927dfa707c7118f0834965",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Task Launcher",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Task Launcher"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rr235.task-launcher/2ca4879a5d1ce446.png",
-              "alt": "Task Launcher: the Orca side panel in a dark and a light theme, with a prompt template and open GitHub issues",
-              "sha256": "2ca4879a5d1ce44647cd7b63b0580bdefc457505443da0114884087ac2dc25f9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rr235.task-launcher/a789119ef2ed3cd5.png",
-              "alt": "Task Launcher icon",
-              "sha256": "a789119ef2ed3cd5d21bd707356629a44ff0a13db4ad158d85715ede23132352",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rr235/orca-task-launcher",
-          "updatedAt": "2026-11-08T10:33:07+01:00"
         }
       ]
     },

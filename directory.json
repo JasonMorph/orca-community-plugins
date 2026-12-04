@@ -696,7 +696,7 @@
     },
     {
       "id": "cattfan.enhance-prompt",
-      "stars": 10,
+      "stars": null,
       "stats": null
     },
     {
@@ -1302,6 +1302,11 @@
     },
     {
       "id": "fernando24164.clippy-companion",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "fernando24164.vault-secrets",
       "stars": 0,
       "stats": null
     },
@@ -2741,7 +2746,7 @@
     },
     {
       "id": "rr235.task-launcher",
-      "stars": null,
+      "stars": 4,
       "stats": null
     },
     {

@@ -477,11 +477,18 @@
     },
     "aorz/bot-market": {
       "state": "rejected",
-      "ref": null,
-      "reasons": [
+      "ref": "v1.0.0",
+      "reasons": [],
+      "plugins": [
         {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
+          "path": "bot-market",
+          "id": "bot-market",
+          "reasons": [
+            {
+              "category": "licence",
+              "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+            }
+          ]
         }
       ]
     },
@@ -961,7 +968,16 @@
       "ref": "refs/tags/cattfan/orca-enhance-prompt/2.8.1",
       "plugins": [
         "cattfan.enhance-prompt"
-      ]
+      ],
+      "update": {
+        "ref": "v2.9.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code, content, size"
+          }
+        ]
+      }
     },
     "ccmax-ai/quota-monitor": {
       "state": "listed",
@@ -1417,7 +1433,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.14",
+      "ref": "v1.3.16",
       "reasons": [
         {
           "category": "under-review",
@@ -2192,6 +2208,13 @@
       "ref": "refs/tags/fernando24164/orca-clippy-companion/0.1.0",
       "plugins": [
         "fernando24164.clippy-companion"
+      ]
+    },
+    "fernando24164/vault-secrets": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "fernando24164.vault-secrets"
       ]
     },
     "fladioarmandika/orca-gh-plugin": {
@@ -5199,19 +5222,10 @@
     },
     "rr235/orca-task-launcher": {
       "state": "listed",
-      "ref": "refs/tags/rr235/orca-task-launcher/0.2.2",
+      "ref": "v0.3.0",
       "plugins": [
         "rr235.task-launcher"
-      ],
-      "update": {
-        "ref": "v0.3.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "rsedano/spotify-cd": {
       "state": "listed",

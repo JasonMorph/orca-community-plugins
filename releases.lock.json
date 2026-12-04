@@ -3809,6 +3809,12 @@
     "repoId": 1483379500,
     "firstSeen": "2026-12-04T11:02:34.355Z"
   },
+  "fernando24164.vault-secrets@0.1.0": {
+    "commit": "29514341a03e5aab66d16996944c0b1cc00352d0",
+    "contentHash": "19df048c7bfcd6978756e5a796ed1a2129d7ac0ab328a2e1590930e84411667d",
+    "repoId": 1483458605,
+    "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
   "fladioarmandika.project-prs@0.2.0": {
     "commit": "3a0ca9c726b9c79cb09d9b1261f612c4ff2a21a1",
     "contentHash": "2421c542ffe0c966e3ead9c2d6a8abd98218a44247b3b8dad52b4b7e9ffaba85",
@@ -8920,6 +8926,12 @@
     "contentHash": "cb01acdac6e6c9dd7c7e056b1fc5958aee711e82831ad80e40525de773f8c588",
     "repoId": 1449838805,
     "firstSeen": "2026-11-23T11:15:16.323Z"
+  },
+  "rr235.task-launcher@0.3.0": {
+    "commit": "ee6b2bdb5d04d5d0cd6b4d82cd72633724bf17f2",
+    "contentHash": "441251f6bd135fa8b38763bb9be9296602369595b78242f4d8697b45a3921d5e",
+    "repoId": 1449838805,
+    "firstSeen": "2026-12-04T12:23:01.782Z"
   },
   "rsedano.spotify-cd@1.0.0": {
     "commit": "8017d9f4531acb38ae89a0cf0d157c44641da493",
