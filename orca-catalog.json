@@ -33966,6 +33966,78 @@
       ]
     },
     {
+      "id": "frankgraave.sentry",
+      "ownerId": 9481723,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/frankgraave/orca-sentry.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Unofficial plugin, not affiliated with or endorsed by Sentry. Brings Sentry issues into Orca: triage them in a panel, fix them in a worktree, and resolve them when the branch is merged.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "8ad4b217be7e8d980139303db25b6b1553b8f082",
+          "contentHash": "144f70d22e724e16cda434e0635e5f7911702a5466f41fbd62cd91537e95a449",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Sentry for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Sentry"
+            },
+            {
+              "kind": "commands",
+              "name": "Sentry: Show panel"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "–"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "sentry-for-orca",
+              "detail": "npx -y @frankgraave/sentry-for-orca-mcp@0.1.1"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:launch",
+            "storage:own",
+            "secrets:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/frankgraave.sentry/061d18425f3fbb3f.png",
+              "alt": "Sentry for Orca icon",
+              "sha256": "061d18425f3fbb3fb73040c87c687431c2731eae85c9b7c5d9f98e0f16d4a745",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/frankgraave/orca-sentry",
+          "updatedAt": "2026-12-04T20:29:49+01:00"
+        }
+      ]
+    },
+    {
       "id": "funnysomething.idleorca",
       "ownerId": 91384193,
       "source": {
@@ -46105,8 +46177,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/jimliu/open-artifact-orca/0.21.2"
+        "url": "https://github.com/JimLiu/open-artifact-orca.git",
+        "ref": "v0.22.0"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
@@ -46115,6 +46187,63 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.22.0",
+          "commit": "009476dd9fe627e5ad187b878d30822821c09aed",
+          "contentHash": "62a22e4e443abb312c4ff5f197e48eb113d72b081292537c9bbe3660839e100d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Open Artifact",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Open Artifact"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Show artifacts"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Ask idle agents to read their waiting messages"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "waiting"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "terminal:send",
+            "notifications:show",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/jimliu.open-artifact/ac337e03f1cd3807.png",
+              "alt": "Open Artifact icon",
+              "sha256": "ac337e03f1cd3807ca472e6d8d2f9be03397e8f4a88e198bae6afdc98725bd96",
+              "width": 1024,
+              "height": 1024
+            }
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/JimLiu/open-artifact-orca",
+          "updatedAt": "2026-12-04T19:19:09Z"
+        },
         {
           "version": "0.21.2",
           "commit": "56126d31ac211ebd2691b7c4253637011d8a9fa4",
@@ -55846,8 +55975,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.13"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.14"
       },
       "description": "Coordinate GitHub issues, coding agents, and pull requests in Orca workspaces.",
       "categories": [
@@ -55855,6 +55984,81 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.14",
+          "commit": "4dff79aac7d7119aeedcd2b2a109a202f1d719be",
+          "contentHash": "44c3fb45b6b276f408b27ffc8254f72f40b83b592c1d237d9c5f4b0403333099",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T14:31:34-05:00"
+        },
         {
           "version": "0.1.13",
           "commit": "665db7d4fa7ef66db4c89cbf44339092aa6a4c2c",
@@ -66076,8 +66280,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.4.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nurollinsiii/dorca/0.4.1"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -80613,8 +80817,8 @@
       "ownerId": 131901981,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Sergei-Popov/orca-api-spec-viewer.git",
-        "ref": "v0.1.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/sergei-popov/orca-api-spec-viewer/0.1.3"
       },
       "description": "Browse OpenAPI 3.x, Swagger 2.0, AsyncAPI 2/3, Arazzo and Overlay files in Orca's tabs: operations, schemas, code samples, search and problems. Opens openapi.yaml and *.openapi.json by itself. Independent; not affiliated with the OpenAPI Initiative, SmartBear or the AsyncAPI Initiative.",
       "categories": [],

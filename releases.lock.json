@@ -3911,6 +3911,12 @@
     "repoId": 1469988304,
     "firstSeen": "2026-11-24T11:42:53.172Z"
   },
+  "frankgraave.sentry@0.1.1": {
+    "commit": "8ad4b217be7e8d980139303db25b6b1553b8f082",
+    "contentHash": "144f70d22e724e16cda434e0635e5f7911702a5466f41fbd62cd91537e95a449",
+    "repoId": 1480876565,
+    "firstSeen": "2026-12-04T19:42:24.469Z"
+  },
   "funnysomething.idleorca@1.1.0": {
     "commit": "644c6f053ab709fea4ed74696d75becfc129e271",
     "contentHash": "17c8775ba9b85156d02b41f1545a40be59fc3d50d26df27967ad417683cb7dd0",
@@ -5435,6 +5441,12 @@
     "repoId": 1481481792,
     "firstSeen": "2026-12-03T22:45:16.241Z"
   },
+  "jimliu.open-artifact@0.22.0": {
+    "commit": "009476dd9fe627e5ad187b878d30822821c09aed",
+    "contentHash": "62a22e4e443abb312c4ff5f197e48eb113d72b081292537c9bbe3660839e100d",
+    "repoId": 1481481792,
+    "firstSeen": "2026-12-04T19:42:24.469Z"
+  },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",
@@ -6280,6 +6292,12 @@
     "contentHash": "16fb3255f8b388a2b9b2ea681c5a42f621c6da4289ec11228ea1dd97e0f80b53",
     "repoId": 1482667120,
     "firstSeen": "2026-12-04T18:43:30.481Z"
+  },
+  "lukkaz.autopilot@0.1.14": {
+    "commit": "4dff79aac7d7119aeedcd2b2a109a202f1d719be",
+    "contentHash": "44c3fb45b6b276f408b27ffc8254f72f40b83b592c1d237d9c5f4b0403333099",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-04T19:42:24.469Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
