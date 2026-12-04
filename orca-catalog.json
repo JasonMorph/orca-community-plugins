@@ -46177,8 +46177,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/JimLiu/open-artifact-orca.git",
-        "ref": "v0.22.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jimliu/open-artifact-orca/0.22.0"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
@@ -66280,8 +66280,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/nurollinsiii/dorca/0.4.1"
+        "url": "https://github.com/nurollinsiii/dorca.git",
+        "ref": "v0.4.3"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -66290,6 +66290,139 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.3",
+          "commit": "78b227816502a455f34d4ae466d9bca2ff263e79",
+          "contentHash": "6d86fdc27bed64a08560e1bb89a32c15e388924440465b34f5193c039e7bc0b3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Dorca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dorca"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Focus Pipeline Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Create Relay Contract (.relay.md)"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Implement Phase"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Read-Only Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Convert Counterexample & Fix"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Accept Relay Contract"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Relay Contract",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Relay: Idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md"
+          ],
+          "editorFileTypes": [
+            "md"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
+              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
+              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
+              "alt": "Dorca icon",
+              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/nurollinsiii.dorca/30a44af83954fa72.png",
+                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
+                "sha256": "30a44af83954fa7290732435a4444a72b03c7ad6967b4b437e54480f83f8b9ce",
+                "width": 1372,
+                "height": 1228
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/93c1823deec32eef.png",
+                "alt": "First of three planning questions with suggested answers, a recommendation, and a write-in option.",
+                "sha256": "93c1823deec32eef49af07fc5d8e2e1a9fd858739156dd84a8d9fcc99c5e3f92",
+                "width": 1675,
+                "height": 852
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/885ecc071ea53419.png",
+                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
+                "sha256": "885ecc071ea53419c553ba1bc650ea197fb798433f5f0cde6d3a46a6b28dda9f",
+                "width": 1372,
+                "height": 980
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nurollinsiii/dorca",
+          "updatedAt": "2026-12-04T14:06:48-06:00"
+        },
         {
           "version": "0.4.1",
           "commit": "0f090b65985db3ef2e08728585f49cc4fb2dab84",
@@ -66806,108 +66939,6 @@
           "license": "MIT",
           "repository": "https://github.com/nurollinsiii/dorca",
           "updatedAt": "2026-12-04T09:50:58-06:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",
-          "contentHash": "63c2bb284262ca7eda9911471ab012c161d7d1e252074f578f94ab5aec82042a",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Dorca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Dorca"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Focus Pipeline Panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Create Relay Contract (.relay.md)"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Run Implement Phase"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Run Read-Only Review"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Convert Counterexample & Fix"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Accept Relay Contract"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Dorca",
-              "detail": ".relay.md"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Dorca",
-              "detail": ".md"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Relay Contract",
-              "detail": ".relay.md"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Relay: Idle"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "agent:launch",
-            "terminal:read",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "md"
-          ],
-          "editorFileTypes": [
-            "md"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/nurollinsiii.dorca/aad1d573c9d4956f.png",
-              "alt": "Dorca icon",
-              "sha256": "aad1d573c9d4956f9f17256dc75a376d2cbc5d608bca30bafee7ab2f3a6b89ea",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/nurollinsiii/dorca",
-          "updatedAt": "2026-12-04T08:55:45-06:00"
         }
       ]
     },

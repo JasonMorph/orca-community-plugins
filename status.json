@@ -2292,7 +2292,16 @@
       "ref": "v0.1.1",
       "plugins": [
         "frankgraave.sentry"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.2",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size, update"
+          }
+        ]
+      }
     },
     "fullfran/orca-plugins": {
       "state": "rejected",
@@ -3233,7 +3242,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "v0.22.0",
+      "ref": "refs/tags/jimliu/open-artifact-orca/0.22.0",
       "plugins": [
         "jimliu.open-artifact"
       ]
@@ -3891,7 +3900,16 @@
       "ref": "v0.1.14",
       "plugins": [
         "lukkaz.autopilot"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.15",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "luxiangze/plasmid-viewer": {
       "state": "listed",
@@ -4659,7 +4677,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "refs/tags/nurollinsiii/dorca/0.4.1",
+      "ref": "v0.4.3",
       "plugins": [
         "nurollinsiii.dorca"
       ]
@@ -5337,7 +5355,7 @@
     },
     "salatmaster/orca-claude-account-manager": {
       "state": "rejected",
-      "ref": "v0.1.1",
+      "ref": "v0.1.2",
       "reasons": [
         {
           "category": "under-review",
