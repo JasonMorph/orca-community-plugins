@@ -9959,6 +9959,12 @@
     "repoId": 1483149209,
     "firstSeen": "2026-12-04T13:42:46.205Z"
   },
+  "slg1119.rabbitmq-visualizer@1.2.0": {
+    "commit": "c0066a575865c8931511d75f24904cd204a430bf",
+    "contentHash": "fcb846cebcc97bbdfe7c7bc04bc8791a954f97b8eb8c499a40006fc148acd9d6",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-04T14:43:26.232Z"
+  },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
     "contentHash": "d62f265adb4f8d18b7cba38cd48377e3b1f60a89040e3ef20fdf7d26323645ec",

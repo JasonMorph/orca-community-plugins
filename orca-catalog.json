@@ -84455,16 +84455,121 @@
       "ownerId": 3414577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.1.0"
+        "url": "https://github.com/slg1119/orca-rabbitmq-visualizer.git",
+        "ref": "v1.2.0"
       },
-      "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
+      "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin, live flow), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "c0066a575865c8931511d75f24904cd204a430bf",
+          "contentHash": "fcb846cebcc97bbdfe7c7bc04bc8791a954f97b8eb8c499a40006fc148acd9d6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "RabbitMQ Visualizer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "RabbitMQ"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Toggle panel"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Refresh now"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "RabbitMQ…"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "rabbitmq",
+              "detail": "http://127.0.0.1:15690/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/slg1119.rabbitmq-visualizer/8b48b90712d3702d.png",
+              "alt": "RabbitMQ Visualizer title with a rabbit icon, the status bar item (1.2k msgs, DLQ 24) and stacked panels of a demo shop broker.",
+              "sha256": "8b48b90712d3702d151da99660d3298b65a993f7eb43071ca35304fa3ad1a697",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/slg1119.rabbitmq-visualizer/766e611268380602.png",
+              "alt": "RabbitMQ Visualizer icon",
+              "sha256": "766e611268380602a383ca435ffc634df3ed79a681387d64684c4b5c068f499c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/1dd88003d2f9ab7c.png",
+                "alt": "Orca with the RabbitMQ panel overview (watched queues, totals), a trends card and the status bar item with its tooltip.",
+                "sha256": "1dd88003d2f9ab7c130ccd90c770a476af7d4500df3a79ca067efd528363b985",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/dcf802e3f724f44e.png",
+                "alt": "The Queues table of a demo shop broker in the light theme, next to the orders.created queue detail with rates, consumers and bindings.",
+                "sha256": "dcf802e3f724f44eeb30c8ad25a328a2830cbd2bf600d92facecff0c0c9bead1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/33d5fee632c28488.png",
+                "alt": "The Publish message form filled with headers, properties and a JSON payload, beside Get messages showing a pretty-printed JSON order.",
+                "sha256": "33d5fee632c2848874bfdc7112c952ca1cb10e9a41a3216b5cb865c3e8120c95",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/be0ff8ded83feb41.png",
+                "alt": "The routing tree from exchanges through bindings to queues, and dead-letter chains with one DLQ holding 24 messages.",
+                "sha256": "be0ff8ded83feb41b857921f0bc288f0e5de117f9a3b034d6c2c3f3b3a387e24",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/17ad315ee532ae46.png",
+                "alt": "Watched queues and an alert for 24 dead-lettered messages, the status bar item, and the orders.created.dlq detail with x-death headers and Redrive messages.",
+                "sha256": "17ad315ee532ae4664c87863f40cca97d5b44ea0c51be4126ec1640154f2d7fa",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/a53a38e16800176a.png",
+                "alt": "The list of rabbitmq MCP tools and an agent chat that lists queues, peeks at the DLQ and is refused a redrive because agent writes are off.",
+                "sha256": "a53a38e16800176aa40ec3a03b7ec6405f853ed3ed30188d40771b9c91e8b58b",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/slg1119/orca-rabbitmq-visualizer",
+          "updatedAt": "2026-12-04T23:43:23+09:00"
+        },
         {
           "version": "1.1.0",
           "commit": "2ac10aa89557896313be4de18ff8db46bd63ee21",

@@ -3706,11 +3706,11 @@
     },
     "lilykos/fishbone-api-usage": {
       "state": "rejected",
-      "ref": "v1.5.6",
+      "ref": null,
       "reasons": [
         {
-          "category": "identity-hold",
-          "detail": "moved from Lilykos/orca-openrouter-usage (lilykos.openrouter-usage) to Lilykos/fishbone-api-usage (lilykos.openrouter-usage); new versions paused until a maintainer confirms the move in identity-moves.json"
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
         }
       ]
     },
@@ -4237,7 +4237,7 @@
     },
     "minjae9010/weekly-project-budget": {
       "state": "rejected",
-      "ref": "v0.8.4",
+      "ref": "v0.8.7",
       "reasons": [
         {
           "category": "under-review",
@@ -4401,7 +4401,7 @@
         "mustafakylmz.git-workbench"
       ],
       "update": {
-        "ref": "v1.1.0",
+        "ref": "v1.2.0",
         "reasons": [
           {
             "category": "under-review",
@@ -5778,7 +5778,7 @@
     },
     "slg1119/orca-rabbitmq-visualizer": {
       "state": "listed",
-      "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.1.0",
+      "ref": "v1.2.0",
       "plugins": [
         "slg1119.rabbitmq-visualizer"
       ],
@@ -6459,7 +6459,7 @@
     },
     "victorfernande/orca-vase-generator": {
       "state": "rejected",
-      "ref": "v1.3.5",
+      "ref": "v1.4.1",
       "reasons": [
         {
           "category": "no-manifest",
@@ -6471,7 +6471,7 @@
         },
         {
           "category": "binary-files",
-          "detail": "bundles binary files (dist/orca_vase_generator-1.3.4-py3-none-any.whl, dist/orca_vase_generator-1.3.5-py3-none-any.whl)"
+          "detail": "bundles binary files (dist/orca_vase_generator-1.3.4-py3-none-any.whl, dist/orca_vase_generator-1.3.5-py3-none-any.whl, dist/orca_vase_generator-1.4.0-py3-none-any.whl, dist/orca_vase_generator-1.4.1-py3-none-any.whl)"
         },
         {
           "category": "licence",
