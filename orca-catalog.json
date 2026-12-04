@@ -19512,8 +19512,8 @@
       "ownerId": 241632995,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DastyX-T/antigravity-quotas.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dastyx-t/antigravity-quotas/1.0.1"
       },
       "description": "Safe, on-demand Antigravity 5-hour and weekly quota tracker (via official agy /usage) with customizable widgets and cross-agent session stats.",
       "categories": [
@@ -26006,8 +26006,8 @@
       "ownerId": 624760,
       "source": {
         "kind": "git",
-        "url": "https://github.com/eddiejaoude/orca-plugin-oss-health.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/eddiejaoude/orca-plugin-oss-health/0.2.0"
       },
       "description": "Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.",
       "categories": [
@@ -26720,6 +26720,111 @@
           "license": "MIT",
           "repository": "https://github.com/Ellebam/orca-context-meter",
           "updatedAt": "2026-11-09T14:14:47+01:00"
+        }
+      ]
+    },
+    {
+      "id": "elonzh.fafa",
+      "ownerId": 8749411,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/elonzh/orca-fafa.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Local-first Markdown publishing toolbox for WeChat Official Account drafts: preview, check, export, and push drafts directly from Orca.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "b42036e11bfee2be3da68be196ff105113c9d644",
+          "contentHash": "9e70e9d7cc9a21935415f572973fc853bc835f507ee760197c01ae87dbedab92",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "FaFa",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "FaFa"
+            },
+            {
+              "kind": "panels",
+              "name": "FaFa Preview"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Refresh Content Libraries"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Initialize Content Library in Active Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Open fafa.config.yaml"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Check Active Article"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Refresh WeChat Preview"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Preflight WeChat Draft"
+            },
+            {
+              "kind": "commands",
+              "name": "FaFa: Install Export Browser (Playwright Chromium)"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "FaFa"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/elonzh.fafa/08528802ea9371b1.png",
+              "alt": "FaFa Orca plugin showing Markdown article sidebar, WeChat 390px layout preview, and draft preflight confirmation",
+              "sha256": "08528802ea9371b1228067c81cb833267cc1649bda5f92620a803c046f91e9b1",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/elonzh.fafa/cf197bae73fb8e80.png",
+              "alt": "FaFa icon",
+              "sha256": "cf197bae73fb8e80acf104f00e130895d882e815810d0f407a23d2e6d5bf72da",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/elonzh/orca-fafa",
+          "updatedAt": "2026-12-05T00:06:27+08:00"
         }
       ]
     },
@@ -55339,6 +55444,60 @@
       ]
     },
     {
+      "id": "lukkaz.autopilot",
+      "ownerId": 5005962,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.11"
+      },
+      "description": "Coordinate GitHub issues, coding agents, and pull requests in Orca workspaces.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.11",
+          "commit": "31259be3e789febcee61526838d40033783e0b5a",
+          "contentHash": "196960d2076a61e0c3e4298528a05e26b36aa75adf0a902b6b9d8d39d1be4ce8",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T11:01:37-05:00"
+        }
+      ]
+    },
+    {
       "id": "luxiangze.plasmid-viewer",
       "ownerId": 48643189,
       "source": {
@@ -65404,8 +65563,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/nurollinsiii/dorca/0.2.0"
+        "url": "https://github.com/nurollinsiii/dorca.git",
+        "ref": "v0.2.1"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -65414,6 +65573,131 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "daf47b51eb84182c34209d1537b0b60e056be7cb",
+          "contentHash": "ed42f1e8964c6eed3e18659c75f7620ec54f8e4e6c0b9d9f90d656c23c128633",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Dorca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dorca"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Focus Pipeline Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Create Relay Contract (.relay.md)"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Implement Phase"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Read-Only Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Convert Counterexample & Fix"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Accept Relay Contract"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Relay Contract",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Relay: Idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md"
+          ],
+          "editorFileTypes": [
+            "md"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
+              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
+              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
+              "alt": "Dorca icon",
+              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/nurollinsiii.dorca/bd66fd3c767c3bc1.png",
+                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
+                "sha256": "bd66fd3c767c3bc140662fdb41de97fe5ec667b0a0ceda034474a4c3b923f35a",
+                "width": 1372,
+                "height": 1133
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/6c32aedab9a592ec.png",
+                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
+                "sha256": "6c32aedab9a592ecc65181aa54e0280e43f68fca5992d16182f52a6379da1154",
+                "width": 1372,
+                "height": 938
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nurollinsiii/dorca",
+          "updatedAt": "2026-12-04T09:50:58-06:00"
+        },
         {
           "version": "0.2.0",
           "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",

@@ -3221,6 +3221,12 @@
     "repoId": 1451358235,
     "firstSeen": "2026-11-09T14:15:49.138Z"
   },
+  "elonzh.fafa@0.1.0": {
+    "commit": "b42036e11bfee2be3da68be196ff105113c9d644",
+    "contentHash": "9e70e9d7cc9a21935415f572973fc853bc835f507ee760197c01ae87dbedab92",
+    "repoId": 1483714048,
+    "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -6221,6 +6227,12 @@
     "repoId": 1478705407,
     "firstSeen": "2026-12-01T02:51:39.986Z"
   },
+  "lukkaz.autopilot@0.1.11": {
+    "commit": "31259be3e789febcee61526838d40033783e0b5a",
+    "contentHash": "196960d2076a61e0c3e4298528a05e26b36aa75adf0a902b6b9d8d39d1be4ce8",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -7834,6 +7846,12 @@
     "contentHash": "63c2bb284262ca7eda9911471ab012c161d7d1e252074f578f94ab5aec82042a",
     "repoId": 1483639085,
     "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
+  "nurollinsiii.dorca@0.2.1": {
+    "commit": "daf47b51eb84182c34209d1537b0b60e056be7cb",
+    "contentHash": "ed42f1e8964c6eed3e18659c75f7620ec54f8e4e6c0b9d9f90d656c23c128633",
+    "repoId": 1483639085,
+    "firstSeen": "2026-12-04T16:19:58.825Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",

@@ -1253,7 +1253,7 @@
     },
     "crow-rojas/treile": {
       "state": "rejected",
-      "ref": "v0.2.1",
+      "ref": "v0.2.2",
       "reasons": [],
       "plugins": [
         {
@@ -1346,7 +1346,7 @@
     },
     "dastyx-t/antigravity-quotas": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "refs/tags/dastyx-t/antigravity-quotas/1.0.1",
       "plugins": [
         "dastyx-t.antigravity-quotas"
       ]
@@ -1749,7 +1749,7 @@
     },
     "eddiejaoude/orca-plugin-oss-health": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/eddiejaoude/orca-plugin-oss-health/0.2.0",
       "plugins": [
         "eddiejaoude.oss-health"
       ],
@@ -1804,6 +1804,13 @@
       "ref": "refs/tags/ellebam/orca-context-meter/0.1.0",
       "plugins": [
         "ellebam.context-meter"
+      ]
+    },
+    "elonzh/orca-fafa": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "elonzh.fafa"
       ]
     },
     "emamalet/orca-git-log-panel": {
@@ -3702,6 +3709,16 @@
         "lilykos.fishbone-api-usage"
       ]
     },
+    "lilykos/fishbone-design": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "identity-hold",
+          "detail": "moved from Lilykos/orca-design (lilykos.design-canvas) to Lilykos/fishbone-design (lilykos.orcanvas); new versions paused until a maintainer confirms the move in identity-moves.json"
+        }
+      ]
+    },
     "lilykos/fishbone-progress": {
       "state": "rejected",
       "ref": "v1.0.0",
@@ -3741,16 +3758,6 @@
           }
         ]
       }
-    },
-    "lilykos/orcanvas": {
-      "state": "rejected",
-      "ref": "v0.2.0",
-      "reasons": [
-        {
-          "category": "identity-hold",
-          "detail": "moved from Lilykos/orca-design (lilykos.design-canvas) to Lilykos/orcanvas (lilykos.orcanvas); new versions paused until a maintainer confirms the move in identity-moves.json"
-        }
-      ]
     },
     "lindoo67/drawio-plugin": {
       "state": "listed",
@@ -3864,6 +3871,17 @@
       "ref": "refs/tags/lukechu88/orca-weixin/1.0.0",
       "plugins": [
         "lukechu88.weixin-clawbot"
+      ]
+    },
+    "lukkaz/orcaautopilot": {
+      "state": "listed",
+      "ref": "v0.1.11",
+      "plugins": [
+        "lukkaz.autopilot"
+      ],
+      "notes": [
+        "src/project-inventory.ts: calls host method \"project.list\" from panels, which cannot call it (surfaces: worker)",
+        "src/project-inventory.ts: calls host method \"workspace.list\" from panels, which cannot call it (surfaces: worker)"
       ]
     },
     "luxiangze/plasmid-viewer": {
@@ -4632,7 +4650,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "refs/tags/nurollinsiii/dorca/0.2.0",
+      "ref": "v0.2.1",
       "plugins": [
         "nurollinsiii.dorca"
       ]

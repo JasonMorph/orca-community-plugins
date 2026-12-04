@@ -1148,6 +1148,12 @@
     "repository": "Ellebam/orca-context-meter",
     "firstSeen": "2026-11-09T14:15:49.138Z"
   },
+  "elonzh.fafa": {
+    "repoId": 1483714048,
+    "ownerId": 8749411,
+    "repository": "elonzh/orca-fafa",
+    "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
   "emamalet.git-log": {
     "repoId": 1444427278,
     "ownerId": 43491715,
@@ -2371,6 +2377,12 @@
     "ownerId": 189251820,
     "repository": "Lukechu88/orca-weixin",
     "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
+  "lukkaz.autopilot": {
+    "repoId": 1482667120,
+    "ownerId": 5005962,
+    "repository": "Lukkaz/OrcaAutopilot",
+    "firstSeen": "2026-12-04T16:19:58.825Z"
   },
   "luxiangze.plasmid-viewer": {
     "repoId": 1474437404,
