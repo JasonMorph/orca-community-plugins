@@ -3528,7 +3528,7 @@
     },
     "kvdecvlt/orca-russian-language": {
       "state": "listed",
-      "ref": "v1.4.0",
+      "ref": "refs/tags/kvdecvlt/orca-russian-language/1.4.0",
       "plugins": [
         "kvdecvlt.russian-language"
       ]
@@ -3870,7 +3870,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.19",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.19",
       "plugins": [
         "lukkaz.autopilot"
       ]
@@ -4641,7 +4641,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "v0.5.2",
+      "ref": "refs/tags/nurollinsiii/dorca/0.5.2",
       "plugins": [
         "nurollinsiii.dorca"
       ]

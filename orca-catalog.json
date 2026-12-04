@@ -51826,8 +51826,8 @@
       "ownerId": 92969018,
       "source": {
         "kind": "git",
-        "url": "https://github.com/kvdecvlt/orca-russian-language.git",
-        "ref": "v1.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/kvdecvlt/orca-russian-language/1.4.0"
       },
       "description": "Полная русская локализация интерфейса Orca.",
       "categories": [
@@ -56469,8 +56469,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.19"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.19"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -66921,8 +66921,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.5.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nurollinsiii/dorca/0.5.2"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
