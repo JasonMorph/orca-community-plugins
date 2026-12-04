@@ -2289,19 +2289,10 @@
     },
     "frankgraave/orca-sentry": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "v0.1.4",
       "plugins": [
         "frankgraave.sentry"
-      ],
-      "update": {
-        "ref": "v0.1.4",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "fullfran/orca-plugins": {
       "state": "rejected",
@@ -3897,7 +3888,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.17",
+      "ref": "v0.1.18",
       "plugins": [
         "lukkaz.autopilot"
       ]
@@ -4668,7 +4659,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "v0.4.5",
+      "ref": "v0.5.0",
       "plugins": [
         "nurollinsiii.dorca"
       ]

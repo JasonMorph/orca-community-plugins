@@ -33971,7 +33971,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/frankgraave/orca-sentry.git",
-        "ref": "v0.1.1"
+        "ref": "v0.1.4"
       },
       "description": "Unofficial plugin, not affiliated with or endorsed by Sentry. Brings Sentry issues into Orca: triage them in a panel, fix them in a worktree, and resolve them when the branch is merged.",
       "categories": [
@@ -33980,6 +33980,105 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "391e95ab78111c8f1edbb54c76f190ddd842f138",
+          "contentHash": "0283b735ce13d300166f6a7e4a981a5c87f70d774fcaa2ec725b02be5f31762b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Sentry for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Sentry"
+            },
+            {
+              "kind": "commands",
+              "name": "Sentry: Show panel"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "–"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "sentry-for-orca",
+              "detail": "npx -y @frankgraave/sentry-for-orca-mcp@0.1.4"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:launch",
+            "storage:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/frankgraave.sentry/c7ad1173e7f2682a.png",
+              "alt": "Sentry for Orca: the Sentry panel's Inbox beside the plugin's name and tagline",
+              "sha256": "c7ad1173e7f2682a20e73167cdfd1fc49d04db4e3958fac6cba3f877e1c949d2",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/frankgraave.sentry/061d18425f3fbb3f.png",
+              "alt": "Sentry for Orca icon",
+              "sha256": "061d18425f3fbb3fb73040c87c687431c2731eae85c9b7c5d9f98e0f16d4a745",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/frankgraave.sentry/f77152aa134549be.png",
+                "alt": "The Sentry panel's Inbox: new, regressed and escalating Sentry issues of the shown repo",
+                "sha256": "f77152aa134549be9094089e310dc88afb09f9c44094132c4491ce6707ffb8bb",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/frankgraave.sentry/5b4989e6e7013f88.png",
+                "alt": "The Issue screen: a regressed Sentry issue with its stats, actions, stack trace and source",
+                "sha256": "5b4989e6e7013f88362889651e20346479328206a25a9dd5ea3e5ceabcbe039d",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/frankgraave.sentry/1574d980057cce42.png",
+                "alt": "Fix in worktree: the worktree name, the agent and the prompt built from the Sentry issue",
+                "sha256": "1574d980057cce42b5ca3d25b07a302a9bbb17d774763609b6b5b79e523bfdda",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/frankgraave.sentry/8bd8141b64d1dfa2.png",
+                "alt": "An On-merge banner above the Inbox: two Sentry issues resolved in the next release, one skipped",
+                "sha256": "8bd8141b64d1dfa24993b2d7095e0ba9fef9449be536ffc8e9c86b5a898571d3",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/frankgraave.sentry/11e6a130af46e497.png",
+                "alt": "Settings → Repos: repos mapped to Sentry projects, each with its On-merge action",
+                "sha256": "11e6a130af46e4972e027dd17d7d125a54a68b8f339ee97c306120dd2930f907",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/frankgraave/orca-sentry",
+          "updatedAt": "2026-12-04T22:02:31+01:00"
+        },
         {
           "version": "0.1.1",
           "commit": "8ad4b217be7e8d980139303db25b6b1553b8f082",
@@ -55976,7 +56075,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.17"
+        "ref": "v0.1.18"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -55984,6 +56083,81 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.18",
+          "commit": "857c494edfb2f5b1beb83cd5c0b87f9f29ccae2b",
+          "contentHash": "b7f03d1115484176d440d3bc7f2e1097414cb62e4d1143c5454abb87b99fdd78",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T16:42:01-05:00"
+        },
         {
           "version": "0.1.17",
           "commit": "6cf3962839503d8c3d6955b2b2fae2ad230f00a0",
@@ -56283,45 +56457,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot",
           "updatedAt": "2026-12-04T13:36:49-05:00"
-        },
-        {
-          "version": "0.1.12",
-          "commit": "fb6aa73f111161a722f909ef9aa7fa2ed3e9f338",
-          "contentHash": "ac782f8a9cc81ddba9820b7d95e1584e4126b4faa8e29639fede4ebd1a9dd1fb",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
-          "updatedAt": "2026-12-04T11:43:39-05:00"
         }
       ]
     },
@@ -66392,7 +66527,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.4.5"
+        "ref": "v0.5.0"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -66401,6 +66536,139 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "631d9c75d2ec3ef1faacc3720763eb948cd748f8",
+          "contentHash": "448d4425e3c6e60c9b1b8a18d60264f4a8219c9b82535eba63ad04a0fa638893",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Dorca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dorca"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Focus Pipeline Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Create Relay Contract (.relay.md)"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Implement Phase"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Read-Only Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Convert Counterexample & Fix"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Accept Relay Contract"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Relay Contract",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Relay: Idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md"
+          ],
+          "editorFileTypes": [
+            "md"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
+              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
+              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
+              "alt": "Dorca icon",
+              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/nurollinsiii.dorca/30a44af83954fa72.png",
+                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
+                "sha256": "30a44af83954fa7290732435a4444a72b03c7ad6967b4b437e54480f83f8b9ce",
+                "width": 1372,
+                "height": 1228
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/93c1823deec32eef.png",
+                "alt": "First of three planning questions with suggested answers, a recommendation, and a write-in option.",
+                "sha256": "93c1823deec32eef49af07fc5d8e2e1a9fd858739156dd84a8d9fcc99c5e3f92",
+                "width": 1675,
+                "height": 852
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/885ecc071ea53419.png",
+                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
+                "sha256": "885ecc071ea53419c553ba1bc650ea197fb798433f5f0cde6d3a46a6b28dda9f",
+                "width": 1372,
+                "height": 980
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nurollinsiii/dorca",
+          "updatedAt": "2026-12-04T15:21:17-06:00"
+        },
         {
           "version": "0.4.5",
           "commit": "baa672dd3a4ecddd65c951532f29735970bf10cc",
@@ -66932,139 +67200,6 @@
           "license": "MIT",
           "repository": "https://github.com/nurollinsiii/dorca",
           "updatedAt": "2026-12-04T13:00:17-06:00"
-        },
-        {
-          "version": "0.4.0",
-          "commit": "5d97d57753cb705b912984d9f3061e311adf23a8",
-          "contentHash": "f408af160fb82b3e99aa947f789894f875302e3a684c154914e347570b4bf932",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Dorca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Dorca"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Focus Pipeline Panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Create Relay Contract (.relay.md)"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Run Implement Phase"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Run Read-Only Review"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Convert Counterexample & Fix"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Accept Relay Contract"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Dorca",
-              "detail": ".relay.md"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Dorca",
-              "detail": ".md"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Relay Contract",
-              "detail": ".relay.md"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Relay: Idle"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "agent:launch",
-            "terminal:read",
-            "terminal:send",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "md"
-          ],
-          "editorFileTypes": [
-            "md"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
-              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
-              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
-              "alt": "Dorca icon",
-              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/nurollinsiii.dorca/30a44af83954fa72.png",
-                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
-                "sha256": "30a44af83954fa7290732435a4444a72b03c7ad6967b4b437e54480f83f8b9ce",
-                "width": 1372,
-                "height": 1228
-              },
-              {
-                "path": "assets/nurollinsiii.dorca/93c1823deec32eef.png",
-                "alt": "First of three planning questions with suggested answers, a recommendation, and a write-in option.",
-                "sha256": "93c1823deec32eef49af07fc5d8e2e1a9fd858739156dd84a8d9fcc99c5e3f92",
-                "width": 1675,
-                "height": 852
-              },
-              {
-                "path": "assets/nurollinsiii.dorca/885ecc071ea53419.png",
-                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
-                "sha256": "885ecc071ea53419c553ba1bc650ea197fb798433f5f0cde6d3a46a6b28dda9f",
-                "width": 1372,
-                "height": 980
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/nurollinsiii/dorca",
-          "updatedAt": "2026-12-04T12:39:30-06:00"
         }
       ]
     },
