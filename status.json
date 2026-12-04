@@ -1732,7 +1732,7 @@
     },
     "ebbop/orca-italiano": {
       "state": "listed",
-      "ref": "v1.4.290",
+      "ref": "refs/tags/ebbop/orca-italiano/1.4.290",
       "plugins": [
         "ebbop.italiano"
       ]
@@ -2861,7 +2861,7 @@
     },
     "hyein-cbio/openrig-on-orca": {
       "state": "rejected",
-      "ref": "v0.1.1",
+      "ref": "v0.1.2",
       "reasons": [
         {
           "category": "under-review",
@@ -2897,25 +2897,17 @@
       "state": "listed",
       "ref": "v0.1.0",
       "plugins": [
+        "ianwelerson.strukt-dashboards",
         "ianwelerson.strukt-editor"
       ],
       "notes": [
+        "strukt-dashboards: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner",
         "strukt-editor: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ],
       "rejected": [
         {
           "path": "plugins/orca/strukt",
           "id": "strukt",
-          "reasons": [
-            {
-              "category": "under-review",
-              "detail": "code, size"
-            }
-          ]
-        },
-        {
-          "path": "plugins/orca/dashboards",
-          "id": "strukt-dashboards",
           "reasons": [
             {
               "category": "under-review",
@@ -3705,7 +3697,7 @@
     },
     "lilykos/fishbone-api-usage": {
       "state": "listed",
-      "ref": "refs/tags/lilykos/fishbone-api-usage/1.0.0",
+      "ref": "v1.0.1",
       "plugins": [
         "lilykos.fishbone-api-usage"
       ]
@@ -3722,7 +3714,7 @@
     },
     "lilykos/fishbone-progress": {
       "state": "rejected",
-      "ref": "v1.0.0",
+      "ref": "v1.0.1",
       "reasons": [
         {
           "category": "under-review",
@@ -3876,7 +3868,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.11",
+      "ref": "v0.1.12",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -4656,7 +4648,7 @@
         "nurollinsiii.dorca"
       ],
       "update": {
-        "ref": "v0.3.0",
+        "ref": "v0.3.1",
         "reasons": [
           {
             "category": "under-review",
@@ -6138,10 +6130,13 @@
       ]
     },
     "tiagodanin/orca-flutter": {
-      "state": "listed",
-      "ref": "refs/tags/tiagodanin/orca-flutter/1.0.0",
-      "plugins": [
-        "tiagodanin.flutter"
+      "state": "rejected",
+      "ref": "v1.1.0",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "no catalog release entry: HEAD has no installable plugin here (plugin Git trees cannot contain symlinks, submodules or unknown entries)"
+        }
       ]
     },
     "tiagodanin/orca-solarized-plus": {

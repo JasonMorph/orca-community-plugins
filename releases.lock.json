@@ -4877,6 +4877,12 @@
     "repoId": 1474503423,
     "firstSeen": "2026-11-27T19:43:17.324Z"
   },
+  "ianwelerson.strukt-dashboards@0.1.4": {
+    "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
+    "contentHash": "77d57498aba930e87cb72f16f9ea882dfdf9f5a9595d51bf9655b89a42a4cc95",
+    "repoId": 1471910480,
+    "firstSeen": "2026-12-04T17:16:25.620Z"
+  },
   "ianwelerson.strukt-editor@0.1.2": {
     "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
     "contentHash": "fa37bb590e4e799eeeac53ec3206efedf14d6d1a0f3b211519aca34adf8c9e15",
@@ -6089,6 +6095,12 @@
     "repoId": 1483624256,
     "firstSeen": "2026-12-04T15:17:42.993Z"
   },
+  "lilykos.fishbone-api-usage@1.0.1": {
+    "commit": "dbf0dab09f01eccecb2993d31cbbe6d7f13fd19e",
+    "contentHash": "9d5f394b8e88a3a4d3ec83fb2a83ef74d89f165e2051d6e4f4eed7b2669622ce",
+    "repoId": 1483624256,
+    "firstSeen": "2026-12-04T17:16:25.620Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
@@ -6244,6 +6256,12 @@
     "contentHash": "196960d2076a61e0c3e4298528a05e26b36aa75adf0a902b6b9d8d39d1be4ce8",
     "repoId": 1482667120,
     "firstSeen": "2026-12-04T16:19:58.825Z"
+  },
+  "lukkaz.autopilot@0.1.12": {
+    "commit": "fb6aa73f111161a722f909ef9aa7fa2ed3e9f338",
+    "contentHash": "ac782f8a9cc81ddba9820b7d95e1584e4126b4faa8e29639fede4ebd1a9dd1fb",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-04T17:16:25.620Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",

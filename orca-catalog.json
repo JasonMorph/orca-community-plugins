@@ -25910,8 +25910,8 @@
       "ownerId": 205441686,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Ebbop/orca-italiano.git",
-        "ref": "v1.4.290"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ebbop/orca-italiano/1.4.290"
       },
       "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 24.208 testi su 24.212 (99.9%), allineato a Orca 1.4.290. Pacchetto della community, non ufficiale.",
       "categories": [
@@ -41575,12 +41575,114 @@
       ]
     },
     {
-      "id": "ianwelerson.strukt-editor",
+      "id": "ianwelerson.strukt-dashboards",
       "ownerId": 20309515,
       "source": {
         "kind": "git",
         "url": "https://github.com/ianwelerson/strukt.git",
         "ref": "v0.1.0",
+        "path": "plugins/orca/dashboards"
+      },
+      "description": "Deploys, errors and incidents in an Orca tab, next to the code that causes them. Describe a dashboard and AI builds it on real data from your MCP servers and HTTP APIs. Read-only by default, saved in your repo. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
+          "contentHash": "77d57498aba930e87cb72f16f9ea882dfdf9f5a9595d51bf9655b89a42a4cc95",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Strukt Dashboards",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dashboards"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dashboard",
+              "detail": ".strukt-dashboard, .dashboard.json"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "storage:own",
+            "secrets:own",
+            "agent:launch",
+            "agent:read",
+            "terminal:send"
+          ],
+          "fileTypes": [
+            "strukt-dashboard"
+          ],
+          "editorFileTypes": [
+            "strukt-dashboard"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ianwelerson.strukt-dashboards/2712ec5437c5c3a1.png",
+              "alt": "Strukt Dashboards for Orca: a repo dashboard in its editor.",
+              "sha256": "2712ec5437c5c3a1f94d892fe0326fddcb2fa01fab18d62883be8150ec195be0",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ianwelerson.strukt-dashboards/d606974e010e5ca1.png",
+              "alt": "Strukt Dashboards icon",
+              "sha256": "d606974e010e5ca112993e5b25ca8b61c816a2b21fd56b2d682a7c7e96a5c0fb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ianwelerson.strukt-dashboards/f499e2f1e603ed40.png",
+                "alt": "A repo dashboard in its own Orca tab, with charts and a table.",
+                "sha256": "f499e2f1e603ed400f7b67936707a2c538ae8e45831fc46ec545644365b742a4",
+                "width": 1320,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt-dashboards/b5f8bac3c5b52a56.png",
+                "alt": "Build with AI’s plan: the dashboard drawn on sampled rows, with the calls it will approve.",
+                "sha256": "b5f8bac3c5b52a56f184311972a151bc096f2bf7663bd531fbbaf6d1189b53e0",
+                "width": 1440,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt-dashboards/88eed81a7e602eb3.png",
+                "alt": "Build with AI at work on a dashboard, with its steps.",
+                "sha256": "88eed81a7e602eb300e435731d26a07e2ad51832f303000ed7b85447c7ecf506",
+                "width": 1440,
+                "height": 820
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ianwelerson/strukt",
+          "updatedAt": "2026-12-04T10:27:04-06:00"
+        }
+      ]
+    },
+    {
+      "id": "ianwelerson.strukt-editor",
+      "ownerId": 20309515,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ianwelerson/strukt/strukt-editor/0.1.2",
         "path": "plugins/orca/editor"
       },
       "description": "Full VS Code for the workspace you’re in, one shortcut away. ⌘⌥E opens it in an Orca tab beside your agents, in Orca’s theme, with extensions from Open VSX. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
@@ -53851,8 +53953,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lilykos/fishbone-api-usage/1.0.0"
+        "url": "https://github.com/Lilykos/fishbone-api-usage.git",
+        "ref": "v1.0.1"
       },
       "description": "OpenRouter and DeepSeek side by side in Orca's sidebar: what's left on each account and how long it lasts. Spend history, models and keys for OpenRouter; DeepSeek's spend is worked out from its balance. Read-only; keys stay in Orca's encrypted secret store.",
       "categories": [
@@ -53860,6 +53962,76 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "dbf0dab09f01eccecb2993d31cbbe6d7f13fd19e",
+          "contentHash": "9d5f394b8e88a3a4d3ec83fb2a83ef74d89f165e2051d6e4f4eed7b2669622ce",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "fishbone API Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "fishbone API Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "API Usage: Show or hide the right sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "API Usage"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lilykos.fishbone-api-usage/81f103d5c43704f0.png",
+              "alt": "The fishbone API Usage logo and wordmark over a purple wave, with the panel showing OpenRouter and DeepSeek side by side and $45.84 left across 2 accounts",
+              "sha256": "81f103d5c43704f06fe4a44c3bb10ca7427b5ab637e94fa7bda06bc7db21381d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lilykos.fishbone-api-usage/354d3e6791d5678a.png",
+              "alt": "fishbone API Usage icon",
+              "sha256": "354d3e6791d5678a6872057b8b161680736f0f4846e395c1f48803933d1fbcdc",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lilykos.fishbone-api-usage/66d3cceb98c744b0.png",
+                "alt": "Overview, dark: $45.84 left across 2 accounts, with OpenRouter and DeepSeek cards side by side showing balance, today, this month and days left.",
+                "sha256": "66d3cceb98c744b00c35516d960daa709d2eac6e11955df6c16c5478d98e3b52",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-api-usage/80844ceae8653ea5.png",
+                "alt": "The OpenRouter tab, light: balance and spend, a 30-day spend chart with one day selected, and that day's models.",
+                "sha256": "80844ceae8653ea5a83a385b3a57d74a0d9680d7c9737910ae35b0a7f5fabe0b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-api-usage/cb27e4e82ec1d260.png",
+                "alt": "The DeepSeek tab, dark: balance, can make calls, spend worked out from the balance and marked ≈, and spend per day for 14 days.",
+                "sha256": "cb27e4e82ec1d260c46b5cab3b09a3c66bc1d689a55364cbafd18b130537157c",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lilykos/fishbone-api-usage",
+          "updatedAt": "2026-12-04T17:57:35+01:00"
+        },
         {
           "version": "1.0.0",
           "commit": "c2911acbfb1def125245c6139d91a831acdc2e1c",
@@ -55577,14 +55749,53 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.11"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.12"
       },
       "description": "Coordinate GitHub issues, coding agents, and pull requests in Orca workspaces.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.1.12",
+          "commit": "fb6aa73f111161a722f909ef9aa7fa2ed3e9f338",
+          "contentHash": "ac782f8a9cc81ddba9820b7d95e1584e4126b4faa8e29639fede4ebd1a9dd1fb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T11:43:39-05:00"
+        },
         {
           "version": "0.1.11",
           "commit": "31259be3e789febcee61526838d40033783e0b5a",
@@ -89863,810 +90074,6 @@
           "license": "MIT",
           "repository": "https://github.com/thriftykapila/git-insights",
           "updatedAt": "2026-11-21T10:33:07+05:30"
-        }
-      ]
-    },
-    {
-      "id": "tiagodanin.flutter",
-      "ownerId": 5731176,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/tiagodanin/orca-flutter/1.0.0"
-      },
-      "description": "Flutter and Dart support for Orca",
-      "categories": [
-        "panels",
-        "commands",
-        "keybindings",
-        "languages"
-      ],
-      "releases": [
-        {
-          "version": "1.0.0",
-          "commit": "1ad12c730ea8a1990ac0bb5fa07544d3fed02ed8",
-          "contentHash": "c6d079c02076377b69e0c6163cd3a4724a22d747a0ae51f6c06c8a48feaf7d0e",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Flutter",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Flutter"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run (Profile)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run (Release)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Attach"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Stop"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Hot Reload"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Hot Restart"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Next Device"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Widget Inspector"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Debug Painting"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Performance Overlay"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Override Platform"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Brightness"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Save Screenshot"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Open DevTools"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Dump Widget Tree"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Dump Render Tree"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Open Sidebar"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Start Widget Preview"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Get Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Upgrade Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Upgrade Packages (--major-versions)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: List Outdated Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Add Dependency"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run build_runner"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Generate Localizations"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Clean Project"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Analyze"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Format"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Apply Fixes"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Tests"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Tests with Coverage"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Create Project"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Flutter Doctor"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Flutter Upgrade"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Repaint Rainbow"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Slow Animations"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Debug-Mode Banner"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Baseline Painting"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Cancel Widget Inspection"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Rerun Last Run"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Copy VM Service URI"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Copy DTD URI"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Get Packages for All Projects"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Clean All Projects"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Add Dev Dependency"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Generate Documentation"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Open in Xcode"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Open in Android Studio"
-            },
-            {
-              "kind": "hooks",
-              "name": "editor.save.before"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "flutter.run"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+L",
-              "detail": "flutter.hotReload"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+K",
-              "detail": "flutter.hotRestart"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+S",
-              "detail": "flutter.doctor"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "flutter.test"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+P",
-              "detail": "flutter.createProject"
-            },
-            {
-              "kind": "syntaxes",
-              "name": "Dart",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Dart file",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter StatelessWidget",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter StatefulWidget",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter widget with AnimationController",
-              "detail": ".dart"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "No device"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Flutter: Idle"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "terminal:send",
-            "terminal:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "fileTypes": [
-            "dart"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/tiagodanin.flutter/8f506153eeb92362.webp",
-              "alt": "Flutter for Orca: the Orca window with code, the Flutter panel buttons Run, Hot Reload, Devices and Analyze, and a phone preview",
-              "sha256": "8f506153eeb923625e6a26b0215a801f9a2c8f0117bd3482c3e845938e62bf5c",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/tiagodanin.flutter/b4f60c6890c042db.png",
-              "alt": "Flutter icon",
-              "sha256": "b4f60c6890c042db760069c63c2c1ae95e1342132f4bda647ad833a9add75233",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/TiagoDanin/Orca-Flutter",
-          "updatedAt": "2026-11-23T11:56:53-03:00"
-        },
-        {
-          "version": "0.3.1",
-          "commit": "102b97b4cc64d32781deb16b030b302bf3b0ec9e",
-          "contentHash": "00887dea739e58621a20d98a9a175edb3e9eae0634d7694c4da1017372ba7573",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Flutter",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Flutter"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run (Profile)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run (Release)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Attach"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Stop"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Hot Reload"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Hot Restart"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Next Device"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Widget Inspector"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Debug Painting"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Performance Overlay"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Override Platform"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Brightness"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Save Screenshot"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Open DevTools"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Dump Widget Tree"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Dump Render Tree"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Get Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Upgrade Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Upgrade Packages (--major-versions)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: List Outdated Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Add Dependency"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run build_runner"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Generate Localizations"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Clean Project"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Analyze"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Format"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Apply Fixes"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Tests"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Tests with Coverage"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Create Project"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Flutter Doctor"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Flutter Upgrade"
-            },
-            {
-              "kind": "hooks",
-              "name": "editor.save.before"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "flutter.run"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+L",
-              "detail": "flutter.hotReload"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+K",
-              "detail": "flutter.hotRestart"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+S",
-              "detail": "flutter.doctor"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "flutter.test"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+P",
-              "detail": "flutter.createProject"
-            },
-            {
-              "kind": "syntaxes",
-              "name": "Dart",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Dart file",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter StatelessWidget",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter StatefulWidget",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter widget with AnimationController",
-              "detail": ".dart"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "No device"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Flutter: Idle"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "terminal:send",
-            "terminal:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "fileTypes": [
-            "dart"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/tiagodanin.flutter/8f506153eeb92362.webp",
-              "alt": "Flutter for Orca: the Orca window with code, the Flutter panel buttons Run, Hot Reload, Devices and Analyze, and a phone preview",
-              "sha256": "8f506153eeb923625e6a26b0215a801f9a2c8f0117bd3482c3e845938e62bf5c",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/tiagodanin.flutter/b4f60c6890c042db.png",
-              "alt": "Flutter icon",
-              "sha256": "b4f60c6890c042db760069c63c2c1ae95e1342132f4bda647ad833a9add75233",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/TiagoDanin/Orca-Flutter",
-          "updatedAt": "2026-11-16T17:11:31-03:00"
-        },
-        {
-          "version": "0.3.0",
-          "commit": "53231a679e4a39a1626fd404257eee284c0de5a2",
-          "contentHash": "9e7e3ee3eeab37867e98c683b84b308fdce18de869fda7b7e907267b0d6c747d",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Flutter",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Flutter"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run (Profile)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run (Release)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Attach"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Stop"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Hot Reload"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Hot Restart"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Next Device"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Widget Inspector"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Debug Painting"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Performance Overlay"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Override Platform"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Toggle Brightness"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Save Screenshot"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Open DevTools"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Dump Widget Tree"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Dump Render Tree"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Get Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Upgrade Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Upgrade Packages (--major-versions)"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: List Outdated Packages"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Add Dependency"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run build_runner"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Generate Localizations"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Clean Project"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Analyze"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Format"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Apply Fixes"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Tests"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Tests with Coverage"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Create Project"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Flutter Doctor"
-            },
-            {
-              "kind": "commands",
-              "name": "Flutter: Run Flutter Upgrade"
-            },
-            {
-              "kind": "hooks",
-              "name": "editor.save.before"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "flutter.run"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+L",
-              "detail": "flutter.hotReload"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+K",
-              "detail": "flutter.hotRestart"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+S",
-              "detail": "flutter.doctor"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "flutter.test"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+P",
-              "detail": "flutter.createProject"
-            },
-            {
-              "kind": "syntaxes",
-              "name": "Dart",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Dart file",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter StatelessWidget",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter StatefulWidget",
-              "detail": ".dart"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Flutter widget with AnimationController",
-              "detail": ".dart"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "No device"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Flutter: Idle"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "terminal:send",
-            "terminal:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "fileTypes": [
-            "dart"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/tiagodanin.flutter/b4f60c6890c042db.png",
-              "alt": "Flutter icon",
-              "sha256": "b4f60c6890c042db760069c63c2c1ae95e1342132f4bda647ad833a9add75233",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/TiagoDanin/Orca-Flutter",
-          "updatedAt": "2026-11-16T15:12:22-03:00"
         }
       ]
     },

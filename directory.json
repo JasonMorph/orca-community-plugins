@@ -1671,6 +1671,11 @@
       "stats": null
     },
     {
+      "id": "ianwelerson.strukt-dashboards",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "ianwelerson.strukt-editor",
       "stars": 0,
       "stats": null
@@ -3228,11 +3233,6 @@
     {
       "id": "thriftykapila.git-insights",
       "stars": 0,
-      "stats": null
-    },
-    {
-      "id": "tiagodanin.flutter",
-      "stars": 3,
       "stats": null
     },
     {
