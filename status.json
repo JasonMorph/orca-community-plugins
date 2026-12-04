@@ -1417,7 +1417,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.13",
+      "ref": "v1.3.14",
       "reasons": [
         {
           "category": "under-review",
@@ -2575,7 +2575,7 @@
     },
     "hanyscz/orca-deepseek-credit": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/hanyscz/orca-deepseek-credit/0.1.2",
       "plugins": [
         "hanyscz.deepseek-credit"
       ]
@@ -5202,7 +5202,16 @@
       "ref": "refs/tags/rr235/orca-task-launcher/0.2.2",
       "plugins": [
         "rr235.task-launcher"
-      ]
+      ],
+      "update": {
+        "ref": "v0.3.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "rsedano/spotify-cd": {
       "state": "listed",
