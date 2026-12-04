@@ -2369,6 +2369,12 @@
     "repoId": 1483314733,
     "firstSeen": "2026-12-04T10:17:10.931Z"
   },
+  "dastyx-t.antigravity-quotas@1.0.1": {
+    "commit": "2fa6b725e3ce9b98b680d0e4a233902490714aaf",
+    "contentHash": "c58eb7c4ab7f18085c9129c0ea6e3ced9c1201ee6c207219ff02119c0c5e2f60",
+    "repoId": 1483314733,
+    "firstSeen": "2026-12-04T15:43:27.231Z"
+  },
   "davide97g.orchina@1.0.1": {
     "commit": "c62e7b8bfc737ed7170398d2b89a57ced56adb88",
     "contentHash": "124a7b3e308e3dfb5271837bdab63743cc9089a3eec5d7c37aa4816bfb6cb2ca",
@@ -3148,6 +3154,12 @@
     "contentHash": "5a8d5179deeed5f13b73d71ed0691fb14d6dc3c8bab917981d71234d1a55c770",
     "repoId": 1481224343,
     "firstSeen": "2026-12-03T20:47:57.566Z"
+  },
+  "eddiejaoude.oss-health@0.2.0": {
+    "commit": "c8a76dc328fc1becc8bde63e87a459dad65e11f0",
+    "contentHash": "69a1a53d9801e7e2fc9f5a087b94f4d18f78a0ddb4ede11fcb10a6870fc58d9c",
+    "repoId": 1481224343,
+    "firstSeen": "2026-12-04T15:43:27.231Z"
   },
   "ehart004.monokai-theme@1.0.0": {
     "commit": "426be9c56dc98c0ecb9946ea29f79696f92581dd",

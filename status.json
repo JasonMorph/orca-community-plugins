@@ -1346,19 +1346,10 @@
     },
     "dastyx-t/antigravity-quotas": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "v1.0.1",
       "plugins": [
         "dastyx-t.antigravity-quotas"
-      ],
-      "update": {
-        "ref": "v1.0.0",
-        "reasons": [
-          {
-            "category": "version-locked",
-            "detail": "tag v1.0.0 moved: version 1.0.0 was first listed at commit 4cc33028e29dfe77afab816f4aba8259a76bddcb and stays that release; publish a new version instead"
-          }
-        ]
-      }
+      ]
     },
     "davide97g/orchina": {
       "state": "listed",
@@ -1379,7 +1370,7 @@
     },
     "davidseptimus/cookbook-orca-plugin": {
       "state": "listed",
-      "ref": "v1.1.1",
+      "ref": "refs/tags/davidseptimus/cookbook-orca-plugin/1.1.1",
       "plugins": [
         "davidseptimus.cookbook"
       ],
@@ -1758,19 +1749,13 @@
     },
     "eddiejaoude/orca-plugin-oss-health": {
       "state": "listed",
-      "ref": "refs/tags/eddiejaoude/orca-plugin-oss-health/0.1.0",
+      "ref": "v0.2.0",
       "plugins": [
         "eddiejaoude.oss-health"
       ],
-      "update": {
-        "ref": "v0.2.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
+      ]
     },
     "ehart004/orca-monokai-theme": {
       "state": "listed",
@@ -3712,7 +3697,7 @@
     },
     "lilykos/fishbone-api-usage": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/lilykos/fishbone-api-usage/1.0.0",
       "plugins": [
         "lilykos.fishbone-api-usage"
       ]
@@ -4399,7 +4384,7 @@
     },
     "mustafakylmz/orca-git-workbench": {
       "state": "listed",
-      "ref": "v1.2.0",
+      "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.2.0",
       "plugins": [
         "mustafakylmz.git-workbench"
       ]
@@ -4647,7 +4632,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "refs/tags/nurollinsiii/dorca/0.2.0",
       "plugins": [
         "nurollinsiii.dorca"
       ]
@@ -6943,7 +6928,7 @@
     },
     "ziptie-soft/local-decider": {
       "state": "rejected",
-      "ref": "v1.1.1",
+      "ref": "v1.2.0",
       "reasons": [
         {
           "category": "under-review",

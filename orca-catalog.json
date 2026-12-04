@@ -19513,7 +19513,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/DastyX-T/antigravity-quotas.git",
-        "ref": "v1.0.0"
+        "ref": "v1.0.1"
       },
       "description": "Safe, on-demand Antigravity 5-hour and weekly quota tracker (via official agy /usage) with customizable widgets and cross-agent session stats.",
       "categories": [
@@ -19522,6 +19522,78 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "2fa6b725e3ce9b98b680d0e4a233902490714aaf",
+          "contentHash": "c58eb7c4ab7f18085c9129c0ea6e3ced9c1201ee6c207219ff02119c0c5e2f60",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Antigravity & Agent Quotas",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quotas & Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Refresh Antigravity & Agent Quotas"
+            },
+            {
+              "kind": "commands",
+              "name": "Clear Manual Antigravity Quota Snapshot"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AGY · ready"
+            }
+          ],
+          "capabilities": [
+            "history:read",
+            "agent:read",
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dastyx-t.antigravity-quotas/6e7f6963c229696e.png",
+              "alt": "Antigravity & Agent Quotas plugin for Orca showing live 5-hour and weekly limits, cross-agent usage, and the status bar indicator",
+              "sha256": "6e7f6963c229696ea316628706c79ec76e27a10f7f0dfc382b4fdb74de53b353",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/dastyx-t.antigravity-quotas/738af85d24da2216.png",
+              "alt": "Antigravity & Agent Quotas icon",
+              "sha256": "738af85d24da2216e6683f48f746db7584b016ee0f56ded8c6904ee49b9db3a7",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/dastyx-t.antigravity-quotas/0c2647f16a958da7.png",
+                "alt": "Side-by-side view of the Quotas & Usage panel showing live Antigravity limits, cross-agent token stats, widget customization controls, and status bar widget",
+                "sha256": "0c2647f16a958da702e3b401c115ff034864527736587af7231633414c218bbe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dastyx-t.antigravity-quotas/4c453dff2e84c588.png",
+                "alt": "In-panel Customize Widgets drawer showing status bar styles, layout density, section toggles, and safe on-demand refresh options",
+                "sha256": "4c453dff2e84c588d2751e166993641b355baec52e76991a8a17dbb24686400f",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DastyX-T/antigravity-quotas",
+          "updatedAt": "2026-12-04T20:35:37+05:00"
+        },
         {
           "version": "1.0.0",
           "commit": "4cc33028e29dfe77afab816f4aba8259a76bddcb",
@@ -20102,8 +20174,8 @@
       "ownerId": 110404901,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DavidSeptimus/cookbook-orca-plugin.git",
-        "ref": "v1.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/davidseptimus/cookbook-orca-plugin/1.1.1"
       },
       "description": "Opens Cooklang, schema.org Recipe JSON and Paprika recipes as a recipe card you can scale, convert to metric or US units, cook from step by step with timers, print and edit, with a Recipes panel that lists and searches every recipe in the workspace.",
       "categories": [
@@ -25934,14 +26006,72 @@
       "ownerId": 624760,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/eddiejaoude/orca-plugin-oss-health/0.1.0"
+        "url": "https://github.com/eddiejaoude/orca-plugin-oss-health.git",
+        "ref": "v0.2.0"
       },
       "description": "Audit your repository's open-source health and get prioritised fixes you can hand to a coding agent.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "c8a76dc328fc1becc8bde63e87a459dad65e11f0",
+          "contentHash": "69a1a53d9801e7e2fc9f5a087b94f4d18f78a0ddb4ede11fcb10a6870fc58d9c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Open Source Health",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Open Source Health"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "agent:read",
+            "agent:launch",
+            "workspace:create"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/eddiejaoude.oss-health/0ae4256874ff78f5.png",
+              "alt": "Open Source Health dashboard in light and dark mode",
+              "sha256": "0ae4256874ff78f5c23f3630bdbf8d932c3b36d724dabe2eda3ef9dab4fd14d2",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/eddiejaoude.oss-health/686dcc29a0862885.png",
+              "alt": "Open Source Health icon",
+              "sha256": "686dcc29a0862885569c7db52135758a10680422534d69257098a17ece1d6b5c",
+              "width": 128,
+              "height": 128
+            },
+            "screenshots": [
+              {
+                "path": "assets/eddiejaoude.oss-health/9853eacb06287ca4.png",
+                "alt": "Dark panel showing Toolkit's health score, category breakdown and next steps",
+                "sha256": "9853eacb06287ca4f0edacadbe205e5fd720544767d775f779baff162727dc10",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/eddiejaoude.oss-health/4da96bcd12218f9e.png",
+                "alt": "Light panel showing Toolkit's health score, category breakdown and next steps",
+                "sha256": "4da96bcd12218f9ef3305dd94b53589b6bcd9d143903fb910fa07cf1e27caac4",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-12-04T14:50:20Z",
+          "license": "MIT",
+          "repository": "https://github.com/eddiejaoude/orca-plugin-oss-health"
+        },
         {
           "version": "0.1.0",
           "commit": "d53174e2b9a2d611ac86d1a130d8129c53707dc4",
@@ -53487,8 +53617,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lilykos/fishbone-api-usage.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lilykos/fishbone-api-usage/1.0.0"
       },
       "description": "OpenRouter and DeepSeek side by side in Orca's sidebar: what's left on each account and how long it lasts. Spend history, models and keys for OpenRouter; DeepSeek's spend is worked out from its balance. Read-only; keys stay in Orca's encrypted secret store.",
       "categories": [
@@ -61587,8 +61717,8 @@
       "ownerId": 76853281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.2.0"
       },
       "description": "Your workspace's Git in one panel: every worktree of the project, live changes with diffs, commit (AI message, amend, Commit & Push), push, pull, sync, stash and branches, outgoing and incoming commits; pull requests with what blocks the merge, checks, review and Fix with agent; issues.",
       "categories": [
@@ -65274,8 +65404,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/nurollinsiii/dorca.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/nurollinsiii/dorca/0.2.0"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
