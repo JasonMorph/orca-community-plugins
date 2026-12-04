@@ -869,6 +869,12 @@
     "repository": "DavidSeptimus/armada-theme-orca-plugin",
     "firstSeen": "2026-11-20T19:14:28.383Z"
   },
+  "davidseptimus.cookbook": {
+    "repoId": 1482854903,
+    "ownerId": 110404901,
+    "repository": "DavidSeptimus/cookbook-orca-plugin",
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
   "davidtaboas.fountain": {
     "repoId": 1450427308,
     "ownerId": 725182,
@@ -2306,6 +2312,12 @@
     "repository": "Lilykos/orca-design",
     "firstSeen": "2026-11-26T01:44:18.372Z"
   },
+  "lilykos.fishbone-api-usage": {
+    "repoId": 1483624256,
+    "ownerId": 2445433,
+    "repository": "Lilykos/fishbone-api-usage",
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
   "lilykos.openrouter-usage": {
     "repoId": 1453417604,
     "ownerId": 2445433,
@@ -2791,6 +2803,12 @@
     "ownerId": 55979374,
     "repository": "noripi10/orca-expo-themes",
     "firstSeen": "2026-11-18T05:00:47.069Z"
+  },
+  "nurollinsiii.dorca": {
+    "repoId": 1483639085,
+    "ownerId": 94088135,
+    "repository": "nurollinsiii/dorca",
+    "firstSeen": "2026-12-04T15:17:42.993Z"
   },
   "oddieradhie.jenkins": {
     "repoId": 1468436092,

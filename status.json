@@ -1253,7 +1253,7 @@
     },
     "crow-rojas/treile": {
       "state": "rejected",
-      "ref": "v0.2.0",
+      "ref": "v0.2.1",
       "reasons": [],
       "plugins": [
         {
@@ -1378,13 +1378,13 @@
       ]
     },
     "davidseptimus/cookbook-orca-plugin": {
-      "state": "rejected",
-      "ref": "v1.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "code"
-        }
+      "state": "listed",
+      "ref": "v1.1.1",
+      "plugins": [
+        "davidseptimus.cookbook"
+      ],
+      "notes": [
+        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
       ]
     },
     "davidtaboas/orca-fountain-plugin": {
@@ -1762,9 +1762,15 @@
       "plugins": [
         "eddiejaoude.oss-health"
       ],
-      "notes": [
-        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
-      ]
+      "update": {
+        "ref": "v0.2.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "ehart004/orca-monokai-theme": {
       "state": "listed",
@@ -3705,22 +3711,19 @@
       }
     },
     "lilykos/fishbone-api-usage": {
-      "state": "rejected",
-      "ref": null,
-      "reasons": [
-        {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
-        }
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "lilykos.fishbone-api-usage"
       ]
     },
     "lilykos/fishbone-progress": {
       "state": "rejected",
-      "ref": null,
+      "ref": "v1.0.0",
       "reasons": [
         {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
+          "category": "under-review",
+          "detail": "code, size"
         }
       ]
     },
@@ -4396,19 +4399,10 @@
     },
     "mustafakylmz/orca-git-workbench": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "v1.2.0",
       "plugins": [
         "mustafakylmz.git-workbench"
-      ],
-      "update": {
-        "ref": "v1.2.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "mz-jy/orca-dbt": {
       "state": "listed",
@@ -4649,6 +4643,13 @@
           "category": "no-release-tag",
           "detail": "no release tag: push a tag such as v1.0.0"
         }
+      ]
+    },
+    "nurollinsiii/dorca": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "nurollinsiii.dorca"
       ]
     },
     "oah8-leh/oah": {
@@ -5434,7 +5435,7 @@
     },
     "sbalyakin/orca-project-explorer": {
       "state": "rejected",
-      "ref": "v0.1.4",
+      "ref": "v0.1.5",
       "reasons": [
         {
           "category": "under-review",
@@ -5778,7 +5779,7 @@
     },
     "slg1119/orca-rabbitmq-visualizer": {
       "state": "listed",
-      "ref": "v1.2.0",
+      "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.2.0",
       "plugins": [
         "slg1119.rabbitmq-visualizer"
       ],

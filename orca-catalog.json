@@ -20098,6 +20098,141 @@
       ]
     },
     {
+      "id": "davidseptimus.cookbook",
+      "ownerId": 110404901,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/DavidSeptimus/cookbook-orca-plugin.git",
+        "ref": "v1.1.1"
+      },
+      "description": "Opens Cooklang, schema.org Recipe JSON and Paprika recipes as a recipe card you can scale, convert to metric or US units, cook from step by step with timers, print and edit, with a Recipes panel that lists and searches every recipe in the workspace.",
+      "categories": [
+        "panels",
+        "languages"
+      ],
+      "releases": [
+        {
+          "version": "1.1.1",
+          "commit": "0d15b2a187bec675e5d0894793e35e71b2ff3e50",
+          "contentHash": "c3a2d983a28f403439d6c425cfba779a563fb37ff1ab1d923279d6f9f5591d77",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.252",
+          "name": "Cookbook for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Recipes"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Cooklang",
+              "detail": ".cook, .menu"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Recipe",
+              "detail": ".cook"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Recipe",
+              "detail": ".recipe.json"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Recipe",
+              "detail": ".paprikarecipe, .paprikarecipes"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New recipe",
+              "detail": ".cook"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "settings:own"
+          ],
+          "fileTypes": [
+            "cook",
+            "menu",
+            "paprikarecipe",
+            "paprikarecipes"
+          ],
+          "editorFileTypes": [
+            "cook",
+            "paprikarecipe",
+            "paprikarecipes"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/davidseptimus.cookbook/e7ef52d1e66e854e.webp",
+              "alt": "A shakshuka recipe as a card with timer buttons in Orca's light theme, beside the same recipe as a cookbook page in the dark theme",
+              "sha256": "e7ef52d1e66e854e1a57c371b52068bd812ad1e8cd24c2460f6723aff8685f05",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/davidseptimus.cookbook/05a6240d89ab5b74.png",
+              "alt": "Cookbook for Orca icon",
+              "sha256": "05a6240d89ab5b74d5dab19a6368dcbeec2847e70f6c319ae49b22a4ec7b6dc9",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/davidseptimus.cookbook/f57c8f09006ac0be.png",
+                "alt": "The Recipes panel, Hollandaise used in 1 recipe, beside an Eggs Benedict card whose hollandaise links to that recipe, with tick-boxes and timers, light theme",
+                "sha256": "f57c8f09006ac0be79e52c16e1888b592634d2b41b29be47126e1fdb28ca99e6",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/davidseptimus.cookbook/8eb76c73aaad3342.png",
+                "alt": "A recipe set as a cookbook page in the dark theme: serif type, small-caps headings, a drop cap and hanging step numbers",
+                "sha256": "8eb76c73aaad334250895edf5dce4cbd34862463f70a9660e7d259ff2fc93a54",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/davidseptimus.cookbook/9aa9f43869a42023.png",
+                "alt": "Cook mode showing step 3 of 5 in large type, the ingredients it uses beside it, and a running 10-minute timer at the top, light theme",
+                "sha256": "9aa9f43869a4202391b6a7bef4f9a76dd7f3f2cf3dc11a6b63131fd1d0b81a9b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/davidseptimus.cookbook/34bf6d7643e73fe0.png",
+                "alt": "Edit mode in the dark theme: Cooklang step fields with coloured markup, a range written before its timer underlined, and Fix and Fix all 2 under the field",
+                "sha256": "34bf6d7643e73fe09cacb21dea6ebe26367f3f0f6d6cf4b22d710bb2556db5a7",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/davidseptimus.cookbook/013cdd572b490ad3.png",
+                "alt": "A Paprika archive searched for chickpeas: five matching recipes listed beside the open recipe with its photo, light theme",
+                "sha256": "013cdd572b490ad35056ad3d06e9e08ba680c468c1a93c928a728f28e88e51af",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/davidseptimus.cookbook/afbc591a19a2db0c.png",
+                "alt": "A muffin recipe at 2x in metric units in the dark theme: flour, sugar and butter shown in grams with the cups beside them, and a note explaining the conversion",
+                "sha256": "afbc591a19a2db0cab451a6875f02e6e0342c7159dbdb23a68b3c25d0e5225dc",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DavidSeptimus/cookbook-orca-plugin",
+          "updatedAt": "2026-12-04T10:00:47-05:00"
+        }
+      ]
+    },
+    {
       "id": "davidtaboas.fountain",
       "ownerId": 725182,
       "source": {
@@ -53348,6 +53483,92 @@
       ]
     },
     {
+      "id": "lilykos.fishbone-api-usage",
+      "ownerId": 2445433,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Lilykos/fishbone-api-usage.git",
+        "ref": "v1.0.0"
+      },
+      "description": "OpenRouter and DeepSeek side by side in Orca's sidebar: what's left on each account and how long it lasts. Spend history, models and keys for OpenRouter; DeepSeek's spend is worked out from its balance. Read-only; keys stay in Orca's encrypted secret store.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "c2911acbfb1def125245c6139d91a831acdc2e1c",
+          "contentHash": "9cab98a81efec31a341e401466f0cd2b7fb9ae7476bdcc534ed94f0036bd4f19",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "fishbone API Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "fishbone API Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "API Usage: Show or hide the right sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "API Usage"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lilykos.fishbone-api-usage/f887d6ae82d1ac47.png",
+              "alt": "The fishbone API Usage logo and wordmark over a purple wave, with the panel showing OpenRouter and DeepSeek side by side and $45.84 left across 2 accounts",
+              "sha256": "f887d6ae82d1ac47fbf2ad51efb3fa6364b8585902a6ce3dc474e813ab1164ca",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lilykos.fishbone-api-usage/354d3e6791d5678a.png",
+              "alt": "fishbone API Usage icon",
+              "sha256": "354d3e6791d5678a6872057b8b161680736f0f4846e395c1f48803933d1fbcdc",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lilykos.fishbone-api-usage/66d3cceb98c744b0.png",
+                "alt": "Overview, dark: $45.84 left across 2 accounts, with OpenRouter and DeepSeek cards side by side showing balance, today, this month and days left.",
+                "sha256": "66d3cceb98c744b00c35516d960daa709d2eac6e11955df6c16c5478d98e3b52",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-api-usage/80844ceae8653ea5.png",
+                "alt": "The OpenRouter tab, light: balance and spend, a 30-day spend chart with one day selected, and that day's models.",
+                "sha256": "80844ceae8653ea5a83a385b3a57d74a0d9680d7c9737910ae35b0a7f5fabe0b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-api-usage/cb27e4e82ec1d260.png",
+                "alt": "The DeepSeek tab, dark: balance, can make calls, spend worked out from the balance and marked ≈, and spend per day for 14 days.",
+                "sha256": "cb27e4e82ec1d260c46b5cab3b09a3c66bc1d689a55364cbafd18b130537157c",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lilykos/fishbone-api-usage",
+          "updatedAt": "2026-12-04T15:43:12+01:00"
+        }
+      ]
+    },
+    {
       "id": "lilykos.openrouter-usage",
       "ownerId": 2445433,
       "source": {
@@ -61367,14 +61588,90 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.0.0"
+        "ref": "v1.2.0"
       },
-      "description": "Your workspace's Git in one panel: live changes with diffs, stage, discard, commit, push and pull; pull requests with what blocks the merge, checks, review and Fix with agent; issues. Bot chats show their project.",
+      "description": "Your workspace's Git in one panel: every worktree of the project, live changes with diffs, commit (AI message, amend, Commit & Push), push, pull, sync, stash and branches, outgoing and incoming commits; pull requests with what blocks the merge, checks, review and Fix with agent; issues.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "13abf94182ce140a33609e51c303723893cef12a",
+          "contentHash": "70ac2786af6d81c7cdd1e83feb1f30982d9a7c243f97e057b6bc2e63cb197235",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/c8f9758221e6ca44.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: staged, changed and untracked files, the branch with Pull and Push, and a commit box",
+              "sha256": "c8f9758221e6ca4426fd384653c0aaf0b8fc965dd1b74651e35555c57a6ab907",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/d7a7540918698749.png",
+                "alt": "The Changes tab: the branch two commits ahead with Pull and Push, a commit box, then staged, changed and untracked files with open, discard and stage buttons",
+                "sha256": "d7a7540918698749c1cea886c64ee1cf2063b53599aa61a773ce7bba42762b87",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-12-04T17:25:55+03:00",
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench"
+        },
         {
           "version": "1.0.0",
           "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
@@ -64969,6 +65266,125 @@
           "license": "MIT",
           "repository": "https://github.com/noripi10/orca-expo-themes",
           "updatedAt": "2026-11-18T13:32:38+09:00"
+        }
+      ]
+    },
+    {
+      "id": "nurollinsiii.dorca",
+      "ownerId": 94088135,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/nurollinsiii/dorca.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",
+          "contentHash": "63c2bb284262ca7eda9911471ab012c161d7d1e252074f578f94ab5aec82042a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Dorca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dorca"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Focus Pipeline Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Create Relay Contract (.relay.md)"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Implement Phase"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Read-Only Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Convert Counterexample & Fix"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Accept Relay Contract"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Relay Contract",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Relay: Idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md"
+          ],
+          "editorFileTypes": [
+            "md"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/nurollinsiii.dorca/aad1d573c9d4956f.png",
+              "alt": "Dorca icon",
+              "sha256": "aad1d573c9d4956f9f17256dc75a376d2cbc5d608bca30bafee7ab2f3a6b89ea",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nurollinsiii/dorca",
+          "updatedAt": "2026-12-04T08:55:45-06:00"
         }
       ]
     },
@@ -84455,8 +84871,8 @@
       "ownerId": 3414577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/slg1119/orca-rabbitmq-visualizer.git",
-        "ref": "v1.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.2.0"
       },
       "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin, live flow), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
       "categories": [

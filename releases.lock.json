@@ -2417,6 +2417,12 @@
     "repoId": 1464938043,
     "firstSeen": "2026-12-01T18:52:44.883Z"
   },
+  "davidseptimus.cookbook@1.1.1": {
+    "commit": "0d15b2a187bec675e5d0894793e35e71b2ff3e50",
+    "contentHash": "c3a2d983a28f403439d6c425cfba779a563fb37ff1ab1d923279d6f9f5591d77",
+    "repoId": 1482854903,
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
   "davidtaboas.fountain@1.0.0": {
     "commit": "2331cf2c406570bcada0f885be8d38328f3fdb00",
     "contentHash": "865a3788768bc8a03480a708fde7e1e7784a1235cce86baa3720e1b4fd020e7b",
@@ -6047,6 +6053,12 @@
     "repoId": 1472450433,
     "firstSeen": "2026-12-02T20:23:17.569Z"
   },
+  "lilykos.fishbone-api-usage@1.0.0": {
+    "commit": "c2911acbfb1def125245c6139d91a831acdc2e1c",
+    "contentHash": "9cab98a81efec31a341e401466f0cd2b7fb9ae7476bdcc534ed94f0036bd4f19",
+    "repoId": 1483624256,
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
@@ -7403,6 +7415,12 @@
     "repoId": 1483546981,
     "firstSeen": "2026-12-04T13:42:46.205Z"
   },
+  "mustafakylmz.git-workbench@1.2.0": {
+    "commit": "13abf94182ce140a33609e51c303723893cef12a",
+    "contentHash": "70ac2786af6d81c7cdd1e83feb1f30982d9a7c243f97e057b6bc2e63cb197235",
+    "repoId": 1483546981,
+    "firstSeen": "2026-12-04T15:17:42.993Z"
+  },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",
     "contentHash": "40dfcaac656eb366a4fc7c32677f5df29e1bea86a6f3ac6d4bb5b139bb19f512",
@@ -7798,6 +7816,12 @@
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
     "repoId": 1462308162,
     "firstSeen": "2026-11-18T05:00:47.069Z"
+  },
+  "nurollinsiii.dorca@0.2.0": {
+    "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",
+    "contentHash": "63c2bb284262ca7eda9911471ab012c161d7d1e252074f578f94ab5aec82042a",
+    "repoId": 1483639085,
+    "firstSeen": "2026-12-04T15:17:42.993Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",

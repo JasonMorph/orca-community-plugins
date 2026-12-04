@@ -920,6 +920,11 @@
       "stats": null
     },
     {
+      "id": "davidseptimus.cookbook",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "davidtaboas.fountain",
       "stars": 0,
       "stats": null
@@ -1096,7 +1101,7 @@
     },
     {
       "id": "eddiejaoude.oss-health",
-      "stars": 3,
+      "stars": null,
       "stats": null
     },
     {
@@ -2058,6 +2063,11 @@
       "stats": null
     },
     {
+      "id": "lilykos.fishbone-api-usage",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "lilykos.openrouter-usage",
       "stars": 1,
       "stats": null
@@ -2330,7 +2340,7 @@
     },
     {
       "id": "mustafakylmz.git-workbench",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -2430,6 +2440,11 @@
     },
     {
       "id": "noripi10.expo-themes",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "nurollinsiii.dorca",
       "stars": 0,
       "stats": null
     },
