@@ -4925,6 +4925,12 @@
     "repoId": 1471910480,
     "firstSeen": "2026-12-04T22:14:48.372Z"
   },
+  "ianwelerson.strukt@0.2.1": {
+    "commit": "0fff26b09059f7dc8a76fd26de795f19df6d987c",
+    "contentHash": "fea294bd6dd04d955ec3231b7a05a330b20276e01895b555ba51c1d08fbec6c1",
+    "repoId": 1471910480,
+    "firstSeen": "2026-12-04T22:43:05.576Z"
+  },
   "ias0nas.seaqull@0.1.0": {
     "commit": "23caa20befceb38346f6141c68fa8cbf5ef7c1c9",
     "contentHash": "c23533d58bec7e99cdc3626bddb66a4c07bfc1b6c90a9b03b52ae40c95de69c0",
@@ -5674,6 +5680,12 @@
     "contentHash": "9d63a1f9c0bf5d67a387ec4b734e0b9ad31689b89d112da0a1ead9c39992a0cf",
     "repoId": 1478583828,
     "firstSeen": "2026-12-04T07:43:20.488Z"
+  },
+  "kaichenqu.multica-inbox@0.2.2": {
+    "commit": "c4aa17f2eec0c8fb9ed493b85c7c058466375b37",
+    "contentHash": "528585c4a66066804868ec49f56266203d514e5ca0089dfe7c1dadde55e1895c",
+    "repoId": 1478583828,
+    "firstSeen": "2026-12-04T22:43:05.576Z"
   },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
@@ -7997,6 +8009,12 @@
     "repoId": 1483639085,
     "firstSeen": "2026-12-04T21:42:56.419Z"
   },
+  "nurollinsiii.dorca@0.5.1": {
+    "commit": "629435c7e6efb46ab8ddb2fb93170da6b7ce9b66",
+    "contentHash": "c8fe41543bf4cde42d59f9b9bc7e2367b64d01057f21820fae018253778f59b4",
+    "repoId": 1483639085,
+    "firstSeen": "2026-12-04T22:43:05.576Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -10174,6 +10192,12 @@
     "contentHash": "df32f8948466ee07840104150322a70a01b948da67a19e548441d4e037a84872",
     "repoId": 1484054783,
     "firstSeen": "2026-12-04T22:14:48.372Z"
+  },
+  "sloweyyy.codex-import-cleanup@0.1.1": {
+    "commit": "b0379be6102b2bad988a89118a8eaafcd417173e",
+    "contentHash": "6e9032ca848af5fb5818abd662918a4dc62b1886d75200ee6c3c9103da845a97",
+    "repoId": 1484054783,
+    "firstSeen": "2026-12-04T22:43:05.576Z"
   },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",

@@ -2911,20 +2911,9 @@
       "state": "listed",
       "ref": "v0.1.3",
       "plugins": [
+        "ianwelerson.strukt",
         "ianwelerson.strukt-dashboards",
         "ianwelerson.strukt-editor"
-      ],
-      "rejected": [
-        {
-          "path": "plugins/orca/strukt",
-          "id": "strukt",
-          "reasons": [
-            {
-              "category": "under-review",
-              "detail": "code, size"
-            }
-          ]
-        }
       ]
     },
     "ias0nas/seaqull": {
@@ -3389,7 +3378,7 @@
     },
     "kaichenqu/orca-multica": {
       "state": "listed",
-      "ref": "refs/tags/kaichenqu/orca-multica/0.2.1",
+      "ref": "v0.2.2",
       "plugins": [
         "kaichenqu.multica-inbox"
       ]
@@ -3539,11 +3528,11 @@
     },
     "kvdecvlt/orca-russian-language": {
       "state": "rejected",
-      "ref": "v1.3.2",
+      "ref": "v1.4.0",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "contributes.languagePacks \"ru-RU\" (locales/ru-RU.json): translation at bots.google.hostChoice.selfNote exceeds 80 characters (4x its English text, at least 64)"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
@@ -4031,11 +4020,11 @@
     },
     "markup-carve/orca-carve": {
       "state": "rejected",
-      "ref": null,
+      "ref": "v0.2.0",
       "reasons": [
         {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
@@ -4655,7 +4644,7 @@
     },
     "nurollinsiii/dorca": {
       "state": "listed",
-      "ref": "refs/tags/nurollinsiii/dorca/0.5.0",
+      "ref": "v0.5.1",
       "plugins": [
         "nurollinsiii.dorca"
       ]
@@ -5807,7 +5796,7 @@
     },
     "sloweyyy/orca-codex-import-cleanup": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "sloweyyy.codex-import-cleanup"
       ]

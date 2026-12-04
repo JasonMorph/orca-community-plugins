@@ -41843,12 +41843,157 @@
       ]
     },
     {
-      "id": "ianwelerson.strukt-dashboards",
+      "id": "ianwelerson.strukt",
       "ownerId": 20309515,
       "source": {
         "kind": "git",
         "url": "https://github.com/ianwelerson/strukt.git",
         "ref": "v0.1.3",
+        "path": "plugins/orca/strukt"
+      },
+      "description": "Queue your agents’ work. Each task starts in order, in its own workspace, once memory and a work slot are free. A task can wait until another is ready for review, done or merged, then build on its branch. Phases from your repo take it from plan to draft PR, each with the checks it must pass. Alpha: ",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "0fff26b09059f7dc8a76fd26de795f19df6d987c",
+          "contentHash": "fea294bd6dd04d955ec3231b7a05a330b20276e01895b555ba51c1d08fbec6c1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.280",
+          "name": "Strukt",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Strukt"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Open the board"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Start the next queued item if it may"
+            },
+            {
+              "kind": "commands",
+              "name": "Strukt: Pause or run the queue"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "workspace.create.after"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+B",
+              "detail": "strukt.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Strukt board",
+              "detail": ".strukt-board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Strukt"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "notifications:show",
+            "settings:own",
+            "secrets:own"
+          ],
+          "fileTypes": [
+            "strukt-board"
+          ],
+          "editorFileTypes": [
+            "strukt-board"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ianwelerson.strukt/51a7b32ead0ae0a5.png",
+              "alt": "Strukt for Orca: the board on its Today tab.",
+              "sha256": "51a7b32ead0ae0a5e9aad0f14bcac5ee8eb8fe217c951c28082d7bb367efc0ec",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ianwelerson.strukt/d606974e010e5ca1.png",
+              "alt": "Strukt icon",
+              "sha256": "d606974e010e5ca112993e5b25ca8b61c816a2b21fd56b2d682a7c7e96a5c0fb",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/ianwelerson.strukt/5f9ac2a9dce1312e.png",
+                "alt": "The Today tab: the next meeting, the day’s calendar and what needs you first.",
+                "sha256": "5f9ac2a9dce1312ee33fbf7ac299aefc2a0b7defaaccea5840fe81f00b9a6fc3",
+                "width": 1320,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt/d2b97688ad70ac39.png",
+                "alt": "The queue in order, with each item’s size and what it waits for.",
+                "sha256": "d2b97688ad70ac3921ade67ddf3b985314ffb06b6bacad76c847cd2bd5497350",
+                "width": 1320,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt/8abbee16c8ce0916.png",
+                "alt": "A project’s workflows with their phases and what each phase must pass.",
+                "sha256": "8abbee16c8ce09163c20b647d0d0fd12454287629c5f5892e384955d9c0dd10a",
+                "width": 1320,
+                "height": 820
+              },
+              {
+                "path": "assets/ianwelerson.strukt/ab21357aa17bb1f9.png",
+                "alt": "Memory and work slots: how many workspaces run at once and when memory says wait.",
+                "sha256": "ab21357aa17bb1f9ecd01ee68b1ed3d128061c63ad6182e3f2b54e8f6a8925d7",
+                "width": 1320,
+                "height": 820
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ianwelerson/strukt",
+          "updatedAt": "2026-12-04T16:13:55-06:00"
+        }
+      ]
+    },
+    {
+      "id": "ianwelerson.strukt-dashboards",
+      "ownerId": 20309515,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ianwelerson/strukt/strukt-dashboards/0.1.5",
         "path": "plugins/orca/dashboards"
       },
       "description": "Deploys, errors and incidents in an Orca tab, next to the code that causes them. Describe a dashboard and AI builds it on real data from your MCP servers and HTTP APIs. Read-only by default, saved in your repo. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
@@ -42034,8 +42179,8 @@
       "ownerId": 20309515,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ianwelerson/strukt.git",
-        "ref": "v0.1.3",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ianwelerson/strukt/strukt-editor/0.1.3",
         "path": "plugins/orca/editor"
       },
       "description": "Full VS Code for the workspace you’re in, one shortcut away. ⌘⌥E opens it in an Orca tab beside your agents, in Orca’s theme, with extensions from Open VSX. Alpha: feedback is welcome at github.com/ianwelerson/strukt/issues.",
@@ -49068,8 +49213,8 @@
       "ownerId": 156231319,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/kaichenqu/orca-multica/0.2.1"
+        "url": "https://github.com/KaichenQu/orca-multica.git",
+        "ref": "v0.2.2"
       },
       "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in English and Simplified Chinese, following Orca's language. Not affiliated with Multica.",
       "categories": [
@@ -49077,6 +49222,76 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "c4aa17f2eec0c8fb9ed493b85c7c058466375b37",
+          "contentHash": "528585c4a66066804868ec49f56266203d514e5ca0089dfe7c1dadde55e1895c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Multica Inbox",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Multica Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Multica Inbox: Refresh"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Multica Inbox"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/kaichenqu.multica-inbox/f0aedbf6b965c80d.png",
+              "alt": "The Multica Inbox panel: an inbox tree grouped by project, with parent issues, sub-issue progress, unread rows in bold and action badges",
+              "sha256": "f0aedbf6b965c80d5b99f474de1eb13b9099e39d17ae10050ad983f4b7457303",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/kaichenqu.multica-inbox/9873a4c37a351b4e.png",
+              "alt": "Multica Inbox icon",
+              "sha256": "9873a4c37a351b4e4cb95374162b539b5f67582c443fe55e0e7ec5e2541d84bd",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/kaichenqu.multica-inbox/ca6e9cb69d8ca947.png",
+                "alt": "The inbox tree in the light theme",
+                "sha256": "ca6e9cb69d8ca9475b78b52bb50f7bb6b3fd07ce05fab122a3a962f7b8986d21",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/fd631591d3a1c000.png",
+                "alt": "An issue detail: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "fd631591d3a1c0003052756f210df398f4d3c98e83b21d4b9bbd29584859d33a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/384a88c8c1ad72d9.png",
+                "alt": "An issue detail in the light theme: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "384a88c8c1ad72d9cceb0c7c922d3ff04988b5873d13373bd1c386dd739021ba",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/KaichenQu/orca-multica",
+          "updatedAt": "2026-12-04T14:18:44-08:00"
+        },
         {
           "version": "0.2.1",
           "commit": "cb8c2945694c8b939b133e66047d2cec6423f04d",
@@ -66674,8 +66889,8 @@
       "ownerId": 94088135,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/nurollinsiii/dorca/0.5.0"
+        "url": "https://github.com/nurollinsiii/dorca.git",
+        "ref": "v0.5.1"
       },
       "description": "Plan, implement, and review changes with separate coding agents. Use .relay.md contracts to approve plans, verify changes, and send review findings back to planning.",
       "categories": [
@@ -66684,6 +66899,139 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.1",
+          "commit": "629435c7e6efb46ab8ddb2fb93170da6b7ce9b66",
+          "contentHash": "c8fe41543bf4cde42d59f9b9bc7e2367b64d01057f21820fae018253778f59b4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Dorca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Dorca"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Focus Pipeline Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Create Relay Contract (.relay.md)"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Implement Phase"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Run Read-Only Review"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Convert Counterexample & Fix"
+            },
+            {
+              "kind": "commands",
+              "name": "Dorca: Accept Relay Contract"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Dorca",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Relay Contract",
+              "detail": ".relay.md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Relay: Idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "md"
+          ],
+          "editorFileTypes": [
+            "md"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
+              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
+              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
+              "alt": "Dorca icon",
+              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/nurollinsiii.dorca/30a44af83954fa72.png",
+                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
+                "sha256": "30a44af83954fa7290732435a4444a72b03c7ad6967b4b437e54480f83f8b9ce",
+                "width": 1372,
+                "height": 1228
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/93c1823deec32eef.png",
+                "alt": "First of three planning questions with suggested answers, a recommendation, and a write-in option.",
+                "sha256": "93c1823deec32eef49af07fc5d8e2e1a9fd858739156dd84a8d9fcc99c5e3f92",
+                "width": 1675,
+                "height": 852
+              },
+              {
+                "path": "assets/nurollinsiii.dorca/885ecc071ea53419.png",
+                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
+                "sha256": "885ecc071ea53419c553ba1bc650ea197fb798433f5f0cde6d3a46a6b28dda9f",
+                "width": 1372,
+                "height": 980
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/nurollinsiii/dorca",
+          "updatedAt": "2026-12-04T16:19:27-06:00"
+        },
         {
           "version": "0.5.0",
           "commit": "631d9c75d2ec3ef1faacc3720763eb948cd748f8",
@@ -67215,139 +67563,6 @@
           "license": "MIT",
           "repository": "https://github.com/nurollinsiii/dorca",
           "updatedAt": "2026-12-04T14:06:48-06:00"
-        },
-        {
-          "version": "0.4.1",
-          "commit": "0f090b65985db3ef2e08728585f49cc4fb2dab84",
-          "contentHash": "c7ce4952741a61cfa0b5e9c6dcb0536c6e9bdfb08c946d86cd2b57a7d0034cbb",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Dorca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Dorca"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Focus Pipeline Panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Create Relay Contract (.relay.md)"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Run Implement Phase"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Run Read-Only Review"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Convert Counterexample & Fix"
-            },
-            {
-              "kind": "commands",
-              "name": "Dorca: Accept Relay Contract"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Dorca",
-              "detail": ".relay.md"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Dorca",
-              "detail": ".md"
-            },
-            {
-              "kind": "newFiles",
-              "name": "New Relay Contract",
-              "detail": ".relay.md"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Relay: Idle"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "agent:launch",
-            "terminal:read",
-            "terminal:send",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "md"
-          ],
-          "editorFileTypes": [
-            "md"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/nurollinsiii.dorca/9efe6118905393dd.png",
-              "alt": "Dorca, an orca wearing teal glasses, alongside the words Plan. Implement. Review.",
-              "sha256": "9efe6118905393dd82fd6127d3ccb6fb82b539c5fab490c62f13f5b6736c0c97",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/nurollinsiii.dorca/3d8d19d89480c2a8.png",
-              "alt": "Dorca icon",
-              "sha256": "3d8d19d89480c2a8b1beba45cc7d85127a3380f86dc92aa8c4bf54b91fb0e7de",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/nurollinsiii.dorca/30a44af83954fa72.png",
-                "alt": "Dorca contract editor with a sample goal, edge case, and three sequential planning agents.",
-                "sha256": "30a44af83954fa7290732435a4444a72b03c7ad6967b4b437e54480f83f8b9ce",
-                "width": 1372,
-                "height": 1228
-              },
-              {
-                "path": "assets/nurollinsiii.dorca/93c1823deec32eef.png",
-                "alt": "First of three planning questions with suggested answers, a recommendation, and a write-in option.",
-                "sha256": "93c1823deec32eef49af07fc5d8e2e1a9fd858739156dd84a8d9fcc99c5e3f92",
-                "width": 1675,
-                "height": 852
-              },
-              {
-                "path": "assets/nurollinsiii.dorca/885ecc071ea53419.png",
-                "alt": "Dorca read-only review showing a failed test and the structured counterexample.",
-                "sha256": "885ecc071ea53419c553ba1bc650ea197fb798433f5f0cde6d3a46a6b28dda9f",
-                "width": 1372,
-                "height": 980
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/nurollinsiii/dorca",
-          "updatedAt": "2026-12-04T13:00:17-06:00"
         }
       ]
     },
@@ -87313,7 +87528,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/sloweyyy/orca-codex-import-cleanup.git",
-        "ref": "v0.1.0"
+        "ref": "v0.1.1"
       },
       "description": "When Orca removes a worktree, archive the Codex chats that Codex desktop imported from it and remove its Codex project entry. Runs after the removal and never blocks it.",
       "categories": [
@@ -87321,6 +87536,88 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "b0379be6102b2bad988a89118a8eaafcd417173e",
+          "contentHash": "6e9032ca848af5fb5818abd662918a4dc62b1886d75200ee6c3c9103da845a97",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Codex import cleanup",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Codex import cleanup: dry run"
+            },
+            {
+              "kind": "commands",
+              "name": "Codex import cleanup: clean removed worktrees now"
+            },
+            {
+              "kind": "commands",
+              "name": "Codex import cleanup: open log"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "status"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/sloweyyy.codex-import-cleanup/e1247687f121e537.png",
+              "alt": "A project list full of greyed-out leftover worktree projects becomes a clean list of three projects.",
+              "sha256": "e1247687f121e5373b972cd4e17abd6d584fc28b0b40d6e3559695d070dc6b7b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/sloweyyy.codex-import-cleanup/9a1b3784a9430db2.png",
+              "alt": "Codex import cleanup icon",
+              "sha256": "9a1b3784a9430db2391a4c19736ec7d50538a28866c5d1cc04c8fd8231df621e",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/sloweyyy.codex-import-cleanup/04329ad414352394.png",
+                "alt": "Before: many leftover worktree projects and chats. After: three projects remain and the leftover chats are archived, ready to restore.",
+                "sha256": "04329ad41435239414f0c70bacec743f6348d964d12c4d1fbedde00b957398cd",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/sloweyyy.codex-import-cleanup/98dfd031d9061d10.png",
+                "alt": "Four steps: Orca removes a worktree, the plugin checks it is gone, archives its imported chats, and removes its Codex project.",
+                "sha256": "98dfd031d9061d1063ea4378882a2221d9dbb83a43f392603f3a98af413da435",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/sloweyyy.codex-import-cleanup/70325511b3577cae.png",
+                "alt": "The checks a removed worktree must pass, what the plugin never does, and a sample dry-run summary.",
+                "sha256": "70325511b3577cae02dcd1ad017709f78e98b24be0570c553d7d324a4de1c66a",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/sloweyyy/orca-codex-import-cleanup",
+          "updatedAt": "2026-12-05T05:31:20+07:00"
+        },
         {
           "version": "0.1.0",
           "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
