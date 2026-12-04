@@ -6766,6 +6766,39 @@
       ]
     },
     {
+      "id": "aorz.bot-market",
+      "ownerId": 6347990,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/aOrz/bot-market.git",
+        "ref": "v1.0.1",
+        "path": "bot-market"
+      },
+      "description": "在侧边栏浏览、筛选 Orca Bot 市场，一键复制可粘贴给任意 bot 的安装指引。",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "6cb90469c9690d54600e3e367256cf17a322454d",
+          "contentHash": "0f788875150a361bda8669ee78a87903de05e42cba5126ad0c1fc2be2a32300c",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.246",
+          "name": "Bot 市场",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot 市场"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aOrz/bot-market",
+          "updatedAt": "2026-12-04T12:49:12Z"
+        }
+      ]
+    },
+    {
       "id": "aorz.prism-ricochet",
       "ownerId": 6347990,
       "source": {
@@ -10492,6 +10525,130 @@
           "license": "MIT",
           "repository": "https://github.com/boxcompute/orca-plugin",
           "updatedAt": "2026-11-23T11:44:10+08:00"
+        }
+      ]
+    },
+    {
+      "id": "brekit.kanban-for-bot",
+      "ownerId": 155304101,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Brekit/kanban-for-bot.git",
+        "ref": "v0.2.0"
+      },
+      "description": "A kanban of one Orca bot's Items in a tab beside its chats: Orca's statuses, workers as sub-issues, why a task is blocked, and the bot's questions one click away. Read-only. A fork of Bot Kanban Board.",
+      "categories": [
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "eae7ca87777168fc294980c26609c323ad805676",
+          "contentHash": "8d4b924c2f290b17bd58455167f7665348b1aeeac8186dd241c7fd86b6b03d8b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Kanban for Bot",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Open Kanban for Bot"
+            },
+            {
+              "kind": "commands",
+              "name": "Kanban for Bot: go to what needs you"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Kanban for Bot",
+              "detail": ".botboard"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Needs you …"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read"
+          ],
+          "fileTypes": [
+            "botboard"
+          ],
+          "editorFileTypes": [
+            "botboard"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/brekit.kanban-for-bot/9843015270ae8adf.png",
+              "alt": "Kanban for Bot: a bot's tasks in five columns, from Needs you to Closed, beside the bot's chats in Orca.",
+              "sha256": "9843015270ae8adf564ad55609987ceb3af6a4aaed2beedcd4fe38525ae2c9b0",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/brekit.kanban-for-bot/59636d8bda53dc90.png",
+              "alt": "Kanban for Bot icon",
+              "sha256": "59636d8bda53dc903bb3825f53fbf7005b3134d7f6a48dc37622802a5cb3bfce",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/brekit.kanban-for-bot/1cd8436e7e69a7e6.png",
+                "alt": "A demo bot's board: Needs you, In progress, Waiting, Planned and Closed columns, chat chips, and blocked cards naming what blocks them.",
+                "sha256": "1cd8436e7e69a7e6bb9518a230d13b158a15eefd43149dafde424e34261297cc",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/brekit.kanban-for-bot/e778b7c0cb29968a.png",
+                "alt": "A Needs you task in the drawer: the question, two decisions with quick replies, the recommended one starred, and Answer in Orca.",
+                "sha256": "e778b7c0cb29968af7440438fe0e765c733fa3ee51a006d4605f2c60d97e3088",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/brekit.kanban-for-bot/ea46e3a9c28651ca.png",
+                "alt": "Two blocked cards with sub-issues expanded: an agent, a gate and a dependency block one; a chat permission and a failed worker the other.",
+                "sha256": "ea46e3a9c28651caedd4e4ea98605852a22147d123fa60c3c627405e5022cecf",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/brekit.kanban-for-bot/f494eaf3b50e2ea2.png",
+                "alt": "A running worker in the drawer: a Parent link to its task, progress, its workspace tree, dependencies and a pending gate.",
+                "sha256": "f494eaf3b50e2ea25b92ac898962c867e4fb762794de83a869245d4fc081d414",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/brekit.kanban-for-bot/6ebdbec6ebc88248.png",
+                "alt": "A finished worker in the drawer, with its Parent link and the report it sent back.",
+                "sha256": "6ebdbec6ebc88248a3e0c17b6644141caf79973224be0a9a76eb473f647ba977",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/brekit.kanban-for-bot/a080e02a26d3f41c.png",
+                "alt": "The same demo board in Orca's light theme.",
+                "sha256": "a080e02a26d3f41c5321a41a5bae0ee69be2245ff126469c9047532577e45045",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Brekit/kanban-for-bot",
+          "updatedAt": "2026-12-04T15:34:43+03:00"
         }
       ]
     },
@@ -57797,8 +57954,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.69.2",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.70.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -57807,6 +57964,56 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.70.0",
+          "commit": "62ce54ba1f2fa319a5ed323e44dd4a525a87cfe7",
+          "contentHash": "107ec30b45d02541850c7b63477b6cb6294aa0e6c89188a82a2dea9e93c8a323",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-04T21:03:15+08:00"
+        },
         {
           "version": "0.69.2",
           "commit": "70d0fa6e22e171a5193c82101eda6f291755b5c3",
@@ -58006,56 +58213,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T14:44:19+08:00"
-        },
-        {
-          "version": "0.67.0",
-          "commit": "a4fa1b3f1535dccfd24dfef1d3e4c8e7b3bdca2b",
-          "contentHash": "5f86fe09733ff75904ce9583143b2ee316db28cf59c0b667b7f831b251972d39",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T14:29:39+08:00"
         }
       ]
     },
@@ -69413,8 +69570,8 @@
       "ownerId": 879675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/plozmun/orca-redmine/0.3.3"
+        "url": "https://github.com/plozmun/orca-redmine.git",
+        "ref": "v0.4.0"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
       "categories": [
@@ -69423,6 +69580,87 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "da54cdb44773df8460862e49810e9c1b6f238632",
+          "contentHash": "e3cf129ef5dc640c86858bdc62eab3e32a8201914d1dc24fd4e56ef230f09344",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Redmine",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Redmine"
+            },
+            {
+              "kind": "commands",
+              "name": "Redmine: my open tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Redmine: open panel"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "workspace.create.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "open-tasks"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "notifications:show",
+            "storage:own",
+            "agent:launch",
+            "workspace:create",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/plozmun.redmine-tasks/8bd45c8b326b36c0.png",
+              "alt": "The Redmine logo on a white tile beside the title “Redmine for Orca” and the tagline “Your Redmine tasks, tied to workspaces and agents.”",
+              "sha256": "8bd45c8b326b36c098c6f38ba2f3857e0ccf22df8a2103827cd1ff9564750960",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/plozmun.redmine-tasks/58788fb1ad327929.png",
+              "alt": "Redmine icon",
+              "sha256": "58788fb1ad3279293eea337e4a32eac742bf7c49c78dc695a8d95f22d1ec1b78",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/plozmun/orca-redmine",
+          "updatedAt": "2026-12-04T14:16:24+01:00"
+        },
         {
           "version": "0.3.3",
           "commit": "c6fe821c3771bfcb705e3de4095f87678c759f24",
@@ -69746,85 +69984,6 @@
           "updatedAt": "2026-11-25T08:30:13+01:00",
           "license": "MIT",
           "repository": "https://github.com/plozmun/orca-redmine"
-        },
-        {
-          "version": "0.2.1",
-          "commit": "cd0d5b1af34344ad6616eed1ccb8f4a0d682ea40",
-          "contentHash": "4b86321b9722718c3647784e709f2f4a6c62424cd16ec42ee2abfaedd6f17860",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Redmine",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Redmine"
-            },
-            {
-              "kind": "commands",
-              "name": "Redmine: my open tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Redmine: open panel"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "workspace.create.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.prompt.before"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "open-tasks"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own",
-            "workspace:read",
-            "agent:read",
-            "terminal:send",
-            "notifications:show",
-            "storage:own",
-            "agent:launch"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/plozmun.redmine-tasks/8bd45c8b326b36c0.png",
-              "alt": "The Redmine logo on a white tile beside the title “Redmine for Orca” and the tagline “Your Redmine tasks, tied to workspaces and agents.”",
-              "sha256": "8bd45c8b326b36c098c6f38ba2f3857e0ccf22df8a2103827cd1ff9564750960",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/plozmun.redmine-tasks/58788fb1ad327929.png",
-              "alt": "Redmine icon",
-              "sha256": "58788fb1ad3279293eea337e4a32eac742bf7c49c78dc695a8d95f22d1ec1b78",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/plozmun/orca-redmine",
-          "updatedAt": "2026-11-23T10:27:41+01:00"
         }
       ]
     },

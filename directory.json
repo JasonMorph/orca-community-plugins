@@ -458,6 +458,11 @@
       "stats": null
     },
     {
+      "id": "aorz.bot-market",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "aorz.prism-ricochet",
       "stars": 0,
       "stats": null
@@ -626,6 +631,11 @@
     {
       "id": "boxcompute.vm",
       "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "brekit.kanban-for-bot",
+      "stars": 0,
       "stats": null
     },
     {
@@ -2049,7 +2059,7 @@
     },
     {
       "id": "lilykos.openrouter-usage",
-      "stars": 1,
+      "stars": null,
       "stats": null
     },
     {

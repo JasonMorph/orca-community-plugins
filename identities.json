@@ -311,6 +311,12 @@
     "repository": "antsht/phosphor-green-orca",
     "firstSeen": "2026-11-26T09:18:51.967Z"
   },
+  "aorz.bot-market": {
+    "repoId": 1482440721,
+    "ownerId": 6347990,
+    "repository": "aOrz/bot-market",
+    "firstSeen": "2026-12-04T13:17:52.589Z"
+  },
   "aorz.prism-ricochet": {
     "repoId": 1480471982,
     "ownerId": 6347990,
@@ -514,6 +520,12 @@
     "ownerId": 321363891,
     "repository": "boxcompute/orca-plugin",
     "firstSeen": "2026-11-23T04:20:46.997Z"
+  },
+  "brekit.kanban-for-bot": {
+    "repoId": 1483496319,
+    "ownerId": 155304101,
+    "repository": "Brekit/kanban-for-bot",
+    "firstSeen": "2026-12-04T13:17:52.589Z"
   },
   "brezzashen.account-keys": {
     "repoId": 1452471179,
