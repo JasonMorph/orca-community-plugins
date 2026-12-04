@@ -10,7 +10,7 @@
     },
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "refs/tags/0xskars/todo-kanso/0.2.1",
+      "ref": "v0.2.2",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -99,7 +99,7 @@
     },
     "acture/bot-context-sync": {
       "state": "listed",
-      "ref": "refs/tags/acture/bot-context-sync/0.0.2",
+      "ref": "v0.0.3",
       "plugins": [
         "acture.bot-context-sync"
       ]
@@ -200,12 +200,12 @@
     },
     "ainlee/orca_zh-hant": {
       "state": "listed",
-      "ref": "refs/tags/ainlee/orca_zh-hant/1.4.287",
+      "ref": "v1.4.288",
       "plugins": [
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2297 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2419 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "albuquerquesz/orca-github-dark-theme": {
@@ -475,6 +475,16 @@
         "antsht.phosphor-green"
       ]
     },
+    "aorz/bot-market": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "aorz/orca-prism-ricochet": {
       "state": "listed",
       "ref": "refs/tags/aorz/orca-prism-ricochet/1.1.0",
@@ -531,7 +541,7 @@
     },
     "apple-ouyang/orca-office-preview": {
       "state": "listed",
-      "ref": "refs/tags/apple-ouyang/orca-office-preview/1.0.0",
+      "ref": "v1.0.1",
       "plugins": [
         "apple-ouyang.office-preview"
       ]
@@ -764,7 +774,7 @@
     },
     "bollekski/oxolotl": {
       "state": "rejected",
-      "ref": "v0.1.1",
+      "ref": "v0.1.2",
       "reasons": [
         {
           "category": "under-review",
@@ -870,7 +880,7 @@
     },
     "byoungholee0821/orca-bot-projects": {
       "state": "rejected",
-      "ref": "v0.3.0",
+      "ref": "v0.3.1",
       "reasons": [
         {
           "category": "under-review",
@@ -1024,7 +1034,7 @@
     },
     "chiduk/orca-canvas": {
       "state": "listed",
-      "ref": "refs/tags/chiduk/orca-canvas/1.0.1",
+      "ref": "v1.0.2",
       "plugins": [
         "chiduk.project-canvas"
       ]
@@ -1117,6 +1127,16 @@
       ],
       "notes": [
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
+    "cjqza/orca-gitee": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "licence",
+          "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+        }
       ]
     },
     "cmdaltctr/orca-plugin-openspec": {
@@ -1265,19 +1285,10 @@
     },
     "csic21/finpulse": {
       "state": "listed",
-      "ref": "refs/tags/csic21/finpulse/0.1.5",
+      "ref": "v0.3.0",
       "plugins": [
         "csic21.finpulse"
-      ],
-      "update": {
-        "ref": "v0.2.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "ctodarealpro/orca-specsmd": {
       "state": "listed",
@@ -1320,6 +1331,22 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "dastyx-t/antigravity-quotas": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "dastyx-t.antigravity-quotas"
+      ],
+      "update": {
+        "ref": "v1.0.0",
+        "reasons": [
+          {
+            "category": "version-locked",
+            "detail": "tag v1.0.0 moved: version 1.0.0 was first listed at commit 4cc33028e29dfe77afab816f4aba8259a76bddcb and stays that release; publish a new version instead"
+          }
+        ]
+      }
+    },
     "davide97g/orchina": {
       "state": "listed",
       "ref": "refs/tags/davide97g/orchina/1.0.1",
@@ -1335,6 +1362,16 @@
       ],
       "notes": [
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
+    "davidseptimus/cookbook-orca-plugin": {
+      "state": "rejected",
+      "ref": "v1.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "davidtaboas/orca-fountain-plugin": {
@@ -1380,7 +1417,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.10",
+      "ref": "v1.3.12",
       "reasons": [
         {
           "category": "under-review",
@@ -1432,19 +1469,10 @@
     },
     "dennib/finline": {
       "state": "listed",
-      "ref": "refs/tags/dennib/finline/0.3.1",
+      "ref": "v0.5.1",
       "plugins": [
         "dennib.finline"
-      ],
-      "update": {
-        "ref": "v0.5.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "code"
-          }
-        ]
-      }
+      ]
     },
     "desk36hq/quotamax": {
       "state": "listed",
@@ -1529,7 +1557,7 @@
         "diwakersurya.dwkr-bot"
       ],
       "update": {
-        "ref": "v0.7.1",
+        "ref": "v0.8.0",
         "reasons": [
           {
             "category": "under-review",
@@ -1540,19 +1568,19 @@
     },
     "dohaidang/orca-theme-plugin": {
       "state": "listed",
-      "ref": "refs/tags/dohaidang/orca-theme-plugin/1.9.1",
+      "ref": "v1.9.2",
       "plugins": [
         "dohaidang.living-ascii-themes"
       ]
     },
     "dohaidang/orca-vietnamese-plugin": {
-      "state": "listed",
-      "ref": "refs/tags/dohaidang/orca-vietnamese-plugin/1.3.1",
-      "plugins": [
-        "dohaidang.vietnamese"
-      ],
-      "notes": [
-        "contributes.languagePacks \"vi-VN\" (locales/vi-VN.json): 3 protected strings are ignored; Orca always shows its own text for security dialogs"
+      "state": "rejected",
+      "ref": "v1.3.1",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "contributes.languagePacks \"vi-VN\" (locales/vi-VN.json): translation at sourceControl.branchPicker.agentWorking exceeds 116 characters (4x its English text, at least 64)"
+        }
       ]
     },
     "dohaidang/orca-wallpaper-studio": {
@@ -1581,7 +1609,7 @@
     },
     "dong4j/orca-magpie": {
       "state": "rejected",
-      "ref": "v0.1.0",
+      "ref": "v0.1.1",
       "reasons": [
         {
           "category": "under-review",
@@ -1590,13 +1618,10 @@
       ]
     },
     "dong4j/orca-makefile": {
-      "state": "rejected",
-      "ref": null,
-      "reasons": [
-        {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
-        }
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "dong4j.makefile"
       ]
     },
     "donghyun-git/petting-friends": {
@@ -1702,10 +1727,13 @@
       ]
     },
     "ebbop/orca-italiano": {
-      "state": "listed",
-      "ref": "refs/tags/ebbop/orca-italiano/1.4.287",
-      "plugins": [
-        "ebbop.italiano"
+      "state": "rejected",
+      "ref": "v1.4.287",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "contributes.languagePacks \"it\" (locales/it.json): translation at sourceControl.branchPicker.agentWorking exceeds 116 characters (4x its English text, at least 64)"
+        }
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -1937,13 +1965,13 @@
       }
     },
     "eszetael/orca-polski": {
-      "state": "listed",
-      "ref": "refs/tags/eszetael/orca-polski/1.4.263",
-      "plugins": [
-        "eszetael.polski"
-      ],
-      "notes": [
-        "contributes.languagePacks \"pl\" (locales/pl.json): 43 protected strings are ignored; Orca always shows its own text for security dialogs"
+      "state": "rejected",
+      "ref": "v1.4.263",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "contributes.languagePacks \"pl\" (locales/pl.json): translation at sourceControl.branchPicker.agentWorking exceeds 116 characters (4x its English text, at least 64)"
+        }
       ]
     },
     "etheranl/reviewdock": {
@@ -1965,7 +1993,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.1",
+      "ref": "v0.3.2",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -2159,6 +2187,13 @@
         "felix-lj-ct.agent-inbox"
       ]
     },
+    "fernando24164/orca-clippy-companion": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "fernando24164.clippy-companion"
+      ]
+    },
     "fladioarmandika/orca-gh-plugin": {
       "state": "listed",
       "ref": "refs/tags/fladioarmandika/orca-gh-plugin/0.2.0",
@@ -2236,6 +2271,13 @@
           "category": "no-release-tag",
           "detail": "no release tag: push a tag such as v1.0.0"
         }
+      ]
+    },
+    "funnysomething/idleorca": {
+      "state": "listed",
+      "ref": "v1.1.0",
+      "plugins": [
+        "funnysomething.idleorca"
       ]
     },
     "gabrielalmir/orca-clickup": {
@@ -2342,7 +2384,7 @@
     },
     "ghxxaqtv/agy-dart-monitor": {
       "state": "listed",
-      "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.2",
+      "ref": "v0.4.3",
       "plugins": [
         "ghxxaqtv.agy-dart-monitor"
       ]
@@ -2790,7 +2832,17 @@
         "husrevkorpe.turkce"
       ],
       "notes": [
-        "contributes.languagePacks \"tr\" (locales/tr.json): 10 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"tr\" (locales/tr.json): 17 protected strings are ignored; Orca always shows its own text for security dialogs"
+      ]
+    },
+    "hyein-cbio/openrig-on-orca": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
       ]
     },
     "hygorfragas/sftp-bridge": {
@@ -2798,6 +2850,16 @@
       "ref": "refs/tags/hygorfragas/sftp-bridge/0.3.3",
       "plugins": [
         "hygorfragas.sftp-bridge"
+      ]
+    },
+    "hzdm/orca-opendesign-usage": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "binary-files",
+          "detail": "bundles binary files (dist/orca-opendesign-usage-0.3.0.zip)"
+        }
       ]
     },
     "iamfaist/orca-source-control": {
@@ -2809,11 +2871,38 @@
     },
     "ianwelerson/strukt": {
       "state": "rejected",
-      "ref": null,
-      "reasons": [
+      "ref": "v1.0.0",
+      "reasons": [],
+      "plugins": [
         {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
+          "path": "plugins/orca/strukt",
+          "id": "strukt",
+          "reasons": [
+            {
+              "category": "validation",
+              "detail": "version \"0.2.0-alpha.2\" is a prerelease or not x.y.z; the directory lists stable releases only, so publish it as e.g. \"0.2.0\""
+            }
+          ]
+        },
+        {
+          "path": "plugins/orca/dashboards",
+          "id": "strukt-dashboards",
+          "reasons": [
+            {
+              "category": "validation",
+              "detail": "version \"0.1.4-alpha.2\" is a prerelease or not x.y.z; the directory lists stable releases only, so publish it as e.g. \"0.1.4\""
+            }
+          ]
+        },
+        {
+          "path": "plugins/orca/editor",
+          "id": "strukt-editor",
+          "reasons": [
+            {
+              "category": "validation",
+              "detail": "version \"0.1.2-alpha.1\" is a prerelease or not x.y.z; the directory lists stable releases only, so publish it as e.g. \"0.1.2\""
+            }
+          ]
         }
       ]
     },
@@ -2843,6 +2932,16 @@
       "ref": "refs/tags/icaceresc/pixtuoid-orca-windows/3.0.1",
       "plugins": [
         "icaceresc.pixtuoid-office"
+      ]
+    },
+    "ignatiofm/orca-dotnet-plugin": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "iml885203/orca-orbit": {
@@ -2906,7 +3005,7 @@
     },
     "ivanmunozruiz/orca-claude-autoswitch": {
       "state": "listed",
-      "ref": "refs/tags/ivanmunozruiz/orca-claude-autoswitch/0.3.0",
+      "ref": "v0.4.0",
       "plugins": [
         "ivanmunozruiz.claude-autoswitch"
       ]
@@ -3097,7 +3196,7 @@
         "jiaonang.zh-cn"
       ],
       "notes": [
-        "contributes.languagePacks \"zh\" (locales/zh.json): 59 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh\" (locales/zh.json): 66 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "jig-harness/orca-plugin": {
@@ -3109,7 +3208,7 @@
     },
     "jimliu/open-artifact-orca": {
       "state": "listed",
-      "ref": "refs/tags/jimliu/open-artifact-orca/0.21.1",
+      "ref": "v0.21.2",
       "plugins": [
         "jimliu.open-artifact"
       ]
@@ -3263,7 +3362,7 @@
     },
     "kaichenqu/orca-multica": {
       "state": "listed",
-      "ref": "refs/tags/kaichenqu/orca-multica/0.1.1",
+      "ref": "v0.2.1",
       "plugins": [
         "kaichenqu.multica-inbox"
       ]
@@ -3452,7 +3551,7 @@
     },
     "lazy9sascha/p-999k": {
       "state": "listed",
-      "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.8",
+      "ref": "v0.3.10",
       "plugins": [
         "lazy9sascha.p-999k"
       ]
@@ -3520,6 +3619,13 @@
         "li363920783.tapd-todo"
       ]
     },
+    "li363920783/orca-tok-speed": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "li363920783.tok-speed"
+      ]
+    },
     "lielinah/orca-pixel-office": {
       "state": "listed",
       "ref": "refs/tags/lielinah/orca-pixel-office/0.1.1",
@@ -3578,6 +3684,16 @@
         ]
       }
     },
+    "lilykos/fishbone-progress": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "lilykos/orca-design": {
       "state": "listed",
       "ref": "refs/tags/lilykos/orca-design/0.1.1",
@@ -3607,16 +3723,6 @@
           }
         ]
       }
-    },
-    "lilykos/orca-tidemark": {
-      "state": "rejected",
-      "ref": null,
-      "reasons": [
-        {
-          "category": "no-release-tag",
-          "detail": "no release tag: push a tag such as v1.0.0"
-        }
-      ]
     },
     "lilykos/orcanvas": {
       "state": "rejected",
@@ -3749,6 +3855,16 @@
         "luxiangze.plasmid-viewer"
       ]
     },
+    "lwwtl/orca-worker-model-console": {
+      "state": "rejected",
+      "ref": "v1.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "m1105/vibeguard": {
       "state": "rejected",
       "ref": "v0.2.4",
@@ -3776,7 +3892,7 @@
         "mancunianez.ukrainian"
       ],
       "notes": [
-        "contributes.languagePacks \"uk\" (locales/uk.json): 130 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"uk\" (locales/uk.json): 136 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "manish-107/orca-dock-containers": {
@@ -3816,7 +3932,7 @@
     },
     "maolouis/orca-plugin-doubao": {
       "state": "rejected",
-      "ref": "v0.3.7",
+      "ref": "v0.3.10",
       "reasons": [
         {
           "category": "under-review",
@@ -3897,10 +4013,13 @@
       ]
     },
     "mathiassol/orca-sweep": {
-      "state": "listed",
-      "ref": "refs/tags/mathiassol/orca-sweep/1.0.0",
-      "plugins": [
-        "mathiassol.sweep"
+      "state": "rejected",
+      "ref": "v1.2.0",
+      "reasons": [
+        {
+          "category": "binary-files",
+          "detail": "bundles binary files (windows/sweep.ico)"
+        }
       ]
     },
     "mathiassol/prisjakt-tracker": {
@@ -3912,7 +4031,7 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.287",
+      "ref": "v1.4.290",
       "plugins": [
         "matteoeusebi.italiano"
       ]
@@ -4014,6 +4133,13 @@
         }
       ]
     },
+    "meteorpark/looknmedam": {
+      "state": "listed",
+      "ref": "v0.8.2",
+      "plugins": [
+        "meteorpark.looknmedam"
+      ]
+    },
     "mgj96/orca-claude-usage-miner": {
       "state": "rejected",
       "ref": "v1.1.1",
@@ -4067,7 +4193,7 @@
     },
     "mike666wq/orca-alma": {
       "state": "listed",
-      "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.69.0",
+      "ref": "v0.69.2",
       "plugins": [
         "mike666wq.alma-console"
       ]
@@ -4081,7 +4207,7 @@
     },
     "minjae9010/weekly-project-budget": {
       "state": "rejected",
-      "ref": "v0.6.0",
+      "ref": "v0.8.4",
       "reasons": [
         {
           "category": "under-review",
@@ -4124,14 +4250,14 @@
     },
     "moilolon/orca-obsidian-notes": {
       "state": "listed",
-      "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.2",
+      "ref": "v0.5.0",
       "plugins": [
         "moilolon.notes"
       ]
     },
     "moilolon/orca-sfcc-tools": {
       "state": "listed",
-      "ref": "refs/tags/moilolon/orca-sfcc-tools/0.4.3",
+      "ref": "v0.4.4",
       "plugins": [
         "moilolon.sfcc-tools"
       ],
@@ -4504,13 +4630,13 @@
       ]
     },
     "olegoliyar-cmd/orca-ukrainian": {
-      "state": "listed",
-      "ref": "refs/tags/olegoliyar-cmd/orca-ukrainian/1.4.282",
-      "plugins": [
-        "olegoliyar-cmd.oliyar-uk"
-      ],
-      "notes": [
-        "contributes.languagePacks \"uk\" (uk.json): 2379 protected strings are ignored; Orca always shows its own text for security dialogs"
+      "state": "rejected",
+      "ref": "v1.4.282",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "contributes.languagePacks \"uk\" (uk.json): translation at sourceControl.branchPicker.agentWorking exceeds 116 characters (4x its English text, at least 64)"
+        }
       ]
     },
     "omar227/orca-peon-ping": {
@@ -4749,7 +4875,7 @@
     },
     "plozmun/orca-redmine": {
       "state": "listed",
-      "ref": "refs/tags/plozmun/orca-redmine/0.3.2",
+      "ref": "v0.3.3",
       "plugins": [
         "plozmun.redmine-tasks"
       ]
@@ -4843,7 +4969,7 @@
     },
     "quanghau123/orca-setup-assistant": {
       "state": "rejected",
-      "ref": "v0.1.3",
+      "ref": "v0.1.4",
       "reasons": [
         {
           "category": "under-review",
@@ -4972,7 +5098,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v1.0.2",
+      "ref": "v1.1.2",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -5196,6 +5322,16 @@
       "ref": "refs/tags/sanchman21/orca-brain-rot-premium/0.1.0",
       "plugins": [
         "sanchman21.brain-rot-premium"
+      ]
+    },
+    "sancodeee/orca-worktree-lens": {
+      "state": "rejected",
+      "ref": "v0.1.2",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "santiagocaprile/orca-chat-board": {
@@ -5508,6 +5644,13 @@
         "shun-shobon.cloudflare-access"
       ]
     },
+    "sim0nj/orca-gemini-quota": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "sim0nj.gemini-quota"
+      ]
+    },
     "simplycreatecode/companion-chat": {
       "state": "listed",
       "ref": "refs/tags/simplycreatecode/companion-chat/0.2.0",
@@ -5575,6 +5718,26 @@
       "ref": "refs/tags/sleet1k/orca-quota-panel/1.4.0",
       "plugins": [
         "sleet1k.quota-panel"
+      ]
+    },
+    "slg1119/orca-database-plugin": {
+      "state": "rejected",
+      "ref": "v1.3.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
+      ]
+    },
+    "slg1119/orca-rabbitmq-visualizer": {
+      "state": "listed",
+      "ref": "v1.0.2",
+      "plugins": [
+        "slg1119.rabbitmq-visualizer"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "sofiacnm/inside-the-blackbox": {
@@ -5995,7 +6158,7 @@
     },
     "tornadodai/orca-bot-office": {
       "state": "listed",
-      "ref": "refs/tags/tornadodai/orca-bot-office/0.17.1",
+      "ref": "v0.17.2",
       "plugins": [
         "tornadodai.bot-office"
       ]
@@ -6054,7 +6217,7 @@
     },
     "tyrbok/http-deck": {
       "state": "rejected",
-      "ref": "v0.6.2",
+      "ref": "v0.6.3",
       "reasons": [
         {
           "category": "under-review",
@@ -6119,7 +6282,7 @@
     },
     "valaciel/orca-plugins": {
       "state": "listed",
-      "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.4",
+      "ref": "v1.2.8",
       "plugins": [
         "valaciel.doc-stats"
       ]
@@ -6184,6 +6347,9 @@
       "ref": "refs/tags/vann-dev/orca-indonesian-plugin/0.11.0",
       "plugins": [
         "vann-dev.indonesian"
+      ],
+      "notes": [
+        "contributes.languagePacks \"id\" (locales/id.json): 7 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "vann-dev/orca-palenight-theme": {
@@ -6476,7 +6642,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.10",
+      "ref": "v0.2.12",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]
@@ -6566,12 +6732,12 @@
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 2244 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 2230 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/orca-java-plugin": {
       "state": "rejected",
-      "ref": "v0.1.5",
+      "ref": "v0.1.7",
       "reasons": [
         {
           "category": "under-review",
@@ -6647,7 +6813,7 @@
     },
     "yohaneowo/pstack-orca-sync": {
       "state": "listed",
-      "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.4",
+      "ref": "v0.1.5",
       "plugins": [
         "yohaneowo.pstack-orca-sync"
       ]
@@ -6709,7 +6875,7 @@
     },
     "zeiion/orca-pigeon": {
       "state": "listed",
-      "ref": "refs/tags/zeiion/orca-pigeon/0.1.0",
+      "ref": "v0.1.1",
       "plugins": [
         "zeiion.pigeon"
       ]

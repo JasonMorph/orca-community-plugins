@@ -283,7 +283,7 @@
     },
     {
       "id": "ablause.bot-inbox",
-      "stars": 2,
+      "stars": 5,
       "stats": null
     },
     {
@@ -570,7 +570,7 @@
     },
     {
       "id": "baroned1707.claude-accounts",
-      "stars": 13,
+      "stars": 14,
       "stats": null
     },
     {
@@ -696,7 +696,7 @@
     },
     {
       "id": "cattfan.enhance-prompt",
-      "stars": 9,
+      "stars": 10,
       "stats": null
     },
     {
@@ -861,7 +861,7 @@
     },
     {
       "id": "cryptosecco.regia",
-      "stars": 29,
+      "stars": 30,
       "stats": null
     },
     {
@@ -871,7 +871,7 @@
     },
     {
       "id": "csic21.finpulse",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -892,6 +892,11 @@
     {
       "id": "danisoronellas.dbt-syntax",
       "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "dastyx-t.antigravity-quotas",
+      "stars": null,
       "stats": null
     },
     {
@@ -946,7 +951,7 @@
     },
     {
       "id": "dennib.finline",
-      "stars": null,
+      "stars": 3,
       "stats": null
     },
     {
@@ -1005,17 +1010,17 @@
       "stats": null
     },
     {
-      "id": "dohaidang.vietnamese",
-      "stars": 0,
-      "stats": null
-    },
-    {
       "id": "dohaidang.wallpaper-studio",
       "stars": 0,
       "stats": null
     },
     {
       "id": "dom8509.pi-workflow-status",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "dong4j.makefile",
       "stars": 0,
       "stats": null
     },
@@ -1075,18 +1080,13 @@
       "stats": null
     },
     {
-      "id": "ebbop.italiano",
-      "stars": 1,
-      "stats": null
-    },
-    {
       "id": "ebrgr.backlog-md",
       "stars": 1,
       "stats": null
     },
     {
       "id": "eddiejaoude.oss-health",
-      "stars": 0,
+      "stars": 3,
       "stats": null
     },
     {
@@ -1190,11 +1190,6 @@
       "stats": null
     },
     {
-      "id": "eszetael.polski",
-      "stars": 0,
-      "stats": null
-    },
-    {
       "id": "etherll.usage-insights",
       "stars": 5,
       "stats": null
@@ -1236,22 +1231,22 @@
     },
     {
       "id": "faisalmuhammad.graphiql",
-      "stars": 9,
+      "stars": 10,
       "stats": null
     },
     {
       "id": "faisalmuhammad.json-visualizer",
-      "stars": 10,
+      "stars": 11,
       "stats": null
     },
     {
       "id": "faisalmuhammad.monospace-icons",
-      "stars": 10,
+      "stars": 11,
       "stats": null
     },
     {
       "id": "faisalmuhammad.monospace-themes",
-      "stars": 10,
+      "stars": 11,
       "stats": null
     },
     {
@@ -1261,12 +1256,12 @@
     },
     {
       "id": "faisalmuhammad.news-feeds",
-      "stars": 10,
+      "stars": 11,
       "stats": null
     },
     {
       "id": "faisalmuhammad.sidequest",
-      "stars": 13,
+      "stars": 14,
       "stats": null
     },
     {
@@ -1306,6 +1301,11 @@
       "stats": null
     },
     {
+      "id": "fernando24164.clippy-companion",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "fladioarmandika.project-prs",
       "stars": 0,
       "stats": null
@@ -1337,6 +1337,11 @@
     },
     {
       "id": "francisvega.claude-cache-panel",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "funnysomething.idleorca",
       "stars": 0,
       "stats": null
     },
@@ -1587,7 +1592,7 @@
     },
     {
       "id": "hlhr202.kubernetes",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2008,6 +2013,11 @@
       "stats": null
     },
     {
+      "id": "li363920783.tok-speed",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "lielinah.pixel-office",
       "stars": 0,
       "stats": null
@@ -2064,7 +2074,7 @@
     },
     {
       "id": "loqiu.wechat-binding",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2138,11 +2148,6 @@
       "stats": null
     },
     {
-      "id": "mathiassol.sweep",
-      "stars": 0,
-      "stats": null
-    },
-    {
       "id": "matteoeusebi.italiano",
       "stars": 0,
       "stats": null
@@ -2195,6 +2200,11 @@
     },
     {
       "id": "mel0day.agent-auto-recover",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "meteorpark.looknmedam",
       "stars": 0,
       "stats": null
     },
@@ -2300,7 +2310,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 55,
+      "stars": 56,
       "stats": null
     },
     {
@@ -2414,11 +2424,6 @@
       "stats": null
     },
     {
-      "id": "olegoliyar-cmd.oliyar-uk",
-      "stars": 3,
-      "stats": null
-    },
-    {
       "id": "omar227.peonping",
       "stars": 0,
       "stats": null
@@ -2470,7 +2475,7 @@
     },
     {
       "id": "pawelkiszczak.harness-switchboard",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {
@@ -2670,7 +2675,7 @@
     },
     {
       "id": "rickyking.agent-tasks",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2876,7 +2881,7 @@
     },
     {
       "id": "sergei-popov.media-viewer",
-      "stars": 2,
+      "stars": 3,
       "stats": null
     },
     {
@@ -2960,6 +2965,11 @@
       "stats": null
     },
     {
+      "id": "sim0nj.gemini-quota",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "simplycreatecode.companion-chat",
       "stars": 0,
       "stats": null
@@ -3000,13 +3010,18 @@
       "stats": null
     },
     {
+      "id": "slg1119.rabbitmq-visualizer",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "sofiacnm.inside-the-black-box",
       "stars": null,
       "stats": null
     },
     {
       "id": "sonthh.pitwall",
-      "stars": 13,
+      "stars": 14,
       "stats": null
     },
     {
@@ -3202,7 +3217,7 @@
     },
     {
       "id": "tornadodai.bot-office",
-      "stars": 2,
+      "stars": 3,
       "stats": null
     },
     {
@@ -3227,7 +3242,7 @@
     },
     {
       "id": "tuna-etech.git-graph",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {

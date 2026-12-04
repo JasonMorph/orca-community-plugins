@@ -839,6 +839,12 @@
     "repository": "danisoronellas/orca-dbt-syntax-highlighting",
     "firstSeen": "2026-12-03T12:55:09.590Z"
   },
+  "dastyx-t.antigravity-quotas": {
+    "repoId": 1483314733,
+    "ownerId": 241632995,
+    "repository": "DastyX-T/antigravity-quotas",
+    "firstSeen": "2026-12-04T10:17:10.931Z"
+  },
   "davide97g.orchina": {
     "repoId": 1479213038,
     "ownerId": 45457304,
@@ -994,6 +1000,12 @@
     "ownerId": 933312,
     "repository": "dom8509/pi-workflow-status",
     "firstSeen": "2026-11-22T18:18:02.808Z"
+  },
+  "dong4j.makefile": {
+    "repoId": 1482212536,
+    "ownerId": 20341123,
+    "repository": "dong4j/orca-makefile",
+    "firstSeen": "2026-12-04T01:00:17.479Z"
   },
   "donghyun-git.petting-friends": {
     "repoId": 1462556268,
@@ -1358,6 +1370,12 @@
     "repository": "felix-lj-ct/orca-agent-inbox",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "fernando24164.clippy-companion": {
+    "repoId": 1483379500,
+    "ownerId": 9928476,
+    "repository": "fernando24164/orca-clippy-companion",
+    "firstSeen": "2026-12-04T11:02:34.355Z"
+  },
   "fladioarmandika.project-prs": {
     "repoId": 1460268720,
     "ownerId": 12187126,
@@ -1399,6 +1417,12 @@
     "ownerId": 906119,
     "repository": "FrancisVega/claude-cache-panel",
     "firstSeen": "2026-11-24T10:43:29.666Z"
+  },
+  "funnysomething.idleorca": {
+    "repoId": 1483058046,
+    "ownerId": 91384193,
+    "repository": "funnysomething/IdleOrca",
+    "firstSeen": "2026-12-04T05:42:48.894Z"
   },
   "gabrielalmir.clickup": {
     "repoId": 1475478648,
@@ -1765,6 +1789,12 @@
     "ownerId": 147599377,
     "repository": "iamfaist/orca-source-control",
     "firstSeen": "2026-11-27T14:17:33.641Z"
+  },
+  "ianwelerson.strukt-editor": {
+    "repoId": 1471910480,
+    "ownerId": 20309515,
+    "repository": "ianwelerson/strukt",
+    "firstSeen": "2026-12-03T22:22:56.023Z"
   },
   "ias0nas.seaqull": {
     "repoId": 1450463636,
@@ -2222,6 +2252,12 @@
     "repository": "li363920783/orca-tapd-todo",
     "firstSeen": "2026-11-26T09:18:51.967Z"
   },
+  "li363920783.tok-speed": {
+    "repoId": 1482986727,
+    "ownerId": 42560742,
+    "repository": "li363920783/orca-tok-speed",
+    "firstSeen": "2026-12-04T04:17:26.294Z"
+  },
   "lielinah.pixel-office": {
     "repoId": 1477546715,
     "ownerId": 98141404,
@@ -2455,6 +2491,12 @@
     "ownerId": 3293883,
     "repository": "Mel0day/agent-auto-recover",
     "firstSeen": "2026-12-01T11:46:41.767Z"
+  },
+  "meteorpark.looknmedam": {
+    "repoId": 1483065336,
+    "ownerId": 8869584,
+    "repository": "meteorpark/looknmedam",
+    "firstSeen": "2026-12-04T05:42:48.894Z"
   },
   "michelvelzr.ork-dbclient": {
     "repoId": 1448636810,
@@ -3404,6 +3446,12 @@
     "repository": "shun-shobon/orca-cloudflare-access",
     "firstSeen": "2026-11-23T17:16:03.273Z"
   },
+  "sim0nj.gemini-quota": {
+    "repoId": 1483141319,
+    "ownerId": 25130004,
+    "repository": "sim0nj/orca-gemini-quota",
+    "firstSeen": "2026-12-04T07:18:59.783Z"
+  },
   "simplycreatecode.companion-chat": {
     "repoId": 1466935711,
     "ownerId": 359530843,
@@ -3451,6 +3499,12 @@
     "ownerId": 171479338,
     "repository": "sleet1k/orca-quota-panel",
     "firstSeen": "2026-11-25T09:43:07.775Z"
+  },
+  "slg1119.rabbitmq-visualizer": {
+    "repoId": 1483149209,
+    "ownerId": 3414577,
+    "repository": "slg1119/orca-rabbitmq-visualizer",
+    "firstSeen": "2026-12-04T08:42:38.707Z"
   },
   "sofiacnm.inside-the-black-box": {
     "repoId": 1452855004,

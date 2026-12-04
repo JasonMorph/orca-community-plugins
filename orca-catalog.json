@@ -108,8 +108,8 @@
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/0xskars/todo-kanso/0.2.1"
+        "url": "https://github.com/0xskars/todo-kanso.git",
+        "ref": "v0.2.2"
       },
       "description": "To-do list and kanban board for Orca, with projects, labels, priorities, markdown notes and tasks you can hand to your coding agents.",
       "categories": [
@@ -118,6 +118,125 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.2",
+          "commit": "4bebb3f550885e0c512bd76bf310ad1c37c25581",
+          "contentHash": "ac35267a440cddea5020f1f75c9c9d795775ae06949117cce8a37bdcbf36e87b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Todo Kanso",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Todo Kanso"
+            },
+            {
+              "kind": "commands",
+              "name": "Todo Kanso: Toggle sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Todo Kanso: Reload to-dos from files"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "To-dos board",
+              "detail": ".todos, To-dos"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open To-dos board",
+              "detail": ".todos"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "To-dos"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "history:read",
+            "settings:own",
+            "terminal:send"
+          ],
+          "fileTypes": [
+            "todos"
+          ],
+          "editorFileTypes": [
+            "todos"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/0xskars.todo-kanso/76bfc7a1dfbf2a53.png",
+              "alt": "Todo Kanso: a quiet to-do list, board and notes for Orca, over its board",
+              "sha256": "76bfc7a1dfbf2a53e7c354d42f5bad13e27b05af692cb90167f194e48b5b997e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/0xskars.todo-kanso/f510a7a4f7936605.png",
+              "alt": "Todo Kanso icon",
+              "sha256": "f510a7a4f793660550231bf30d7e05e770c3155bfe0457d99999bf35bd3a1d14",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/0xskars.todo-kanso/6641a485b9a929fa.png",
+                "alt": "The sidebar three ways: the list with notes, a to-do sent to a running agent, and projects with a markdown note",
+                "sha256": "6641a485b9a929fad39d0c54641f8f230ac59c5136eeb837aa39980a2bd56e0a",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/e4b68600fd1c388c.png",
+                "alt": "The sidebar three ways: the list with notes, a to-do sent to a running agent, and projects with a markdown note",
+                "sha256": "e4b68600fd1c388c11017f40c380ca054ad8ed836ab54e35f7cfeb928afa1c5f",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/1ebd8925e9339250.png",
+                "alt": "The board: five status columns of to-do cards with projects, priorities, labels, links, addresses and a running agent",
+                "sha256": "1ebd8925e93392509c0f5e734271673f3488d156b7fc60a754aa8c8ea29e3116",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/2ac2a3e778371b6a.png",
+                "alt": "The board: five status columns of to-do cards with projects, priorities, labels, links, addresses and a running agent",
+                "sha256": "2ac2a3e778371b6ac1570285d8a54d098bb65ce187ac61696fd02c05a14fa066",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/78f8f44c208fbca5.png",
+                "alt": "The sidebar: the Settings page, Manage projects with a project's menu open, and the focus menu with projects and repositories",
+                "sha256": "78f8f44c208fbca5ad900045b0ddad1f90bd4d2e1235cf1bb0d6693267a744d4",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/8d187d1dfd5a66b3.png",
+                "alt": "The sidebar: the Settings page, Manage projects with a project's menu open, and the focus menu with projects and repositories",
+                "sha256": "8d187d1dfd5a66b3ee8e07c4f7b583af5218d2893991897808392a6d7486bb87",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/0xskars/todo-kanso",
+          "updatedAt": "2026-12-04T16:38:21+07:00"
+        },
         {
           "version": "0.2.1",
           "commit": "f21384b1835be82e1b8c640fc84e09a51cf97f3e",
@@ -1486,8 +1605,8 @@
       "ownerId": 11632382,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/acture/bot-context-sync/0.0.2"
+        "url": "https://github.com/Acture/bot-context-sync.git",
+        "ref": "v0.0.3"
       },
       "description": "Keeps a shared Git repository of bot context in sync across your computers, mounts each bot's role folder, marks every bot folder with the device it runs on, and offers a small MCP server for reading and writing that context.",
       "categories": [
@@ -1495,6 +1614,53 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.0.3",
+          "commit": "c3de7f4f8efd8fbd6e39747339c35c867161fa97",
+          "contentHash": "95dc0489c7bb521bf982af2c80ffd29705339b231f08cf7d9fb25ac80ea9ac95",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Bot Context Sync",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Sync"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Sync Now"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Repair Shared Links & .host"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Context Sync: Remove Stale Shared Links"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sync"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "bot-context-sync",
+              "detail": "node ./src/mcp-server.mjs"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Acture/bot-context-sync",
+          "updatedAt": "2026-12-04T00:38:58+08:00"
+        },
         {
           "version": "0.0.2",
           "commit": "43e68021e68ddb38d4f5110d124c8170930bfa8f",
@@ -3804,14 +3970,31 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.287"
+        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
+        "ref": "v1.4.288"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.288",
+          "commit": "9d4bdd2388fc9d4a01029555fff0f650670c10da",
+          "contentHash": "68f707c0bc9a0b5595de40c3dcad299323db86d8d4c385d3c1bb7286c90897d1",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "繁體中文（台灣）完整修補",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "zh-Hant"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ainlee/Orca_zh-Hant",
+          "updatedAt": "2026-12-04T10:12:03+08:00"
+        },
         {
           "version": "1.4.287",
           "commit": "ba39f45deaad69f9a381a4e43188aaf94cc1f4c3",
@@ -3879,23 +4062,6 @@
           "license": "MIT",
           "repository": "https://github.com/ainlee/Orca_zh-Hant",
           "updatedAt": "2026-12-01T09:22:14+08:00"
-        },
-        {
-          "version": "1.4.272",
-          "commit": "054ccfb0d554823baaf97d31a1e09486ad4c23fc",
-          "contentHash": "34b8a8b52eabf57e00aa668f43c627ac799fd7304d5a70b511e16e5b86a72d28",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "繁體中文（台灣）完整修補",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "zh-Hant"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/ainlee/Orca_zh-Hant",
-          "updatedAt": "2026-11-24T12:51:40+08:00"
         }
       ]
     },
@@ -6989,12 +7155,62 @@
       "ownerId": 45086632,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/apple-ouyang/orca-office-preview/1.0.0"
+        "url": "https://github.com/apple-ouyang/orca-office-preview.git",
+        "ref": "v1.0.1"
       },
       "description": "Preview Word (.docx, .docm), Excel (.xlsx, .xlsm), and PowerPoint (.pptx, .pptm) files offline inside Orca editor tabs.",
       "categories": [],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "8c3c5059862a6e3a0fd8048d2b34f48853ee649a",
+          "contentHash": "a835163b37c504dad14c8e1f2155ac7171236b222be1f96b58e10cf2a5cadb4d",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Office Preview",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Office Preview",
+              "detail": ".docx, .docm, .xlsx, .xlsm, .pptx, .pptm"
+            }
+          ],
+          "fileTypes": [
+            "docx",
+            "docm",
+            "xlsx",
+            "xlsm",
+            "pptx",
+            "pptm"
+          ],
+          "editorFileTypes": [
+            "docx",
+            "docm",
+            "xlsx",
+            "xlsm",
+            "pptx",
+            "pptm"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/apple-ouyang.office-preview/1e45a85cb9e2e507.png",
+              "alt": "Offline Office Preview custom editor in Orca rendering Word documents, Excel sheets, and PowerPoint slides",
+              "sha256": "1e45a85cb9e2e50734f6a241a1db43659059033832366be036c232362713c938",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/apple-ouyang.office-preview/4e88535c6f97811e.png",
+              "alt": "Office Preview icon",
+              "sha256": "4e88535c6f97811e148d1fd154acc06db9687d7e35a56b4149d11a76ddc2d418",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/apple-ouyang/orca-office-preview",
+          "updatedAt": "2026-12-04T10:43:37+08:00"
+        },
         {
           "version": "1.0.0",
           "commit": "efae1cc12b2c774eea3928a72ada53a959e9d829",
@@ -14068,8 +14284,8 @@
       "ownerId": 6385430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/chiduk/orca-canvas/1.0.1"
+        "url": "https://github.com/chiduk/orca-canvas.git",
+        "ref": "v1.0.2"
       },
       "description": "See your projects as avatars on a free-form canvas: drag, group, and watch what each agent is doing.",
       "categories": [
@@ -14079,6 +14295,92 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.2",
+          "commit": "cd064020019fe1d256c3358f2e405a29d4860952",
+          "contentHash": "65b6814be1913747bc1026369aa7057d70e19576fb09e63f237f2e4620139e2c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Project Canvas",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Project Canvas"
+            },
+            {
+              "kind": "commands",
+              "name": "Project Canvas: Toggle Orca project list"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+B",
+              "detail": "canvas.toggleProjectList"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/chiduk.project-canvas/5a507846cf7bb43b.png",
+              "alt": "Project Canvas in Orca's right sidebar: project avatars on a canvas, with one agent's avatar flying to another",
+              "sha256": "5a507846cf7bb43befff5ab33515a54ff8177a078e28ae569055e4fc54f5a39f",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/chiduk.project-canvas/0a3a692c408a67b7.png",
+                "alt": "shop-api's avatar flying along a dashed arc to shop-web",
+                "sha256": "0a3a692c408a67b7630c83e979de5d4021243dd142947bdc3d24dedb5038547e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/chiduk.project-canvas/b8b74e75975e3fb9.png",
+                "alt": "A blue working dot on two projects, an amber ring on mobile-app, and their message bubbles",
+                "sha256": "b8b74e75975e3fb9a7875402b111e7f74c99c7918aee594874e9dfd79042a9d9",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/chiduk.project-canvas/f59b86d1a807ce6b.png",
+                "alt": "A shop group of three projects above three more projects, with a message on its way to docs-site",
+                "sha256": "f59b86d1a807ce6b5554117d5066544c4621b778803dfc38b7c3fe6f48642c60",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/chiduk/orca-canvas",
+          "updatedAt": "2026-12-04T15:20:02+09:00"
+        },
         {
           "version": "1.0.1",
           "commit": "6c0a7325fddfac30d290982b9886c16c3813c277",
@@ -18633,8 +18935,8 @@
       "ownerId": 99160430,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/csic21/finpulse/0.1.5"
+        "url": "https://github.com/csic21/finpulse.git",
+        "ref": "v0.3.0"
       },
       "description": "多市场实时金融行情插件：支持 A 股、港股、美股、全球大盘指数及黄金原油，提供底部状态栏实时盯盘、自选管理与 K 线技术指标分析（MA / MACD / KDJ）。",
       "categories": [
@@ -18642,6 +18944,59 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "9194da82912d32946b79c11fcf17b478d08a27d6",
+          "contentHash": "a7fedd8b8f2c530e4d5d8efccd02b6e828098340f641df01cd7827932ae01564",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "FinPulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "FinPulse 金融行情"
+            },
+            {
+              "kind": "commands",
+              "name": "FinPulse: 立即刷新行情"
+            },
+            {
+              "kind": "commands",
+              "name": "FinPulse: 切换底部显示标的"
+            },
+            {
+              "kind": "commands",
+              "name": "FinPulse: 切换极简低调模式"
+            },
+            {
+              "kind": "customEditors",
+              "name": "宽屏看板",
+              "detail": ".finpulse"
+            },
+            {
+              "kind": "newFiles",
+              "name": "FinPulse 宽屏看板",
+              "detail": ".finpulse"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "FinPulse · 加载中"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own"
+          ],
+          "fileTypes": [
+            "finpulse"
+          ],
+          "editorFileTypes": [
+            "finpulse"
+          ],
+          "updatedAt": "2026-12-04T17:58:36+08:00",
+          "license": "MIT",
+          "repository": "https://github.com/csic21/finpulse"
+        },
         {
           "version": "0.1.5",
           "commit": "aa73c353b3b5700ef1d9973cd98e83ac223e6b51",
@@ -18992,6 +19347,95 @@
           "license": "MIT",
           "repository": "https://github.com/danisoronellas/orca-dbt-syntax-highlighting",
           "updatedAt": "2026-12-03T12:33:43+01:00"
+        }
+      ]
+    },
+    {
+      "id": "dastyx-t.antigravity-quotas",
+      "ownerId": 241632995,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/DastyX-T/antigravity-quotas.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Safe, on-demand Antigravity 5-hour and weekly quota tracker (via official agy /usage) with customizable widgets and cross-agent session stats.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "4cc33028e29dfe77afab816f4aba8259a76bddcb",
+          "contentHash": "e0891b90e8dfbe782635ac230fc6073b2f3b7567a0570a77c53009bf271edf81",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Antigravity & Agent Quotas",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quotas & Usage"
+            },
+            {
+              "kind": "commands",
+              "name": "Refresh Antigravity & Agent Quotas"
+            },
+            {
+              "kind": "commands",
+              "name": "Clear Manual Antigravity Quota Snapshot"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "AGY · ready"
+            }
+          ],
+          "capabilities": [
+            "history:read",
+            "agent:read",
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dastyx-t.antigravity-quotas/6e7f6963c229696e.png",
+              "alt": "Antigravity & Agent Quotas plugin for Orca showing live 5-hour and weekly limits, cross-agent usage, and the status bar indicator",
+              "sha256": "6e7f6963c229696ea316628706c79ec76e27a10f7f0dfc382b4fdb74de53b353",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/dastyx-t.antigravity-quotas/738af85d24da2216.png",
+              "alt": "Antigravity & Agent Quotas icon",
+              "sha256": "738af85d24da2216e6683f48f746db7584b016ee0f56ded8c6904ee49b9db3a7",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/dastyx-t.antigravity-quotas/0c2647f16a958da7.png",
+                "alt": "Side-by-side view of the Quotas & Usage panel showing live Antigravity limits, cross-agent token stats, widget customization controls, and status bar widget",
+                "sha256": "0c2647f16a958da702e3b401c115ff034864527736587af7231633414c218bbe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dastyx-t.antigravity-quotas/4c453dff2e84c588.png",
+                "alt": "In-panel Customize Widgets drawer showing status bar styles, layout density, section toggles, and safe on-demand refresh options",
+                "sha256": "4c453dff2e84c588d2751e166993641b355baec52e76991a8a17dbb24686400f",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DastyX-T/antigravity-quotas",
+          "updatedAt": "2026-12-04T15:08:38+05:00"
         }
       ]
     },
@@ -20838,14 +21282,68 @@
       "ownerId": 13068594,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dennib/finline/0.3.1"
+        "url": "https://github.com/dennib/finline.git",
+        "ref": "v0.5.1"
       },
       "description": "Git graph for the active worktree: branches, tags and remotes in colored lanes, commit details, and git actions from a right-click.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.5.1",
+          "commit": "e956895701061486f5f2c56b17cdebd9a3179208",
+          "contentHash": "a38ac7f0d245dec7450ea56708e874116c62671f6c64ab4722f7a03443e7b30c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Finline",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Finline"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dennib.finline/be888abcf98b6659.png",
+              "alt": "Finline: a git graph for Orca, beside the panel showing a repository with branches, merges, tags and uncommitted changes",
+              "sha256": "be888abcf98b6659551f9b12c63807757670a391c39c673b45b223003e72814f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/dennib.finline/a399499d138ad2dc.png",
+              "alt": "Finline icon",
+              "sha256": "a399499d138ad2dc6ed3f16300cdfa194e541a89e6d805d3205d278b84300f07",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/dennib.finline/fd0829b05aefc9b9.png",
+                "alt": "The Finline panel with colored lanes, branch, remote and tag badges, and an expanded uncommitted changes row listing the changed files",
+                "sha256": "fd0829b05aefc9b973262d54627dbe47ecdd226439462bd1c6d87398431776d9",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/dennib.finline/d1e663b4a7493cf8.png",
+                "alt": "The Finline panel with the right-click menu of a branch badge open: check out, merge, rebase, push, rename, delete and copy name",
+                "sha256": "d1e663b4a7493cf8a95d65e19b8792130a761a2c9b1888aac38984b41fc5c1a1",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/dennib/finline",
+          "updatedAt": "2026-12-04T09:45:27+01:00"
+        },
         {
           "version": "0.3.1",
           "commit": "f560bd1a6fa39c9cb8a5534e2fe26956efb8e2c2",
@@ -22365,8 +22863,8 @@
       "ownerId": 41058561,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dohaidang/orca-theme-plugin/1.9.1"
+        "url": "https://github.com/dohaidang/orca-theme-plugin.git",
+        "ref": "v1.9.2"
       },
       "description": "23 animated ASCII wallpapers (18 dark, 5 light) with matching sidebar variants, terminal palettes and file icons. Video on Orca 1.4.254+, still image on older versions. To see the wallpaper, set \"Background Opacity\" below 1 and turn off \"Reduce Visual Effects\"",
       "categories": [
@@ -22374,6 +22872,291 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.9.2",
+          "commit": "cb301d6c3755f66565019413c360d232062ff3a7",
+          "contentHash": "dd4cc977e79b5ef88d58a724fc03b439ac63f667f78bc2e92a26d99aff1e19d2",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "ASCII Themes",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Sunburst"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Sunburst (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Sunburst (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cloud Drift"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cloud Drift (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cloud Drift (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Honu Lagoon"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Honu Lagoon (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Honu Lagoon (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Koi Pond"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Koi Pond (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Koi Pond (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Jellyfish"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Jellyfish (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Jellyfish (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Paper Boats"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Paper Boats (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Paper Boats (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Fireflies"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Fireflies (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Fireflies (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Moonlit"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Moonlit (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Moonlit (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Aurora"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Aurora (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Aurora (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Neon City"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Neon City (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Neon City (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Rainy Window"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Rainy Window (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Rainy Window (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Reef"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Reef (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Coral Reef (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Snowfall Cabin"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Snowfall Cabin (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Snowfall Cabin (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cherry Blossom"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cherry Blossom (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Cherry Blossom (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Việt Nam"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Việt Nam (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Việt Nam (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Night Train"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Night Train (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Night Train (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Windmill Meadow"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Windmill Meadow (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Windmill Meadow (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Zen Garden"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Zen Garden (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Zen Garden (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Hot Air Balloons"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Hot Air Balloons (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Hot Air Balloons (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Lemon Café"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Lemon Café (dark sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Lemon Café (light sidebar)"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Santa Flight"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Christmas.exe"
+            },
+            {
+              "kind": "themes",
+              "name": "ASCII · Four Seasons"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "ASCII · Paper Boats"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dohaidang.living-ascii-themes/1558d2c84ef478a1.png",
+              "alt": "ASCII Themes: an Orca workspace with animated pixel-art wallpapers from a collection of twenty-three designs",
+              "sha256": "1558d2c84ef478a1979f5a97a3a676a5f20df19e0136da74dcc3bb828c5904dc",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/dohaidang.living-ascii-themes/313c355026e28f47.png",
+              "alt": "ASCII Themes icon",
+              "sha256": "313c355026e28f4775d0f6755dab89a30176c3f321596e8d2f826622273887a8",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/dohaidang/orca-theme-plugin",
+          "updatedAt": "2026-12-04T08:25:35+07:00"
+        },
         {
           "version": "1.9.1",
           "commit": "a99e30adf4c8ce023b00cf313918be8fbfc2632d",
@@ -22662,88 +23445,6 @@
       ]
     },
     {
-      "id": "dohaidang.vietnamese",
-      "ownerId": 41058561,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dohaidang/orca-vietnamese-plugin/1.3.1"
-      },
-      "description": "Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.",
-      "categories": [
-        "language-packs"
-      ],
-      "releases": [
-        {
-          "version": "1.3.1",
-          "commit": "e355e44e7c3f42cc62602a1aa10ea3f95c9a779f",
-          "contentHash": "18f7a58eb04cc35ced5b83668cbc1b995337d73ac48957d80674c71f22a58190",
-          "execution": "data",
-          "minimumOrca": "1.4.283",
-          "name": "Tiếng Việt cho Orca",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "vi-VN"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/dohaidang.vietnamese/7cd90b8966805bd8.png",
-              "alt": "Orca, bằng tiếng Việt. Giao diện quen thuộc. Ngôn ngữ của bạn. Gói ngôn ngữ cộng đồng của Đỗ Hải Đăng.",
-              "sha256": "7cd90b8966805bd832cd280dc1d2a0a2bc8c572319dae8d3095dacc2768916eb",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/dohaidang.vietnamese/15fb97f87da348f1.png",
-              "alt": "Tiếng Việt cho Orca icon",
-              "sha256": "15fb97f87da348f1eaac6c3ece0c17fa802395a4fa79be38c3655d87cb77d2de",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-vietnamese-plugin",
-          "updatedAt": "2026-12-01T10:29:40+07:00"
-        },
-        {
-          "version": "1.2.0",
-          "commit": "32fef0bcae8d40d17e0d554cdec7c3ef10784982",
-          "contentHash": "f77720dca0512b7be04ebddc51924388928794032cf2b9a0b455782e64a8b366",
-          "execution": "data",
-          "minimumOrca": "1.4.255",
-          "name": "Tiếng Việt cho Orca",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "vi-VN"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-vietnamese-plugin",
-          "updatedAt": "2026-11-11T09:04:44+07:00"
-        },
-        {
-          "version": "1.1.0",
-          "commit": "a919eed2d3efdbf8f295bb567a298eab65af8b4d",
-          "contentHash": "445f783b1d77bbf7d222296f69fe194708bbec2826c8a18bd9fc21d67612b0af",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Tiếng Việt cho Orca",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "vi-VN"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/dohaidang/orca-vietnamese-plugin",
-          "updatedAt": "2026-11-03T17:22:15+07:00"
-        }
-      ]
-    },
-    {
       "id": "dohaidang.wallpaper-studio",
       "ownerId": 41058561,
       "source": {
@@ -23016,6 +23717,74 @@
           "license": "MIT",
           "repository": "https://github.com/dom8509/pi-workflow-status",
           "updatedAt": "2026-11-22T19:13:29+01:00"
+        }
+      ]
+    },
+    {
+      "id": "dong4j.makefile",
+      "ownerId": 20341123,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/dong4j/orca-makefile.git",
+        "ref": "v0.1.1"
+      },
+      "description": "浏览本机 Orca 项目中的 Makefile，在专用 Orca 终端运行目标。",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "04f9f5e51e7924840d032e12b18a58f67534f7e5",
+          "contentHash": "8ea76a3fe6b8a7937065e3b82f111d2cb4cf1ff29cd7bcd3cc9fa6c9faa34b14",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Makefile",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Makefile"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dong4j.makefile/7a2c5a02b7e6db5b.webp",
+              "alt": "Makefile 深色面板左侧显示示例项目的主检出、链接工作树与普通文件夹，右侧列出各 Makefile 的目标和说明。",
+              "sha256": "7a2c5a02b7e6db5ba4e1964eef7129c7da9073e4747cc89e0bfe55df22d6e63a",
+              "width": 1600,
+              "height": 1000
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/dong4j/orca-makefile",
+          "updatedAt": "2026-12-04T12:35:30+08:00"
+        },
+        {
+          "version": "0.1.0",
+          "commit": "51ebe46c878cdbdb96b0ad2c2bbd3a0efee3848e",
+          "contentHash": "4bfd1be8c854f975bcdc82486cef2ef28f0115fb5ab136996e536f1a2ee1af1c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Makefile",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Makefile"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/dong4j/orca-makefile",
+          "updatedAt": "2026-12-03T23:16:56+08:00"
         }
       ]
     },
@@ -24769,186 +25538,6 @@
           "license": "MIT",
           "repository": "https://github.com/dwenking/commit-file-tree",
           "updatedAt": "2026-11-26T12:06:46+08:00"
-        }
-      ]
-    },
-    {
-      "id": "ebbop.italiano",
-      "ownerId": 205441686,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ebbop/orca-italiano/1.4.287"
-      },
-      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 23.959 testi su 23.959 (100%), allineato a Orca 1.4.287. Pacchetto della community, non ufficiale.",
-      "categories": [
-        "language-packs"
-      ],
-      "releases": [
-        {
-          "version": "1.4.287",
-          "commit": "4a28c3a87c95302f3cc34a1145ec7e6da7e8a2e4",
-          "contentHash": "0d1b115fbc95d233b0985a2131176f8bbee7cffe06ac200e345410521c27e66e",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-12-02T18:04:55+01:00"
-        },
-        {
-          "version": "1.4.285",
-          "commit": "2811bf448c210a1f5e2555dc334b1de9073fa927",
-          "contentHash": "e655f97cbfffcb2fa6af78913c799d60952ea8b869562cfc515a6934185b175e",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-12-01T21:59:30+01:00"
-        },
-        {
-          "version": "1.4.282",
-          "commit": "438abb82262c0f1d8719b76b64ca5f94657602d7",
-          "contentHash": "aa1730a924f700ef713ec7a14265d69b9961a08b8f9738e057f0c96a85d73e71",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-11-29T13:33:48+01:00"
-        },
-        {
-          "version": "1.4.281",
-          "commit": "2c412cc4cded904c252c35b5cfffc8b30271da4c",
-          "contentHash": "2248f3e75f6dec8a94d4781b477cad08a29174d6eaff5342dcfd52e848b79d7f",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-11-28T10:54:50+01:00"
-        },
-        {
-          "version": "1.4.280",
-          "commit": "d0d66c141461ee92526a9eb67ff1eef3dfa679d1",
-          "contentHash": "6964901216310d80dc7aaad4c74c74a1ef6be4bae93f8f659934b7f0eef98a33",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-11-27T17:09:26+01:00"
         }
       ]
     },
@@ -28210,47 +28799,6 @@
       ]
     },
     {
-      "id": "eszetael.polski",
-      "ownerId": 166819313,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/eszetael/orca-polski/1.4.263"
-      },
-      "description": "Polskie tłumaczenie interfejsu Orca, dopasowane do wersji 1.4.263 (100% pokrycia). Pakiet społecznościowy (Eszetael_Lab).",
-      "categories": [
-        "language-packs"
-      ],
-      "releases": [
-        {
-          "version": "1.4.263",
-          "commit": "79ec585bfa1f50ecba0b02120cc09625add7ff80",
-          "contentHash": "49665411bd371d045e375f75406d59b486944a734e7eee82c36ba1be5b088489",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Polski",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "pl"
-            }
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/eszetael.polski/9ee0c47bf182f303.png",
-              "alt": "Polski icon",
-              "sha256": "9ee0c47bf182f3037678b51aa780e48f3a01708351370501ca3b655c26d53af4",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Eszetael/orca-polski",
-          "updatedAt": "2026-11-19T21:48:03+01:00"
-        }
-      ]
-    },
-    {
       "id": "etherll.usage-insights",
       "ownerId": 61019402,
       "source": {
@@ -28359,15 +28907,88 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.1"
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.3.2"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
         "panels",
-        "commands"
+        "commands",
+        "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.2",
+          "commit": "58fe1303494d8a15b09dc50d47670a8939e1d8b4",
+          "contentHash": "2d996a66ee8f7e4131a00773049c9617d7cf88843c45a0f51539f888a826d0a9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read",
+            "agent:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
+              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
+              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
+              "width": 1536,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-04T14:15:21+08:00"
+        },
         {
           "version": "0.3.1",
           "commit": "748d0bd6de461a36699d62fbbd60f2a071cc0658",
@@ -32141,6 +32762,38 @@
       ]
     },
     {
+      "id": "fernando24164.clippy-companion",
+      "ownerId": 9928476,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/fernando24164/orca-clippy-companion.git",
+        "ref": "v0.1.0"
+      },
+      "description": "A helpful paperclip companion docked in the bottom right of the sidebar, with classic bounce-and-blink animations and a steady stream of reasons Windows and Azure are the best solution for everything.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "6e966f2639336e61b856538bccac848e1d99d872",
+          "contentHash": "01eebb5d9856d1f608af68edb7bb1112b29887f21abc23794f733616bcf4576d",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.274",
+          "name": "Clippy Companion",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Clippy"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/fernando24164/orca-clippy-companion",
+          "updatedAt": "2026-12-04T11:50:09+01:00"
+        }
+      ]
+    },
+    {
       "id": "fladioarmandika.project-prs",
       "ownerId": 12187126,
       "source": {
@@ -32613,6 +33266,51 @@
           "license": "MIT",
           "repository": "https://github.com/FrancisVega/claude-cache-panel",
           "updatedAt": "2026-11-24T10:29:48+01:00"
+        }
+      ]
+    },
+    {
+      "id": "funnysomething.idleorca",
+      "ownerId": 91384193,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/funnysomething/IdleOrca.git",
+        "ref": "v1.1.0"
+      },
+      "description": "Dive for shells and grow a tide pool in an Orca tab.",
+      "categories": [],
+      "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "644c6f053ab709fea4ed74696d75becfc129e271",
+          "contentHash": "17c8775ba9b85156d02b41f1545a40be59fc3d50d26df27967ad417683cb7dd0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.288",
+          "name": "IdleOrca",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "IdleOrca",
+              "detail": ".idleorca"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Play IdleOrca",
+              "detail": ".idleorca"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "fileTypes": [
+            "idleorca"
+          ],
+          "editorFileTypes": [
+            "idleorca"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/funnysomething/IdleOrca",
+          "updatedAt": "2026-12-04T00:23:36-05:00"
         }
       ]
     },
@@ -33750,8 +34448,8 @@
       "ownerId": 362186617,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ghxxaqtv/agy-dart-monitor/0.4.2"
+        "url": "https://github.com/ghxxaqtv/agy-dart-monitor.git",
+        "ref": "v0.4.3"
       },
       "description": "Unofficial Orca sidebar & status-bar monitor for Antigravity agy-dart (by zou172866): live context window, KV cache, estimated token cost, session performance (TTFT & tok/s), Antigravity quota, token savings, safety alerts & FTS5 search.",
       "categories": [
@@ -33760,6 +34458,45 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.3",
+          "commit": "c22750013e0d6eccad97cc9d3984f628e234014a",
+          "contentHash": "95f7f38a578c3f521fee7958f3188dc763f081449a3ba1ea48ef57cb10568c93",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "agy-dart Monitor for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "agy-dart Context"
+            },
+            {
+              "kind": "commands",
+              "name": "agy-dart: Refresh Context Monitor"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "agy-dart"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
+          "updatedAt": "2026-12-04T11:25:23+08:00"
+        },
         {
           "version": "0.4.2",
           "commit": "e9013e7f37f55ad819c94622d93f2ee6d788529c",
@@ -33915,45 +34652,6 @@
           "license": "MIT",
           "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
           "updatedAt": "2026-11-28T12:21:36+08:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "91cd0b24a72ba9bfe10f6287f0dd70ba2ba31870",
-          "contentHash": "d24b51bef09ff41da50bd47ba40351ac5e2131729f546f8b96f17543e7d1d330",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "agy-dart Monitor for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "agy-dart Context"
-            },
-            {
-              "kind": "commands",
-              "name": "agy-dart: Refresh Context Monitor"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "agy-dart"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/ghxxaqtv/agy-dart-monitor",
-          "updatedAt": "2026-11-28T12:14:46+08:00"
         }
       ]
     },
@@ -42161,14 +42859,64 @@
       "ownerId": 11923105,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ivanmunozruiz/orca-claude-autoswitch/0.3.0"
+        "url": "https://github.com/ivanmunozruiz/orca-claude-autoswitch.git",
+        "ref": "v0.4.0"
       },
       "description": "Switches Orca to another Claude account you added in Orca when the active one nears its 5-hour or weekly limit. It never reads or stores tokens: Orca signs in and switches.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "fef6961cf99079404775405d3baa9135c15fbd4f",
+          "contentHash": "51783ef8b417d01bff551a8fac57aedebb9ff6378a31105d8f295e69f55ddaa0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Claude Auto-switch",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Claude Auto-switch: Check now"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Claude …"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ivanmunozruiz/orca-claude-autoswitch",
+          "updatedAt": "2026-12-04T10:45:34+01:00"
+        },
+        {
+          "version": "0.3.1",
+          "commit": "36ce72a2ff04a0ad1ea2cbe4d089e80a0c337f9e",
+          "contentHash": "4d075f9ba6be137f65b0d4e93d2f29cbb7383f371836e54fa240731d17e02173",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Claude Auto-switch",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Claude Auto-switch: Check now"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Claude …"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ivanmunozruiz/orca-claude-autoswitch",
+          "updatedAt": "2026-12-04T10:28:37+01:00"
+        },
         {
           "version": "0.3.0",
           "commit": "d95ceb4760dae5004b26496260100ea37ccb5a89",
@@ -44406,8 +45154,8 @@
       "ownerId": 648674,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/jimliu/open-artifact-orca/0.21.1"
+        "url": "https://github.com/JimLiu/open-artifact-orca.git",
+        "ref": "v0.21.2"
       },
       "description": "Live, editable, commentable artifacts (slides, designs, whiteboards, docs, dashboards) from the agents in your Orca terminals: pages open in Orca's browser, and comments reach the agent that made them.",
       "categories": [
@@ -44416,6 +45164,63 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.21.2",
+          "commit": "56126d31ac211ebd2691b7c4253637011d8a9fa4",
+          "contentHash": "0d8d73ffc544af11fdaf19b36eaea9d97c37c4ac7a6b5243b87a211277e29434",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Open Artifact",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Open Artifact"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Show artifacts"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Artifact: Ask idle agents to read their waiting messages"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "waiting"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "terminal:send",
+            "notifications:show",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/jimliu.open-artifact/ac337e03f1cd3807.png",
+              "alt": "Open Artifact icon",
+              "sha256": "ac337e03f1cd3807ca472e6d8d2f9be03397e8f4a88e198bae6afdc98725bd96",
+              "width": 1024,
+              "height": 1024
+            }
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/JimLiu/open-artifact-orca",
+          "updatedAt": "2026-12-03T22:35:20Z"
+        },
         {
           "version": "0.21.1",
           "commit": "2d2a689f7a808fe69396d1b667d5371d46c6cfce",
@@ -46095,9 +46900,9 @@
               "height": 256
             }
           },
-          "updatedAt": "2026-12-03T15:47:50-03:00",
           "license": "MIT",
-          "repository": "https://github.com/juanikitro/orca-agent-supervisor"
+          "repository": "https://github.com/juanikitro/orca-agent-supervisor",
+          "updatedAt": "2026-12-03T15:47:50-03:00"
         },
         {
           "version": "0.1.3",
@@ -46890,8 +47695,8 @@
       "ownerId": 156231319,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/kaichenqu/orca-multica/0.1.1"
+        "url": "https://github.com/KaichenQu/orca-multica.git",
+        "ref": "v0.2.1"
       },
       "description": "Your Multica inbox as a tree, plus status tabs, search, filters, issue detail, comments and batch changes. The UI is in English and Simplified Chinese, following Orca's language. Not affiliated with Multica.",
       "categories": [
@@ -46899,6 +47704,146 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "cb8c2945694c8b939b133e66047d2cec6423f04d",
+          "contentHash": "9d63a1f9c0bf5d67a387ec4b734e0b9ad31689b89d112da0a1ead9c39992a0cf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Multica Inbox",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Multica Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Multica Inbox: Refresh"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Multica Inbox"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/kaichenqu.multica-inbox/368559301f7cbbc1.png",
+              "alt": "The Multica Inbox panel: an inbox tree grouped by project, with parent issues, sub-issue progress, unread rows in bold and action badges",
+              "sha256": "368559301f7cbbc1c6f4d9c0aebfadc8078f8697a5dd5824bf95ffaeb922cdc2",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/kaichenqu.multica-inbox/9873a4c37a351b4e.png",
+              "alt": "Multica Inbox icon",
+              "sha256": "9873a4c37a351b4e4cb95374162b539b5f67582c443fe55e0e7ec5e2541d84bd",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/kaichenqu.multica-inbox/7f384332b08bd2ff.png",
+                "alt": "The inbox tree in the light theme",
+                "sha256": "7f384332b08bd2ff74a5b138cfb9c8a51e436b58dde86fa204db38b6308ad073",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/fd631591d3a1c000.png",
+                "alt": "An issue detail: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "fd631591d3a1c0003052756f210df398f4d3c98e83b21d4b9bbd29584859d33a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/384a88c8c1ad72d9.png",
+                "alt": "An issue detail in the light theme: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "384a88c8c1ad72d9cceb0c7c922d3ff04988b5873d13373bd1c386dd739021ba",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/KaichenQu/orca-multica",
+          "updatedAt": "2026-12-03T23:27:57-08:00"
+        },
+        {
+          "version": "0.2.0",
+          "commit": "b3caacbd62a84f79a64b116693ed0b649c19b86c",
+          "contentHash": "9a45c50256e14a3edc982fe886bcb5396710011f0a85a4a008130dc8d1874d3b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Multica Inbox",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Multica Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Multica Inbox: Refresh"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Multica Inbox"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/kaichenqu.multica-inbox/d5c4849d8471aa3d.png",
+              "alt": "The Multica Inbox panel: an inbox tree grouped by project, with parent issues, sub-issue progress, unread marks and action badges",
+              "sha256": "d5c4849d8471aa3dbd89869a6d8db40c5b6297eaf3881ceb03af9592beca26a1",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/kaichenqu.multica-inbox/9873a4c37a351b4e.png",
+              "alt": "Multica Inbox icon",
+              "sha256": "9873a4c37a351b4e4cb95374162b539b5f67582c443fe55e0e7ec5e2541d84bd",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/kaichenqu.multica-inbox/557be5c4c326aa2f.png",
+                "alt": "The inbox tree in the light theme",
+                "sha256": "557be5c4c326aa2f84c77acef20a186b71fe2dcdc87a5642f80f4db28fb01063",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/7de9f68ecc5a1958.png",
+                "alt": "An issue detail: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "7de9f68ecc5a195883a959b4fb52ab62b37946125af4bf2d7a10cd5f271f2dff",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/kaichenqu.multica-inbox/08ba7101e5f4f456.png",
+                "alt": "An issue detail in the light theme: a three-line result with a highlighted phrase, sub-issue progress and the newest comment",
+                "sha256": "08ba7101e5f4f4564cc0e58c687a2a45538297844728803861308d58d8561b8d",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/KaichenQu/orca-multica",
+          "updatedAt": "2026-12-03T22:39:47-08:00"
+        },
         {
           "version": "0.1.1",
           "commit": "aa3a42883116e56abe2405c2e58f1d49d53020cd",
@@ -50076,8 +51021,8 @@
       "ownerId": 9911649,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lazy9sascha/p-999k/p-999k/0.3.8",
+        "url": "https://github.com/lazy9sascha/p-999k.git",
+        "ref": "v0.3.10",
         "path": "plugins/p-999k"
       },
       "description": "Not an API key. A local SQLite mailbox into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and A2A 1.0 agents, with atomic reply and ACK.",
@@ -50085,6 +51030,98 @@
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.10",
+          "commit": "0e6f2e54b2efe6521100c482496c6341e75645ed",
+          "contentHash": "f6b72ce9cf1de042d2e7b01f60cebd009625726a341e72255c9740b874ce3f48",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-04T14:11:44+09:00"
+        },
+        {
+          "version": "0.3.9",
+          "commit": "8dc2a72c8c45fb0f7527421bc2cfce1a57ef9400",
+          "contentHash": "6ef9fc7558e093058236477d1007d0c5f5d3948fa172e09eee996ed08f7d8401",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.268",
+          "name": "P-999K",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "P-999K"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
+              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
+              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
+              "alt": "P-999K icon",
+              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
+                "alt": "Orca project chat showing a peer reply linked to the original question",
+                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/lazy9sascha/p-999k",
+          "updatedAt": "2026-12-04T09:26:27+09:00"
+        },
         {
           "version": "0.3.8",
           "commit": "a2def431cee3f892dc31816812ddf1e9e25112e3",
@@ -50222,98 +51259,6 @@
           "license": "MIT",
           "repository": "https://github.com/lazy9sascha/p-999k",
           "updatedAt": "2026-12-03T15:14:47+09:00"
-        },
-        {
-          "version": "0.3.5",
-          "commit": "b96cb8b288b037a1ae3798d51d0ea8e001e4a90d",
-          "contentHash": "4b62c48407f5a79bfdfd973aa59dd881f1854ae274cba651c1e3e664837755f9",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
-              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
-              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
-              "alt": "P-999K icon",
-              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
-                "alt": "Orca project chat showing a peer reply linked to the original question",
-                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-12-03T10:10:46+09:00"
-        },
-        {
-          "version": "0.3.4",
-          "commit": "d79de8da497ef91de32b87cfa573aa10ffac151b",
-          "contentHash": "92a11d4c257dd2717f17a8b43109dd4a3ad95e461789747f66a8565c97bced6a",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.268",
-          "name": "P-999K",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "P-999K"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "terminal:send"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/lazy9sascha.p-999k/b37f8fb55934a26f.jpg",
-              "alt": "P-999K field radio illustration with local MCP and A2A mailbox peer badges",
-              "sha256": "b37f8fb55934a26f91b098bfaf0487eb4e7d75cd024bb70f381b7c8b2184a37b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/lazy9sascha.p-999k/5790215a4894733d.png",
-              "alt": "P-999K icon",
-              "sha256": "5790215a4894733d6d489bc568e8780755126a8b6a61a131d0d5867d1e9394b1",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/lazy9sascha.p-999k/991482dde3b2f25d.png",
-                "alt": "Orca project chat showing a peer reply linked to the original question",
-                "sha256": "991482dde3b2f25d004244c5fd7ead6a26fcfabf02bd430f3e2396c98011653e",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/lazy9sascha/p-999k",
-          "updatedAt": "2026-12-02T23:31:35+09:00"
         }
       ]
     },
@@ -51496,6 +52441,45 @@
           "license": "MIT",
           "repository": "https://github.com/li363920783/orca-tapd-todo",
           "updatedAt": "2026-11-26T17:15:09+08:00"
+        }
+      ]
+    },
+    {
+      "id": "li363920783.tok-speed",
+      "ownerId": 42560742,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/li363920783/orca-tok-speed.git",
+        "ref": "v0.1.0"
+      },
+      "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s）。数据来自本机 magpie 网关：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s for every model request in the Orca panel and status bar, read from the local magpie gateway.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "1e9056ac754d72a21df3700c9c82f77b5934a092",
+          "contentHash": "4c8dddb67f756e624cf7c970bb7bb86a28dc416b034a92a90f6a9cbba638a02b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "模型速度 tok/s",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "模型速度 tok/s"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "tok/s"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/li363920783/orca-tok-speed",
+          "updatedAt": "2026-12-04T11:46:53+08:00"
         }
       ]
     },
@@ -54627,83 +55611,22 @@
       ]
     },
     {
-      "id": "mathiassol.sweep",
-      "ownerId": 114577027,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mathiassol/orca-sweep/1.0.0"
-      },
-      "description": "One click in the status bar clears the open project's build output. Deep also clears node_modules, .venv and other dependencies. Never touches git-tracked files.",
-      "categories": [
-        "commands",
-        "integrations"
-      ],
-      "releases": [
-        {
-          "version": "1.0.0",
-          "commit": "d5d5d241d4405fd97c8191483513d610053e8f93",
-          "contentHash": "4800812fde320f3e903df8bfe0279d7c48226bf3a85c2653a664f3ba6466be66",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Sweep",
-          "contributes": [
-            {
-              "kind": "commands",
-              "name": "Sweep: Clean build output"
-            },
-            {
-              "kind": "commands",
-              "name": "Sweep: Deep clean (build output + dependencies)"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Clean"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Deep"
-            }
-          ],
-          "capabilities": [
-            "workspace:read"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/mathiassol.sweep/be22174c913654c5.png",
-              "alt": "Sweep icon",
-              "sha256": "be22174c913654c5ec1d27037f9c5f5376bb637b08f586bdbf77e03b1634cb0b",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/mathiassol/orca-sweep",
-          "updatedAt": "2026-12-03T22:05:34+01:00"
-        }
-      ]
-    },
-    {
       "id": "matteoeusebi.italiano",
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.287"
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "v1.4.290"
       },
-      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.287. Pacchetto della community, non ufficiale.",
+      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.290. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
         {
-          "version": "1.4.287",
-          "commit": "077011bd8aea647fd3437f4dca8223be368abb9b",
-          "contentHash": "cba8fbdf9dc3fdbaa17bb2e7bd6882960487c38f64d4b50d2b872b13275cccc9",
+          "version": "1.4.290",
+          "commit": "abd8d393eaeb2acbd51ee6b5b553d3ff8317ebc6",
+          "contentHash": "89fba792b742e9660f6e878078d8282d635b9271ef955a3c189aacb5e88c10ea",
           "execution": "data",
           "minimumOrca": "1.4.246",
           "name": "Italiano",
@@ -54731,139 +55654,7 @@
           },
           "license": "MIT",
           "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-12-02T14:25:36+01:00"
-        },
-        {
-          "version": "1.4.286",
-          "commit": "170922d6350c5e73ae8f1f85939c0ef544c44f2e",
-          "contentHash": "b51198647a9ddd70aa04aa0ec3849e2c10e69bbb01451d1a1371e692c8c44144",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-12-02T08:17:15+01:00"
-        },
-        {
-          "version": "1.4.284",
-          "commit": "b5bb7434282a76d7251390a596d55508ce12c699",
-          "contentHash": "ff3bda7c123ded321b2c880732caa92da83cf78582755427bdd4908cbff0de07",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-12-01T08:16:55+01:00"
-        },
-        {
-          "version": "1.4.283",
-          "commit": "a88f16c6492c73fd0f75f818fd9598f2a542ab7e",
-          "contentHash": "950dd643157b0c7de20ea2491d9aefbc6579f6378712453d82be6776ead1394d",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-11-30T08:17:16+01:00"
-        },
-        {
-          "version": "1.4.282",
-          "commit": "2c1c61f106b2709b68cf6211119ab7bc0d1125c3",
-          "contentHash": "7e3f34c9e25d774a58d7d3e434603fbee32e5120dbc6d068135e83f9397b4e21",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/matteoeusebi.italiano/153778d913e89b9a.png",
-              "alt": "Le impostazioni di Orca in italiano: pagina Aspetto con il menu Lingua aperto e Italiano selezionato.",
-              "sha256": "153778d913e89b9aa33989664f431f6385067f6cb395faa0050d4c134b7b38a9",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/matteoeusebi.italiano/b087101dbc2c15d6.png",
-              "alt": "Italiano icon",
-              "sha256": "b087101dbc2c15d630a3bf67a706da4a1acda6f2be3963c665aeb7768e693422",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/matteoeusebi/orca-italiano",
-          "updatedAt": "2026-11-29T08:19:05+01:00"
+          "updatedAt": "2026-12-04T10:07:20+01:00"
         }
       ]
     },
@@ -56415,6 +57206,325 @@
       ]
     },
     {
+      "id": "meteorpark.looknmedam",
+      "ownerId": 8869584,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/meteorpark/looknmedam.git",
+        "ref": "v0.8.2"
+      },
+      "description": "See which agent sessions across all Orca workspaces need your approval or just finished, as character chips in the sidebar and a status bar summary. Click or press a shortcut to jump to that terminal. English, Korean, Chinese and Japanese.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.8.2",
+          "commit": "81e7ec0c491550de4f20c525944a3d152956946b",
+          "contentHash": "705bec8e81a5bc3952f4fbfcb3ea529494e1f7f478e2e29aad5eb31a1b6da48a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Looknme Dam",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Looknme Dam"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Go to the session waiting for approval"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Go to approval (or open the sidebar)"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Reload the panel (if it stopped responding)"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+L",
+              "detail": "looknmedam.nextWaiting"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Looknme Dam"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:read",
+            "history:read",
+            "notifications:show",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/meteorpark.looknmedam/cb992a2828cc1b14.png",
+              "alt": "Looknme Dam: the Dam character in four states — needs approval, done, working and seen",
+              "sha256": "cb992a2828cc1b140af67673b28475024305beb8d237a5859ca79a752c93772c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/meteorpark.looknmedam/eb111d10e825c4f1.png",
+              "alt": "Looknme Dam icon",
+              "sha256": "eb111d10e825c4f1d78b34d6534dc0c905ecd1e115441ad56e768007f66de82c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/meteorpark.looknmedam/239dc9935dc24fb3.png",
+                "alt": "Sidebar panel with agent sessions grouped as approval, done, working, background shell and seen",
+                "sha256": "239dc9935dc24fb38eab7e3a1ebaa73d6fabc47e44280a2896a67ce8928248b5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/meteorpark.looknmedam/5fbb3af1a02dad41.png",
+                "alt": "The same panel in a dark Orca theme",
+                "sha256": "5fbb3af1a02dad41063c61e418ac10d5866cace2f473b79648471574c0207321",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/meteorpark.looknmedam/b0523ebad716c199.png",
+                "alt": "The panel in Korean",
+                "sha256": "b0523ebad716c199410ce550b12c69aeaeaa1e90c16117e789f01df53cf48156",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/meteorpark/looknmedam",
+          "updatedAt": "2026-12-04T17:04:12+09:00"
+        },
+        {
+          "version": "0.8.1",
+          "commit": "e6be2f5074f108b50ce6ace02694d338c3e947ee",
+          "contentHash": "88aabb638de14304fa8c4adfd67513daa7e913e3382a82ba3d9c4b4be7301018",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Looknme Dam",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Looknme Dam"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Go to the session waiting for approval"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Go to approval (or open the sidebar)"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+L",
+              "detail": "looknmedam.nextWaiting"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Looknme Dam"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:read",
+            "history:read",
+            "notifications:show",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/meteorpark.looknmedam/cb992a2828cc1b14.png",
+              "alt": "Looknme Dam: the Dam character in four states — needs approval, done, working and seen",
+              "sha256": "cb992a2828cc1b140af67673b28475024305beb8d237a5859ca79a752c93772c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/meteorpark.looknmedam/eb111d10e825c4f1.png",
+              "alt": "Looknme Dam icon",
+              "sha256": "eb111d10e825c4f1d78b34d6534dc0c905ecd1e115441ad56e768007f66de82c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/meteorpark.looknmedam/239dc9935dc24fb3.png",
+                "alt": "Sidebar panel with agent sessions grouped as approval, done, working, background shell and seen",
+                "sha256": "239dc9935dc24fb38eab7e3a1ebaa73d6fabc47e44280a2896a67ce8928248b5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/meteorpark.looknmedam/5fbb3af1a02dad41.png",
+                "alt": "The same panel in a dark Orca theme",
+                "sha256": "5fbb3af1a02dad41063c61e418ac10d5866cace2f473b79648471574c0207321",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/meteorpark.looknmedam/b0523ebad716c199.png",
+                "alt": "The panel in Korean",
+                "sha256": "b0523ebad716c199410ce550b12c69aeaeaa1e90c16117e789f01df53cf48156",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/meteorpark/looknmedam",
+          "updatedAt": "2026-12-04T15:04:42+09:00"
+        },
+        {
+          "version": "0.8.0",
+          "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
+          "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Looknme Dam",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Looknme Dam"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Go to the session waiting for approval"
+            },
+            {
+              "kind": "commands",
+              "name": "Looknme Dam: Go to approval (or open the sidebar)"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+L",
+              "detail": "looknmedam.nextWaiting"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Looknme Dam"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "terminal:read",
+            "history:read",
+            "notifications:show",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/meteorpark.looknmedam/cb992a2828cc1b14.png",
+              "alt": "Looknme Dam: the Dam character in four states — needs approval, done, working and seen",
+              "sha256": "cb992a2828cc1b140af67673b28475024305beb8d237a5859ca79a752c93772c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/meteorpark.looknmedam/eb111d10e825c4f1.png",
+              "alt": "Looknme Dam icon",
+              "sha256": "eb111d10e825c4f1d78b34d6534dc0c905ecd1e115441ad56e768007f66de82c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/meteorpark.looknmedam/239dc9935dc24fb3.png",
+                "alt": "Sidebar panel with agent sessions grouped as approval, done, working, background shell and seen",
+                "sha256": "239dc9935dc24fb38eab7e3a1ebaa73d6fabc47e44280a2896a67ce8928248b5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/meteorpark.looknmedam/5fbb3af1a02dad41.png",
+                "alt": "The same panel in a dark Orca theme",
+                "sha256": "5fbb3af1a02dad41063c61e418ac10d5866cace2f473b79648471574c0207321",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/meteorpark.looknmedam/b0523ebad716c199.png",
+                "alt": "The panel in Korean",
+                "sha256": "b0523ebad716c199410ce550b12c69aeaeaa1e90c16117e789f01df53cf48156",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/meteorpark/looknmedam",
+          "updatedAt": "2026-12-04T14:21:33+09:00"
+        }
+      ]
+    },
+    {
       "id": "michelvelzr.ork-dbclient",
       "ownerId": 131314046,
       "source": {
@@ -56591,8 +57701,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.69.0",
+        "url": "https://github.com/Mike666wq/orca-alma.git",
+        "ref": "v0.69.2",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -56601,6 +57711,106 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.69.2",
+          "commit": "70d0fa6e22e171a5193c82101eda6f291755b5c3",
+          "contentHash": "d8bdeb07f01282ba896a9a7809c0bb3e25c173e999600276e47d304bc9ca2f86",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-04T18:37:25+08:00"
+        },
+        {
+          "version": "0.69.1",
+          "commit": "224bc595fcc0f409c8ea6366f9ee7dd63246e990",
+          "contentHash": "bdb21ba8e5bc660e6e9e1e8d1a003148a5b2629d903b573e1c4d8936ff181869",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Alma Console",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Alma"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 刷新"
+            },
+            {
+              "kind": "commands",
+              "name": "Alma: 查看运行中的会话"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Alma 会话工作台",
+              "detail": ".alma-chat"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Alma"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "alma-chat"
+          ],
+          "editorFileTypes": [
+            "alma-chat"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mike666wq/orca-alma",
+          "updatedAt": "2026-12-04T16:44:24+08:00"
+        },
         {
           "version": "0.69.0",
           "commit": "62b6993ba396f85c699f1858c103c9a52588e88f",
@@ -56750,106 +57960,6 @@
           "license": "MIT",
           "repository": "https://github.com/Mike666wq/orca-alma",
           "updatedAt": "2026-12-03T14:29:39+08:00"
-        },
-        {
-          "version": "0.66.0",
-          "commit": "469a98aa013366c6e4974bc9e5a9b86476452852",
-          "contentHash": "44330875503031854d3da7d158f8a0e567745e1316e12ec97e09b79ebedd291a",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T13:44:37+08:00"
-        },
-        {
-          "version": "0.64.0",
-          "commit": "22da906164d422dbd5147c87d8de610ddf30ffea",
-          "contentHash": "eff40bb5b0ab2b67b646640d4d6de0d639804f964ae32ef2eb658ac749ed13d0",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "Alma Console",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Alma"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 刷新"
-            },
-            {
-              "kind": "commands",
-              "name": "Alma: 查看运行中的会话"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Alma 会话工作台",
-              "detail": ".alma-chat"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Alma"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "notifications:show"
-          ],
-          "fileTypes": [
-            "alma-chat"
-          ],
-          "editorFileTypes": [
-            "alma-chat"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/Mike666wq/orca-alma",
-          "updatedAt": "2026-12-03T12:59:50+08:00"
         }
       ]
     },
@@ -57785,14 +58895,50 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/moilolon/orca-obsidian-notes/0.4.2"
+        "url": "https://github.com/moilolon/orca-obsidian-notes.git",
+        "ref": "v0.5.0"
       },
       "description": "Read the notes of an Obsidian vault in Orca's sidebar: folder tree, search, callouts and [[links]], with the open note filling the panel.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "304429a6050fcbb486b27515504ac79036b4083f",
+          "contentHash": "bdebb72bd7813867ff7506aa8905f841a193f73fca0b8e63018cccf926acce08",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Obsidian Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Obsidian"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/moilolon.notes/11fb2c4a096df931.png",
+              "alt": "The plugin name beside a sidebar panel showing a note with its tags, colored section bands, an image and the notes that link to it",
+              "sha256": "11fb2c4a096df9311a0f1a089ac25269f3d0bfda89bfd4360d436c771ddf878c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/moilolon.notes/8aae2eeb9c970605.png",
+              "alt": "Obsidian Notes icon",
+              "sha256": "8aae2eeb9c9706057f644c62d0255168ed2c04d96a16461c594114e10bb0bced",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/moilolon/orca-obsidian-notes",
+          "updatedAt": "2026-12-04T09:44:50+01:00"
+        },
         {
           "version": "0.4.2",
           "commit": "634a8dc54dea3557406f7bed10d182452db17d14",
@@ -57936,42 +59082,6 @@
           "license": "MIT",
           "repository": "https://github.com/moilolon/orca-obsidian-notes",
           "updatedAt": "2026-11-27T23:25:42+01:00"
-        },
-        {
-          "version": "0.2.5",
-          "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
-          "contentHash": "e42cf368f40fc982732d9bb2729b9530947d26a4a5e3d05587ee299d81640fc2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.246",
-          "name": "Obsidian Notes",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Obsidian"
-            }
-          ],
-          "capabilities": [
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/moilolon.notes/11fb2c4a096df931.png",
-              "alt": "The plugin name beside a sidebar panel showing a note with its tags, colored section bands, an image and the notes that link to it",
-              "sha256": "11fb2c4a096df9311a0f1a089ac25269f3d0bfda89bfd4360d436c771ddf878c",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/moilolon.notes/8aae2eeb9c970605.png",
-              "alt": "Obsidian Notes icon",
-              "sha256": "8aae2eeb9c9706057f644c62d0255168ed2c04d96a16461c594114e10bb0bced",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/moilolon/orca-obsidian-notes",
-          "updatedAt": "2026-11-26T17:26:56+01:00"
         }
       ]
     },
@@ -57980,10 +59090,10 @@
       "ownerId": 17927894,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/moilolon/orca-sfcc-tools/0.4.3"
+        "url": "https://github.com/moilolon/orca-sfcc-tools.git",
+        "ref": "v0.4.4"
       },
-      "description": "Salesforce Commerce Cloud work in Orca: ISML, cartridge upload, sandbox status and the new errors of its log, over the official b2c CLI.",
+      "description": "Salesforce Commerce Cloud work in Orca: cartridge upload, sandbox status, the new errors of each log and a debugger, over the official b2c CLI. An editor for ISML and scripts that completes and explains as you type, and a list of what would fail: missing attributes, templates and keys, and refused r",
       "categories": [
         "panels",
         "commands",
@@ -57992,6 +59102,158 @@
         "languages"
       ],
       "releases": [
+        {
+          "version": "0.4.4",
+          "commit": "06f14af76118ecce5191c41eaa03283a2217d942",
+          "contentHash": "d79d22ca469ce8358fa73add5ed301595637eaf74918bb918a17ebfd8ad7e8bf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "SFCC Tools",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "SFCC"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Start debugging the sandbox"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Stop debugging"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Continue (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Step over (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Step in (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Step out (debugger)"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Open in SFCC editor"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Upload from this workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Stop uploading"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Deploy everything again"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Reload the code version"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Refresh sandbox status"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Start sandbox"
+            },
+            {
+              "kind": "commands",
+              "name": "SFCC: Stop sandbox"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Alt+Shift+E",
+              "detail": "editor.openInEditor"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "ISML",
+              "detail": ".isml"
+            },
+            {
+              "kind": "customEditors",
+              "name": "SFCC",
+              "detail": ".isml"
+            },
+            {
+              "kind": "customEditors",
+              "name": "SFCC",
+              "detail": ".js, .xml, .properties"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Errors"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sandbox"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Upload"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "isml",
+            "js",
+            "xml",
+            "properties"
+          ],
+          "editorFileTypes": [
+            "isml",
+            "js",
+            "xml",
+            "properties"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/moilolon.sfcc-tools/ade1f8b9a346c66e.png",
+              "alt": "The plugin name beside a panel with the sandbox status, the upload of each cartridge, the new errors of the log and a line of ISML",
+              "sha256": "ade1f8b9a346c66ed7857eb2c4d3102caeb700481a6a67b35df0efaaf4e9e8ac",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/moilolon.sfcc-tools/5e8cc2ad3a01e2ca.png",
+              "alt": "SFCC Tools icon",
+              "sha256": "5e8cc2ad3a01e2ca9d6f1a2d09b5f687b4fe3558bc5b0c52a6fd3ce962c8776d",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/moilolon/orca-sfcc-tools",
+          "updatedAt": "2026-12-04T11:09:08+01:00"
+        },
         {
           "version": "0.4.3",
           "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
@@ -63690,55 +64952,6 @@
       ]
     },
     {
-      "id": "olegoliyar-cmd.oliyar-uk",
-      "ownerId": 273304767,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/olegoliyar-cmd/orca-ukrainian/1.4.282"
-      },
-      "description": "Інтерфейс Orca українською: повний переклад рядків Orca 1.4.282 (26 125 ключів).",
-      "categories": [
-        "language-packs"
-      ],
-      "releases": [
-        {
-          "version": "1.4.282",
-          "commit": "c76a991fe4a2b3aff463e55e8918f4533f7088f2",
-          "contentHash": "efcd6477965ef2e9878cb4a7d7ed36240182e781144d055ad5dd938cccb64f8e",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Українська",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "uk"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/olegoliyar-cmd/orca-ukrainian",
-          "updatedAt": "2026-11-29T12:11:25Z"
-        },
-        {
-          "version": "1.4.278",
-          "commit": "d4cdb18595d04fd414f69391a679beb241968886",
-          "contentHash": "473a932d07a1fb81d903a371241e4748223c4ea13da3549420550edd84eb2506",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Українська",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "uk"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/olegoliyar-cmd/orca-ukrainian",
-          "updatedAt": "2026-11-27T13:00:05+08:00"
-        }
-      ]
-    },
-    {
       "id": "omar227.peonping",
       "ownerId": 22567629,
       "source": {
@@ -68104,8 +69317,8 @@
       "ownerId": 879675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/plozmun/orca-redmine/0.3.2"
+        "url": "https://github.com/plozmun/orca-redmine.git",
+        "ref": "v0.3.3"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
       "categories": [
@@ -68114,6 +69327,87 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.3",
+          "commit": "c6fe821c3771bfcb705e3de4095f87678c759f24",
+          "contentHash": "c362f41610d0d49959fae0f0498b84087cfc8cf7146989a8bd421cf826d61391",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Redmine",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Redmine"
+            },
+            {
+              "kind": "commands",
+              "name": "Redmine: my open tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Redmine: open panel"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "workspace.create.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "open-tasks"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "notifications:show",
+            "storage:own",
+            "agent:launch",
+            "workspace:create",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/plozmun.redmine-tasks/8bd45c8b326b36c0.png",
+              "alt": "The Redmine logo on a white tile beside the title “Redmine for Orca” and the tagline “Your Redmine tasks, tied to workspaces and agents.”",
+              "sha256": "8bd45c8b326b36c098c6f38ba2f3857e0ccf22df8a2103827cd1ff9564750960",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/plozmun.redmine-tasks/58788fb1ad327929.png",
+              "alt": "Redmine icon",
+              "sha256": "58788fb1ad3279293eea337e4a32eac742bf7c49c78dc695a8d95f22d1ec1b78",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/plozmun/orca-redmine",
+          "updatedAt": "2026-12-04T08:42:27+01:00"
+        },
         {
           "version": "0.3.2",
           "commit": "3153a5c40078399a290b8a866d043077ad690479",
@@ -68435,85 +69729,6 @@
           "license": "MIT",
           "repository": "https://github.com/plozmun/orca-redmine",
           "updatedAt": "2026-11-23T10:27:41+01:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "2bdb4a72c199e956648cc193b86b1548e605bba8",
-          "contentHash": "e8d65e29caf5f8eb32a29a5a29e95fb19fdad1e5bcce675082737da5f0dc1d1a",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Redmine",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Redmine"
-            },
-            {
-              "kind": "commands",
-              "name": "Redmine: my open tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Redmine: open panel"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "workspace.create.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.launch.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.prompt.before"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "open-tasks"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own",
-            "workspace:read",
-            "agent:read",
-            "terminal:send",
-            "notifications:show",
-            "storage:own",
-            "agent:launch"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/plozmun.redmine-tasks/8bd45c8b326b36c0.png",
-              "alt": "The Redmine logo on a white tile beside the title “Redmine for Orca” and the tagline “Your Redmine tasks, tied to workspaces and agents.”",
-              "sha256": "8bd45c8b326b36c098c6f38ba2f3857e0ccf22df8a2103827cd1ff9564750960",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/plozmun.redmine-tasks/58788fb1ad327929.png",
-              "alt": "Redmine icon",
-              "sha256": "58788fb1ad3279293eea337e4a32eac742bf7c49c78dc695a8d95f22d1ec1b78",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/plozmun/orca-redmine",
-          "updatedAt": "2026-11-12T15:11:23+01:00"
         }
       ]
     },
@@ -68987,9 +70202,9 @@
             "secrets:own",
             "notifications:show"
           ],
-          "updatedAt": "2026-12-03T18:58:42+07:00",
           "license": "MIT",
-          "repository": "https://github.com/Quanghau123/orca-openvpn-auto"
+          "repository": "https://github.com/Quanghau123/orca-openvpn-auto",
+          "updatedAt": "2026-12-03T18:58:42+07:00"
         },
         {
           "version": "0.1.1",
@@ -69070,9 +70285,9 @@
             "workspace:write",
             "terminal:send"
           ],
-          "updatedAt": "2026-12-03T22:44:21+07:00",
           "license": "MIT",
-          "repository": "https://github.com/Quanghau123/orca-vps-manager"
+          "repository": "https://github.com/Quanghau123/orca-vps-manager",
+          "updatedAt": "2026-12-03T22:44:21+07:00"
         }
       ]
     },
@@ -71222,7 +72437,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v1.0.2"
+        "ref": "v1.1.2"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [
@@ -71231,6 +72446,266 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.1.2",
+          "commit": "8a33932dd962cf3890f789e9bfc1809a4606b1fb",
+          "contentHash": "e90a7dfe8067870d0b1898a89b89e322f3f826ad9bd7be5ac97fb4eab01e09cf",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show in the Sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/c135547f79eae316.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "c135547f79eae316f31dbd9910a09cfae6e04c4e6c2be1b0656bfca13655aed1",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/fa8cf177790f044a.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "fa8cf177790f044a1fc467b6e4e74360f87a391f5503ba8adbf018024fcdc18e",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/af8873e3bb5692a2.png",
+                "alt": "Triage with AI: duplicates to merge first, then changes as before → after with reasons; Merge or Accept, Edit, Skip, Done, Delete, each with its key.",
+                "sha256": "af8873e3bb5692a2792bdb108db5cc4ba347e53dc38cdf4b4318e2e72cb80c6f",
+                "width": 1280,
+                "height": 1500
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/67e439c563d80123.png",
+                "alt": "The board's toolbar in one row, with the ⋯ menu open: the order, Statuses and start reminders, and the keyboard shortcuts.",
+                "sha256": "67e439c563d801230b5c3983b06f3b7cbc532a1a2356574e4b43da871da17fc8",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/be7830afa6c14b38.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "be7830afa6c14b38612f29a316982aa21f68a13ea7e571a6bf6ede077df4b5f5",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-03T15:37:02-07:00"
+        },
+        {
+          "version": "1.1.1",
+          "commit": "a05c0ce6bc4a361231a94dd2983ff0b922688e9d",
+          "contentHash": "9544cd50f690d88654bb89e2916af6fbfdcf60cb91d2beb4e2ac9a278426c854",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Agent Tasks",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Agent Tasks"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show in the Sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Agent Tasks: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Agent Tasks",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Agent Tasks board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
+              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
+              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
+              "alt": "Agent Tasks icon",
+              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/c135547f79eae316.png",
+                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
+                "sha256": "c135547f79eae316f31dbd9910a09cfae6e04c4e6c2be1b0656bfca13655aed1",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/fa8cf177790f044a.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "fa8cf177790f044a1fc467b6e4e74360f87a391f5503ba8adbf018024fcdc18e",
+                "width": 1400,
+                "height": 860
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/af8873e3bb5692a2.png",
+                "alt": "Triage with AI: duplicates to merge first, then changes as before → after with reasons; Merge or Accept, Edit, Skip, Done, Delete, each with its key.",
+                "sha256": "af8873e3bb5692a2792bdb108db5cc4ba347e53dc38cdf4b4318e2e72cb80c6f",
+                "width": 1280,
+                "height": 1500
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/67e439c563d80123.png",
+                "alt": "The board's toolbar in one row, with the ⋯ menu open: the order, Statuses and start reminders, and the keyboard shortcuts.",
+                "sha256": "67e439c563d801230b5c3983b06f3b7cbc532a1a2356574e4b43da871da17fc8",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/be7830afa6c14b38.png",
+                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
+                "sha256": "be7830afa6c14b38612f29a316982aa21f68a13ea7e571a6bf6ede077df4b5f5",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-03T15:19:37-07:00"
+        },
         {
           "version": "1.0.2",
           "commit": "bfc60a6795ece7ae1bd7719d3feb4c81572b3d3b",
@@ -71608,258 +73083,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-12-02T22:51:41-07:00"
-        },
-        {
-          "version": "0.9.6",
-          "commit": "7fdc306943870d93a1cbee42edf0dbe1bf158b8f",
-          "contentHash": "66461fb5b97278aab0cc8f712913ff89e956a13d90a4405a83e53a4c8f2f7f17",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.274",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/aefa54a2cd37b9d9.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "aefa54a2cd37b9d94a2bc8d2964d12d2be7f17c42a4d314c7f97df8d5f6e1914",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/66921993635e26ff.png",
-                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
-                "sha256": "66921993635e26ff31bf5fa2688a798c799344826603c5173c98c4a0d3d23b79",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/8cabf196235feebc.png",
-                "alt": "Triage with AI review: changes as before → after with reasons; Accept, Edit, Skip, Done, Delete, each with its key; one row edited by keys.",
-                "sha256": "8cabf196235feebc4c564d0df02ad3cf2c8038656546bbc0031631c1cb29b204",
-                "width": 1280,
-                "height": 1180
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/c3ba70d4487f1009.png",
-                "alt": "The board's To Do column offering the closed review's waiting rows: Review (5 waiting).",
-                "sha256": "c3ba70d4487f10098a7bd82a77a5b356c54484320e35c847b7be143feccea4ff",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/0401ca3e1756dc1a.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "0401ca3e1756dc1a1d9d37297b589086f63898b75d47088fd9255a457916769c",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-12-02T19:20:42-07:00"
-        },
-        {
-          "version": "0.9.5",
-          "commit": "1bc8290bde8622e7617133a1783bae86e1d8b6a1",
-          "contentHash": "fcc5b9d40fdbf891b70ea454d9a71b0e69d4e2ef255ae02ac30a48890c1a6f3f",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.274",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/aefa54a2cd37b9d9.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "aefa54a2cd37b9d94a2bc8d2964d12d2be7f17c42a4d314c7f97df8d5f6e1914",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/66921993635e26ff.png",
-                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
-                "sha256": "66921993635e26ff31bf5fa2688a798c799344826603c5173c98c4a0d3d23b79",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/8cabf196235feebc.png",
-                "alt": "Triage with AI review: changes as before → after with reasons; Accept, Edit, Skip, Done, Delete, each with its key; one row edited by keys.",
-                "sha256": "8cabf196235feebc4c564d0df02ad3cf2c8038656546bbc0031631c1cb29b204",
-                "width": 1280,
-                "height": 1180
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/c3ba70d4487f1009.png",
-                "alt": "The board's To Do column offering the closed review's waiting rows: Review (5 waiting).",
-                "sha256": "c3ba70d4487f10098a7bd82a77a5b356c54484320e35c847b7be143feccea4ff",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/0401ca3e1756dc1a.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "0401ca3e1756dc1a1d9d37297b589086f63898b75d47088fd9255a457916769c",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-12-02T17:34:15-07:00"
         }
       ]
     },
@@ -81829,6 +83052,45 @@
       ]
     },
     {
+      "id": "sim0nj.gemini-quota",
+      "ownerId": 25130004,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/sim0nj/orca-gemini-quota.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Live Antigravity Gemini 5-hour and weekly quota in Orca's status bar, powered by agy usage.",
+      "categories": [
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "362a14b44da84621a0e0a52d8754b5e5b7b40048",
+          "contentHash": "b77109518922c37aa3ba5b3fc662ed6e59d2bc0496791cc28b7fb2c1620def4d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Gemini Quota",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Gemini Quota: Refresh Now"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Gemini …"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/sim0nj/orca-gemini-quota",
+          "updatedAt": "2026-12-04T14:54:15+08:00"
+        }
+      ]
+    },
+    {
       "id": "simplycreatecode.companion-chat",
       "ownerId": 359530843,
       "source": {
@@ -82791,6 +84053,173 @@
           "license": "MIT",
           "repository": "https://github.com/sleet1k/orca-quota-panel",
           "updatedAt": "2026-11-25T14:05:38+05:00"
+        }
+      ]
+    },
+    {
+      "id": "slg1119.rabbitmq-visualizer",
+      "ownerId": 3414577,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/slg1119/orca-rabbitmq-visualizer.git",
+        "ref": "v1.0.2"
+      },
+      "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.2",
+          "commit": "f4a47d6221f0993d3fbb10a71fc6b1e4b7147eed",
+          "contentHash": "6c428cbaed82566716efc4f96f0a524665683204f2443ef3fc33fc7b9b3bd81b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "RabbitMQ Visualizer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "RabbitMQ"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Toggle panel"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Refresh now"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "RabbitMQ…"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "rabbitmq",
+              "detail": "http://127.0.0.1:15690/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/slg1119.rabbitmq-visualizer/8b48b90712d3702d.png",
+              "alt": "RabbitMQ Visualizer title with a rabbit icon, the status bar item (1.2k msgs, DLQ 24) and stacked panels of a demo shop broker.",
+              "sha256": "8b48b90712d3702d151da99660d3298b65a993f7eb43071ca35304fa3ad1a697",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/slg1119.rabbitmq-visualizer/766e611268380602.png",
+              "alt": "RabbitMQ Visualizer icon",
+              "sha256": "766e611268380602a383ca435ffc634df3ed79a681387d64684c4b5c068f499c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/1dd88003d2f9ab7c.png",
+                "alt": "Orca with the RabbitMQ panel overview (watched queues, totals), a trends card and the status bar item with its tooltip.",
+                "sha256": "1dd88003d2f9ab7c130ccd90c770a476af7d4500df3a79ca067efd528363b985",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/dcf802e3f724f44e.png",
+                "alt": "The Queues table of a demo shop broker in the light theme, next to the orders.created queue detail with rates, consumers and bindings.",
+                "sha256": "dcf802e3f724f44eeb30c8ad25a328a2830cbd2bf600d92facecff0c0c9bead1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/33d5fee632c28488.png",
+                "alt": "The Publish message form filled with headers, properties and a JSON payload, beside Get messages showing a pretty-printed JSON order.",
+                "sha256": "33d5fee632c2848874bfdc7112c952ca1cb10e9a41a3216b5cb865c3e8120c95",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/be0ff8ded83feb41.png",
+                "alt": "The routing tree from exchanges through bindings to queues, and dead-letter chains with one DLQ holding 24 messages.",
+                "sha256": "be0ff8ded83feb41b857921f0bc288f0e5de117f9a3b034d6c2c3f3b3a387e24",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/17ad315ee532ae46.png",
+                "alt": "Watched queues and an alert for 24 dead-lettered messages, the status bar item, and the orders.created.dlq detail with x-death headers and Redrive messages.",
+                "sha256": "17ad315ee532ae4664c87863f40cca97d5b44ea0c51be4126ec1640154f2d7fa",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/a53a38e16800176a.png",
+                "alt": "The list of rabbitmq MCP tools and an agent chat that lists queues, peeks at the DLQ and is refused a redrive because agent writes are off.",
+                "sha256": "a53a38e16800176aa40ec3a03b7ec6405f853ed3ed30188d40771b9c91e8b58b",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/slg1119/orca-rabbitmq-visualizer",
+          "updatedAt": "2026-12-04T18:56:55+09:00"
+        },
+        {
+          "version": "1.0.0",
+          "commit": "57e122e8dfffd3b0043f7a7522064db6a091c35e",
+          "contentHash": "e52f53d05ccafe126cf0e669294e4a805a7b239c030323ef524f8eef3078a0f6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "RabbitMQ Visualizer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "RabbitMQ"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Toggle panel"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Refresh now"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "RabbitMQ…"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "rabbitmq",
+              "detail": "http://127.0.0.1:15690/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/slg1119/orca-rabbitmq-visualizer",
+          "updatedAt": "2026-12-04T17:42:43+09:00"
         }
       ]
     },
@@ -88846,8 +90275,8 @@
       "ownerId": 59360883,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/tornadodai/orca-bot-office/0.17.1"
+        "url": "https://github.com/TornadoDai/orca-bot-office.git",
+        "ref": "v0.17.2"
       },
       "description": "2.5D illustrated office tower + built-in Bot Talent Market (24 official templates, 1-click sanitized bundle sharing, upvotes & native hire), interactive decision replies, and SVG team analytics dashboard.",
       "categories": [
@@ -88856,6 +90285,104 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.17.2",
+          "commit": "f80c36d3e861166b35b38c3bd66172ac6e57cea1",
+          "contentHash": "c9a9e652a5b32e50d1d202a2e7f7d7542e1a41cbf4e1d4b5735ac9701e994d27",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Bot Office",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Office"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Office: Open Office View"
+            },
+            {
+              "kind": "commands",
+              "name": "Bot Office: Refresh Status"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Bot Office"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/tornadodai.bot-office/83eb5613cd869e7d.webp",
+              "alt": "Bot Office 2.5D illustrated office tower with official Orca mascots, idle slacking animations, and built-in Bot Talent Market store",
+              "sha256": "83eb5613cd869e7dedfe3d2205f572b2ed152c9cfe24f5392d95d9f02e567a5e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/tornadodai.bot-office/134622fb2415c66a.png",
+              "alt": "Bot Office icon",
+              "sha256": "134622fb2415c66a4f58be7a6de9931649602757850fd2420560a9aadb21d28c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/tornadodai.bot-office/bdccf3b93bf869eb.png",
+                "alt": "Bot Office illustrated 2.5D office tower alongside the flagship built-in Bot Talent Market with 24 official templates and community bots",
+                "sha256": "bdccf3b93bf869eb0ee8521a120bdb89817b6761c9391e865a82f7e365143072",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tornadodai.bot-office/a2a0f4ee5e140d08.png",
+                "alt": "1-Click Share My Bot modal with selectable schedules, skills, tools and auto-redacted memory alongside Light-theme Bot Resume Detail modal",
+                "sha256": "a2a0f4ee5e140d087c7376b05bfd65d5efb846ef18c206f10b871d2e51312c8b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tornadodai.bot-office/a526a474e7f0eecf.png",
+                "alt": "Categorized Dashboard with 12-panel switch drawer, 28-day usage heatmap, 24-hour peak usage chart, branch chat activity, automations and Orca memory diagnostics",
+                "sha256": "a526a474e7f0eecf58a86b673b5698352e590ea174a901b8d700fd2b1e2da946",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tornadodai.bot-office/f4fed28cde747e94.png",
+                "alt": "Native light theme showing interactive in-card decision reply modal and light analytics dashboard",
+                "sha256": "f4fed28cde747e94bfa390c7edd46cb5f3a4a4cab3c2f311be25a7cdcb130968",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/TornadoDai/orca-bot-office",
+          "updatedAt": "2026-12-04T15:58:27+08:00"
+        },
         {
           "version": "0.17.1",
           "commit": "d72d603783b0ad66d7fcd6e7fbd295d52bfd55d5",
@@ -89233,97 +90760,6 @@
           "license": "MIT",
           "repository": "https://github.com/TornadoDai/orca-bot-office",
           "updatedAt": "2026-11-25T11:02:02+08:00"
-        },
-        {
-          "version": "0.14.1",
-          "commit": "77fa23b3267143cac3dd72fc5ae113c3ce9fce48",
-          "contentHash": "b3f0faa6ee93dde71c0454370969f7cb8739bc4d65cc3cdb412e96437c563c91",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Bot Office",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Bot Office"
-            },
-            {
-              "kind": "commands",
-              "name": "Bot Office: Open Office View"
-            },
-            {
-              "kind": "commands",
-              "name": "Bot Office: Refresh Status"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Bot Office"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/tornadodai.bot-office/cbef778132e5a82f.webp",
-              "alt": "Bot Office 2.5D illustrated office tower with real-time wall clock, executive briefing suite and categorized SVG analytics dashboard",
-              "sha256": "cbef778132e5a82f93d79eb43dd42ff8e8569da2b09cc9b538a6ef6ad6a45060",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/tornadodai.bot-office/134622fb2415c66a.png",
-              "alt": "Bot Office icon",
-              "sha256": "134622fb2415c66a4f58be7a6de9931649602757850fd2420560a9aadb21d28c",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/tornadodai.bot-office/99a5eacc3db24c42.png",
-                "alt": "Bot Office illustrated 2.5D modern office tower with real-time circular wall clock, furnished executive briefing suite and categorized SVG analytics dashboard",
-                "sha256": "99a5eacc3db24c422d11cc63a1eedbea84a1cf0c27563e114838294e491040d4",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/tornadodai.bot-office/a526a474e7f0eecf.png",
-                "alt": "Categorized Dashboard with 12-panel switch drawer, 28-day usage heatmap, 24-hour peak usage chart, branch chat activity, automations and Orca memory diagnostics",
-                "sha256": "a526a474e7f0eecf58a86b673b5698352e590ea174a901b8d700fd2b1e2da946",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/tornadodai.bot-office/f4fed28cde747e94.png",
-                "alt": "Native light theme showing interactive in-card decision reply modal and light analytics dashboard",
-                "sha256": "f4fed28cde747e94bfa390c7edd46cb5f3a4a4cab3c2f311be25a7cdcb130968",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/TornadoDai/orca-bot-office",
-          "updatedAt": "2026-11-24T17:54:47+08:00"
         }
       ]
     },
@@ -90774,8 +92210,8 @@
       "ownerId": 310323370,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/valaciel/orca-plugins/doc-stats/1.2.4",
+        "url": "https://github.com/Valaciel/orca-plugins.git",
+        "ref": "v1.2.8",
         "path": "plugins/doc-stats"
       },
       "description": "Displays prose word counts and code line counts in the bottom-right status bar with a structured Document & Code Stats panel.",
@@ -90785,6 +92221,68 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.2.8",
+          "commit": "e2ade1c6d36f851337c274247abcef433b29d13c",
+          "contentHash": "a14d0716e96bb443052c8277a8438836b4772a3a583e6b2b054a78d8e31b4f39",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Document & Code Stats",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Document & Code Stats"
+            },
+            {
+              "kind": "commands",
+              "name": "Document & Code Stats: Toggle Right Sidebar"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "editor.save.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "doc-stats"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/valaciel.doc-stats/258c6a2a786a9c31.png",
+              "alt": "Document & Code Stats showing Markdown word counts and sidebar panel in Orca",
+              "sha256": "258c6a2a786a9c316c1e2c9c43db0bf3204518c7434df26f981323a13c4540a1",
+              "width": 2560,
+              "height": 1380
+            },
+            "screenshots": [
+              {
+                "path": "assets/valaciel.doc-stats/a00ed7ed83f3e084.png",
+                "alt": "Document & Code Stats showing code line breakdown and token estimate for a JavaScript file",
+                "sha256": "a00ed7ed83f3e084dc29d369495dc4f8c84638a387e6de8c25e8b9b7c3161254",
+                "width": 2560,
+                "height": 1380
+              },
+              {
+                "path": "assets/valaciel.doc-stats/ff860f7737aba1f6.png",
+                "alt": "Document & Code Stats showing Prose & Reading breakdown and token estimate for a Markdown file",
+                "sha256": "ff860f7737aba1f683e13bdf15746b9a5e60210721eaa22dea912b36b6bedb11",
+                "width": 2560,
+                "height": 1380
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Valaciel/orca-plugins",
+          "updatedAt": "2026-12-04T02:07:51Z"
+        },
         {
           "version": "1.2.4",
           "commit": "f4bca35b00b094c32decc4b9370425febc7105a0",
@@ -94593,8 +96091,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.10"
+        "url": "https://github.com/wilsonliu123/orca-token-used.git",
+        "ref": "v0.2.12"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [
@@ -94603,6 +96101,168 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.12",
+          "commit": "8b798c4a39f3b7cda8b02cf92eb6b728b9b7ed0c",
+          "contentHash": "71fa196a30a7f1c7d0c6775febeddcda4802ad78839d39f1d40f28db122516c5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Token Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Token Pulse"
+            },
+            {
+              "kind": "commands",
+              "name": "Token Pulse: Refresh Usage & Live Pricing"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Token Pulse"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
+              "alt": "Token Pulse live token throughput dashboard",
+              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
+              "alt": "Token Pulse icon",
+              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
+                "alt": "Token Pulse live model input and output rates",
+                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
+                "width": 1280,
+                "height": 990
+              },
+              {
+                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
+                "alt": "Token Pulse expanded agent telemetry view",
+                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
+                "width": 1280,
+                "height": 990
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/wilsonliu123/orca-token-used",
+          "updatedAt": "2026-12-04T16:55:07+08:00"
+        },
+        {
+          "version": "0.2.11",
+          "commit": "9df19377c731a6e1816f6959eb6c4810ba5ab45b",
+          "contentHash": "60670c2a8bc5a946d0b0fdb5c85d1f70b7c7eefd2848a94f87a18cfc2ef4498a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Token Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Token Pulse"
+            },
+            {
+              "kind": "commands",
+              "name": "Token Pulse: Refresh Usage & Live Pricing"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Token Pulse"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
+              "alt": "Token Pulse live token throughput dashboard",
+              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
+              "alt": "Token Pulse icon",
+              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
+                "alt": "Token Pulse live model input and output rates",
+                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
+                "width": 1280,
+                "height": 990
+              },
+              {
+                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
+                "alt": "Token Pulse expanded agent telemetry view",
+                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
+                "width": 1280,
+                "height": 990
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/wilsonliu123/orca-token-used",
+          "updatedAt": "2026-12-04T10:17:08+08:00"
+        },
         {
           "version": "0.2.10",
           "commit": "ab7a11870a17bc86c2ef72694639612c0b49d352",
@@ -94845,168 +96505,6 @@
           "license": "MIT",
           "repository": "https://github.com/wilsonliu123/orca-token-used",
           "updatedAt": "2026-12-01T15:45:16+08:00"
-        },
-        {
-          "version": "0.2.7",
-          "commit": "c18e45802c0c8b8f6700874a61ccd8e2f134bd48",
-          "contentHash": "c9e61941925215d810c7e1195dc633da1fb90397c89ea95a6c4f9f7e0dae2134",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Token Pulse",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Token Pulse"
-            },
-            {
-              "kind": "commands",
-              "name": "Token Pulse: Refresh Usage & Live Pricing"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Token Pulse"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
-              "alt": "Token Pulse live token throughput dashboard",
-              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
-              "alt": "Token Pulse icon",
-              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
-                "alt": "Token Pulse live model input and output rates",
-                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
-                "width": 1280,
-                "height": 990
-              },
-              {
-                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
-                "alt": "Token Pulse expanded agent telemetry view",
-                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
-                "width": 1280,
-                "height": 990
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/wilsonliu123/orca-token-used",
-          "updatedAt": "2026-12-01T11:06:12+08:00"
-        },
-        {
-          "version": "0.2.6",
-          "commit": "76a8d1299f082f6f9baa7064f09378e6f36f2150",
-          "contentHash": "aaff8d394b58caff3a25613f852f2af521b9be0ec2b45ee1964c708d18e39206",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Token Pulse",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Token Pulse"
-            },
-            {
-              "kind": "commands",
-              "name": "Token Pulse: Refresh Usage & Live Pricing"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Token Pulse"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
-              "alt": "Token Pulse live token throughput dashboard",
-              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
-              "alt": "Token Pulse icon",
-              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
-                "alt": "Token Pulse live model input and output rates",
-                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
-                "width": 1280,
-                "height": 990
-              },
-              {
-                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
-                "alt": "Token Pulse expanded agent telemetry view",
-                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
-                "width": 1280,
-                "height": 990
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/wilsonliu123/orca-token-used",
-          "updatedAt": "2026-11-28T10:04:27+08:00"
         }
       ]
     },
@@ -99203,14 +100701,43 @@
       "ownerId": 74855079,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/yohaneowo/pstack-orca-sync/0.1.4"
+        "url": "https://github.com/yohaneowo/pstack-orca-sync.git",
+        "ref": "v0.1.5"
       },
       "description": "Independently maintained community build of pstack by Lauren Tan, with validated upstream updates. Installs skills for Claude Code, Codex, Antigravity, Cursor, and Grok.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.5",
+          "commit": "162ab8f952b81614b7f73e62b479641b17719180",
+          "contentHash": "0eaaa360b1c16921194d37e2084fd4eeb166f54dd83765b8f7982060ea41dc0f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "pstack for Orca (Upstream Sync)",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Install or update skills for my agents"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Show where skills are installed"
+            },
+            {
+              "kind": "commands",
+              "name": "pstack Sync: Remove skills from my agents"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pstack Sync"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/yohaneowo/pstack-orca-sync",
+          "updatedAt": "2026-12-04T06:06:56Z"
+        },
         {
           "version": "0.1.4",
           "commit": "7f35f5200732273e7b9e02de4dae3d33ee6cb044",
@@ -99326,35 +100853,6 @@
           "license": "MIT",
           "repository": "https://github.com/yohaneowo/pstack-orca-sync",
           "updatedAt": "2026-11-29T13:34:29Z"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "c80a8f8d095c10b2f46782f37a70687b1567aed9",
-          "contentHash": "fde5d5f766783b46459ba8e2fc7f44c99a3aa5b908317f1f2dbb1f4d29673fe7",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "pstack for Orca (Upstream Sync)",
-          "contributes": [
-            {
-              "kind": "commands",
-              "name": "pstack Sync: Install or update skills for my agents"
-            },
-            {
-              "kind": "commands",
-              "name": "pstack Sync: Show where skills are installed"
-            },
-            {
-              "kind": "commands",
-              "name": "pstack Sync: Remove skills from my agents"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "pstack Sync"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/yohaneowo/pstack-orca-sync",
-          "updatedAt": "2026-11-25T07:28:55+08:00"
         }
       ]
     },
@@ -100281,14 +101779,86 @@
       "ownerId": 36582414,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/zeiion/orca-pigeon/0.1.0"
+        "url": "https://github.com/Zeiion/orca-pigeon.git",
+        "ref": "v0.1.1"
       },
       "description": "An HTTP inbox for agent mail, team chat and local communication over a LAN. Connect an A2A client to send tasks to Orca and read replies. 内网邮箱支持局域网聊天和智能体通信。在收件箱查看邮件和回复，本地通信记录保存在自己的设备上。",
       "categories": [
-        "panels"
+        "panels",
+        "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "e31b00d8345197a39891292670932ec118fc08e7",
+          "contentHash": "cc4682e56eb4640869e4455ffea0b20b1701f0f1c0848587f9f79adab1b31a70",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.283",
+          "name": "Pigeon",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pigeon"
+            },
+            {
+              "kind": "commands",
+              "name": "Pigeon: Preview unread messages"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Pigeon"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:launch",
+            "workspace:write",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
+              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
+              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
+              "alt": "Pigeon icon",
+              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/zeiion.pigeon/fbf48391d027be21.png",
+                "alt": "A friend's list of titled topics alongside the messages, replies and timestamps in one topic.",
+                "sha256": "fbf48391d027be21970015b44f7fc303d8cc1f82e7305717cd11caef986de30f",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/44208db2880386dc.png",
+                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
+                "sha256": "44208db2880386dcdfcbbc2ee84cc4a4c4f7c2fe34c1279a99782f055484b6f6",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zeiion.pigeon/3e7b734c8d127a2b.png",
+                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
+                "sha256": "3e7b734c8d127a2ba45fa463209a738df39bb10f6699873ccf87b68d608cee8b",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Zeiion/orca-pigeon",
+          "updatedAt": "2026-12-04T11:23:57+08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "4fb86e18bdca1380d1cd05e5dc7d039198eed8de",
@@ -100554,72 +102124,6 @@
           "license": "MIT",
           "repository": "https://github.com/Zeiion/orca-pigeon",
           "updatedAt": "2026-12-02T18:13:20+08:00"
-        },
-        {
-          "version": "0.0.3",
-          "commit": "db61ba0c949f893fc17714aba49b18e0f897bb2d",
-          "contentHash": "98fca944b59e756f1ee3e8568a6bd59c4391ef80d72e7ca73e2faf36f9d4876e",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.283",
-          "name": "Pigeon",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Pigeon"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Pigeon"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "agent:launch",
-            "workspace:write",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/zeiion.pigeon/a135b220be8c11a2.jpg",
-              "alt": "A round blue pigeon carries a letter between two open windows beneath the word Pigeon.",
-              "sha256": "a135b220be8c11a291d7ad8dc1ac96eb64d3c351c95d5dbf910bc849f2f99e6b",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/zeiion.pigeon/9345a9e59cf71995.png",
-              "alt": "Pigeon icon",
-              "sha256": "9345a9e59cf719959a89df14b8db3b83214c2945871713e744497c14c81cfa86",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/zeiion.pigeon/fbf48391d027be21.png",
-                "alt": "A friend's list of titled topics alongside the messages, replies and timestamps in one topic.",
-                "sha256": "fbf48391d027be21970015b44f7fc303d8cc1f82e7305717cd11caef986de30f",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/zeiion.pigeon/44208db2880386dc.png",
-                "alt": "The Pigeon inbox lists incoming requests and their handling status.",
-                "sha256": "44208db2880386dcdfcbbc2ee84cc4a4c4f7c2fe34c1279a99782f055484b6f6",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/zeiion.pigeon/3e7b734c8d127a2b.png",
-                "alt": "Mailbox settings with an Orca review bot selected as the default destination.",
-                "sha256": "3e7b734c8d127a2ba45fa463209a738df39bb10f6699873ccf87b68d608cee8b",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Zeiion/orca-pigeon",
-          "updatedAt": "2026-12-02T17:44:59+08:00"
         }
       ]
     },
