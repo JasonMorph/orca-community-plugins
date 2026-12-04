@@ -5561,6 +5561,12 @@
     "repoId": 201760770,
     "firstSeen": "2026-11-30T10:19:13.744Z"
   },
+  "k22pr.arctic-night-theme@1.0.8": {
+    "commit": "212698c919fb0b6079fe4823c6571e66d6830d56",
+    "contentHash": "6728d93e2f65cda97beee3e97634031bc13a71d502303dc27a85310f489b3682",
+    "repoId": 201760770,
+    "firstSeen": "2026-12-04T13:42:46.205Z"
+  },
   "kaichenqu.multica-inbox@0.1.0": {
     "commit": "60eb33014c3370e562d3232ec5e21089076ad4b6",
     "contentHash": "8b89f0e0353a5901639ef583ce4be517a8b6fc75c08f6587e6e5085fce9643a1",
@@ -7390,6 +7396,12 @@
     "contentHash": "a7f8dc8bc96715214642f63715a6c7720cfebeb7438938e67430f0c645aece98",
     "repoId": 1454660025,
     "firstSeen": "2026-11-25T06:47:57.839Z"
+  },
+  "mustafakylmz.git-workbench@1.0.0": {
+    "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
+    "contentHash": "2e7bf6ef805878c0e88fb0ecc8e3e8c0f0451fdcec796d8d5e0e0c738392aca6",
+    "repoId": 1483546981,
+    "firstSeen": "2026-12-04T13:42:46.205Z"
   },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",
@@ -9940,6 +9952,12 @@
     "contentHash": "6c428cbaed82566716efc4f96f0a524665683204f2443ef3fc33fc7b9b3bd81b",
     "repoId": 1483149209,
     "firstSeen": "2026-12-04T10:43:13.073Z"
+  },
+  "slg1119.rabbitmq-visualizer@1.1.0": {
+    "commit": "2ac10aa89557896313be4de18ff8db46bd63ee21",
+    "contentHash": "a354d17ad329821ce1822700de54e95004d5968f64035cdf6a6940db70d2dad9",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-04T13:42:46.205Z"
   },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",

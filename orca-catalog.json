@@ -6770,8 +6770,8 @@
       "ownerId": 6347990,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aOrz/bot-market.git",
-        "ref": "v1.0.1",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aorz/bot-market/bot-market/1.0.1",
         "path": "bot-market"
       },
       "description": "在侧边栏浏览、筛选 Orca Bot 市场，一键复制可粘贴给任意 bot 的安装指引。",
@@ -10533,8 +10533,8 @@
       "ownerId": 155304101,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Brekit/kanban-for-bot.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/brekit/kanban-for-bot/0.2.0"
       },
       "description": "A kanban of one Orca bot's Items in a tab beside its chats: Orca's statuses, workers as sub-issues, why a task is blocked, and the bot's questions one click away. Read-only. A fork of Bot Kanban Board.",
       "categories": [
@@ -47901,16 +47901,62 @@
       "ownerId": 12038868,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/k22pr/arctic-night-theme/arctic-night-theme/1.0.7",
+        "url": "https://github.com/k22pr/arctic-night-theme.git",
+        "ref": "v1.0.8",
         "path": "orca"
       },
-      "description": "A minimal dark theme with cool blue accents, inspired by the Arctic night sky",
+      "description": "A minimal dark theme for Orca with deep charcoal surfaces and cool blue accents. Includes editor syntax highlighting and a matching terminal palette.",
       "categories": [
         "themes",
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.0.8",
+          "commit": "212698c919fb0b6079fe4823c6571e66d6830d56",
+          "contentHash": "6728d93e2f65cda97beee3e97634031bc13a71d502303dc27a85310f489b3682",
+          "execution": "data",
+          "minimumOrca": "1.4.260",
+          "name": "Arctic Night Theme",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Arctic Night"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Arctic Night"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/k22pr.arctic-night-theme/d4eea626dcbc2e98.jpg",
+              "alt": "Arctic Night cover with a blue aurora, an editor code sample, and standard and bright ANSI swatches",
+              "sha256": "d4eea626dcbc2e9832bac698801f738a7733f700c692f06fcac41838f6d9c7a5",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/k22pr.arctic-night-theme/651085e90d38308f.png",
+              "alt": "Arctic Night Theme icon",
+              "sha256": "651085e90d38308f979cdaeeea0e174c70791a5829be6f3d79f47b46e4b57a9d",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/k22pr.arctic-night-theme/c7b9b589cc33f83e.png",
+                "alt": "Arctic Night editor syntax, terminal output, and standard and bright ANSI color swatches",
+                "sha256": "c7b9b589cc33f83ebea0ac056073dd915f716940732b038b3c8665a056c91f57",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/k22pr/arctic-night-theme",
+          "updatedAt": "2026-12-04T22:21:26+09:00"
+        },
         {
           "version": "1.0.7",
           "commit": "323feaeb9bb4caa739941e245427a37d1dadda5a",
@@ -57954,8 +58000,8 @@
       "ownerId": 224575247,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mike666wq/orca-alma.git",
-        "ref": "v0.70.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mike666wq/orca-alma/alma-console/0.70.0",
         "path": "plugin"
       },
       "description": "Browse Alma projects, read and continue chats, choose models and track runs in an Orca sidebar or editor tab.",
@@ -61312,6 +61358,98 @@
           "license": "MIT",
           "repository": "https://github.com/mswdev/orca-fleet-monitor",
           "updatedAt": "2026-11-12T17:12:59-07:00"
+        }
+      ]
+    },
+    {
+      "id": "mustafakylmz.git-workbench",
+      "ownerId": 76853281,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Your workspace's Git in one panel: live changes with diffs, stage, discard, commit, push and pull; pull requests with what blocks the merge, checks, review and Fix with agent; issues. Bot chats show their project.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
+          "contentHash": "2e7bf6ef805878c0e88fb0ecc8e3e8c0f0451fdcec796d8d5e0e0c738392aca6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/c8f9758221e6ca44.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: staged, changed and untracked files, the branch with Pull and Push, and a commit box",
+              "sha256": "c8f9758221e6ca4426fd384653c0aaf0b8fc965dd1b74651e35555c57a6ab907",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/d7a7540918698749.png",
+                "alt": "The Changes tab: the branch two commits ahead with Pull and Push, a commit box, then staged, changed and untracked files with open, discard and stage buttons",
+                "sha256": "d7a7540918698749c1cea886c64ee1cf2063b53599aa61a773ce7bba42762b87",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
+          "updatedAt": "2026-12-04T16:38:34+03:00"
         }
       ]
     },
@@ -69570,8 +69708,8 @@
       "ownerId": 879675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/plozmun/orca-redmine.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/plozmun/orca-redmine/0.4.0"
       },
       "description": "Your Redmine tasks in Orca's sidebar, linked to workspaces and agents.",
       "categories": [
@@ -84317,8 +84455,8 @@
       "ownerId": 3414577,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/slg1119/orca-rabbitmq-visualizer/1.0.2"
+        "url": "https://github.com/slg1119/orca-rabbitmq-visualizer.git",
+        "ref": "v1.1.0"
       },
       "description": "RabbitMQ in Orca: live status bar, a management-console panel (queues, exchanges, connections, topology, admin), publishing, DLQ redrive, watchlist, alerts, broker profiles and an MCP server for agents.",
       "categories": [
@@ -84327,6 +84465,119 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "2ac10aa89557896313be4de18ff8db46bd63ee21",
+          "contentHash": "a354d17ad329821ce1822700de54e95004d5968f64035cdf6a6940db70d2dad9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "RabbitMQ Visualizer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "RabbitMQ"
+            },
+            {
+              "kind": "panels",
+              "name": "RabbitMQ Flow"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Toggle panel"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Refresh now"
+            },
+            {
+              "kind": "commands",
+              "name": "RabbitMQ: Toggle live flow"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "RabbitMQ…"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "rabbitmq",
+              "detail": "http://127.0.0.1:15690/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own",
+            "notifications:show",
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/slg1119.rabbitmq-visualizer/8b48b90712d3702d.png",
+              "alt": "RabbitMQ Visualizer title with a rabbit icon, the status bar item (1.2k msgs, DLQ 24) and stacked panels of a demo shop broker.",
+              "sha256": "8b48b90712d3702d151da99660d3298b65a993f7eb43071ca35304fa3ad1a697",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/slg1119.rabbitmq-visualizer/766e611268380602.png",
+              "alt": "RabbitMQ Visualizer icon",
+              "sha256": "766e611268380602a383ca435ffc634df3ed79a681387d64684c4b5c068f499c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/1dd88003d2f9ab7c.png",
+                "alt": "Orca with the RabbitMQ panel overview (watched queues, totals), a trends card and the status bar item with its tooltip.",
+                "sha256": "1dd88003d2f9ab7c130ccd90c770a476af7d4500df3a79ca067efd528363b985",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/dcf802e3f724f44e.png",
+                "alt": "The Queues table of a demo shop broker in the light theme, next to the orders.created queue detail with rates, consumers and bindings.",
+                "sha256": "dcf802e3f724f44eeb30c8ad25a328a2830cbd2bf600d92facecff0c0c9bead1",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/33d5fee632c28488.png",
+                "alt": "The Publish message form filled with headers, properties and a JSON payload, beside Get messages showing a pretty-printed JSON order.",
+                "sha256": "33d5fee632c2848874bfdc7112c952ca1cb10e9a41a3216b5cb865c3e8120c95",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/be0ff8ded83feb41.png",
+                "alt": "The routing tree from exchanges through bindings to queues, and dead-letter chains with one DLQ holding 24 messages.",
+                "sha256": "be0ff8ded83feb41b857921f0bc288f0e5de117f9a3b034d6c2c3f3b3a387e24",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/17ad315ee532ae46.png",
+                "alt": "Watched queues and an alert for 24 dead-lettered messages, the status bar item, and the orders.created.dlq detail with x-death headers and Redrive messages.",
+                "sha256": "17ad315ee532ae4664c87863f40cca97d5b44ea0c51be4126ec1640154f2d7fa",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/slg1119.rabbitmq-visualizer/a53a38e16800176a.png",
+                "alt": "The list of rabbitmq MCP tools and an agent chat that lists queues, peeks at the DLQ and is refused a redrive because agent writes are off.",
+                "sha256": "a53a38e16800176aa40ec3a03b7ec6405f853ed3ed30188d40771b9c91e8b58b",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/slg1119/orca-rabbitmq-visualizer",
+          "updatedAt": "2026-12-04T22:33:24+09:00"
+        },
         {
           "version": "1.0.2",
           "commit": "f4a47d6221f0993d3fbb10a71fc6b1e4b7147eed",

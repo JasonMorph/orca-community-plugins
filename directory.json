@@ -1016,7 +1016,7 @@
     },
     {
       "id": "dohaidang.living-ascii-themes",
-      "stars": 3,
+      "stars": 4,
       "stats": null
     },
     {
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "dwenking.commit-file-tree",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
@@ -2329,6 +2329,11 @@
       "stats": null
     },
     {
+      "id": "mustafakylmz.git-workbench",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "mz-jy.dbt",
       "stars": 3,
       "stats": null
@@ -3247,7 +3252,7 @@
     },
     {
       "id": "truongthanhquan.cloudflare-relay",
-      "stars": 1,
+      "stars": 2,
       "stats": null
     },
     {
