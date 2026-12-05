@@ -540,7 +540,7 @@
     },
     "apple-ouyang/orca-antigravity-usage": {
       "state": "rejected",
-      "ref": "v1.2.8",
+      "ref": "v1.2.9",
       "reasons": [
         {
           "category": "under-review",
@@ -6367,6 +6367,16 @@
       "ref": "refs/tags/tourbut/orca-helm/0.6.0",
       "plugins": [
         "tourbut.grokbot-notify"
+      ]
+    },
+    "triesmon/orca-idle-compaction": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
       ]
     },
     "trunk-io/orca-plugin-firewatch": {
