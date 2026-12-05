@@ -496,7 +496,7 @@
     },
     "aorz/bot-market": {
       "state": "listed",
-      "ref": "refs/tags/aorz/bot-market/bot-market/1.0.1",
+      "ref": "v1.0.2",
       "plugins": [
         "aorz.bot-market"
       ]
@@ -1310,7 +1310,7 @@
     },
     "cryptosecco/orca-regia-plugin": {
       "state": "listed",
-      "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.1",
+      "ref": "v0.9.2",
       "plugins": [
         "cryptosecco.regia"
       ]
@@ -5948,6 +5948,13 @@
       "ref": "refs/tags/sonthh/orca-pitwall/0.3.0",
       "plugins": [
         "sonthh.pitwall"
+      ]
+    },
+    "sooster910/orca-xcode-dark": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "sooster910.xcode-theme"
       ]
     },
     "sotoru/orca-designmd": {

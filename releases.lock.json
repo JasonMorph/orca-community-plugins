@@ -905,6 +905,12 @@
     "repoId": 1482440721,
     "firstSeen": "2026-12-04T13:17:52.589Z"
   },
+  "aorz.bot-market@1.0.2": {
+    "commit": "bdd250ac8b74be997bffcd28431b118fa7c90828",
+    "contentHash": "461980d4d96bccdcc10ce8d25eadd3a1b8f22f286711a8f944312c4b2992b89f",
+    "repoId": 1482440721,
+    "firstSeen": "2026-12-05T17:42:44.413Z"
+  },
   "aorz.prism-ricochet@1.0.0": {
     "commit": "63fb9539783ce1e7b1353ca80e600e7a675c768f",
     "contentHash": "93f8e60009bd03a498fae868881a4a919d8bbb7687cc688e16ca5c5637cbd29f",
@@ -2326,6 +2332,12 @@
     "contentHash": "6750fbde302dbc50c997dc956fd91a59bb746751868e508bf2f960a52bb90fbe",
     "repoId": 1466873134,
     "firstSeen": "2026-11-30T13:19:19.181Z"
+  },
+  "cryptosecco.regia@0.9.2": {
+    "commit": "fa313b81690e5f9874fa04762fd6b3fa1f8a07a5",
+    "contentHash": "88ed692b218759b06b23cec5d9e126c2b248c681dd9ac366ca76633e569d7e0b",
+    "repoId": 1466873134,
+    "firstSeen": "2026-12-05T17:42:44.413Z"
   },
   "csavur.simple-todo@0.1.0": {
     "commit": "67c24295b2d458a5ce92ff8b4b24f4f2e63dd850",
@@ -10510,6 +10522,12 @@
     "contentHash": "21d12c906cac01c25caba7bc6732d6cb844442879c972307f1c626acc3ba1b1e",
     "repoId": 1464991129,
     "firstSeen": "2026-11-22T17:42:52.276Z"
+  },
+  "sooster910.xcode-theme@0.1.0": {
+    "commit": "123a20b81c48b44fd5d08240b82627bfc783733c",
+    "contentHash": "2d114129a91dfa99e6a7cd058ef3824f9a11837a43837d5675a3088b9e4fd63c",
+    "repoId": 1484943026,
+    "firstSeen": "2026-12-05T17:42:44.413Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
