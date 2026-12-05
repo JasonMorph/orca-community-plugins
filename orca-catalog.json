@@ -14568,8 +14568,8 @@
       "ownerId": 2144710,
       "source": {
         "kind": "git",
-        "url": "https://github.com/charleypeng/orca-arkts.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/charleypeng/orca-arkts/0.1.1"
       },
       "description": "Bring HarmonyOS ArkTS to life in Orca with syntax highlighting for .ets files, including decorators, struct declarations, and TypeScript syntax.",
       "categories": [
@@ -82780,8 +82780,8 @@
       "ownerId": 108256059,
       "source": {
         "kind": "git",
-        "url": "https://github.com/seigann/orca-magpie-usage.git",
-        "ref": "v0.2.27"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/seigann/orca-magpie-usage/0.2.27"
       },
       "description": "在 Orca 状态栏查看最近一次请求的模型、输出速度、首字耗时和总耗时。点击状态栏打开侧栏，切换主机即可查看该主机的模型用量、费用和剩余额度。",
       "categories": [

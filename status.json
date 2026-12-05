@@ -1056,7 +1056,7 @@
     },
     "charleypeng/orca-arkts": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/charleypeng/orca-arkts/0.1.1",
       "plugins": [
         "charleypeng.arkts"
       ]
@@ -5567,7 +5567,7 @@
     },
     "seigann/orca-magpie-usage": {
       "state": "listed",
-      "ref": "v0.2.27",
+      "ref": "refs/tags/seigann/orca-magpie-usage/0.2.27",
       "plugins": [
         "seigann.magpie-usage"
       ]
