@@ -47354,8 +47354,8 @@
       "ownerId": 54344482,
       "source": {
         "kind": "git",
-        "url": "https://github.com/jkaae93/orca-session-hub.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jkaae93/orca-session-hub/0.3.0"
       },
       "description": "Orca 워크스페이스와 에이전트 세션이 어떤 Jira 티켓, GitHub 이슈·PR, Confluence·문서를 다루고 있는지 한눈에 추적하는 독립 대시보드입니다.",
       "categories": [
@@ -57187,8 +57187,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.25"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.25"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -64012,14 +64012,104 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.4.0"
+        "ref": "v1.5.1"
       },
-      "description": "Your workspace's Git in one panel: every worktree of the project, live changes with diffs, commit (AI message, amend, Commit & Push), push, pull, sync, stash and branches, outgoing and incoming commits; pull requests with what blocks the merge, checks, review and Fix with agent; issues; and Orca bot",
+      "description": "Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of the project, live changes with file icons and line counts whose diffs open in Orca's editor, commit (AI message, amend, Commit & Push), push, ",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.5.1",
+          "commit": "3394c62174f11cf45e341cd0f6983b9571d39550",
+          "contentHash": "0413935064690e203fc2369aeb122ae8c6d1236c835f503f9df178aa692fc5a6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/fddb5a6229beddfe.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: the branch, a commit box, then staged, changed and untracked files with their icons and line counts",
+              "sha256": "fddb5a6229beddfe17759c6cfa9ca30dce6d778435063100de4dfb9502eafa51",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/b94567cc7359b0c5.png",
+                "alt": "Two compact buttons on top of the panel, the repository and its branch, and the repository's worktrees open in a list over the Changes tab",
+                "sha256": "b94567cc7359b0c582f6463f0246fe3b69f29d71f36425fa881542aba2b43f3d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/8580ce8fbb81ab50.png",
+                "alt": "The Changes tab: a commit box with Commit and its menu, then staged, changed and untracked files with type icons and added and removed lines",
+                "sha256": "8580ce8fbb81ab50a9a30f307a518d79eb4802261470fef8a4ff9376af5fb9fe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/574f0bfa842d4677.png",
+                "alt": "Other branches with commits ahead and behind and their lines, and a merge preview that leaves out a branch that conflicts",
+                "sha256": "574f0bfa842d4677f8e831d4393f5c472de656a6d47ced39384c023a780c91d5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
+          "updatedAt": "2026-12-05T09:45:01+03:00"
+        },
         {
           "version": "1.4.0",
           "commit": "855c6e39697b7c0ef90b062bbaed402a143a323b",

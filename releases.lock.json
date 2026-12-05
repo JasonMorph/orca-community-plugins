@@ -7679,6 +7679,12 @@
     "repoId": 1483546981,
     "firstSeen": "2026-12-05T06:23:45.896Z"
   },
+  "mustafakylmz.git-workbench@1.5.1": {
+    "commit": "3394c62174f11cf45e341cd0f6983b9571d39550",
+    "contentHash": "0413935064690e203fc2369aeb122ae8c6d1236c835f503f9df178aa692fc5a6",
+    "repoId": 1483546981,
+    "firstSeen": "2026-12-05T06:44:40.287Z"
+  },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",
     "contentHash": "40dfcaac656eb366a4fc7c32677f5df29e1bea86a6f3ac6d4bb5b139bb19f512",
