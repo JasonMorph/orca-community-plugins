@@ -3527,6 +3527,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-05T09:16:26.978Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.3.5": {
+    "commit": "2f56d0becda1da44342c0aece9fd264e1122aa05",
+    "contentHash": "2ef09686bec951ffab4b33fbd9264dcc116b994142c425228a765e217dd6eda5",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-05T11:13:52.012Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -7750,6 +7756,12 @@
     "contentHash": "ef3f72d1ceac56e762a9825ea8d770978791eb833c5646cd80cbd29818b82c7f",
     "repoId": 1483546981,
     "firstSeen": "2026-12-05T08:42:52.597Z"
+  },
+  "mustafakylmz.git-workbench@1.6.0": {
+    "commit": "14c664010c11356fadfced9d4a070db7de416005",
+    "contentHash": "3f44940b1093ba73d454c0e908dc9d93e8d396edceba85ad865965fd12e68e97",
+    "repoId": 1483546981,
+    "firstSeen": "2026-12-05T11:13:52.012Z"
   },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",

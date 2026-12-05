@@ -95,7 +95,16 @@
       "ref": "refs/tags/ablause/orca-github-pull-requests/0.1.0",
       "plugins": [
         "ablause.github-pull-requests"
-      ]
+      ],
+      "update": {
+        "ref": "v0.1.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "acture/bot-context-sync": {
       "state": "listed",
@@ -1735,8 +1744,8 @@
       "ref": "v1.4.290",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "contributes.languagePacks \"it\" (locales/it.json): translation at auto.components.NewWorkspaceComposerCard.waitForSetupBeforeAgent exceeds 68 characters (4x its English text, at least 64)"
+          "category": "version-locked",
+          "detail": "tag v1.4.290 moved: version 1.4.290 was first listed at commit 95b5ce2fdb486aac86d83b8e26bb1ccd38a126b6 and stays that release; publish a new version instead"
         }
       ]
     },
@@ -2013,7 +2022,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.4",
+      "ref": "v0.3.5",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -4118,7 +4127,8 @@
       "ref": "refs/tags/matteoeusebi/orca-pulse/0.1.1",
       "plugins": [
         "matteoeusebi.pulse"
-      ]
+      ],
+      "sourceUnavailable": true
     },
     "mattguetta/orca-theme-superset-dark": {
       "state": "listed",
@@ -4439,7 +4449,16 @@
       "ref": "refs/tags/mrksoftware/orca-pod/0.3.3",
       "plugins": [
         "mrksoftware.pod"
-      ]
+      ],
+      "update": {
+        "ref": "v0.5.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "mswdev/orca-fleet-monitor": {
       "state": "listed",
@@ -4450,7 +4469,7 @@
     },
     "mustafakylmz/orca-git-workbench": {
       "state": "listed",
-      "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.5.4",
+      "ref": "v1.6.0",
       "plugins": [
         "mustafakylmz.git-workbench"
       ]
