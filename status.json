@@ -5253,7 +5253,7 @@
     },
     "rgarciade/orca-containers": {
       "state": "listed",
-      "ref": "refs/tags/rgarciade/orca-containers/0.2.0",
+      "ref": "v0.3.0",
       "plugins": [
         "rgarciade.containers"
       ]
@@ -6185,7 +6185,7 @@
     },
     "tauri-epo/pstack-orca": {
       "state": "listed",
-      "ref": "refs/tags/tauri-epo/pstack-orca/0.2.3",
+      "ref": "v0.3.0",
       "plugins": [
         "tauri-epo.pstack-orca"
       ]

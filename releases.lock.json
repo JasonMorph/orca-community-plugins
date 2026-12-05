@@ -9149,6 +9149,12 @@
     "repoId": 1446899420,
     "firstSeen": "2026-11-27T10:42:40.140Z"
   },
+  "rgarciade.containers@0.3.0": {
+    "commit": "4ddb308dc125e71f5c9ec41b269e45728828fb9f",
+    "contentHash": "9d32d7f98a1e2f1daa48bd2af1c7f69ee49eb6dcb90f9af47a17940e70d3d726",
+    "repoId": 1446899420,
+    "firstSeen": "2026-12-05T21:42:16.049Z"
+  },
   "ricardo-benicio.docker-containers@0.8.0": {
     "commit": "b5f27432d7cfa7f8f687f800a3cb6b27e8ed8232",
     "contentHash": "c2bc2b76694708c3a0e041169c5fe76114c19e3ce8e7b559741f4d9e84ecbab5",
@@ -10870,6 +10876,12 @@
     "contentHash": "60c9a0b486bde01526d344ba150e4c5e3073da9c58a3863dccefb4fe67afbfd3",
     "repoId": 1467818076,
     "firstSeen": "2026-11-22T21:42:18.920Z"
+  },
+  "tauri-epo.pstack-orca@0.3.0": {
+    "commit": "a0d0a3ff5519ec84815e6dcc21229d1909cd4ebf",
+    "contentHash": "3352ef485133220edeaa0f739cfdc3b70dd55d3a465d6faf5a8bc645ffc8c9d1",
+    "repoId": 1467818076,
+    "firstSeen": "2026-12-05T21:42:16.049Z"
   },
   "tazaq.jb-containers@0.7.6": {
     "commit": "381bd2b5253c26a59131c13a87691acc16c74f62",
