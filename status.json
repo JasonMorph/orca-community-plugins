@@ -2895,11 +2895,11 @@
     },
     "hzdm/orca-opendesign-usage": {
       "state": "rejected",
-      "ref": "v0.3.0",
+      "ref": "v0.3.1",
       "reasons": [
         {
           "category": "binary-files",
-          "detail": "bundles binary files (dist/orca-opendesign-usage-0.3.0.zip)"
+          "detail": "bundles binary files (dist/orca-opendesign-usage-0.3.0.zip, dist/orca-opendesign-usage-0.3.1.zip)"
         }
       ]
     },
@@ -2959,7 +2959,7 @@
     },
     "im-adarsh/orca": {
       "state": "listed",
-      "ref": "v1.10.0",
+      "ref": "refs/tags/im-adarsh/orca/herdr-style/1.0.0",
       "plugins": [
         "im-adarsh.herdr-style",
         "im-adarsh.im-material-icons",
@@ -3238,7 +3238,7 @@
     },
     "jkaae93/orca-session-hub": {
       "state": "listed",
-      "ref": "v0.4.0",
+      "ref": "v0.4.1",
       "plugins": [
         "jkaae93.session-issue-dashboard"
       ]
@@ -4440,7 +4440,7 @@
     },
     "mustafakylmz/orca-git-workbench": {
       "state": "listed",
-      "ref": "v1.5.3",
+      "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.5.3",
       "plugins": [
         "mustafakylmz.git-workbench"
       ]
@@ -6985,6 +6985,16 @@
       "ref": "refs/tags/yuribodo/neon-horizon/0.1.1",
       "plugins": [
         "yuribodo.neon-horizon"
+      ]
+    },
+    "yuuichu/orca-splatoon2-duo": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
       ]
     },
     "yyq19990828/orchestration-panel": {

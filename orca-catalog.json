@@ -43645,8 +43645,8 @@
       "ownerId": 46880961,
       "source": {
         "kind": "git",
-        "url": "https://github.com/im-adarsh/orca.git",
-        "ref": "v1.10.0",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/im-adarsh/orca/herdr-style/1.0.0",
         "path": "plugins/herdr-style"
       },
       "description": "17 flat, single-surface app and terminal themes from herdr's built-in palettes, with an accent tab underline and bundled JetBrains Mono. Not affiliated with herdr.",
@@ -47477,7 +47477,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/jkaae93/orca-session-hub.git",
-        "ref": "v0.4.0"
+        "ref": "v0.4.1"
       },
       "description": "Standalone Orca sidebar dashboard tracking workspaces and multi-agent sessions alongside linked Jira tickets, GitHub issues/PRs, Confluence pages, and documents.",
       "categories": [
@@ -47485,6 +47485,90 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.1",
+          "commit": "4afbac8d2feba3b88777fa4a9bf0a936adacc60f",
+          "contentHash": "13e5e6e087cce661c0f5104d5e6ead3f8db0bafd4a126509ce11f07771c98b91",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Session & Issue Dashboard",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Session & Issue Dashboard"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sessions"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "agent:read",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/jkaae93.session-issue-dashboard/0a126eac141aae5c.png",
+              "alt": "Session and Issue Dashboard sidebar plugin showing workspaces, multi-agent sessions, Jira tickets, Confluence docs, and Git Graph",
+              "sha256": "0a126eac141aae5c1670d2b4f9c63e0cf50b46218a5ee661a85b799da1adb48d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/jkaae93.session-issue-dashboard/6fa778bb761efb0a.png",
+              "alt": "Session & Issue Dashboard icon",
+              "sha256": "6fa778bb761efb0a232d4665ce1de509c039b8fa08ab6bfc7fe3fc3f6d20d2e9",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/jkaae93.session-issue-dashboard/3dd4a606ec4d728e.png",
+                "alt": "Dark theme view of Workspaces, Issues and Docs, and Commits Git Graph tabs side by side",
+                "sha256": "3dd4a606ec4d728ebb57c7c550f1cf3cecd40059ab4f886677ae8b168eb196c5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/jkaae93.session-issue-dashboard/3b9d1871b2d8cce1.png",
+                "alt": "Orchestration Messages notification stack beside the Korean-localized Workspaces sidebar",
+                "sha256": "3b9d1871b2d8cce1ff7f67e4beeaa4c908450ee52c00106a7a75234dbc40004b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/jkaae93.session-issue-dashboard/fa30551379448594.png",
+                "alt": "Light theme view of Workspaces, Issues and Docs, and Commits tabs adapting to Orca light mode",
+                "sha256": "fa30551379448594e9ca113676143c0531a42f1c9aaa9d24111d5f54bb1853f5",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/jkaae93/orca-session-hub",
+          "updatedAt": "2026-12-05T16:18:47+09:00"
+        },
         {
           "version": "0.4.0",
           "commit": "229e5c4db5de3b6f2f6592ee66a94eebdc7f8b25",
@@ -64178,8 +64262,8 @@
       "ownerId": 76853281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.5.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.5.3"
       },
       "description": "Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of the project, live changes with file icons and line counts whose diffs open in Orca's editor, commit (AI message, amend, Commit & Push), push, ",
       "categories": [

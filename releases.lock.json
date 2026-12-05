@@ -5525,6 +5525,12 @@
     "repoId": 1484363860,
     "firstSeen": "2026-12-05T07:16:34.351Z"
   },
+  "jkaae93.session-issue-dashboard@0.4.1": {
+    "commit": "4afbac8d2feba3b88777fa4a9bf0a936adacc60f",
+    "contentHash": "13e5e6e087cce661c0f5104d5e6ead3f8db0bafd4a126509ce11f07771c98b91",
+    "repoId": 1484363860,
+    "firstSeen": "2026-12-05T07:42:49.314Z"
+  },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",
