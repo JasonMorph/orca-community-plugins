@@ -6359,6 +6359,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-04T23:15:41.184Z"
   },
+  "lukkaz.autopilot@0.1.20": {
+    "commit": "43d313f4d2131339d95064f27b6e68958af43334",
+    "contentHash": "59f0288d5207b5e8f4283143f84b0d3a39034dae607cc78ee37379a8cdf4d4c4",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-05T00:36:16.466Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -9298,6 +9304,12 @@
     "contentHash": "86e8c14118bb0b504c5296b90d979f53f1f0662e7618ee83a1fa30aef48f9567",
     "repoId": 1452666715,
     "firstSeen": "2026-11-10T13:14:32.720Z"
+  },
+  "rzkmak.neuralwatt-usage@0.0.3": {
+    "commit": "29ff56752adbf2e45992436312698ed45d45318c",
+    "contentHash": "575825151dba6dcc8a68b2f22a60dd92f57acad7a820c8bbebbcea21f8277499",
+    "repoId": 1452666715,
+    "firstSeen": "2026-12-05T00:36:16.466Z"
   },
   "sachabigou.synthwave-2077@1.0.2": {
     "commit": "db2e8c407d374aec209855ee9ac86ad5d94de226",

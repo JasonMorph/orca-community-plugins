@@ -56469,8 +56469,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.19"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.20"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -56478,6 +56478,81 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.20",
+          "commit": "43d313f4d2131339d95064f27b6e68958af43334",
+          "contentHash": "59f0288d5207b5e8f4283143f84b0d3a39034dae607cc78ee37379a8cdf4d4c4",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T19:04:21-05:00"
+        },
         {
           "version": "0.1.19",
           "commit": "a4369597b013b2202326369e231a79ed7230e254",
@@ -56777,81 +56852,6 @@
           "updatedAt": "2026-12-04T15:03:05-05:00",
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot"
-        },
-        {
-          "version": "0.1.14",
-          "commit": "4dff79aac7d7119aeedcd2b2a109a202f1d719be",
-          "contentHash": "44c3fb45b6b276f408b27ffc8254f72f40b83b592c1d237d9c5f4b0403333099",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Create GitHub issue"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Designate issue ready"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Inspect studio readiness"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Choose automation mode"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Sync scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Start scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Pause scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Finish read-only setup"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Set workstation presence"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
-          "updatedAt": "2026-12-04T14:31:34-05:00"
         }
       ]
     },
@@ -78796,14 +78796,64 @@
       "ownerId": 12380302,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rzkmak/orca-neuralwatt-usage/0.0.2"
+        "url": "https://github.com/rzkmak/orca-neuralwatt-usage.git",
+        "ref": "v0.0.3"
       },
       "description": "NeuralWatt quota, spend and credit balance in Orca's status bar.",
       "categories": [
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.0.3",
+          "commit": "29ff56752adbf2e45992436312698ed45d45318c",
+          "contentHash": "575825151dba6dcc8a68b2f22a60dd92f57acad7a820c8bbebbcea21f8277499",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "NeuralWatt Usage",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "NeuralWatt: Refresh usage now"
+            },
+            {
+              "kind": "commands",
+              "name": "NeuralWatt: Forget stored API key"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "NeuralWatt Balance …"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "neuralwatt-refresh"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rzkmak.neuralwatt-usage/ad10d209fd4de16b.png",
+              "alt": "The NeuralWatt Balance item in Orca's status bar showing 62% used and $18.20 of credits, with the colour thresholds green until 75%, amber to 90% and red above",
+              "sha256": "ad10d209fd4de16bdf90ed6dbc65e6989fc10689f8b80c73817a6fe3ac39dc2d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rzkmak.neuralwatt-usage/f0ae6f24ba424e2f.png",
+              "alt": "NeuralWatt Usage icon",
+              "sha256": "f0ae6f24ba424e2f9559eaa836705aa20df7ed1a07da3772b9d5e758e1af7637",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rzkmak/orca-neuralwatt-usage",
+          "updatedAt": "2026-12-05T08:17:58+09:00"
+        },
         {
           "version": "0.0.2",
           "commit": "d822a727b9b03f0ddab51022fb6b95df3867e515",
