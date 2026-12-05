@@ -1784,6 +1784,12 @@
     "repository": "HMDRAMS-DEV/orca-plugin-alias",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "hoon25.pixel-office": {
+    "repoId": 1484633859,
+    "ownerId": 69202388,
+    "repository": "hoon25/orca-pixel-office",
+    "firstSeen": "2026-12-05T12:20:24.294Z"
+  },
   "houdunwang.droid-usage": {
     "repoId": 1480971037,
     "ownerId": 13848593,

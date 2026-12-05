@@ -92,7 +92,7 @@
     },
     "ablause/orca-github-pull-requests": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/ablause/orca-github-pull-requests/0.1.1",
       "plugins": [
         "ablause.github-pull-requests"
       ]
@@ -2812,6 +2812,13 @@
         "engines.orca: must be at least >=1.4.259, because worker/main.ts calls host method \"terminal.close\", which needs Orca 1.4.259; or guard the call with orca.host.has('terminal.close')"
       ]
     },
+    "hoon25/orca-pixel-office": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "hoon25.pixel-office"
+      ]
+    },
     "houdunwang/orca-droid-usage": {
       "state": "listed",
       "ref": "refs/tags/houdunwang/orca-droid-usage/0.2.1",
@@ -4108,7 +4115,7 @@
     },
     "matteoeusebi/orca-italiano": {
       "state": "listed",
-      "ref": "v1.4.291",
+      "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.291",
       "plugins": [
         "matteoeusebi.italiano"
       ]
@@ -4437,7 +4444,7 @@
     },
     "mrksoftware/orca-pod": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/mrksoftware/orca-pod/0.5.0",
       "plugins": [
         "mrksoftware.pod"
       ]

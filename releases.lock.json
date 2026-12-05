@@ -4865,6 +4865,12 @@
     "repoId": 1464976261,
     "firstSeen": "2026-11-21T00:36:21.088Z"
   },
+  "hoon25.pixel-office@1.0.0": {
+    "commit": "0771ccb58641c50157107ba2d54f775d4b51b575",
+    "contentHash": "f98c4b83c188a7c5b77d08372ccaa253ad55e95a9f365640ec3272db03f4b68d",
+    "repoId": 1484633859,
+    "firstSeen": "2026-12-05T12:20:24.294Z"
+  },
   "houdunwang.droid-usage@0.2.0": {
     "commit": "8191f3f18acb50a7a9f1fe611456ad02d41fbcb7",
     "contentHash": "fa355cf7011314cc4cea99787649acfe95f417037c5cff2028f90789c40d7467",

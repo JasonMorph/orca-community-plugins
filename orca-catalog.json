@@ -1529,8 +1529,8 @@
       "ownerId": 46499306,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ablause/orca-github-pull-requests.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ablause/orca-github-pull-requests/0.1.1"
       },
       "description": "Approve or request changes from Orca, send all unresolved review threads to an agent at once without resolving them, and read the description in place. Plus checks, files and merge.",
       "categories": [
@@ -41223,6 +41223,104 @@
       ]
     },
     {
+      "id": "hoon25.pixel-office",
+      "ownerId": 69202388,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hoon25/orca-pixel-office.git",
+        "ref": "v1.0.0"
+      },
+      "description": "A pixel-art office in your sidebar: every Orca bot gets a desk, and you see at a glance who is working, who is done and who needs you.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "0771ccb58641c50157107ba2d54f775d4b51b575",
+          "contentHash": "f98c4b83c188a7c5b77d08372ccaa253ad55e95a9f365640ec3272db03f4b68d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Pixel Office",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pixel Office"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:write",
+            "settings:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/hoon25.pixel-office/09ce75439b709240.png",
+              "alt": "Two Pixel Office panels: pixel people at their desks on the left, the bots' own profile images on the right, each with status bubbles and current work.",
+              "sha256": "09ce75439b7092409d295e491aada00a9014e64c5caa705d71a5ad4d188961c4",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/hoon25.pixel-office/f8a897add866a21b.png",
+              "alt": "Pixel Office icon",
+              "sha256": "f8a897add866a21bde5d019accd1a5e8c6b15eaa2b009dc1cb7b73bbac90000d",
+              "width": 704,
+              "height": 704
+            },
+            "screenshots": [
+              {
+                "path": "assets/hoon25.pixel-office/0e826dc952fd8c4e.png",
+                "alt": "Three Pixel Office panels side by side in the office, cafe and night themes, each with four bots at desks.",
+                "sha256": "0e826dc952fd8c4e36c4d3c7dc3eec9d8c87a93e94fdd5bbd71c1aefa8bef95e",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/hoon25.pixel-office/7f98404d90567e1f.png",
+                "alt": "A tooltip over a bot that needs its owner, with the question it asks and the quick replies, next to a panel in the workshop theme.",
+                "sha256": "7f98404d90567e1fce721bad1282ff7019a9a7bf8e036e66b098ba3e7b9f4f10",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/hoon25.pixel-office/253e849dae2fa865.png",
+                "alt": "The gear menu with theme and character choices, and the list for ordering and hiding bots.",
+                "sha256": "253e849dae2fa8656d327a35c1aa25f35203d505426f34ab8273ca2f99b80247",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/hoon25.pixel-office/67c15d8368bb37e7.png",
+                "alt": "The work list under the room, with one bot's recently closed items opened.",
+                "sha256": "67c15d8368bb37e7f57f0e170279f12c612e663433701aabb19bf58874001c38",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/hoon25.pixel-office/deb1b201dda8b900.png",
+                "alt": "Four panels, one per theme: office, night office, cafe and workshop.",
+                "sha256": "deb1b201dda8b900c449cc7a7db1eb9ea43a0aa5bf290924cd49bfc2feb05a5f",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/hoon25.pixel-office/ff98b336cce85123.png",
+                "alt": "Two panels where each bot's own profile image sits behind its desk instead of a pixel person.",
+                "sha256": "ff98b336cce85123713337296abe38c92f0194dd4f0b102018581215498bb65f",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/hoon25/orca-pixel-office",
+          "updatedAt": "2026-12-05T20:49:29+09:00"
+        }
+      ]
+    },
+    {
       "id": "houdunwang.droid-usage",
       "ownerId": 13848593,
       "source": {
@@ -58914,8 +59012,8 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/matteoeusebi/orca-italiano.git",
-        "ref": "v1.4.291"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.291"
       },
       "description": "L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.291. Pacchetto della community, non ufficiale.",
       "categories": [
@@ -63628,8 +63726,8 @@
       "ownerId": 7292153,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mrksoftware/orca-pod.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mrksoftware/orca-pod/0.5.0"
       },
       "description": "Agent queue: dictate or type a task, Pod hands it to an agent (new worktree, folder or bot) and shows at a glance what is queued, running, waiting for you or done, and tells you on Telegram when an agent needs you, so you can answer from your phone. English, Italian, Spanish.",
       "categories": [
