@@ -14180,14 +14180,65 @@
       "ownerId": 352180109,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/cedarloom/orca-cswap/0.2.0"
+        "url": "https://github.com/CedarLoom/orca-cswap.git",
+        "ref": "v0.2.1"
       },
       "description": "Shows the active Claude account and its 5-hour, weekly and per-model usage from claude-swap (cswap).",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "5bc20f964975266ea89d22047c9d30f843ec1bd4",
+          "contentHash": "6f7cca1df224e3f88bc432f3edea00778a80a151440977c4236db39df99e4ce6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "cswap",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "cswap"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "cswap"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "settings:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/cedarloom.cswap/461c0812edb98256.png",
+              "alt": "The orca-cswap panel listing three Claude accounts with their plan and usage gauges",
+              "sha256": "461c0812edb98256f5b46827ca63cb875a60cd09d9864cbbca0b33533190e4a2",
+              "width": 1514,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/cedarloom.cswap/e2a6962393511414.png",
+              "alt": "cswap icon",
+              "sha256": "e2a696239351141453f70388fe6b5d3acc3e38c48ed776f7f65ea63bd1e3f8ed",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/cedarloom.cswap/461c0812edb98256.png",
+                "alt": "The orca-cswap panel listing three Claude accounts with their plan and usage gauges",
+                "sha256": "461c0812edb98256f5b46827ca63cb875a60cd09d9864cbbca0b33533190e4a2",
+                "width": 1514,
+                "height": 1024
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/CedarLoom/orca-cswap",
+          "updatedAt": "2026-12-05T23:45:38+01:00"
+        },
         {
           "version": "0.2.0",
           "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
@@ -77549,16 +77600,146 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rickyking/orca-tasks/1.2.0"
+        "url": "https://github.com/rickyking/orca-tasks.git",
+        "ref": "v1.2.4"
       },
-      "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
+      "description": "A task board, todo list and kanban for you and your AI agents: scheduled Orca bots collect tasks from chat, email and trackers into one board. Hand any task to a bot or to Claude Code or Codex in a worktree, and let Triage with AI merge duplicates and plan the days.",
       "categories": [
         "panels",
         "commands",
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.2.4",
+          "commit": "6f7043fa4d5a2ddb4c7b8015650456c2c20a8233",
+          "contentHash": "4cd0f0a92271b9f9d1c6a696d39d91e5151f01af1dd1986d77017b68e06d2b9f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Handoff Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Handoff Board"
+            },
+            {
+              "kind": "commands",
+              "name": "Handoff Board: Show Today"
+            },
+            {
+              "kind": "commands",
+              "name": "Handoff Board: Show in the Sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Handoff Board: Open Board in the Floating Workspace"
+            },
+            {
+              "kind": "commands",
+              "name": "Handoff Board: Open Board in the Main Area"
+            },
+            {
+              "kind": "commands",
+              "name": "Handoff Board: Show or Hide Sidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+U",
+              "detail": "agent-tasks.toggleSidebar"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+X",
+              "detail": "agent-tasks.openBoard"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Handoff Board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Handoff Board",
+              "detail": ".agenttasks"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "today"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show",
+            "terminal:send",
+            "terminal:read",
+            "workspace:create",
+            "agent:launch"
+          ],
+          "fileTypes": [
+            "agenttasks"
+          ],
+          "editorFileTypes": [
+            "agenttasks"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rickyking.agent-tasks/3e25e9fbc7010eb8.png",
+              "alt": "The name and tagline beside the board, with a bot that adds tasks from chat, email and a tracker, and Claude Code at work on one. Made-up tasks.",
+              "sha256": "3e25e9fbc7010eb8dcb11648c572936074bd1ee073560284f4244f6734895f2c",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
+              "alt": "Handoff Board icon",
+              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rickyking.agent-tasks/5b72decdb6de7a97.png",
+                "alt": "Chat, email, tickets, reminders and meeting notes go to a scheduled Orca bot, which adds each request once with orca-tasks add; the tasks in the sidebar.",
+                "sha256": "5b72decdb6de7a9722b2133ce67b7a356b46d236bd8f75c863443ac42506ee95",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/d1153ee74c150e1e.png",
+                "alt": "The board, a column per status, with callouts on a bot and an agent at work on cards, Triage with AI, and quick add.",
+                "sha256": "d1153ee74c150e1ecd5c51721787ce0dbb2d6faf12a5843eb1d4161c36bd2143",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/f955a048f2cf1beb.png",
+                "alt": "A task's send form: Claude Code in a new branch or worktree of its project, its status back on the task, and Send to a bot.",
+                "sha256": "f955a048f2cf1bebd4c623782bc671d3499ea45ca7c84a90959c36b9c4392d04",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/c87eb71900d76fcc.png",
+                "alt": "Triage with AI: the same request from mail and chat to merge, and a change shown before and after with its reason.",
+                "sha256": "c87eb71900d76fcc9e269afc2603cda53efe26a960282b461faa26c2e007b8a6",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rickyking.agent-tasks/fa8cf177790f044a.png",
+                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
+                "sha256": "fa8cf177790f044a1fc467b6e4e74360f87a391f5503ba8adbf018024fcdc18e",
+                "width": 1400,
+                "height": 860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rickyking/orca-tasks",
+          "updatedAt": "2026-12-05T15:33:50-07:00"
+        },
         {
           "version": "1.2.0",
           "commit": "48a5d8d2abaa08e9a6ea83c97f05eb6b14d37cd5",
@@ -78074,132 +78255,6 @@
           "license": "MIT",
           "repository": "https://github.com/rickyking/orca-tasks",
           "updatedAt": "2026-12-03T14:41:29-07:00"
-        },
-        {
-          "version": "1.0.1",
-          "commit": "f9ea65781b1075582de0994e071eae76e24a1449",
-          "contentHash": "32491af3dacb62a62836a961ef688595c4ee482667114018b994c3fb3b42e19b",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.274",
-          "name": "Agent Tasks",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Agent Tasks"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show Today"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Floating Workspace"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Open Board in the Main Area"
-            },
-            {
-              "kind": "commands",
-              "name": "Agent Tasks: Show or Hide Sidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+U",
-              "detail": "agent-tasks.toggleSidebar"
-            },
-            {
-              "kind": "keybindings",
-              "name": "Mod+Shift+X",
-              "detail": "agent-tasks.openBoard"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Agent Tasks",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Open Agent Tasks board",
-              "detail": ".agenttasks"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "today"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "notifications:show",
-            "terminal:send",
-            "terminal:read",
-            "workspace:create",
-            "agent:launch"
-          ],
-          "fileTypes": [
-            "agenttasks"
-          ],
-          "editorFileTypes": [
-            "agenttasks"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rickyking.agent-tasks/1c0abccb607a8f37.png",
-              "alt": "Flyer: tasks from chat, email, a tracker, reminders and notes flow via a scheduled bot into one board, then out to a bot or a coding agent. Made-up tasks.",
-              "sha256": "1c0abccb607a8f373e980ad05f5455c7a831e5781f31c084fe0c01e4e811d0af",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rickyking.agent-tasks/69503693694dcc4f.png",
-              "alt": "Agent Tasks icon",
-              "sha256": "69503693694dcc4f321077adbd8874ab12a296d6aeb5c6d7eb6f8048e0a3f0a8",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rickyking.agent-tasks/c135547f79eae316.png",
-                "alt": "The board: a column per status; each card shows its due day, priority, project, checklist and the bot or agent on it.",
-                "sha256": "c135547f79eae316f31dbd9910a09cfae6e04c4e6c2be1b0656bfca13655aed1",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/fa8cf177790f044a.png",
-                "alt": "The status dot's menu on a card: status, priority, start and due, each one-click day written with its weekday and its key.",
-                "sha256": "fa8cf177790f044a1fc467b6e4e74360f87a391f5503ba8adbf018024fcdc18e",
-                "width": 1400,
-                "height": 860
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/af8873e3bb5692a2.png",
-                "alt": "Triage with AI: duplicates to merge first, then changes as before → after with reasons; Merge or Accept, Edit, Skip, Done, Delete, each with its key.",
-                "sha256": "af8873e3bb5692a2792bdb108db5cc4ba347e53dc38cdf4b4318e2e72cb80c6f",
-                "width": 1280,
-                "height": 1500
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/67e439c563d80123.png",
-                "alt": "The board's toolbar in one row, with the ⋯ menu open: the order, Statuses and start reminders, and the keyboard shortcuts.",
-                "sha256": "67e439c563d801230b5c3983b06f3b7cbc532a1a2356574e4b43da871da17fc8",
-                "width": 1280,
-                "height": 800
-              },
-              {
-                "path": "assets/rickyking.agent-tasks/be7830afa6c14b38.png",
-                "alt": "The send form in a task's details: send to the project's bot as a handoff, in its Home Chat, then move the task to In Progress.",
-                "sha256": "be7830afa6c14b38612f29a316982aa21f68a13ea7e571a6bf6ede077df4b5f5",
-                "width": 1280,
-                "height": 800
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rickyking/orca-tasks",
-          "updatedAt": "2026-12-03T10:01:46-07:00"
         }
       ]
     },

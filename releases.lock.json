@@ -1757,6 +1757,12 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-03T16:25:53.773Z"
   },
+  "cedarloom.cswap@0.2.1": {
+    "commit": "5bc20f964975266ea89d22047c9d30f843ec1bd4",
+    "contentHash": "6f7cca1df224e3f88bc432f3edea00778a80a151440977c4236db39df99e4ce6",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-05T23:13:48.769Z"
+  },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
     "contentHash": "327bb2839c85c49be95523dd10cde7556dd458a96bacb19c1810e25a407f4768",
@@ -9304,6 +9310,12 @@
     "contentHash": "7be6b91ab78883e7f545991ac5f4742e60e9f08ca9c67b1f10a491c4e0028802",
     "repoId": 1474683181,
     "firstSeen": "2026-12-05T18:17:40.033Z"
+  },
+  "rickyking.agent-tasks@1.2.4": {
+    "commit": "6f7043fa4d5a2ddb4c7b8015650456c2c20a8233",
+    "contentHash": "4cd0f0a92271b9f9d1c6a696d39d91e5151f01af1dd1986d77017b68e06d2b9f",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-05T23:13:48.769Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",

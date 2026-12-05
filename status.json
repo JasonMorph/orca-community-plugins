@@ -1031,7 +1031,7 @@
     },
     "cedarloom/orca-cswap": {
       "state": "listed",
-      "ref": "refs/tags/cedarloom/orca-cswap/0.2.0",
+      "ref": "v0.2.1",
       "plugins": [
         "cedarloom.cswap"
       ]
@@ -5284,19 +5284,10 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/1.2.0",
+      "ref": "v1.2.4",
       "plugins": [
         "rickyking.agent-tasks"
-      ],
-      "update": {
-        "ref": "v1.2.4",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size, update"
-          }
-        ]
-      }
+      ]
     },
     "rickyoliva/keep-awake": {
       "state": "listed",
