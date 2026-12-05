@@ -1421,7 +1421,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.18",
+      "ref": "v1.3.19",
       "reasons": [
         {
           "category": "under-review",
@@ -2895,11 +2895,11 @@
     },
     "hzdm/orca-opendesign-usage": {
       "state": "rejected",
-      "ref": "v0.3.1",
+      "ref": "v0.3.2",
       "reasons": [
         {
           "category": "binary-files",
-          "detail": "bundles binary files (dist/orca-opendesign-usage-0.3.0.zip, dist/orca-opendesign-usage-0.3.1.zip)"
+          "detail": "bundles binary files (dist/orca-opendesign-usage-0.3.0.zip, dist/orca-opendesign-usage-0.3.1.zip, dist/orca-opendesign-usage-0.3.2.zip)"
         }
       ]
     },
@@ -3667,7 +3667,7 @@
     },
     "li363920783/orca-tok-speed": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/li363920783/orca-tok-speed/0.3.0",
       "plugins": [
         "li363920783.tok-speed"
       ]
@@ -6288,7 +6288,7 @@
     },
     "toniim/orca-quick-notes": {
       "state": "listed",
-      "ref": "v1.0.2",
+      "ref": "refs/tags/toniim/orca-quick-notes/1.0.2",
       "plugins": [
         "toniim.quick-notes"
       ]
