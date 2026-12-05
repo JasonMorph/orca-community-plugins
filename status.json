@@ -207,6 +207,16 @@
         "aetna000.atmem-architect"
       ]
     },
+    "agentguard-run/agentguard-orca": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "ainlee/orca_zh-hant": {
       "state": "listed",
       "ref": "refs/tags/ainlee/orca_zh-hant/1.4.290",
