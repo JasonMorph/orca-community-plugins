@@ -61719,8 +61719,8 @@
       "ownerId": 40280036,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mivimcrs/orca-magic-raw-picture/0.2.0"
       },
       "description": "多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。",
       "categories": [
@@ -63950,15 +63950,91 @@
       "ownerId": 76853281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.2.0"
+        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
+        "ref": "v1.3.1"
       },
-      "description": "Your workspace's Git in one panel: every worktree of the project, live changes with diffs, commit (AI message, amend, Commit & Push), push, pull, sync, stash and branches, outgoing and incoming commits; pull requests with what blocks the merge, checks, review and Fix with agent; issues.",
+      "description": "Your workspace's Git in one panel: every worktree of the project, live changes with diffs, commit (AI message, amend, Commit & Push), push, pull, sync, stash and branches, outgoing and incoming commits; pull requests with what blocks the merge, checks, review and Fix with agent; issues; and Orca bot",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.3.1",
+          "commit": "7096d50beb5cf801b0d681e533d7616658bd3f32",
+          "contentHash": "a3bd8aea8128b30e8c1e90c3ec16206d07570688cec27ea0fd0992d017980298",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/c8f9758221e6ca44.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: staged, changed and untracked files, the branch with Pull and Push, and a commit box",
+              "sha256": "c8f9758221e6ca4426fd384653c0aaf0b8fc965dd1b74651e35555c57a6ab907",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/d7a7540918698749.png",
+                "alt": "The Changes tab: the branch two commits ahead with Pull and Push, a commit box, then staged, changed and untracked files with open, discard and stage buttons",
+                "sha256": "d7a7540918698749c1cea886c64ee1cf2063b53599aa61a773ce7bba42762b87",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
+          "updatedAt": "2026-12-05T08:21:18+03:00"
+        },
         {
           "version": "1.2.0",
           "commit": "13abf94182ce140a33609e51c303723893cef12a",
