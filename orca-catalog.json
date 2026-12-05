@@ -23938,6 +23938,54 @@
       ]
     },
     {
+      "id": "dohaidang.vietnamese",
+      "ownerId": 41058561,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/dohaidang/orca-vietnamese-plugin.git",
+        "ref": "v1.3.2"
+      },
+      "description": "Dùng Orca bằng tiếng Việt: trò chuyện AI, cài đặt, Git, SSH và các công cụ làm việc. Gói ngôn ngữ cộng đồng, không chạy mã và không yêu cầu quyền truy cập.",
+      "categories": [
+        "language-packs"
+      ],
+      "releases": [
+        {
+          "version": "1.3.2",
+          "commit": "b5aa8d735cb80e9e41a05501fe2778430ef568e0",
+          "contentHash": "7010da5f5df3a99e45c0139f27871ba3c6df544f0f29f9e7cce05e98591fb779",
+          "execution": "data",
+          "minimumOrca": "1.4.283",
+          "name": "Tiếng Việt cho Orca",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "vi-VN"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dohaidang.vietnamese/7cd90b8966805bd8.png",
+              "alt": "Orca, bằng tiếng Việt. Giao diện quen thuộc. Ngôn ngữ của bạn. Gói ngôn ngữ cộng đồng của Đỗ Hải Đăng.",
+              "sha256": "7cd90b8966805bd832cd280dc1d2a0a2bc8c572319dae8d3095dacc2768916eb",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/dohaidang.vietnamese/15fb97f87da348f1.png",
+              "alt": "Tiếng Việt cho Orca icon",
+              "sha256": "15fb97f87da348f1eaac6c3ece0c17fa802395a4fa79be38c3655d87cb77d2de",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/dohaidang/orca-vietnamese-plugin",
+          "updatedAt": "2026-12-05T20:44:19+07:00"
+        }
+      ]
+    },
+    {
       "id": "dohaidang.wallpaper-studio",
       "ownerId": 41058561,
       "source": {
@@ -57731,8 +57779,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.28"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.28"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -94558,8 +94606,8 @@
       "ownerId": 145409508,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/toniim/orca-quick-notes/1.0.2"
+        "url": "https://github.com/toniim/orca-quick-notes.git",
+        "ref": "v1.0.3"
       },
       "description": "A Markdown scratch pad in Orca's right sidebar, one note per terminal tab plus a workspace note, for reviewing the plans your agents print.",
       "categories": [
@@ -94568,6 +94616,57 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.3",
+          "commit": "50989f0b4544cfc6b3adea0f241f3c84a26f058d",
+          "contentHash": "94b55bfd1d06dbab0e62a0eaaa66695e257427afeac471a959be9e7786934b55",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Quick Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quick Notes"
+            },
+            {
+              "kind": "commands",
+              "name": "Quick Notes: Open"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+J",
+              "detail": "quicknotes.open"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/toniim.quick-notes/888451a4f7ad58b6.png",
+              "alt": "Quick Notes in the right sidebar: a Markdown plan in the editor and the same plan rendered in Preview, with the Insert & send menu",
+              "sha256": "888451a4f7ad58b623fc6ef9d5c06f7b07ac0b754eb49c09f4cb496b4c0f0aeb",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/toniim.quick-notes/97648eeeb6cda4a4.png",
+                "alt": "A tab note in Edit mode, the same note in Preview with a checklist and numbered list, and the Insert & send menu next to the Insert note button",
+                "sha256": "97648eeeb6cda4a4e500f9d45cd857cbf5749db49b5530a97bed06340b0b04da",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/toniim/orca-quick-notes",
+          "updatedAt": "2026-12-05T19:51:18+07:00"
+        },
         {
           "version": "1.0.2",
           "commit": "90226358809a1c438046050cb44a6f3bee310a4b",

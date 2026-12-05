@@ -1587,13 +1587,13 @@
       ]
     },
     "dohaidang/orca-vietnamese-plugin": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.3.2",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "dohaidang.vietnamese"
+      ],
+      "notes": [
+        "contributes.languagePacks \"vi-VN\" (locales/vi-VN.json): 10 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "dohaidang/orca-wallpaper-studio": {
@@ -3933,7 +3933,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.28",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.28",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -6312,7 +6312,7 @@
     },
     "toniim/orca-quick-notes": {
       "state": "listed",
-      "ref": "refs/tags/toniim/orca-quick-notes/1.0.2",
+      "ref": "v1.0.3",
       "plugins": [
         "toniim.quick-notes"
       ]

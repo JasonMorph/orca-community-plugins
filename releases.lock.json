@@ -2885,6 +2885,12 @@
     "repoId": 1444105283,
     "firstSeen": "2026-12-01T04:25:29.788Z"
   },
+  "dohaidang.vietnamese@1.3.2": {
+    "commit": "b5aa8d735cb80e9e41a05501fe2778430ef568e0",
+    "contentHash": "7010da5f5df3a99e45c0139f27871ba3c6df544f0f29f9e7cce05e98591fb779",
+    "repoId": 1444105283,
+    "firstSeen": "2026-12-05T14:42:48.280Z"
+  },
   "dohaidang.wallpaper-studio@1.0.2": {
     "commit": "6c254ae76114bc045fd48c9c22dad80a7f96fccc",
     "contentHash": "10c45ff8cc35a5f707a5aa52aafad5e43f96ea77a8d498e925c8bd9e3b9f624b",
@@ -11158,6 +11164,12 @@
     "contentHash": "d8e74a52473107ca4c743e6e20ff65a6362d70ad9f368434fdd9f36f58b93bcc",
     "repoId": 1484302587,
     "firstSeen": "2026-12-05T09:42:43.310Z"
+  },
+  "toniim.quick-notes@1.0.3": {
+    "commit": "50989f0b4544cfc6b3adea0f241f3c84a26f058d",
+    "contentHash": "94b55bfd1d06dbab0e62a0eaaa66695e257427afeac471a959be9e7786934b55",
+    "repoId": 1484302587,
+    "firstSeen": "2026-12-05T14:42:48.280Z"
   },
   "tonykey.dashboard-os@0.1.0": {
     "commit": "82f5674a59cfd9a6fcd6f6ee0d0f2300947866ad",
