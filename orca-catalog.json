@@ -24258,8 +24258,8 @@
       "ownerId": 63706182,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dos2locos/openspec-pulse/0.2.2"
+        "url": "https://github.com/Dos2Locos/openspec-pulse.git",
+        "ref": "v0.2.3"
       },
       "description": "Track OpenSpec changes, tasks, specs and shared stores in Orca's sidebar and board. Review agent commands and local Claude/Codex usage, in English, Spanish or Simplified Chinese.",
       "categories": [
@@ -24268,6 +24268,110 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.3",
+          "commit": "90f62fc218b916407e98fc1045d809449b7fde55",
+          "contentHash": "cf393194df0d4aafeda9c1943e1476618ff78c1d4cf658825af2579fba6f792a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "OpenSpec Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenSpec"
+            },
+            {
+              "kind": "commands",
+              "name": "OpenSpec Pulse: Show panel"
+            },
+            {
+              "kind": "commands",
+              "name": "OpenSpec Pulse: Open board"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "OpenSpec Board",
+              "detail": ".pulse-board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "OpenSpec"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "fileTypes": [
+            "pulse-board"
+          ],
+          "editorFileTypes": [
+            "pulse-board"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dos2locos.openspec-pulse/6ff6f2bb0c9ac9a5.jpg",
+              "alt": "OpenSpec Pulse: Your specs. In motion. Three specification sheets connected by a pulse line show drafting, implementation and completion.",
+              "sha256": "6ff6f2bb0c9ac9a5bab6c1870d87e66227a684c5b7124cff81174c94e03ae31e",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/dos2locos.openspec-pulse/62ee38bb505a742f.png",
+                "alt": "OpenSpec Pulse main-area board in a dark theme, with four local-state columns, task progress, dependency warnings and workspace context. Synthetic sample data.",
+                "sha256": "62ee38bb505a742f7de61ae06849e78e6b550ddb1f4c6293d7db730b443d386e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/42240ac10bacac3a.png",
+                "alt": "Stores and Spend tabs: shared OpenSpec roots, store controls, Claude/Codex tokens and estimated API-equivalent USD. Synthetic sample data.",
+                "sha256": "42240ac10bacac3a574ab5c920c046a797e5dbdb907392f7841082518c6fa226",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/287b2c5f8c41aab7.png",
+                "alt": "OpenSpec Pulse in Spanish and Simplified Chinese: localized Stores and Spend controls with regional USD formatting. Synthetic sample data.",
+                "sha256": "287b2c5f8c41aab72b5bc52000ee9ff8697b7569fb3a1db51a1074359e7a3202",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/7a1aa731d517bbeb.png",
+                "alt": "OpenSpec Pulse in a light theme: active change states and progress beside a change's artifacts and related changes, using sample data.",
+                "sha256": "7a1aa731d517bbeb945e316d0cefd2ea1402749b7ded3715057cce8c00bbda1c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/25be80c8c81d9b68.png",
+                "alt": "OpenSpec Pulse in a dark theme: active change states and progress beside a change's artifacts and related changes, using sample data.",
+                "sha256": "25be80c8c81d9b68e233d0326dbd15205e67c4a038acba3d2bcc6bde1a8fc3da",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/dos2locos.openspec-pulse/b652454843795603.png",
+                "alt": "OpenSpec Pulse showing archived proposals and shared capability specs side by side, using sample data.",
+                "sha256": "b652454843795603565cadd6669f8793c4b879474e8ce846ddfac28fe7b38d3a",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Dos2Locos/openspec-pulse",
+          "updatedAt": "2026-12-05T02:14:10+01:00"
+        },
         {
           "version": "0.2.2",
           "commit": "ca4573f94eb3f0fa70d442b6ce7fd4104aa8b2c4",

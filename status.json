@@ -1637,7 +1637,7 @@
     },
     "dos2locos/openspec-pulse": {
       "state": "listed",
-      "ref": "refs/tags/dos2locos/openspec-pulse/0.2.2",
+      "ref": "v0.2.3",
       "plugins": [
         "dos2locos.openspec-pulse"
       ]

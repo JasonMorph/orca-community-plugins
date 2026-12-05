@@ -2921,6 +2921,12 @@
     "repoId": 1474159820,
     "firstSeen": "2026-11-30T21:18:06.569Z"
   },
+  "dos2locos.openspec-pulse@0.2.3": {
+    "commit": "90f62fc218b916407e98fc1045d809449b7fde55",
+    "contentHash": "cf393194df0d4aafeda9c1943e1476618ff78c1d4cf658825af2579fba6f792a",
+    "repoId": 1474159820,
+    "firstSeen": "2026-12-05T01:18:04.840Z"
+  },
   "dr-xjx.session-progress@0.1.0": {
     "commit": "c40c5912d9ba58e4983ba663810035361e8f359d",
     "contentHash": "eaa087f21f66b3f31e7ead180dd43a4a74c8d2d06226c61194c5930946e8fc73",
