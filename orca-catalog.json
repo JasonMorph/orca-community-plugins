@@ -76899,7 +76899,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/rgarciade/orca-containers.git",
-        "ref": "v0.3.0"
+        "ref": "v0.3.1"
       },
       "description": "Manage your Docker engine (Colima, Docker Desktop, OrbStack, Podman, Rancher Desktop or any Docker context) and the Compose stacks, containers, ports and logs of the active worktree from Orca's right sidebar.",
       "categories": [
@@ -76907,6 +76907,71 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "6720191d8d2af644124cb3e8458e8c72cbd1aaaf",
+          "contentHash": "c8e2703c43775009ff6caaa240132a8cb087a046f83d64404b795c542a94771b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Containers",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Containers"
+            },
+            {
+              "kind": "commands",
+              "name": "Containers: refresh"
+            }
+          ],
+          "capabilities": [
+            "notifications:show",
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rgarciade.containers/e20ff2825d7dcea6.png",
+              "alt": "Containers panel in Orca's sidebar: engine card and All view, with ports, health markers, and logs and shell buttons per container",
+              "sha256": "e20ff2825d7dcea6a321045cc7693c06d048d51afc276eb42e7a94def70b7ef5",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/rgarciade.containers/d536c8f87d8c0430.png",
+                "alt": "The All view grouped by project and worktree, with logs and shell buttons per row and live logs open below one container",
+                "sha256": "d536c8f87d8c0430498f7106d4b9dc4db9b75ac6ad50acd18a920d21658de1f6",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rgarciade.containers/7f0e886b94b97147.png",
+                "alt": "Individual containers with published ports, dashed internal-only ports, and exit 1 and restarting markers",
+                "sha256": "7f0e886b94b971476449122548ffb5635f72bbe5282c3bd83312bd3ada02e0d4",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rgarciade.containers/26e29f66dbe6a457.png",
+                "alt": "A worktree's detail view with Restart and Down for its Compose stack; ports, CPU, memory, logs, stop and shell per container, and one log open",
+                "sha256": "26e29f66dbe6a4578f3a1e26706068b11ea703f66b0db796ca2f01301403028b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/rgarciade.containers/40ae98d7c707fc9f.png",
+                "alt": "Live logs open inside two container cards, and docker logs in an Orca terminal",
+                "sha256": "40ae98d7c707fc9f5d060344591a1eee2ded2ead312067d43b72bd5745030528",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rgarciade/orca-containers",
+          "updatedAt": "2026-12-05T22:48:08+01:00"
+        },
         {
           "version": "0.3.0",
           "commit": "4ddb308dc125e71f5c9ec41b269e45728828fb9f",
@@ -92239,8 +92304,8 @@
       "ownerId": 176725071,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Tauri-EPO/pstack-orca.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/tauri-epo/pstack-orca/0.3.0"
       },
       "description": "Community port of pstack, Lauren Tan's skill pack for rigorous agent work, with five skills by Matt Pocock. Installs the skills for Claude Code, Codex, Antigravity, Cursor and Grok, and routes delegated work to Orca workers.",
       "categories": [

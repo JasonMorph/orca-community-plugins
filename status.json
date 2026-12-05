@@ -3914,6 +3914,16 @@
         "src/worker.ts: calls host method \"editor.open\" from panels, which cannot call it (surfaces: worker)"
       ]
     },
+    "lmlxn/orca-issues-board": {
+      "state": "rejected",
+      "ref": "v1.1.0",
+      "reasons": [
+        {
+          "category": "reserved-name",
+          "detail": "name \"Orca GitHub 议题看板\" starts with the word \"Orca\", which is reserved for official plugins: rename it, e.g. \"<Name> for Orca\" (a pun such as \"Orcatopia\" is fine)"
+        }
+      ]
+    },
     "lnqdev/orca-material-oceanic": {
       "state": "listed",
       "ref": "refs/tags/lnqdev/orca-material-oceanic/1.0.0",
@@ -5253,7 +5263,7 @@
     },
     "rgarciade/orca-containers": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "v0.3.1",
       "plugins": [
         "rgarciade.containers"
       ]
@@ -5277,7 +5287,16 @@
       "ref": "refs/tags/rickyking/orca-tasks/1.2.0",
       "plugins": [
         "rickyking.agent-tasks"
-      ]
+      ],
+      "update": {
+        "ref": "v1.2.3",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size, update"
+          }
+        ]
+      }
     },
     "rickyoliva/keep-awake": {
       "state": "listed",
@@ -6185,7 +6204,7 @@
     },
     "tauri-epo/pstack-orca": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/tauri-epo/pstack-orca/0.3.0",
       "plugins": [
         "tauri-epo.pstack-orca"
       ]

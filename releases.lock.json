@@ -9155,6 +9155,12 @@
     "repoId": 1446899420,
     "firstSeen": "2026-12-05T21:42:16.049Z"
   },
+  "rgarciade.containers@0.3.1": {
+    "commit": "6720191d8d2af644124cb3e8458e8c72cbd1aaaf",
+    "contentHash": "c8e2703c43775009ff6caaa240132a8cb087a046f83d64404b795c542a94771b",
+    "repoId": 1446899420,
+    "firstSeen": "2026-12-05T22:14:29.137Z"
+  },
   "ricardo-benicio.docker-containers@0.8.0": {
     "commit": "b5f27432d7cfa7f8f687f800a3cb6b27e8ed8232",
     "contentHash": "c2bc2b76694708c3a0e041169c5fe76114c19e3ce8e7b559741f4d9e84ecbab5",
