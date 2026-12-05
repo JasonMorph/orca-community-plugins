@@ -6197,6 +6197,12 @@
     "repoId": 1482986727,
     "firstSeen": "2026-12-05T08:42:52.597Z"
   },
+  "li363920783.tok-speed@0.3.0": {
+    "commit": "4c3511a4202325c417690eee16e2e578f31ea946",
+    "contentHash": "6d185199f8932ff19ea0dae1e30b103c577cc37d52ea40570ad3c4a3f8d301b3",
+    "repoId": 1482986727,
+    "firstSeen": "2026-12-05T09:42:43.310Z"
+  },
   "lielinah.pixel-office@0.1.1": {
     "commit": "fcb5328fe00681f3adb219423966e822e7fb966e",
     "contentHash": "da1c06d81b89571d51383ebf57dc8ea0812affb3b3e330d2bfb45fbecabaef14",
@@ -11086,6 +11092,12 @@
     "contentHash": "96335807d1cb824a4d456acf8ededf2154c73c75202304ce154727f1ef06b9b1",
     "repoId": 1484302587,
     "firstSeen": "2026-12-05T09:16:26.978Z"
+  },
+  "toniim.quick-notes@1.0.2": {
+    "commit": "90226358809a1c438046050cb44a6f3bee310a4b",
+    "contentHash": "d8e74a52473107ca4c743e6e20ff65a6362d70ad9f368434fdd9f36f58b93bcc",
+    "repoId": 1484302587,
+    "firstSeen": "2026-12-05T09:42:43.310Z"
   },
   "tonykey.dashboard-os@0.1.0": {
     "commit": "82f5674a59cfd9a6fcd6f6ee0d0f2300947866ad",

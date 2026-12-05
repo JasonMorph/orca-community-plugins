@@ -2013,7 +2013,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "v0.3.4",
+      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.4",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -2418,7 +2418,7 @@
     },
     "ghoulghoulgo/orca-openclaw-chat": {
       "state": "listed",
-      "ref": "v0.2.20",
+      "ref": "refs/tags/ghoulghoulgo/orca-openclaw-chat/0.2.20",
       "plugins": [
         "ghoulghoulgo.openclaw-chat"
       ]
@@ -3526,6 +3526,16 @@
         "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
       ]
     },
+    "kohei-uey/orca-typst-preview": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
+      ]
+    },
     "kolebayev/orca-md-layout": {
       "state": "listed",
       "ref": "refs/tags/kolebayev/orca-md-layout/0.1.0",
@@ -3657,7 +3667,7 @@
     },
     "li363920783/orca-tok-speed": {
       "state": "listed",
-      "ref": "refs/tags/li363920783/orca-tok-speed/0.2.0",
+      "ref": "v0.3.0",
       "plugins": [
         "li363920783.tok-speed"
       ]
@@ -6278,7 +6288,7 @@
     },
     "toniim/orca-quick-notes": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "v1.0.2",
       "plugins": [
         "toniim.quick-notes"
       ]

@@ -29603,8 +29603,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
-        "ref": "v0.3.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.4"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -35381,8 +35381,8 @@
       "ownerId": 45753560,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ghoulghoulgo/orca-openclaw-chat.git",
-        "ref": "v0.2.20"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ghoulghoulgo/orca-openclaw-chat/0.2.20"
       },
       "description": "Chat with your local OpenClaw agent from Orca's sidebar. The panel uses its own dedicated session (switchable in the Sessions tab), with a live model/usage header, a Control UI-style composer (attachments, session permission picker, model picker, effort slider), exec approval cards scoped to the cur",
       "categories": [
@@ -54903,15 +54903,43 @@
       "ownerId": 42560742,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/li363920783/orca-tok-speed/0.2.0"
+        "url": "https://github.com/li363920783/orca-tok-speed.git",
+        "ref": "v0.3.0"
       },
-      "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自本机 magpie 网关：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway.",
+      "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自 magpie 网关（可填多个地址，多机器汇总）：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "4c3511a4202325c417690eee16e2e578f31ea946",
+          "contentHash": "6d185199f8932ff19ea0dae1e30b103c577cc37d52ea40570ad3c4a3f8d301b3",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "模型速度 tok/s",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "模型速度 tok/s"
+            },
+            {
+              "kind": "commands",
+              "name": "模型速度：刷新用量并打开面板"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "tok/s"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/li363920783/orca-tok-speed",
+          "updatedAt": "2026-12-05T17:19:56+08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "00aa05ce678f507aa3076c4a407b42cab5570389",
@@ -94226,15 +94254,66 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/toniim/orca-quick-notes.git",
-        "ref": "v1.0.1"
+        "ref": "v1.0.2"
       },
-      "description": "A Markdown scratch pad in Orca's right sidebar, one note per workspace, for reviewing the plans your agents print.",
+      "description": "A Markdown scratch pad in Orca's right sidebar, one note per terminal tab plus a workspace note, for reviewing the plans your agents print.",
       "categories": [
         "panels",
         "commands",
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.2",
+          "commit": "90226358809a1c438046050cb44a6f3bee310a4b",
+          "contentHash": "d8e74a52473107ca4c743e6e20ff65a6362d70ad9f368434fdd9f36f58b93bcc",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Quick Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quick Notes"
+            },
+            {
+              "kind": "commands",
+              "name": "Quick Notes: Open"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+J",
+              "detail": "quicknotes.open"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/toniim.quick-notes/888451a4f7ad58b6.png",
+              "alt": "Quick Notes in the right sidebar: a Markdown plan in the editor and the same plan rendered in Preview, with the Insert & send menu",
+              "sha256": "888451a4f7ad58b623fc6ef9d5c06f7b07ac0b754eb49c09f4cb496b4c0f0aeb",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/toniim.quick-notes/97648eeeb6cda4a4.png",
+                "alt": "A tab note in Edit mode, the same note in Preview with a checklist and numbered list, and the Insert & send menu next to the Insert note button",
+                "sha256": "97648eeeb6cda4a4e500f9d45cd857cbf5749db49b5530a97bed06340b0b04da",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/toniim/orca-quick-notes",
+          "updatedAt": "2026-12-05T16:41:11+07:00"
+        },
         {
           "version": "1.0.1",
           "commit": "e10acde3160785762624e5039058ff8d4dd7a34a",
