@@ -35376,14 +35376,31 @@
       "ownerId": 45753560,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ghoulghoulgo/orca-openclaw-chat/0.2.14"
+        "url": "https://github.com/ghoulghoulgo/orca-openclaw-chat.git",
+        "ref": "v0.2.16"
       },
       "description": "Chat with your local OpenClaw agent from Orca's sidebar. The panel uses its own dedicated session (switchable in the Sessions tab), with a live model/usage header, a Control UI-style composer (attachments, session permission picker, model picker, effort slider), exec approval cards scoped to the cur",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.16",
+          "commit": "33565cf3d89ce221cb6dff2a73b6570f637d140e",
+          "contentHash": "bb6944a10fcae5e5390396dd748838519d70909518c3a8b0d6b7cce2890f9cd9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "OpenClaw Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenClaw Chat"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-openclaw-chat",
+          "updatedAt": "2026-12-05T16:25:26+08:00"
+        },
         {
           "version": "0.2.14",
           "commit": "bc97bd642c694fa6626bcf0f21244ddfb2daa60f",
@@ -54864,14 +54881,43 @@
       "ownerId": 42560742,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/li363920783/orca-tok-speed/0.1.0"
+        "url": "https://github.com/li363920783/orca-tok-speed.git",
+        "ref": "v0.2.0"
       },
-      "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s）。数据来自本机 magpie 网关：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s for every model request in the Orca panel and status bar, read from the local magpie gateway.",
+      "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自本机 magpie 网关：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway.",
       "categories": [
-        "panels"
+        "panels",
+        "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "00aa05ce678f507aa3076c4a407b42cab5570389",
+          "contentHash": "ca99c0aad3dd0adf4163a2cc29fc5d1b31eb17313c5f148a60341a49c0b881f2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "模型速度 tok/s",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "模型速度 tok/s"
+            },
+            {
+              "kind": "commands",
+              "name": "模型速度：刷新用量并打开面板"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "tok/s"
+            }
+          ],
+          "capabilities": [
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/li363920783/orca-tok-speed",
+          "updatedAt": "2026-12-05T16:37:17+08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "1e9056ac754d72a21df3700c9c82f77b5934a092",
@@ -62031,14 +62077,36 @@
       "ownerId": 40280036,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mivimcrs/orca-magic-raw-picture/0.2.0"
+        "url": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture.git",
+        "ref": "v0.2.3"
       },
       "description": "多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.3",
+          "commit": "8fdcd8b57e67fb5715b8a9ee0bb87d4d5e11939d",
+          "contentHash": "133cd335576158bb65954cd056e46075f3f328e021b4470b91501cb4e5986698",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Magic Raw Picture",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magic Raw Picture"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture",
+          "updatedAt": "2026-12-05T16:34:26+08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "f272c08d1ef77c3495f24949aefca1bb9935abc7",
@@ -64262,8 +64330,8 @@
       "ownerId": 76853281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.5.3"
+        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
+        "ref": "v1.5.4"
       },
       "description": "Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of the project, live changes with file icons and line counts whose diffs open in Orca's editor, commit (AI message, amend, Commit & Push), push, ",
       "categories": [
@@ -64271,6 +64339,96 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.5.4",
+          "commit": "1813f7ee41a84c724acdc6e70b150e48ab355300",
+          "contentHash": "ef3f72d1ceac56e762a9825ea8d770978791eb833c5646cd80cbd29818b82c7f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/701ba732644e53f5.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: repository and branch pickers side by side, a commit box, then staged, changed and untracked files",
+              "sha256": "701ba732644e53f513c8c25623a403f2eff11c0e99f728a138ff3a156e83ab09",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/b94567cc7359b0c5.png",
+                "alt": "Two compact buttons on top of the panel, the repository and its branch, and the repository's worktrees open in a list over the Changes tab",
+                "sha256": "b94567cc7359b0c582f6463f0246fe3b69f29d71f36425fa881542aba2b43f3d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/8580ce8fbb81ab50.png",
+                "alt": "The Changes tab: a commit box with Commit and its menu, then staged, changed and untracked files with type icons and added and removed lines",
+                "sha256": "8580ce8fbb81ab50a9a30f307a518d79eb4802261470fef8a4ff9376af5fb9fe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/574f0bfa842d4677.png",
+                "alt": "Other branches with commits ahead and behind and their lines, and a merge preview that leaves out a branch that conflicts",
+                "sha256": "574f0bfa842d4677f8e831d4393f5c472de656a6d47ced39384c023a780c91d5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
+          "updatedAt": "2026-12-05T11:42:03+03:00"
+        },
         {
           "version": "1.5.3",
           "commit": "06dac9b1bee5d3083d52052fead187d050803670",
@@ -64602,82 +64760,6 @@
           "license": "MIT",
           "repository": "https://github.com/mustafakylmz/orca-git-workbench",
           "updatedAt": "2026-12-05T08:21:18+03:00"
-        },
-        {
-          "version": "1.2.0",
-          "commit": "13abf94182ce140a33609e51c303723893cef12a",
-          "contentHash": "70ac2786af6d81c7cdd1e83feb1f30982d9a7c243f97e057b6bc2e63cb197235",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.260",
-          "name": "Git Workbench",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Git"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.after"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "terminal:read",
-            "terminal:send",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/mustafakylmz.git-workbench/c8f9758221e6ca44.png",
-              "alt": "Git Workbench beside its panel on the Changes tab: staged, changed and untracked files, the branch with Pull and Push, and a commit box",
-              "sha256": "c8f9758221e6ca4426fd384653c0aaf0b8fc965dd1b74651e35555c57a6ab907",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
-              "alt": "Git Workbench icon",
-              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/mustafakylmz.git-workbench/d7a7540918698749.png",
-                "alt": "The Changes tab: the branch two commits ahead with Pull and Push, a commit box, then staged, changed and untracked files with open, discard and stage buttons",
-                "sha256": "d7a7540918698749c1cea886c64ee1cf2063b53599aa61a773ce7bba42762b87",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
-                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
-                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
-                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
-                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "updatedAt": "2026-12-04T17:25:55+03:00",
-          "license": "MIT",
-          "repository": "https://github.com/mustafakylmz/orca-git-workbench"
         }
       ]
     },
@@ -94117,6 +94199,74 @@
       ]
     },
     {
+      "id": "toniim.quick-notes",
+      "ownerId": 145409508,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/toniim/orca-quick-notes.git",
+        "ref": "v1.0.0"
+      },
+      "description": "A Markdown scratch pad in Orca's right sidebar, one note per workspace, for reviewing the plans your agents print.",
+      "categories": [
+        "panels",
+        "commands",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "096d99d73e3ddbdec2811c5bd580ce841f02f3c4",
+          "contentHash": "01ce5139be3327d13dd7c111e9da9c5ba31dfeefdf3c30258e3b3c5c411820ff",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Quick Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quick Notes"
+            },
+            {
+              "kind": "commands",
+              "name": "Quick Notes: Open"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+J",
+              "detail": "quicknotes.open"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/toniim.quick-notes/888451a4f7ad58b6.png",
+              "alt": "Quick Notes in the right sidebar: a Markdown plan in the editor and the same plan rendered in Preview, with the Insert & send menu",
+              "sha256": "888451a4f7ad58b623fc6ef9d5c06f7b07ac0b754eb49c09f4cb496b4c0f0aeb",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/toniim.quick-notes/97648eeeb6cda4a4.png",
+                "alt": "A tab note in Edit mode, the same note in Preview with a checklist and numbered list, and the Insert & send menu next to the Insert note button",
+                "sha256": "97648eeeb6cda4a4e500f9d45cd857cbf5749db49b5530a97bed06340b0b04da",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/toniim/orca-quick-notes",
+          "updatedAt": "2026-12-05T15:32:00+07:00"
+        }
+      ]
+    },
+    {
       "id": "tonykey.dashboard-os",
       "ownerId": 725424,
       "source": {
@@ -106423,6 +106573,74 @@
           "license": "MIT",
           "repository": "https://github.com/zifengjiang/orca-workspace-namer",
           "updatedAt": "2026-11-14T21:53:35+08:00"
+        }
+      ]
+    },
+    {
+      "id": "zl-liu713.terminal-session-title",
+      "ownerId": 115708220,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ZL-Liu713/orca-terminal-session-title.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Automatically keeps Orca terminal tab and pane titles synced with the active AI agent session name across Antigravity, Codex, Claude Code, Trae, and all other Orca-supported agents — including live /resume and /rename updates.",
+      "categories": [
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
+          "contentHash": "3b63e2f739e969872611cbbb61c10862071d07a30c63885dc8cd5bef22ae5e62",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Terminal Session Title",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Sync Terminal Titles from Agent Sessions"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Title Sync"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "history:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zl-liu713.terminal-session-title/8ae09fe2cb8ca2e1.png",
+              "alt": "Terminal Session Title plugin showing Orca terminal tabs automatically synced from generic Terminal 2 labels to active AI agent session names",
+              "sha256": "8ae09fe2cb8ca2e1c5f0e59e7b71db977f224955616bc59ab7a7dd785a257f90",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zl-liu713.terminal-session-title/c258c4b484e7441c.png",
+              "alt": "Terminal Session Title icon",
+              "sha256": "c258c4b484e7441cd96a23679774b0325271dfb6dd8e907ed4b9147df7081aa2",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ZL-Liu713/orca-terminal-session-title",
+          "updatedAt": "2026-12-05T16:37:51+08:00"
         }
       ]
     },

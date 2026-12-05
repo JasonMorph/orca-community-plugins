@@ -3872,6 +3872,12 @@
     "repository": "tomasmarik-sys/orca-czech",
     "firstSeen": "2026-11-18T13:19:47.159Z"
   },
+  "toniim.quick-notes": {
+    "repoId": 1484302587,
+    "ownerId": 145409508,
+    "repository": "toniim/orca-quick-notes",
+    "firstSeen": "2026-12-05T08:42:52.597Z"
+  },
   "tonykey.dashboard-os": {
     "repoId": 1467185538,
     "ownerId": 725424,
@@ -4297,6 +4303,12 @@
     "ownerId": 63494980,
     "repository": "zifengjiang/orca-workspace-namer",
     "firstSeen": "2026-11-14T14:12:35.695Z"
+  },
+  "zl-liu713.terminal-session-title": {
+    "repoId": 1484470964,
+    "ownerId": 115708220,
+    "repository": "ZL-Liu713/orca-terminal-session-title",
+    "firstSeen": "2026-12-05T08:42:52.597Z"
   },
   "zwbx.nextcode": {
     "repoId": 1471634005,

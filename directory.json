@@ -871,7 +871,7 @@
     },
     {
       "id": "cryptosecco.regia",
-      "stars": 31,
+      "stars": 32,
       "stats": null
     },
     {
@@ -3321,6 +3321,11 @@
       "stats": null
     },
     {
+      "id": "toniim.quick-notes",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "tonykey.dashboard-os",
       "stars": 0,
       "stats": null
@@ -3663,6 +3668,11 @@
     },
     {
       "id": "zifengjiang.workspace-namer",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "zl-liu713.terminal-session-title",
       "stars": 0,
       "stats": null
     },
