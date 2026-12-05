@@ -47476,8 +47476,8 @@
       "ownerId": 54344482,
       "source": {
         "kind": "git",
-        "url": "https://github.com/jkaae93/orca-session-hub.git",
-        "ref": "v0.4.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/jkaae93/orca-session-hub/0.4.1"
       },
       "description": "Standalone Orca sidebar dashboard tracking workspaces and multi-agent sessions alongside linked Jira tickets, GitHub issues/PRs, Confluence pages, and documents.",
       "categories": [

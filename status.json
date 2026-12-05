@@ -3238,7 +3238,7 @@
     },
     "jkaae93/orca-session-hub": {
       "state": "listed",
-      "ref": "v0.4.1",
+      "ref": "refs/tags/jkaae93/orca-session-hub/0.4.1",
       "plugins": [
         "jkaae93.session-issue-dashboard"
       ]
@@ -6146,9 +6146,15 @@
       "plugins": [
         "thanhh2615.datanoa"
       ],
-      "notes": [
-        "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
-      ]
+      "update": {
+        "ref": "v1.4.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code, size, update"
+          }
+        ]
+      }
     },
     "thanhtrung5763/orca-git-graph": {
       "state": "listed",
