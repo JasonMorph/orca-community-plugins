@@ -173,6 +173,12 @@
     "repoId": 1472186671,
     "firstSeen": "2026-11-25T19:43:15.568Z"
   },
+  "ablause.github-pull-requests@0.1.1": {
+    "commit": "a0cfd5dfd6d242be7d077f1260be209e4c92b6e4",
+    "contentHash": "6432a79913bae307a9f0257490de5d9cadbb29844291b74c730735cf45312e07",
+    "repoId": 1472186671,
+    "firstSeen": "2026-12-05T11:42:52.645Z"
+  },
   "acture.bot-context-sync@0.0.1": {
     "commit": "ffe941ae13ead696478f7ce3ae29501e7a3ae22d",
     "contentHash": "2b4e1a3311c9e85564436c2bd4dcfa5b5b5ff783ab3b9b290b67dabd9ac5e5e4",
@@ -6725,6 +6731,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-04T09:19:11.142Z"
   },
+  "matteoeusebi.italiano@1.4.291": {
+    "commit": "2243e0eb12f65a5a87d1f02437528c11dcd7d716",
+    "contentHash": "4c97b2625787b93d3bb6a4fe1346c2510b1cef4112240ed808ecdc00f5875f91",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-05T11:42:52.645Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",
@@ -7666,6 +7678,12 @@
     "contentHash": "c9ac70fc13c35364a5edb022e52437db4bbb3d4eddf0becf592b94c76a3d2b37",
     "repoId": 1470828399,
     "firstSeen": "2026-11-29T17:13:59.594Z"
+  },
+  "mrksoftware.pod@0.5.0": {
+    "commit": "afba1ebc50fa0fa5c8f495f4461dbc5a4045d761",
+    "contentHash": "7fc3192ef858131f9b2079454e038b414fa30999f2352a2d4ad94ec1880353c9",
+    "repoId": 1470828399,
+    "firstSeen": "2026-12-05T11:42:52.645Z"
   },
   "mswdev.fleet-monitor@1.0.0": {
     "commit": "8ea260994bff483213ecbae62a4b5febfc0ae48d",

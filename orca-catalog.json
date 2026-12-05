@@ -1529,15 +1529,77 @@
       "ownerId": 46499306,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ablause/orca-github-pull-requests/0.1.0"
+        "url": "https://github.com/ablause/orca-github-pull-requests.git",
+        "ref": "v0.1.1"
       },
-      "description": "The pull request of the focused workspace in Orca's sidebar: what blocks the merge, the conversation with its images, checks, files and commits. The pull requests your agents and bots name or ask about are marked in the list, and Fix with agent hands a failing check or a review to them.",
+      "description": "Approve or request changes from Orca, send all unresolved review threads to an agent at once without resolving them, and read the description in place. Plus checks, files and merge.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "a0cfd5dfd6d242be7d077f1260be209e4c92b6e4",
+          "contentHash": "6432a79913bae307a9f0257490de5d9cadbb29844291b74c730735cf45312e07",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Pull Requests for GitHub",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "GitHub"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ablause.github-pull-requests/5fe621dd8bb117ff.png",
+              "alt": "Merge blockers struck through down to Ready to merge, beside the panel showing a pull request ready to merge with its Merge button",
+              "sha256": "5fe621dd8bb117ff8b5406405c9a71d868378292adf7a896854c1f48b3389a9f",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/ablause.github-pull-requests/a547639f772d549a.png",
+              "alt": "Pull Requests for GitHub icon",
+              "sha256": "a547639f772d549aac00868332d4d90005c1ce24f34ed84cf8c316a4c14dd4b3",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/ablause.github-pull-requests/697677f3aac9f2b4.png",
+                "alt": "The panel's status line unfolded: one check passed, no conflicts with main, the merge method, Convert to draft and Close",
+                "sha256": "697677f3aac9f2b4871c9eed55df092ad912d91d088f5ac11af897148134f1d4",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "updatedAt": "2026-12-04T16:08:55+01:00",
+          "license": "MIT",
+          "repository": "https://github.com/ablause/orca-github-pull-requests"
+        },
         {
           "version": "0.1.0",
           "commit": "7937ed74269dcb09f053a31c91118ca9eda5cb0a",
@@ -29603,8 +29665,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
-        "ref": "v0.3.5"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.5"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -58852,14 +58914,47 @@
       "ownerId": 263868399,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/matteoeusebi/orca-italiano/1.4.290"
+        "url": "https://github.com/matteoeusebi/orca-italiano.git",
+        "ref": "v1.4.291"
       },
-      "description": "L'interfaccia di Orca in italiano: traduzione completa con glossario unico, allineata a Orca 1.4.290. Pacchetto della community, non ufficiale.",
+      "description": "L’interfaccia di Orca in italiano: traduzione completa, glossario unico e controlli automatici. Allineata a Orca 1.4.291. Pacchetto della community, non ufficiale.",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.291",
+          "commit": "2243e0eb12f65a5a87d1f02437528c11dcd7d716",
+          "contentHash": "4c97b2625787b93d3bb6a4fe1346c2510b1cef4112240ed808ecdc00f5875f91",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/matteoeusebi.italiano/92960308fbaae283.png",
+              "alt": "Icona «it», «Orca – Pacchetto italiano» e lo screenshot delle impostazioni Aspetto con il menu Lingua su Italiano.",
+              "sha256": "92960308fbaae283bfc5d9c735c10aff63634788cfb57df53fd306c633833061",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/matteoeusebi.italiano/e067c2f28190aa89.png",
+              "alt": "Italiano icon",
+              "sha256": "e067c2f28190aa8957757e2ee811cfa598a8cede83382d67b01b20366d5f2c96",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/matteoeusebi/orca-italiano",
+          "updatedAt": "2026-12-05T12:15:05+01:00"
+        },
         {
           "version": "1.4.290",
           "commit": "abd8d393eaeb2acbd51ee6b5b553d3ff8317ebc6",
@@ -63533,16 +63628,110 @@
       "ownerId": 7292153,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/mrksoftware/orca-pod/0.3.3"
+        "url": "https://github.com/mrksoftware/orca-pod.git",
+        "ref": "v0.5.0"
       },
-      "description": "Agent queue: dictate or type a task, Pod hands it to an agent (new worktree, folder or bot) and shows at a glance what is queued, running, waiting for you or done. English, Italian, Spanish.",
+      "description": "Agent queue: dictate or type a task, Pod hands it to an agent (new worktree, folder or bot) and shows at a glance what is queued, running, waiting for you or done, and tells you on Telegram when an agent needs you, so you can answer from your phone. English, Italian, Spanish.",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "afba1ebc50fa0fa5c8f495f4461dbc5a4045d761",
+          "contentHash": "7fc3192ef858131f9b2079454e038b414fa30999f2352a2d4ad94ec1880353c9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Pod",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Pod"
+            },
+            {
+              "kind": "commands",
+              "name": "Pod: go to the first agent waiting for you"
+            },
+            {
+              "kind": "commands",
+              "name": "Pod: connect Telegram (or send a test message)"
+            },
+            {
+              "kind": "commands",
+              "name": "Pod: disconnect Telegram"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "pod"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:read",
+            "terminal:send",
+            "notifications:show",
+            "automation:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mrksoftware.pod/e5f5f806327a4aaa.png",
+              "alt": "Pod's board: queued, running, waiting-for-you and done columns with animated agent cards",
+              "sha256": "e5f5f806327a4aaa24182b56d93ebb870d8dc146be42e7df2e9ca23cfa6f5dfd",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mrksoftware.pod/3a1384168c59215b.png",
+              "alt": "Pod icon",
+              "sha256": "3a1384168c59215b8fcaff5c94a320ea4e27b80393c0c8c4fcb858c13b994ca4",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/mrksoftware.pod/c4caf95891ee8566.png",
+                "alt": "The agent board in the dark theme",
+                "sha256": "c4caf95891ee85668a95969273b5b1dbd77a35568baa2cbb9e6b097767e3e8f3",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/mrksoftware.pod/761c16b2a6d461c0.png",
+                "alt": "The agent board in the light theme",
+                "sha256": "761c16b2a6d461c0d60ab7f593bd2032dd6f243b22d938eb472aaebe827c1dc2",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/mrksoftware.pod/cf35ff25b7769e5a.png",
+                "alt": "A task's detail with the agent's question, timeline and terminal",
+                "sha256": "cf35ff25b7769e5a81b21bbf1ae75307a26e1b7da693b09c55dc99e59d35a09e",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "updatedAt": "2026-12-05T12:08:22+01:00",
+          "license": "MIT",
+          "repository": "https://github.com/mrksoftware/orca-pod"
+        },
         {
           "version": "0.3.3",
           "commit": "165e3318c85c73c6c6585b4364ceef1addb6041f",
@@ -63882,91 +64071,6 @@
           "license": "MIT",
           "repository": "https://github.com/mrksoftware/orca-pod",
           "updatedAt": "2026-11-26T13:07:46+01:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "426f22d0ef9f2db14c26ef0fa6427a1ea6692313",
-          "contentHash": "0b6f0dc525a356020c143ae9545492bb61606e228b5cecab6ad92aee2780ceff",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Pod",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Pod"
-            },
-            {
-              "kind": "commands",
-              "name": "Pod: go to the first agent waiting for you"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "pod"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "settings:own",
-            "workspace:read",
-            "workspace:write",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:read",
-            "terminal:send",
-            "notifications:show",
-            "automation:read"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/mrksoftware.pod/e5f5f806327a4aaa.png",
-              "alt": "Pod's board: queued, running, waiting-for-you and done columns with animated agent cards",
-              "sha256": "e5f5f806327a4aaa24182b56d93ebb870d8dc146be42e7df2e9ca23cfa6f5dfd",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/mrksoftware.pod/3a1384168c59215b.png",
-              "alt": "Pod icon",
-              "sha256": "3a1384168c59215b8fcaff5c94a320ea4e27b80393c0c8c4fcb858c13b994ca4",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/mrksoftware.pod/c4caf95891ee8566.png",
-                "alt": "The agent board in the dark theme",
-                "sha256": "c4caf95891ee85668a95969273b5b1dbd77a35568baa2cbb9e6b097767e3e8f3",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/mrksoftware.pod/761c16b2a6d461c0.png",
-                "alt": "The agent board in the light theme",
-                "sha256": "761c16b2a6d461c0d60ab7f593bd2032dd6f243b22d938eb472aaebe827c1dc2",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/mrksoftware.pod/cf35ff25b7769e5a.png",
-                "alt": "A task's detail with the agent's question, timeline and terminal",
-                "sha256": "cf35ff25b7769e5a81b21bbf1ae75307a26e1b7da693b09c55dc99e59d35a09e",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/mrksoftware/orca-pod",
-          "updatedAt": "2026-11-25T15:42:31+01:00"
         }
       ]
     },
@@ -64386,8 +64490,8 @@
       "ownerId": 76853281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.6.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.6.0"
       },
       "description": "Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of the project, live changes with file icons and line counts whose diffs open in Orca's editor, commit (AI message, amend, Commit & Push) and und",
       "categories": [
