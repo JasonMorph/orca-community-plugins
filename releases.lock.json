@@ -7439,6 +7439,12 @@
     "repoId": 1484293447,
     "firstSeen": "2026-12-05T04:42:33.977Z"
   },
+  "mivimcrs.magic-raw-picture@0.2.0": {
+    "commit": "f272c08d1ef77c3495f24949aefca1bb9935abc7",
+    "contentHash": "108271aa84fa9ed08c485dc0cd764df6d65bd12d96aa179d2fb5de513ef22973",
+    "repoId": 1484293447,
+    "firstSeen": "2026-12-05T05:16:01.725Z"
+  },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
     "contentHash": "e42cf368f40fc982732d9bb2729b9530947d26a4a5e3d05587ee299d81640fc2",

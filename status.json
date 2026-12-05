@@ -1993,7 +1993,7 @@
     },
     "etheranl/reviewdock": {
       "state": "rejected",
-      "ref": "v1.2.1",
+      "ref": "v1.4.0",
       "reasons": [
         {
           "category": "under-review",
@@ -3840,7 +3840,7 @@
     },
     "lnqdev/orca-material-oceanic": {
       "state": "listed",
-      "ref": "v1.0.0",
+      "ref": "refs/tags/lnqdev/orca-material-oceanic/1.0.0",
       "plugins": [
         "lnqdev.material-oceanic"
       ]
@@ -4285,7 +4285,7 @@
     },
     "mivimcrs/orca-magic-raw-picture": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "v0.2.0",
       "plugins": [
         "mivimcrs.magic-raw-picture"
       ]
@@ -6725,6 +6725,16 @@
       "ref": "refs/tags/wilkywayre/orcarchy/0.3.0",
       "plugins": [
         "wilkywayre.orcarchy"
+      ]
+    },
+    "williamscohen/orca-feishu-plugin": {
+      "state": "rejected",
+      "ref": "v0.2.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code, size"
+        }
       ]
     },
     "williamwxz/orca-bot": {

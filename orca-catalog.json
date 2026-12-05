@@ -56947,8 +56947,8 @@
       "ownerId": 22719548,
       "source": {
         "kind": "git",
-        "url": "https://github.com/lnqdev/orca-material-oceanic.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lnqdev/orca-material-oceanic/1.0.0"
       },
       "description": "Material Oceanic for Orca: the JetBrains Material Theme UI palette (teal #009688 on blue-grey #2E393F) with matched editor and terminal colors.",
       "categories": [
@@ -61720,13 +61720,35 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "f272c08d1ef77c3495f24949aefca1bb9935abc7",
+          "contentHash": "108271aa84fa9ed08c485dc0cd764df6d65bd12d96aa179d2fb5de513ef22973",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Magic Raw Picture",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magic Raw Picture"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture",
+          "updatedAt": "2026-12-05T12:50:54+08:00"
+        },
         {
           "version": "0.1.0",
           "commit": "099fe2a95c4f13e19d4876ea4747d462e3b71893",
