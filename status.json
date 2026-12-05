@@ -521,7 +521,7 @@
     },
     "apple-ouyang/orca-antigravity-usage": {
       "state": "rejected",
-      "ref": "v1.2.2",
+      "ref": "v1.2.7",
       "reasons": [
         {
           "category": "under-review",
@@ -2010,7 +2010,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "v0.3.3",
+      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.3",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -3891,7 +3891,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.23",
+      "ref": "v0.1.24",
       "plugins": [
         "lukkaz.autopilot"
       ]
@@ -6724,7 +6724,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "v0.2.13",
+      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.13",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]
