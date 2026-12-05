@@ -3891,7 +3891,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.24",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.24",
       "plugins": [
         "lukkaz.autopilot"
       ]
