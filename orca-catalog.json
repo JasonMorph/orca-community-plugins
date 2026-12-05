@@ -3970,8 +3970,8 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
-        "ref": "v1.4.290"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.290"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
@@ -29651,8 +29651,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.2"
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.3.3"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -29661,6 +29661,78 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.3",
+          "commit": "64e89c2c1651fa4f5c8dff258a992f3ba6db1e4d",
+          "contentHash": "5f6d082405a7e7dda820d5eff7c49af7dc2595d3f372fe69fc67210d10e7e282",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read",
+            "agent:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/c19d9b26a0d4c1f9.webp",
+              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
+              "sha256": "c19d9b26a0d4c1f98122c291856565feadf58e444e0dded3aecfa4a4de28dfa9",
+              "width": 1672,
+              "height": 941
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-05T10:59:49+08:00"
+        },
         {
           "version": "0.3.2",
           "commit": "58fe1303494d8a15b09dc50d47670a8939e1d8b4",
@@ -29933,73 +30005,6 @@
           "license": "MIT",
           "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
           "updatedAt": "2026-12-01T21:46:27+08:00"
-        },
-        {
-          "version": "0.1.0",
-          "commit": "f596115b53829333cba9fb4440c0b39e4d6c448c",
-          "contentHash": "c5c90e0532730bb692de118686a438d3d4e2194ac5a2964e5787062ac8f036a2",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Feishu Agent Bridge",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Feishu Bridge"
-            },
-            {
-              "kind": "commands",
-              "name": "Feishu Bridge: Show Connection Status"
-            },
-            {
-              "kind": "commands",
-              "name": "Feishu Bridge: Reconnect All Active Bots"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Feishu Agent Bridge",
-              "detail": ".feishu-bridge"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Feishu Agent Bridge",
-              "detail": ".feishu-bridge"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Feishu: idle"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "notifications:show",
-            "workspace:read"
-          ],
-          "fileTypes": [
-            "feishu-bridge"
-          ],
-          "editorFileTypes": [
-            "feishu-bridge"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
-              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
-              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
-              "width": 1536,
-              "height": 1024
-            },
-            "icon": {
-              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
-              "alt": "Feishu Agent Bridge icon",
-              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
-          "updatedAt": "2026-12-01T19:01:31+08:00"
         }
       ]
     },
@@ -43688,8 +43693,8 @@
       "ownerId": 46880961,
       "source": {
         "kind": "git",
-        "url": "https://github.com/im-adarsh/orca.git",
-        "ref": "v1.9.3",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/im-adarsh/orca/im-material-icons/1.0.0",
         "path": "plugins/im-material-icons"
       },
       "description": "Material file icons with shared assets and distinct light/dark mappings.",
@@ -43725,8 +43730,8 @@
       "ownerId": 46880961,
       "source": {
         "kind": "git",
-        "url": "https://github.com/im-adarsh/orca.git",
-        "ref": "v1.9.3",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/im-adarsh/orca/jetbrains-icons/1.1.0",
         "path": "plugins/jetbrains-icons"
       },
       "description": "Pinned Apache-licensed JetBrains New UI and Classic file icons, with light/dark choices and clearly identified original fallbacks.",
@@ -43770,8 +43775,8 @@
       "ownerId": 46880961,
       "source": {
         "kind": "git",
-        "url": "https://github.com/im-adarsh/orca.git",
-        "ref": "v1.9.3",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/im-adarsh/orca/jetbrains-themes/2.5.2",
         "path": "plugins/goland-style"
       },
       "description": "39 layered im IDE-inspired app and terminal palettes, with clear selection accents and a portable setup guide.",
@@ -57084,8 +57089,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.22"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.23"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -57093,6 +57098,81 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.23",
+          "commit": "2c71ba7f4bc9d1810a23f5eda27cdd241ea2cdb1",
+          "contentHash": "a07183542dcbd7dbe5da5bda6732c99269f8c1753ba7d8861d402a657d7c6650",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T22:01:25-05:00"
+        },
         {
           "version": "0.1.22",
           "commit": "8785ceb68d455f2f7a1a8c40de4b5959d3a9d5d9",
@@ -57392,81 +57472,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot",
           "updatedAt": "2026-12-04T16:42:01-05:00"
-        },
-        {
-          "version": "0.1.17",
-          "commit": "6cf3962839503d8c3d6955b2b2fae2ad230f00a0",
-          "contentHash": "d3a1696fee94f9b87293e4216e0d2a00cd0471ed6a5a110018f7269b1f035dfa",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Create GitHub issue"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Designate issue ready"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Inspect studio readiness"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Choose automation mode"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Sync scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Start scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Pause scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Finish read-only setup"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Set workstation presence"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
-          "updatedAt": "2026-12-04T16:13:47-05:00"
         }
       ]
     },
@@ -99424,8 +99429,8 @@
       "ownerId": 11918825,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.12"
+        "url": "https://github.com/wilsonliu123/orca-token-used.git",
+        "ref": "v0.2.13"
       },
       "description": "Real-time token usage, generation TPS, live model cost, and 5h/weekly quota gauges across Claude Code, Codex, Gemini, and Antigravity. Reads local agent transcripts and Orca metadata; sends only public pricing requests.",
       "categories": [
@@ -99434,6 +99439,87 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.13",
+          "commit": "60311aeccb466f865a4617d584417357ce1ef16e",
+          "contentHash": "24e4470be4d5385460bc9a7cd1be881721932856a66af4ef898bbe3dee056a30",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Token Pulse",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Token Pulse"
+            },
+            {
+              "kind": "commands",
+              "name": "Token Pulse: Refresh Usage & Live Pricing"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Token Pulse"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "history:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
+              "alt": "Token Pulse live token throughput dashboard",
+              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
+              "width": 1280,
+              "height": 800
+            },
+            "icon": {
+              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
+              "alt": "Token Pulse icon",
+              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
+                "alt": "Token Pulse live model input and output rates",
+                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
+                "width": 1280,
+                "height": 990
+              },
+              {
+                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
+                "alt": "Token Pulse expanded agent telemetry view",
+                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
+                "width": 1280,
+                "height": 990
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/wilsonliu123/orca-token-used",
+          "updatedAt": "2026-12-05T10:59:14+08:00"
+        },
         {
           "version": "0.2.12",
           "commit": "8b798c4a39f3b7cda8b02cf92eb6b728b9b7ed0c",
@@ -99757,87 +99843,6 @@
           "license": "MIT",
           "repository": "https://github.com/wilsonliu123/orca-token-used",
           "updatedAt": "2026-12-03T12:51:43+08:00"
-        },
-        {
-          "version": "0.2.8",
-          "commit": "e349e9efd0549233f7e6037f02116573527a898c",
-          "contentHash": "a8af442479379e64473857a2170ad2a0b7bb7f89b8b6eeffe4d98aafd3eacc1c",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.259",
-          "name": "Token Pulse",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Token Pulse"
-            },
-            {
-              "kind": "commands",
-              "name": "Token Pulse: Refresh Usage & Live Pricing"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Token Pulse"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "history:read",
-            "storage:own",
-            "settings:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/wilsonliu123.token-pulse/31b419f345ef4075.png",
-              "alt": "Token Pulse live token throughput dashboard",
-              "sha256": "31b419f345ef4075b5371fcfb1f0e8242e5b35c5095e389b9c831ce308cbf6aa",
-              "width": 1280,
-              "height": 800
-            },
-            "icon": {
-              "path": "assets/wilsonliu123.token-pulse/a5ccebcfb8ac6124.png",
-              "alt": "Token Pulse icon",
-              "sha256": "a5ccebcfb8ac6124951d6a860a6d6339c52674055000c0fe4313cd4fc77bc5ee",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/wilsonliu123.token-pulse/2f5fc48db9be48f0.png",
-                "alt": "Token Pulse live model input and output rates",
-                "sha256": "2f5fc48db9be48f07a2308021ef9e809e26a4175422839d39461c9024674050c",
-                "width": 1280,
-                "height": 990
-              },
-              {
-                "path": "assets/wilsonliu123.token-pulse/863f619098c1705c.png",
-                "alt": "Token Pulse expanded agent telemetry view",
-                "sha256": "863f619098c1705c7f09e2184451a24ae30c20bc384f51dbe855e1efc6bdf545",
-                "width": 1280,
-                "height": 990
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/wilsonliu123/orca-token-used",
-          "updatedAt": "2026-12-01T15:45:16+08:00"
         }
       ]
     },

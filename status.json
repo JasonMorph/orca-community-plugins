@@ -200,7 +200,7 @@
     },
     "ainlee/orca_zh-hant": {
       "state": "listed",
-      "ref": "v1.4.290",
+      "ref": "refs/tags/ainlee/orca_zh-hant/1.4.290",
       "plugins": [
         "ainlee.zh-hant-full-patch"
       ],
@@ -2010,7 +2010,7 @@
     },
     "evanbiz08/feishu-agent-bridge": {
       "state": "listed",
-      "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.2",
+      "ref": "v0.3.3",
       "plugins": [
         "evanbiz08.feishu-agent-bridge"
       ]
@@ -2956,7 +2956,7 @@
     },
     "im-adarsh/orca": {
       "state": "listed",
-      "ref": "v1.9.3",
+      "ref": "refs/tags/im-adarsh/orca/im-material-icons/1.0.0",
       "plugins": [
         "im-adarsh.im-material-icons",
         "im-adarsh.jetbrains-icons",
@@ -3891,7 +3891,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.22",
+      "ref": "v0.1.23",
       "plugins": [
         "lukkaz.autopilot"
       ]
@@ -6724,7 +6724,7 @@
     },
     "wilsonliu123/orca-token-used": {
       "state": "listed",
-      "ref": "refs/tags/wilsonliu123/orca-token-used/0.2.12",
+      "ref": "v0.2.13",
       "plugins": [
         "wilsonliu123.token-pulse"
       ]

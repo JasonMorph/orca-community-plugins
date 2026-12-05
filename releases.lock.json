@@ -3515,6 +3515,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-04T06:47:35.700Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.3.3": {
+    "commit": "64e89c2c1651fa4f5c8dff258a992f3ba6db1e4d",
+    "contentHash": "5f6d082405a7e7dda820d5eff7c49af7dc2595d3f372fe69fc67210d10e7e282",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-05T03:18:09.911Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -6406,6 +6412,12 @@
     "contentHash": "be9ffc5ac9854b7355b59ad25257b992cc57da14ccd2530fbe692bc915154b22",
     "repoId": 1482667120,
     "firstSeen": "2026-12-05T02:21:33.957Z"
+  },
+  "lukkaz.autopilot@0.1.23": {
+    "commit": "2c71ba7f4bc9d1810a23f5eda27cdd241ea2cdb1",
+    "contentHash": "a07183542dcbd7dbe5da5bda6732c99269f8c1753ba7d8861d402a657d7c6650",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-05T03:18:09.911Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
@@ -11758,6 +11770,12 @@
     "contentHash": "71fa196a30a7f1c7d0c6775febeddcda4802ad78839d39f1d40f28db122516c5",
     "repoId": 1453595219,
     "firstSeen": "2026-12-04T09:19:11.142Z"
+  },
+  "wilsonliu123.token-pulse@0.2.13": {
+    "commit": "60311aeccb466f865a4617d584417357ce1ef16e",
+    "contentHash": "24e4470be4d5385460bc9a7cd1be881721932856a66af4ef898bbe3dee056a30",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-05T03:18:09.911Z"
   },
   "wilsonliu123.token-pulse@0.2.2": {
     "commit": "824baad15a9d8bbce94c0feef19aff83c50d8028",
