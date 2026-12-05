@@ -496,7 +496,7 @@
     },
     "aorz/bot-market": {
       "state": "listed",
-      "ref": "v1.0.2",
+      "ref": "refs/tags/aorz/bot-market/bot-market/1.0.2",
       "plugins": [
         "aorz.bot-market"
       ]
@@ -1310,7 +1310,7 @@
     },
     "cryptosecco/orca-regia-plugin": {
       "state": "listed",
-      "ref": "v0.9.2",
+      "ref": "refs/tags/cryptosecco/orca-regia-plugin/0.9.2",
       "plugins": [
         "cryptosecco.regia"
       ]
@@ -3031,6 +3031,13 @@
         "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
+    "io-oi-ai/inplain-orca": {
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "io-oi-ai.inplain"
+      ]
+    },
     "iosrxwy/chatstamp": {
       "state": "listed",
       "ref": "refs/tags/iosrxwy/chatstamp/1.8.1",
@@ -3782,7 +3789,7 @@
     },
     "lilykos/fishbone-progress": {
       "state": "rejected",
-      "ref": "v1.0.1",
+      "ref": "v1.0.2",
       "reasons": [
         {
           "category": "under-review",
@@ -5250,7 +5257,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "refs/tags/rickyking/orca-tasks/1.1.2",
+      "ref": "v1.2.0",
       "plugins": [
         "rickyking.agent-tasks"
       ]
@@ -5952,7 +5959,7 @@
     },
     "sooster910/orca-xcode-dark": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/sooster910/orca-xcode-dark/0.1.0",
       "plugins": [
         "sooster910.xcode-theme"
       ]
@@ -6000,6 +6007,16 @@
       "ref": "refs/tags/spscream/orca-fairway/0.10.3",
       "plugins": [
         "spscream.fairway"
+      ]
+    },
+    "ssitgiminblue/orca-hwp-viewer": {
+      "state": "rejected",
+      "ref": "v0.1.1",
+      "reasons": [
+        {
+          "category": "binary-files",
+          "detail": "bundles binary files (editor/vendor/rhwp/rhwp_bg.wasm.gz.bin)"
+        }
       ]
     },
     "steinlabz/octopus": {

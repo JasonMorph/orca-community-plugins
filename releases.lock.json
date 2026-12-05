@@ -5243,6 +5243,12 @@
     "repoId": 1442493926,
     "firstSeen": "2026-11-02T05:39:32.817Z"
   },
+  "io-oi-ai.inplain@0.1.1": {
+    "commit": "fa9e986a3c28a882a83d9c25af19763c8cbadd96",
+    "contentHash": "3ea7e010ba891d7265e2293585cfb6e39ed645c01407659a90099b71a4bb3213",
+    "repoId": 1484975528,
+    "firstSeen": "2026-12-05T18:17:40.033Z"
+  },
   "iosrxwy.chatstamp@1.8.0": {
     "commit": "862604d2fc3774ad7dab65b95872f8e728777b30",
     "contentHash": "22515a20082358b51a78c06dc73cb7ed43657ff4f817f04b3ab24af0d53c7e41",
@@ -9268,6 +9274,12 @@
     "contentHash": "e90a7dfe8067870d0b1898a89b89e322f3f826ad9bd7be5ac97fb4eab01e09cf",
     "repoId": 1474683181,
     "firstSeen": "2026-12-03T22:45:16.241Z"
+  },
+  "rickyking.agent-tasks@1.2.0": {
+    "commit": "48a5d8d2abaa08e9a6ea83c97f05eb6b14d37cd5",
+    "contentHash": "7be6b91ab78883e7f545991ac5f4742e60e9f08ca9c67b1f10a491c4e0028802",
+    "repoId": 1474683181,
+    "firstSeen": "2026-12-05T18:17:40.033Z"
   },
   "rickyoliva.keep-awake@1.0.0": {
     "commit": "aa0bef4b335650f1743c5327042e8572e51f70d3",
