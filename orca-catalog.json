@@ -24706,7 +24706,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/drecchia/orca-telegram-bridge/0.17.3"
+        "ref": "refs/tags/drecchia/orca-telegram-bridge/0.18.0"
       },
       "description": "Chat with your Orca bots from Telegram, on any device: one Telegram bot per Orca bot, access lists and roles, groups, voice messages, files both ways and an audit trail. No server or webhook.",
       "categories": [
@@ -24714,6 +24714,84 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.18.0",
+          "commit": "a852f7c98f68ef7a25f6233b6f0fa9a5951260fb",
+          "contentHash": "63ba0716979b8ef8e620cc2b5e1f122a388bf3a7b48b209adc795f504ef9690b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Telegram Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Telegram"
+            },
+            {
+              "kind": "commands",
+              "name": "Telegram Bridge: Open Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Telegram Bridge: Toggle Polling"
+            },
+            {
+              "kind": "commands",
+              "name": "Telegram Bridge: Test Connection"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "TG: Init"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own",
+            "workspace:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/drecchia.telegram-bridge/eca2b03b4d121425.png",
+              "alt": "Telegram Bridge: a paper plane and an orca linked by a glowing message path",
+              "sha256": "eca2b03b4d1214255fe36a2ff933c710efe18f4138181ff6f0c203cdc91a6538",
+              "width": 1586,
+              "height": 992
+            },
+            "icon": {
+              "path": "assets/drecchia.telegram-bridge/ceb29d1d98b80198.png",
+              "alt": "Telegram Bridge icon",
+              "sha256": "ceb29d1d98b801985807a2d55a76758b89803abe9033e7deb16360dd6c799b97",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/drecchia.telegram-bridge/2cb13f2a0071ae29.png",
+                "alt": "Setup tab of the Telegram panel with one bridge card: bot name, active toggle, people, groups and voice",
+                "sha256": "2cb13f2a0071ae290cd0ab90ba74c168361993b0c2280f0e046383a8ae557bfa",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/drecchia.telegram-bridge/7e9bf847cbd31452.png",
+                "alt": "Bridge editor: bot token, who can talk, people and groups, group mode, voice messages and advanced settings",
+                "sha256": "7e9bf847cbd31452059f7542bbb3f94fb4051b550ae69d9240263f9ad82369cb",
+                "width": 1280,
+                "height": 800
+              },
+              {
+                "path": "assets/drecchia.telegram-bridge/09639fd10271e562.png",
+                "alt": "Roles editor: checkboxes for what a role may do and an extra prompt for the Orca bot",
+                "sha256": "09639fd10271e562eecc8f771d8ed093c27524319269f4d4e83d0ed05e6e8186",
+                "width": 1280,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/drecchia/orca-telegram-bridge",
+          "updatedAt": "2026-12-05T10:40:18-03:00"
+        },
         {
           "version": "0.17.3",
           "commit": "de28a240249a7207298508b994b1b0af9aad3546",
@@ -25025,54 +25103,6 @@
           "license": "MIT",
           "repository": "https://github.com/drecchia/orca-telegram-bridge",
           "updatedAt": "2026-11-26T16:08:53-03:00"
-        },
-        {
-          "version": "0.15.5",
-          "commit": "4995d8f4b054c1b652fcc92208ebfaade3bef789",
-          "contentHash": "efc124c0659c6aba66596b4ccaf688b767f84df560ab67169322e851d9ab3689",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Telegram Bridge",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Telegram"
-            },
-            {
-              "kind": "commands",
-              "name": "Telegram Bridge: Open Panel"
-            },
-            {
-              "kind": "commands",
-              "name": "Telegram Bridge: Toggle Polling"
-            },
-            {
-              "kind": "commands",
-              "name": "Telegram Bridge: Test Connection"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "TG: Init"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "settings:own",
-            "workspace:read"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/drecchia.telegram-bridge/ceb29d1d98b80198.png",
-              "alt": "Telegram Bridge icon",
-              "sha256": "ceb29d1d98b801985807a2d55a76758b89803abe9033e7deb16360dd6c799b97",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/drecchia/orca-telegram-bridge",
-          "updatedAt": "2026-11-26T12:31:16-03:00"
         }
       ]
     },
@@ -57701,15 +57731,95 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.25"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.28"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
         "panels",
-        "commands"
+        "commands",
+        "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.28",
+          "commit": "b1fa777e2668e2b906154a28a1a77baf261b663b",
+          "contentHash": "19741ebfd0d01726411adeb9a56dee06a5167eeeb8e46fae06ce3c793fee5316",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-05T09:11:25-05:00"
+        },
         {
           "version": "0.1.25",
           "commit": "2b82cfa5961e9ea2e120a1a8619cf4520c43f846",
@@ -58009,81 +58119,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot",
           "updatedAt": "2026-12-04T20:59:16-05:00"
-        },
-        {
-          "version": "0.1.20",
-          "commit": "43d313f4d2131339d95064f27b6e68958af43334",
-          "contentHash": "59f0288d5207b5e8f4283143f84b0d3a39034dae607cc78ee37379a8cdf4d4c4",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Create GitHub issue"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Designate issue ready"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Inspect studio readiness"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Choose automation mode"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Sync scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Start scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Pause scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Finish read-only setup"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Set workstation presence"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
-          "updatedAt": "2026-12-04T19:04:21-05:00"
         }
       ]
     },
@@ -82644,6 +82679,52 @@
           "license": "MIT",
           "repository": "https://github.com/seanrobertwright/Orchon",
           "updatedAt": "2026-11-21T16:28:56-05:00"
+        }
+      ]
+    },
+    {
+      "id": "seigann.magpie-usage",
+      "ownerId": 108256059,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/seigann/orca-magpie-usage/0.2.26"
+      },
+      "description": "Monitor model usage, remaining quotas, and recent requests.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.2.26",
+          "commit": "1ac9318880040b4bc575aea07fd8aebf597a28ee",
+          "contentHash": "d65631c7581e4aa97f13a14827c71a95094a692b37fd446a38679081ea540476",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.290",
+          "name": "Magpie",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magpie"
+            },
+            {
+              "kind": "commands",
+              "name": "Magpie"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Magpie"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "secrets:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/seigann/orca-magpie-usage",
+          "updatedAt": "2026-12-05T13:36:39Z"
         }
       ]
     },

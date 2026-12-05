@@ -88,7 +88,16 @@
       "ref": "refs/tags/ablause/orca-bot-inbox/0.1.0",
       "plugins": [
         "ablause.bot-inbox"
-      ]
+      ],
+      "update": {
+        "ref": "v0.2.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code, update"
+          }
+        ]
+      }
     },
     "ablause/orca-github-pull-requests": {
       "state": "listed",
@@ -1579,11 +1588,11 @@
     },
     "dohaidang/orca-vietnamese-plugin": {
       "state": "rejected",
-      "ref": "v1.3.1",
+      "ref": "v1.3.2",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "contributes.languagePacks \"vi-VN\" (locales/vi-VN.json): translation at sourceControl.branchPicker.agentWorking exceeds 116 characters (4x its English text, at least 64)"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
@@ -1661,7 +1670,7 @@
     },
     "drecchia/orca-telegram-bridge": {
       "state": "listed",
-      "ref": "refs/tags/drecchia/orca-telegram-bridge/0.17.3",
+      "ref": "refs/tags/drecchia/orca-telegram-bridge/0.18.0",
       "plugins": [
         "drecchia.telegram-bridge"
       ],
@@ -3924,7 +3933,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.25",
+      "ref": "v0.1.28",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -5547,6 +5556,13 @@
       ],
       "notes": [
         "host calls were checked in the first 64 files (32 MiB, 512 lookups) the entries load; the rest were not checked"
+      ]
+    },
+    "seigann/orca-magpie-usage": {
+      "state": "listed",
+      "ref": "refs/tags/seigann/orca-magpie-usage/0.2.26",
+      "plugins": [
+        "seigann.magpie-usage"
       ]
     },
     "senadaruc/orca-grazr": {

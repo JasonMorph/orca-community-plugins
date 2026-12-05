@@ -2981,6 +2981,12 @@
     "repoId": 1471712448,
     "firstSeen": "2026-12-02T20:45:41.300Z"
   },
+  "drecchia.telegram-bridge@0.18.0": {
+    "commit": "a852f7c98f68ef7a25f6233b6f0fa9a5951260fb",
+    "contentHash": "63ba0716979b8ef8e620cc2b5e1f122a388bf3a7b48b209adc795f504ef9690b",
+    "repoId": 1471712448,
+    "firstSeen": "2026-12-05T14:15:15.233Z"
+  },
   "duck1eee.void-glow@1.0.0": {
     "commit": "95133d5b72b4eb6e0b2271c96540cffe18b1dce6",
     "contentHash": "dde91ccb721368fa4de3fdb39187b790f9de468108369f0e39faf3f096f5ff49",
@@ -6515,6 +6521,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-05T06:23:45.896Z"
   },
+  "lukkaz.autopilot@0.1.28": {
+    "commit": "b1fa777e2668e2b906154a28a1a77baf261b663b",
+    "contentHash": "19741ebfd0d01726411adeb9a56dee06a5167eeeb8e46fae06ce3c793fee5316",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-05T14:15:15.233Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -9832,6 +9844,12 @@
     "contentHash": "16b0b5c9d10c2c626bcffd3007d2240a695ce735c289d79a589cdc6b231c256d",
     "repoId": 1462045194,
     "firstSeen": "2026-11-21T23:14:12.253Z"
+  },
+  "seigann.magpie-usage@0.2.26": {
+    "commit": "1ac9318880040b4bc575aea07fd8aebf597a28ee",
+    "contentHash": "d65631c7581e4aa97f13a14827c71a95094a692b37fd446a38679081ea540476",
+    "repoId": 1484660908,
+    "firstSeen": "2026-12-05T14:15:15.233Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",

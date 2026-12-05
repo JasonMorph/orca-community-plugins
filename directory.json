@@ -283,7 +283,7 @@
     },
     {
       "id": "ablause.bot-inbox",
-      "stars": 6,
+      "stars": null,
       "stats": null
     },
     {
@@ -2962,6 +2962,11 @@
     },
     {
       "id": "seanrobertwright.orchon",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "seigann.magpie-usage",
       "stars": 0,
       "stats": null
     },
