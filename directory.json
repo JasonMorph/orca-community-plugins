@@ -1467,7 +1467,7 @@
     },
     {
       "id": "gongxliang.claude-paper",
-      "stars": 4,
+      "stars": 5,
       "stats": null
     },
     {
@@ -2104,6 +2104,11 @@
     },
     {
       "id": "lilykos.fishbone-api-usage",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "lilykos.fishbone-themes",
       "stars": 0,
       "stats": null
     },

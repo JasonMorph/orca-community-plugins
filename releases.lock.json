@@ -6167,6 +6167,12 @@
     "repoId": 1483624256,
     "firstSeen": "2026-12-04T17:16:25.620Z"
   },
+  "lilykos.fishbone-themes@0.1.0": {
+    "commit": "ac7be653a11e70a808f9fa941893082296217a24",
+    "contentHash": "3e25bec749773862d948d28d20455a5ea53fe5a84372e01fb1159a53846e45a7",
+    "repoId": 1484184293,
+    "firstSeen": "2026-12-05T02:21:33.957Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
@@ -6370,6 +6376,12 @@
     "contentHash": "59f0288d5207b5e8f4283143f84b0d3a39034dae607cc78ee37379a8cdf4d4c4",
     "repoId": 1482667120,
     "firstSeen": "2026-12-05T00:36:16.466Z"
+  },
+  "lukkaz.autopilot@0.1.22": {
+    "commit": "8785ceb68d455f2f7a1a8c40de4b5959d3a9d5d9",
+    "contentHash": "be9ffc5ac9854b7355b59ad25257b992cc57da14ccd2530fbe692bc915154b22",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-05T02:21:33.957Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",

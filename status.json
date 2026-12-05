@@ -3724,6 +3724,13 @@
         }
       ]
     },
+    "lilykos/fishbone-themes": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "lilykos.fishbone-themes"
+      ]
+    },
     "lilykos/orca-design": {
       "state": "listed",
       "ref": "refs/tags/lilykos/orca-design/0.1.1",
@@ -3870,7 +3877,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.20",
+      "ref": "v0.1.22",
       "plugins": [
         "lukkaz.autopilot"
       ]

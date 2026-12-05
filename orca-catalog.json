@@ -54929,6 +54929,143 @@
       ]
     },
     {
+      "id": "lilykos.fishbone-themes",
+      "ownerId": 2445433,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Lilykos/fishbone-themes.git",
+        "ref": "v0.1.0"
+      },
+      "description": "The lightest dark, the darkest light. Six mid-tone themes for Orca, with matching terminal colours: Harbor Fog, Tidewater and Oyster are light themes dimmed down; Shoal, Steelhead and Bluefin are dark themes lifted up. More: https://github.com/Lilykos/fishbone-themes",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "ac7be653a11e70a808f9fa941893082296217a24",
+          "contentHash": "3e25bec749773862d948d28d20455a5ea53fe5a84372e01fb1159a53846e45a7",
+          "execution": "data",
+          "minimumOrca": "1.4.274",
+          "name": "fishbone Themes",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "fishbone Harbor Fog"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Tidewater"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Oyster"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Shoal"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Steelhead"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Bluefin"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Harbor Fog"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Tidewater"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Oyster"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Shoal"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Steelhead"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Bluefin"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lilykos.fishbone-themes/69b7691a0b173a9f.png",
+              "alt": "fishbone Themes, 'The lightest dark, the darkest light': mockups of Orca in Harbor Fog and Shoal over a blue wave.",
+              "sha256": "69b7691a0b173a9fe7a71a6ef81a8befd24cadd4689c80a5deca7c0dc7a5dc89",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lilykos.fishbone-themes/9ff97ba47154a4f3.png",
+              "alt": "fishbone Themes icon",
+              "sha256": "9ff97ba47154a4f379609808e0287b88f7200dc0032425ac41ef04c68ec880b0",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lilykos.fishbone-themes/9ad1355b41626308.png",
+                "alt": "fishbone Harbor Fog, a light theme in cool blue-grey, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "9ad1355b4162630834e6415ed66a6f6e7b821bf77f3f077e9be7ee7f616e7592",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/f7d41f5eef5c55b8.png",
+                "alt": "fishbone Tidewater, a light theme in teal-grey, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "f7d41f5eef5c55b8f968738b6663e19ddbab0f8ad1b0620d51698b039b402add",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/78019659828f04ca.png",
+                "alt": "fishbone Oyster, a light theme in neutral cool grey, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "78019659828f04caaee86178f34911cd39e8c5b1bf5c9b21f1ebb37d8e5287df",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/0e4cb97bff741005.png",
+                "alt": "fishbone Shoal, a dark theme in slate blue, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "0e4cb97bff7410059a0ad445c8d45a379f8b61eafd9df1cd81f00d88da8a37a5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/c885f3303c798d30.png",
+                "alt": "fishbone Steelhead, a dark theme in graphite, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "c885f3303c798d307d4faa342dee4f1de10a3ae8e1749eb55bc8e276d4d0bbbd",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/6462af7f77d433dd.png",
+                "alt": "fishbone Bluefin, a dark theme in denim navy, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "6462af7f77d433ddca26164f3f26d8f83a765778865ef07be8f06c82f1d0d751",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lilykos/fishbone-themes",
+          "updatedAt": "2026-12-05T02:54:47+01:00"
+        }
+      ]
+    },
+    {
       "id": "lilykos.openrouter-usage",
       "ownerId": 2445433,
       "source": {
@@ -56573,8 +56710,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.20"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.22"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -56582,6 +56719,81 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.22",
+          "commit": "8785ceb68d455f2f7a1a8c40de4b5959d3a9d5d9",
+          "contentHash": "be9ffc5ac9854b7355b59ad25257b992cc57da14ccd2530fbe692bc915154b22",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-04T20:59:16-05:00"
+        },
         {
           "version": "0.1.20",
           "commit": "43d313f4d2131339d95064f27b6e68958af43334",
@@ -56881,81 +57093,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot",
           "updatedAt": "2026-12-04T16:13:47-05:00"
-        },
-        {
-          "version": "0.1.15",
-          "commit": "c5c074675fb5af2676ebefae03f0441f4ec98797",
-          "contentHash": "3de6844c9e4d8ec082559c9110bedce9698520a04738aff0f81a9c87bd270d02",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Create GitHub issue"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Designate issue ready"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Inspect studio readiness"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Choose automation mode"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Sync scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Start scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Pause scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Finish read-only setup"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Set workstation presence"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "updatedAt": "2026-12-04T15:03:05-05:00",
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot"
         }
       ]
     },
