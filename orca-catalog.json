@@ -47350,6 +47350,67 @@
       ]
     },
     {
+      "id": "jkaae93.session-issue-dashboard",
+      "ownerId": 54344482,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jkaae93/orca-session-hub.git",
+        "ref": "v0.3.0"
+      },
+      "description": "Orca 워크스페이스와 에이전트 세션이 어떤 Jira 티켓, GitHub 이슈·PR, Confluence·문서를 다루고 있는지 한눈에 추적하는 독립 대시보드입니다.",
+      "categories": [
+        "panels",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "99ee4de6dfff28c43ebf9f503a1d2b4fa0254114",
+          "contentHash": "ff04b55c357570f2a00fb4af7ac402ddc0663d3fb243b62223ff9dcb065d41d6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Session & Issue Dashboard",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Session & Issue Dashboard"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "세션"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "agent:read",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jkaae93/orca-session-hub",
+          "updatedAt": "2026-12-05T15:10:32+09:00"
+        }
+      ]
+    },
+    {
       "id": "jodac.git-controls",
       "ownerId": 24722398,
       "source": {
@@ -57126,8 +57187,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.24"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.25"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -57135,6 +57196,81 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.25",
+          "commit": "2b82cfa5961e9ea2e120a1a8619cf4520c43f846",
+          "contentHash": "08d42ed1d84eb49041bf865e8823535537d2b0b8661e7a47d18af4eb08906b01",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-05T01:01:47-05:00"
+        },
         {
           "version": "0.1.24",
           "commit": "1c78287ed845770baa02634d422248e24d04aeb1",
@@ -57434,81 +57570,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot",
           "updatedAt": "2026-12-04T19:04:21-05:00"
-        },
-        {
-          "version": "0.1.19",
-          "commit": "a4369597b013b2202326369e231a79ed7230e254",
-          "contentHash": "44259d78f283292a7f6e0375a70d4c4f594afef096b334cdd92a6d48a22e8bf9",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Create GitHub issue"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Designate issue ready"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Inspect studio readiness"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Choose automation mode"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Sync scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Start scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Pause scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Finish read-only setup"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Set workstation presence"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
-          "updatedAt": "2026-12-04T17:55:37-05:00"
         }
       ]
     },
@@ -63951,7 +64012,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.3.1"
+        "ref": "v1.4.0"
       },
       "description": "Your workspace's Git in one panel: every worktree of the project, live changes with diffs, commit (AI message, amend, Commit & Push), push, pull, sync, stash and branches, outgoing and incoming commits; pull requests with what blocks the merge, checks, review and Fix with agent; issues; and Orca bot",
       "categories": [
@@ -63959,6 +64020,82 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.4.0",
+          "commit": "855c6e39697b7c0ef90b062bbaed402a143a323b",
+          "contentHash": "08f219ecdfba7be19c066873872716b99502e3e6a826213b4593a5f3b90de25f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/c8f9758221e6ca44.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: staged, changed and untracked files, the branch with Pull and Push, and a commit box",
+              "sha256": "c8f9758221e6ca4426fd384653c0aaf0b8fc965dd1b74651e35555c57a6ab907",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/d7a7540918698749.png",
+                "alt": "The Changes tab: the branch two commits ahead with Pull and Push, a commit box, then staged, changed and untracked files with open, discard and stage buttons",
+                "sha256": "d7a7540918698749c1cea886c64ee1cf2063b53599aa61a773ce7bba42762b87",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
+          "updatedAt": "2026-12-05T08:50:15+03:00"
+        },
         {
           "version": "1.3.1",
           "commit": "7096d50beb5cf801b0d681e533d7616658bd3f32",

@@ -5507,6 +5507,12 @@
     "repoId": 1481481792,
     "firstSeen": "2026-12-04T19:42:24.469Z"
   },
+  "jkaae93.session-issue-dashboard@0.3.0": {
+    "commit": "99ee4de6dfff28c43ebf9f503a1d2b4fa0254114",
+    "contentHash": "ff04b55c357570f2a00fb4af7ac402ddc0663d3fb243b62223ff9dcb065d41d6",
+    "repoId": 1484363860,
+    "firstSeen": "2026-12-05T06:23:45.896Z"
+  },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",
@@ -6430,6 +6436,12 @@
     "contentHash": "d1efd58d6ab10cac70609739abb4611af7e6a57fb1742b96d94c7eae005430eb",
     "repoId": 1482667120,
     "firstSeen": "2026-12-05T03:42:41.235Z"
+  },
+  "lukkaz.autopilot@0.1.25": {
+    "commit": "2b82cfa5961e9ea2e120a1a8619cf4520c43f846",
+    "contentHash": "08d42ed1d84eb49041bf865e8823535537d2b0b8661e7a47d18af4eb08906b01",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-05T06:23:45.896Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
@@ -7660,6 +7672,12 @@
     "contentHash": "a3bd8aea8128b30e8c1e90c3ec16206d07570688cec27ea0fd0992d017980298",
     "repoId": 1483546981,
     "firstSeen": "2026-12-05T05:42:48.716Z"
+  },
+  "mustafakylmz.git-workbench@1.4.0": {
+    "commit": "855c6e39697b7c0ef90b062bbaed402a143a323b",
+    "contentHash": "08f219ecdfba7be19c066873872716b99502e3e6a826213b4593a5f3b90de25f",
+    "repoId": 1483546981,
+    "firstSeen": "2026-12-05T06:23:45.896Z"
   },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",

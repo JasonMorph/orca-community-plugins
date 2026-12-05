@@ -2084,6 +2084,12 @@
     "repository": "JimLiu/open-artifact-orca",
     "firstSeen": "2026-12-03T03:51:01.465Z"
   },
+  "jkaae93.session-issue-dashboard": {
+    "repoId": 1484363860,
+    "ownerId": 54344482,
+    "repository": "jkaae93/orca-session-hub",
+    "firstSeen": "2026-12-05T06:23:45.896Z"
+  },
   "jodac.git-controls": {
     "repoId": 1443512208,
     "ownerId": 24722398,
