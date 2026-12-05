@@ -243,7 +243,7 @@
     },
     {
       "id": "2589195970.shiftlens",
-      "stars": 3,
+      "stars": 2,
       "stats": null
     },
     {
@@ -1712,6 +1712,21 @@
     },
     {
       "id": "icaceresc.pixtuoid-office",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "im-adarsh.im-material-icons",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "im-adarsh.jetbrains-icons",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "im-adarsh.jetbrains-themes",
       "stars": 0,
       "stats": null
     },

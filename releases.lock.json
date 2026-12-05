@@ -527,6 +527,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-04T02:23:59.473Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.290": {
+    "commit": "1255a6ee072efd7315033c1d515209f5e2b62ce9",
+    "contentHash": "056dcc7ec0c898a162fe18bd0f955674a7d796c4588c624bf3e5ea41fdaeda4d",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-05T02:42:36.160Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -5104,6 +5110,24 @@
     "contentHash": "2beeb35c868438f8ada71822bad5e8b6a09438d8313cce67b9937712b45b7aa4",
     "repoId": 1463948053,
     "firstSeen": "2026-11-23T04:42:50.863Z"
+  },
+  "im-adarsh.im-material-icons@1.0.0": {
+    "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
+    "contentHash": "c0d1d4138591673385aeb0b89e92ad41888fbb917bf7c15ca2fe123e607f907d",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-05T02:42:36.160Z"
+  },
+  "im-adarsh.jetbrains-icons@1.1.0": {
+    "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
+    "contentHash": "29abcecce1f4ff1ec1429a3a3649bd95a890044c4283688df30dd590de0f9cb1",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-05T02:42:36.160Z"
+  },
+  "im-adarsh.jetbrains-themes@2.5.2": {
+    "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
+    "contentHash": "1064e511f4523e7d343c94de76f003f986404a40ea5867a165baef560c9581e7",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-05T02:42:36.160Z"
   },
   "iml885203.orbit-status@0.1.1": {
     "commit": "11f2753266f23cf82f1abc8fef0a68afaed8d021",

@@ -3970,14 +3970,31 @@
       "ownerId": 18187208,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ainlee/orca_zh-hant/1.4.288"
+        "url": "https://github.com/ainlee/Orca_zh-Hant.git",
+        "ref": "v1.4.290"
       },
       "description": "以完整 zh-Hant catalog 提供 Orca 繁體中文（台灣）介面翻譯，作為 plugin 語系安裝（不修改內建語系檔）。",
       "categories": [
         "language-packs"
       ],
       "releases": [
+        {
+          "version": "1.4.290",
+          "commit": "1255a6ee072efd7315033c1d515209f5e2b62ce9",
+          "contentHash": "056dcc7ec0c898a162fe18bd0f955674a7d796c4588c624bf3e5ea41fdaeda4d",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "繁體中文（台灣）完整修補",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "zh-Hant"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ainlee/Orca_zh-Hant",
+          "updatedAt": "2026-12-05T10:23:07+08:00"
+        },
         {
           "version": "1.4.288",
           "commit": "9d4bdd2388fc9d4a01029555fff0f650670c10da",
@@ -4045,23 +4062,6 @@
           "license": "MIT",
           "repository": "https://github.com/ainlee/Orca_zh-Hant",
           "updatedAt": "2026-12-01T11:30:19+08:00"
-        },
-        {
-          "version": "1.4.273",
-          "commit": "ab0d15571bc2ae195dba8dc0f2cb57fa52dabdb1",
-          "contentHash": "e6fdea084dcd8a15e9eecc5d504e4f4cacbe133806117f3aa9db026ee7632774",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "繁體中文（台灣）完整修補",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "zh-Hant"
-            }
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/ainlee/Orca_zh-Hant",
-          "updatedAt": "2026-12-01T09:22:14+08:00"
         }
       ]
     },
@@ -43684,6 +43684,380 @@
       ]
     },
     {
+      "id": "im-adarsh.im-material-icons",
+      "ownerId": 46880961,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/im-adarsh/orca.git",
+        "ref": "v1.9.3",
+        "path": "plugins/im-material-icons"
+      },
+      "description": "Material file icons with shared assets and distinct light/dark mappings.",
+      "categories": [
+        "icons"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
+          "contentHash": "c0d1d4138591673385aeb0b89e92ad41888fbb917bf7c15ca2fe123e607f907d",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "im Material File Icons",
+          "contributes": [
+            {
+              "kind": "iconThemes",
+              "name": "im-material-dark"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "im-material-light"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/im-adarsh/orca",
+          "updatedAt": "2026-12-05T08:04:52+05:30"
+        }
+      ]
+    },
+    {
+      "id": "im-adarsh.jetbrains-icons",
+      "ownerId": 46880961,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/im-adarsh/orca.git",
+        "ref": "v1.9.3",
+        "path": "plugins/jetbrains-icons"
+      },
+      "description": "Pinned Apache-licensed JetBrains New UI and Classic file icons, with light/dark choices and clearly identified original fallbacks.",
+      "categories": [
+        "icons"
+      ],
+      "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
+          "contentHash": "29abcecce1f4ff1ec1429a3a3649bd95a890044c4283688df30dd590de0f9cb1",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "im Studio File Icons",
+          "contributes": [
+            {
+              "kind": "iconThemes",
+              "name": "im-new-ui-dark"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "im-new-ui-light"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "im-classic-dark"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "im-classic-light"
+            }
+          ],
+          "license": "Apache-2.0",
+          "repository": "https://github.com/im-adarsh/orca",
+          "updatedAt": "2026-12-05T08:04:52+05:30"
+        }
+      ]
+    },
+    {
+      "id": "im-adarsh.jetbrains-themes",
+      "ownerId": 46880961,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/im-adarsh/orca.git",
+        "ref": "v1.9.3",
+        "path": "plugins/goland-style"
+      },
+      "description": "39 layered im IDE-inspired app and terminal palettes, with clear selection accents and a portable setup guide.",
+      "categories": [
+        "panels",
+        "commands",
+        "keybindings",
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "2.5.2",
+          "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
+          "contentHash": "1064e511f4523e7d343c94de76f003f986404a40ea5867a165baef560c9581e7",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.253",
+          "name": "im Theme Collection",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "im Theme Setup"
+            },
+            {
+              "kind": "commands",
+              "name": "im Workspace: Project Window"
+            },
+            {
+              "kind": "commands",
+              "name": "im Workspace: Version Control"
+            },
+            {
+              "kind": "commands",
+              "name": "im Workspace: Find in Project"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+1",
+              "detail": "project-window"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+9",
+              "detail": "version-control"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+Shift+F",
+              "detail": "find-in-project"
+            },
+            {
+              "kind": "themes",
+              "name": "im-islands-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-islands-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-studio-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-studio-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-classic-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-classic-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-high-contrast"
+            },
+            {
+              "kind": "themes",
+              "name": "im-matte"
+            },
+            {
+              "kind": "themes",
+              "name": "im-graphite"
+            },
+            {
+              "kind": "themes",
+              "name": "im-paper"
+            },
+            {
+              "kind": "themes",
+              "name": "im-slate"
+            },
+            {
+              "kind": "themes",
+              "name": "im-ember"
+            },
+            {
+              "kind": "themes",
+              "name": "im-daylight"
+            },
+            {
+              "kind": "themes",
+              "name": "im-dracula"
+            },
+            {
+              "kind": "themes",
+              "name": "im-one-dark-pro"
+            },
+            {
+              "kind": "themes",
+              "name": "im-one-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-catppuccin-mocha"
+            },
+            {
+              "kind": "themes",
+              "name": "im-catppuccin-latte"
+            },
+            {
+              "kind": "themes",
+              "name": "im-tokyo-night"
+            },
+            {
+              "kind": "themes",
+              "name": "im-nord"
+            },
+            {
+              "kind": "themes",
+              "name": "im-github-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-github-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-gruvbox-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-gruvbox-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-solarized-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-solarized-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-rose-pine"
+            },
+            {
+              "kind": "themes",
+              "name": "im-rose-pine-dawn"
+            },
+            {
+              "kind": "themes",
+              "name": "im-night-owl"
+            },
+            {
+              "kind": "themes",
+              "name": "im-night-owl-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-ayu-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-ayu-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-monokai"
+            },
+            {
+              "kind": "themes",
+              "name": "im-kanagawa-wave"
+            },
+            {
+              "kind": "themes",
+              "name": "im-kanagawa-lotus"
+            },
+            {
+              "kind": "themes",
+              "name": "im-material-theme-palenight"
+            },
+            {
+              "kind": "themes",
+              "name": "im-synthwave-84"
+            },
+            {
+              "kind": "themes",
+              "name": "im-dark-plus"
+            },
+            {
+              "kind": "themes",
+              "name": "im-light-plus"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-islands-dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-islands-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-studio-dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-studio-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-classic-dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-classic-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-high-contrast"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-matte"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-graphite"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-paper"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-slate"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-ember"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-daylight"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-dracula"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-one-dark-pro"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-one-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-catppuccin-mocha"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-catppuccin-latte"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/im-adarsh/orca",
+          "updatedAt": "2026-12-05T08:04:52+05:30"
+        }
+      ]
+    },
+    {
       "id": "iml885203.orbit-status",
       "ownerId": 17023091,
       "source": {
@@ -54933,8 +55307,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lilykos/fishbone-themes.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lilykos/fishbone-themes/0.1.0"
       },
       "description": "The lightest dark, the darkest light. Six mid-tone themes for Orca, with matching terminal colours: Harbor Fog, Tidewater and Oyster are light themes dimmed down; Shoal, Steelhead and Bluefin are dark themes lifted up. More: https://github.com/Lilykos/fishbone-themes",
       "categories": [
@@ -56710,8 +57084,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.22"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.22"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [

@@ -200,12 +200,12 @@
     },
     "ainlee/orca_zh-hant": {
       "state": "listed",
-      "ref": "refs/tags/ainlee/orca_zh-hant/1.4.288",
+      "ref": "v1.4.290",
       "plugins": [
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2419 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2417 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "albuquerquesz/orca-github-dark-theme": {
@@ -2954,6 +2954,20 @@
         }
       ]
     },
+    "im-adarsh/orca": {
+      "state": "listed",
+      "ref": "v1.9.3",
+      "plugins": [
+        "im-adarsh.im-material-icons",
+        "im-adarsh.jetbrains-icons",
+        "im-adarsh.jetbrains-themes"
+      ],
+      "notes": [
+        "jetbrains-themes: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner",
+        "jetbrains-icons: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner",
+        "im-material-icons: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
     "iml885203/orca-orbit": {
       "state": "listed",
       "ref": "refs/tags/iml885203/orca-orbit/0.1.1",
@@ -3726,7 +3740,7 @@
     },
     "lilykos/fishbone-themes": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/lilykos/fishbone-themes/0.1.0",
       "plugins": [
         "lilykos.fishbone-themes"
       ]
@@ -3877,7 +3891,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.22",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.22",
       "plugins": [
         "lukkaz.autopilot"
       ]
