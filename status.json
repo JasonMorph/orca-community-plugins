@@ -3838,6 +3838,13 @@
         "src/worker.ts: calls host method \"editor.open\" from panels, which cannot call it (surfaces: worker)"
       ]
     },
+    "lnqdev/orca-material-oceanic": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "lnqdev.material-oceanic"
+      ]
+    },
     "loqiu/orca-wechat-bridge": {
       "state": "listed",
       "ref": "refs/tags/loqiu/orca-wechat-bridge/0.1.1",
@@ -4274,6 +4281,13 @@
         "miragon.team-topologies-modeler",
         "miragon.value-chain-modeler",
         "miragon.wardley-maps-modeler"
+      ]
+    },
+    "mivimcrs/orca-magic-raw-picture": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "mivimcrs.magic-raw-picture"
       ]
     },
     "mmusa-alacran/orca-context-watch": {

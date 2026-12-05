@@ -56943,6 +56943,43 @@
       ]
     },
     {
+      "id": "lnqdev.material-oceanic",
+      "ownerId": 22719548,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/lnqdev/orca-material-oceanic.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Material Oceanic for Orca: the JetBrains Material Theme UI palette (teal #009688 on blue-grey #2E393F) with matched editor and terminal colors.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "909af4bebc33f34be470c29d8a27ceee0b34c21b",
+          "contentHash": "c58327921cef5237d5bda4e6a99894766d2a809c17544889a62938a8fb11af83",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Material Oceanic",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Material Oceanic"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Material Oceanic"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/lnqdev/orca-material-oceanic",
+          "updatedAt": "2026-12-05T12:37:34+08:00"
+        }
+      ]
+    },
+    {
       "id": "loqiu.wechat-binding",
       "ownerId": 35633174,
       "source": {
@@ -61674,6 +61711,43 @@
           "license": "MIT",
           "repository": "https://github.com/Miragon/orca-modelers",
           "updatedAt": "2026-12-02T11:08:16+01:00"
+        }
+      ]
+    },
+    {
+      "id": "mivimcrs.magic-raw-picture",
+      "ownerId": 40280036,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture.git",
+        "ref": "v0.1.0"
+      },
+      "description": "多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "099fe2a95c4f13e19d4876ea4747d462e3b71893",
+          "contentHash": "b31bba6bab51412f65888ab8f8375d5387ec8bbcbc5301e573adbb3a562232f5",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Magic Raw Picture",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magic Raw Picture"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture",
+          "updatedAt": "2026-12-05T12:24:54+08:00"
         }
       ]
     },

@@ -2408,6 +2408,12 @@
     "repository": "llima/craftar-orca",
     "firstSeen": "2026-11-09T01:16:08.445Z"
   },
+  "lnqdev.material-oceanic": {
+    "repoId": 1484301620,
+    "ownerId": 22719548,
+    "repository": "lnqdev/orca-material-oceanic",
+    "firstSeen": "2026-12-05T04:42:33.977Z"
+  },
   "loqiu.wechat-binding": {
     "repoId": 1481682840,
     "ownerId": 35633174,
@@ -2659,6 +2665,12 @@
     "ownerId": 58698887,
     "repository": "Miragon/orca-modelers",
     "firstSeen": "2026-11-07T08:07:58.652Z"
+  },
+  "mivimcrs.magic-raw-picture": {
+    "repoId": 1484293447,
+    "ownerId": 40280036,
+    "repository": "Mivimcrs/orca-Magic-Raw-Picture",
+    "firstSeen": "2026-12-05T04:42:33.977Z"
   },
   "moilolon.notes": {
     "repoId": 1472009063,

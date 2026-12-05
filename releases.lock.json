@@ -6335,6 +6335,12 @@
     "repoId": 1448274479,
     "firstSeen": "2026-11-10T14:15:17.841Z"
   },
+  "lnqdev.material-oceanic@1.0.0": {
+    "commit": "909af4bebc33f34be470c29d8a27ceee0b34c21b",
+    "contentHash": "c58327921cef5237d5bda4e6a99894766d2a809c17544889a62938a8fb11af83",
+    "repoId": 1484301620,
+    "firstSeen": "2026-12-05T04:42:33.977Z"
+  },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
     "contentHash": "e28a427cf9e1fc0d6471a37faeefd5fb08eb3866f4fb673218815cbf8d9bfb67",
@@ -7426,6 +7432,12 @@
     "contentHash": "5cc26677b09c9dd8ea125fa0c06a6a952c76f7cfe90c598190ca820d7509706b",
     "repoId": 1446885777,
     "firstSeen": "2026-12-02T10:22:41.791Z"
+  },
+  "mivimcrs.magic-raw-picture@0.1.0": {
+    "commit": "099fe2a95c4f13e19d4876ea4747d462e3b71893",
+    "contentHash": "b31bba6bab51412f65888ab8f8375d5387ec8bbcbc5301e573adbb3a562232f5",
+    "repoId": 1484293447,
+    "firstSeen": "2026-12-05T04:42:33.977Z"
   },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
