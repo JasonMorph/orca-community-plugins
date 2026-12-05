@@ -1095,11 +1095,6 @@
       "stats": null
     },
     {
-      "id": "ebbop.italiano",
-      "stars": 1,
-      "stats": null
-    },
-    {
       "id": "ebrgr.backlog-md",
       "stars": 1,
       "stats": null
@@ -1716,18 +1711,23 @@
       "stats": null
     },
     {
-      "id": "im-adarsh.im-material-icons",
+      "id": "im-adarsh.herdr-style",
       "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "im-adarsh.im-material-icons",
+      "stars": null,
       "stats": null
     },
     {
       "id": "im-adarsh.jetbrains-icons",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {
       "id": "im-adarsh.jetbrains-themes",
-      "stars": 0,
+      "stars": null,
       "stats": null
     },
     {

@@ -5117,6 +5117,12 @@
     "repoId": 1463948053,
     "firstSeen": "2026-11-23T04:42:50.863Z"
   },
+  "im-adarsh.herdr-style@1.0.0": {
+    "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
+    "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-05T07:16:34.351Z"
+  },
   "im-adarsh.im-material-icons@1.0.0": {
     "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
     "contentHash": "c0d1d4138591673385aeb0b89e92ad41888fbb917bf7c15ca2fe123e607f907d",
@@ -5512,6 +5518,12 @@
     "contentHash": "ff04b55c357570f2a00fb4af7ac402ddc0663d3fb243b62223ff9dcb065d41d6",
     "repoId": 1484363860,
     "firstSeen": "2026-12-05T06:23:45.896Z"
+  },
+  "jkaae93.session-issue-dashboard@0.4.0": {
+    "commit": "229e5c4db5de3b6f2f6592ee66a94eebdc7f8b25",
+    "contentHash": "1341e0b3881f96796549377ff0bdd9aa4f56279dcd61238a2a0596aed947711d",
+    "repoId": 1484363860,
+    "firstSeen": "2026-12-05T07:16:34.351Z"
   },
   "jodac.git-controls@0.1.0": {
     "commit": "446411e0746106fe1dfcb5cb0c540c55fb31f696",
@@ -7684,6 +7696,12 @@
     "contentHash": "0413935064690e203fc2369aeb122ae8c6d1236c835f503f9df178aa692fc5a6",
     "repoId": 1483546981,
     "firstSeen": "2026-12-05T06:44:40.287Z"
+  },
+  "mustafakylmz.git-workbench@1.5.3": {
+    "commit": "06dac9b1bee5d3083d52052fead187d050803670",
+    "contentHash": "6933c4df6c8bbb5f364ed79f61c6cf912ade6a80d4737dbd8069e48af097230a",
+    "repoId": 1483546981,
+    "firstSeen": "2026-12-05T07:16:34.351Z"
   },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",

@@ -205,7 +205,7 @@
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2417 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2466 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "albuquerquesz/orca-github-dark-theme": {
@@ -1731,10 +1731,13 @@
       ]
     },
     "ebbop/orca-italiano": {
-      "state": "listed",
-      "ref": "refs/tags/ebbop/orca-italiano/1.4.290",
-      "plugins": [
-        "ebbop.italiano"
+      "state": "rejected",
+      "ref": "v1.4.290",
+      "reasons": [
+        {
+          "category": "validation",
+          "detail": "contributes.languagePacks \"it\" (locales/it.json): translation at auto.components.NewWorkspaceComposerCard.waitForSetupBeforeAgent exceeds 68 characters (4x its English text, at least 64)"
+        }
       ]
     },
     "ebrgr/backlog-md-orca": {
@@ -2956,16 +2959,12 @@
     },
     "im-adarsh/orca": {
       "state": "listed",
-      "ref": "refs/tags/im-adarsh/orca/im-material-icons/1.0.0",
+      "ref": "v1.10.0",
       "plugins": [
+        "im-adarsh.herdr-style",
         "im-adarsh.im-material-icons",
         "im-adarsh.jetbrains-icons",
         "im-adarsh.jetbrains-themes"
-      ],
-      "notes": [
-        "jetbrains-themes: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner",
-        "jetbrains-icons: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner",
-        "im-material-icons: publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
       ]
     },
     "iml885203/orca-orbit": {
@@ -3239,7 +3238,7 @@
     },
     "jkaae93/orca-session-hub": {
       "state": "listed",
-      "ref": "refs/tags/jkaae93/orca-session-hub/0.3.0",
+      "ref": "v0.4.0",
       "plugins": [
         "jkaae93.session-issue-dashboard"
       ]
@@ -3552,6 +3551,9 @@
       "ref": "refs/tags/kvdecvlt/orca-russian-language/1.4.0",
       "plugins": [
         "kvdecvlt.russian-language"
+      ],
+      "notes": [
+        "contributes.languagePacks \"ru-RU\" (locales/ru-RU.json): 56 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ky1ezer0/orca-git-graph": {
@@ -3957,7 +3959,7 @@
         "mancunianez.ukrainian"
       ],
       "notes": [
-        "contributes.languagePacks \"uk\" (locales/uk.json): 136 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"uk\" (locales/uk.json): 135 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "manish-107/orca-dock-containers": {
@@ -4438,7 +4440,7 @@
     },
     "mustafakylmz/orca-git-workbench": {
       "state": "listed",
-      "ref": "v1.5.1",
+      "ref": "v1.5.3",
       "plugins": [
         "mustafakylmz.git-workbench"
       ]
@@ -6868,7 +6870,7 @@
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 2230 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 2229 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/orca-java-plugin": {

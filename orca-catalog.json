@@ -19215,9 +19215,9 @@
           "editorFileTypes": [
             "finpulse"
           ],
-          "updatedAt": "2026-12-04T17:58:36+08:00",
           "license": "MIT",
-          "repository": "https://github.com/csic21/finpulse"
+          "repository": "https://github.com/csic21/finpulse",
+          "updatedAt": "2026-12-04T17:58:36+08:00"
         },
         {
           "version": "0.1.5",
@@ -26075,54 +26075,6 @@
       ]
     },
     {
-      "id": "ebbop.italiano",
-      "ownerId": 205441686,
-      "source": {
-        "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ebbop/orca-italiano/1.4.290"
-      },
-      "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 24.208 testi su 24.212 (99.9%), allineato a Orca 1.4.290. Pacchetto della community, non ufficiale.",
-      "categories": [
-        "language-packs"
-      ],
-      "releases": [
-        {
-          "version": "1.4.290",
-          "commit": "95b5ce2fdb486aac86d83b8e26bb1ccd38a126b6",
-          "contentHash": "5bdbc5cf29b2398052d16633675b413e89c4602607472f4791d90ecd97a3fb96",
-          "execution": "data",
-          "minimumOrca": "1.4.246",
-          "name": "Italiano",
-          "contributes": [
-            {
-              "kind": "languagePacks",
-              "name": "it"
-            }
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/ebbop.italiano/7e60028779bdbb16.png",
-              "alt": "Illustrazione di una finestra in stile Orca in italiano: spazi di lavoro, un messaggio dell’agente e una conferma di eliminazione.",
-              "sha256": "7e60028779bdbb168329177e9273f33c1c68441205dfd638e8fa5bb0fe7a323c",
-              "width": 3200,
-              "height": 2000
-            },
-            "icon": {
-              "path": "assets/ebbop.italiano/8fcbcc9971caa102.png",
-              "alt": "Italiano icon",
-              "sha256": "8fcbcc9971caa102bdd54c7b19ec19e10b589057943e985a37c2d2dc61774adb",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Ebbop/orca-italiano",
-          "updatedAt": "2026-12-04T17:03:55+01:00"
-        }
-      ]
-    },
-    {
       "id": "ebrgr.backlog-md",
       "ownerId": 28059587,
       "source": {
@@ -26285,9 +26237,9 @@
               }
             ]
           },
-          "updatedAt": "2026-12-04T14:50:20Z",
           "license": "MIT",
-          "repository": "https://github.com/eddiejaoude/orca-plugin-oss-health"
+          "repository": "https://github.com/eddiejaoude/orca-plugin-oss-health",
+          "updatedAt": "2026-12-04T14:50:20Z"
         },
         {
           "version": "0.1.0",
@@ -43689,6 +43641,176 @@
       ]
     },
     {
+      "id": "im-adarsh.herdr-style",
+      "ownerId": 46880961,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/im-adarsh/orca.git",
+        "ref": "v1.10.0",
+        "path": "plugins/herdr-style"
+      },
+      "description": "17 flat, single-surface app and terminal themes from herdr's built-in palettes, with an accent tab underline and bundled JetBrains Mono. Not affiliated with herdr.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
+          "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
+          "execution": "data",
+          "minimumOrca": "1.4.253",
+          "name": "im Herdr-style Themes",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "im-herdr-catppuccin"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-catppuccin-latte"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-tokyo-night"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-tokyo-night-day"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-dracula"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-nord"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-gruvbox"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-gruvbox-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-one-dark"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-one-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-solarized"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-solarized-light"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-kanagawa"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-kanagawa-lotus"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-rose-pine"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-rose-pine-dawn"
+            },
+            {
+              "kind": "themes",
+              "name": "im-herdr-vesper"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-catppuccin"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-catppuccin-latte"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-tokyo-night"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-tokyo-night-day"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-dracula"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-nord"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-gruvbox"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-gruvbox-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-one-dark"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-one-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-solarized"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-solarized-light"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-kanagawa"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-kanagawa-lotus"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-rose-pine"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-rose-pine-dawn"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "im-herdr-vesper"
+            },
+            {
+              "kind": "fonts",
+              "name": "JetBrains Mono"
+            }
+          ],
+          "license": "MIT AND Apache-2.0",
+          "repository": "https://github.com/im-adarsh/orca",
+          "updatedAt": "2026-12-05T12:29:34+05:30"
+        }
+      ]
+    },
+    {
       "id": "im-adarsh.im-material-icons",
       "ownerId": 46880961,
       "source": {
@@ -47354,15 +47476,60 @@
       "ownerId": 54344482,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/jkaae93/orca-session-hub/0.3.0"
+        "url": "https://github.com/jkaae93/orca-session-hub.git",
+        "ref": "v0.4.0"
       },
-      "description": "Orca 워크스페이스와 에이전트 세션이 어떤 Jira 티켓, GitHub 이슈·PR, Confluence·문서를 다루고 있는지 한눈에 추적하는 독립 대시보드입니다.",
+      "description": "Standalone Orca sidebar dashboard tracking workspaces and multi-agent sessions alongside linked Jira tickets, GitHub issues/PRs, Confluence pages, and documents.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "229e5c4db5de3b6f2f6592ee66a94eebdc7f8b25",
+          "contentHash": "1341e0b3881f96796549377ff0bdd9aa4f56279dcd61238a2a0596aed947711d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Session & Issue Dashboard",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Session & Issue Dashboard"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Sessions"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "agent:read",
+            "workspace:read",
+            "workspace:write"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jkaae93/orca-session-hub",
+          "updatedAt": "2026-12-05T15:55:39+09:00"
+        },
         {
           "version": "0.3.0",
           "commit": "99ee4de6dfff28c43ebf9f503a1d2b4fa0254114",
@@ -52391,9 +52558,9 @@
               "name": "ru-RU"
             }
           ],
-          "updatedAt": "2026-12-05T01:29:36+03:00",
           "license": "MIT",
-          "repository": "https://github.com/kvdecvlt/orca-russian-language"
+          "repository": "https://github.com/kvdecvlt/orca-russian-language",
+          "updatedAt": "2026-12-05T01:29:36+03:00"
         }
       ]
     },
@@ -64012,7 +64179,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.5.1"
+        "ref": "v1.5.3"
       },
       "description": "Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of the project, live changes with file icons and line counts whose diffs open in Orca's editor, commit (AI message, amend, Commit & Push), push, ",
       "categories": [
@@ -64020,6 +64187,96 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "1.5.3",
+          "commit": "06dac9b1bee5d3083d52052fead187d050803670",
+          "contentHash": "6933c4df6c8bbb5f364ed79f61c6cf912ade6a80d4737dbd8069e48af097230a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.260",
+          "name": "Git Workbench",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Git"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "terminal:read",
+            "terminal:send",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/mustafakylmz.git-workbench/701ba732644e53f5.png",
+              "alt": "Git Workbench beside its panel on the Changes tab: repository and branch pickers side by side, a commit box, then staged, changed and untracked files",
+              "sha256": "701ba732644e53f513c8c25623a403f2eff11c0e99f728a138ff3a156e83ab09",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
+              "alt": "Git Workbench icon",
+              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/mustafakylmz.git-workbench/b94567cc7359b0c5.png",
+                "alt": "Two compact buttons on top of the panel, the repository and its branch, and the repository's worktrees open in a list over the Changes tab",
+                "sha256": "b94567cc7359b0c582f6463f0246fe3b69f29d71f36425fa881542aba2b43f3d",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/8580ce8fbb81ab50.png",
+                "alt": "The Changes tab: a commit box with Commit and its menu, then staged, changed and untracked files with type icons and added and removed lines",
+                "sha256": "8580ce8fbb81ab50a9a30f307a518d79eb4802261470fef8a4ff9376af5fb9fe",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/574f0bfa842d4677.png",
+                "alt": "Other branches with commits ahead and behind and their lines, and a merge preview that leaves out a branch that conflicts",
+                "sha256": "574f0bfa842d4677f8e831d4393f5c472de656a6d47ced39384c023a780c91d5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
+                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
+                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
+                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
+                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
+          "updatedAt": "2026-12-05T10:10:49+03:00"
+        },
         {
           "version": "1.5.1",
           "commit": "3394c62174f11cf45e341cd0f6983b9571d39550",
@@ -64337,82 +64594,6 @@
           "updatedAt": "2026-12-04T17:25:55+03:00",
           "license": "MIT",
           "repository": "https://github.com/mustafakylmz/orca-git-workbench"
-        },
-        {
-          "version": "1.0.0",
-          "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
-          "contentHash": "2e7bf6ef805878c0e88fb0ecc8e3e8c0f0451fdcec796d8d5e0e0c738392aca6",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.260",
-          "name": "Git Workbench",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Git"
-            },
-            {
-              "kind": "events",
-              "name": "agent.status.changed"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.before"
-            },
-            {
-              "kind": "hooks",
-              "name": "agent.tool.after"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "agent:read",
-            "terminal:read",
-            "terminal:send",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/mustafakylmz.git-workbench/c8f9758221e6ca44.png",
-              "alt": "Git Workbench beside its panel on the Changes tab: staged, changed and untracked files, the branch with Pull and Push, and a commit box",
-              "sha256": "c8f9758221e6ca4426fd384653c0aaf0b8fc965dd1b74651e35555c57a6ab907",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/mustafakylmz.git-workbench/b2d09b7d5985ba2d.png",
-              "alt": "Git Workbench icon",
-              "sha256": "b2d09b7d5985ba2dfe036e5f0e20feb401d168298dd1e74faf475dfcda46f6ae",
-              "width": 512,
-              "height": 512
-            },
-            "screenshots": [
-              {
-                "path": "assets/mustafakylmz.git-workbench/d7a7540918698749.png",
-                "alt": "The Changes tab: the branch two commits ahead with Pull and Push, a commit box, then staged, changed and untracked files with open, discard and stage buttons",
-                "sha256": "d7a7540918698749c1cea886c64ee1cf2063b53599aa61a773ce7bba42762b87",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/mustafakylmz.git-workbench/da254277d805f9e4.png",
-                "alt": "An open pull request in the panel: Ready to merge with the Merge button, tabs for conversation, checks, files and commits, the description and a review form",
-                "sha256": "da254277d805f9e4e681167cd5b23c1a9e78039a3ca2096c24d32e967eb920a2",
-                "width": 1600,
-                "height": 1000
-              },
-              {
-                "path": "assets/mustafakylmz.git-workbench/4770e96029b3732f.png",
-                "alt": "The panel listing the repository's open pull requests, with tabs for Pull requests, Issues and Changes",
-                "sha256": "4770e96029b3732f522a93280182dc2e078cbc670a32a435056a1133c39d9e15",
-                "width": 1600,
-                "height": 1000
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/mustafakylmz/orca-git-workbench",
-          "updatedAt": "2026-12-04T16:38:34+03:00"
         }
       ]
     },
