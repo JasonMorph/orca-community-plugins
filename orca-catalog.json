@@ -4801,8 +4801,8 @@
       "ownerId": 16024029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/allgorithm/worktree-skills.git",
-        "ref": "v0.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/allgorithm/worktree-skills/0.1.2"
       },
       "description": "Shows each worktree's skills, disk use, and running agents. Icons unload a skill, copy its name, or copy a home skill into the active worktree. Nothing is deleted.",
       "categories": [
@@ -8885,8 +8885,8 @@
       "ownerId": 23055853,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Azmandios/orca-gradianto.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/azmandios/orca-gradianto/0.1.0"
       },
       "description": "Port of Gradianto, the JetBrains theme contest winner: Nature Green, Dark Fuchsia, Deep Ocean and Midnight Blue, with colours taken from the original JetBrains scheme rather than picked by eye. App themes with matching terminal palettes and syntax colours.",
       "categories": [

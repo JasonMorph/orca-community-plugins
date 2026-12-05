@@ -347,7 +347,7 @@
     },
     "allgorithm/worktree-skills": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/allgorithm/worktree-skills/0.1.2",
       "plugins": [
         "allgorithm.worktree-skills"
       ]
@@ -662,7 +662,7 @@
     },
     "azmandios/orca-gradianto": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/azmandios/orca-gradianto/0.1.0",
       "plugins": [
         "azmandios.gradianto"
       ]
