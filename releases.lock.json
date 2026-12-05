@@ -1829,6 +1829,12 @@
     "repoId": 1472122569,
     "firstSeen": "2026-11-30T05:43:07.956Z"
   },
+  "charleypeng.arkts@0.1.1": {
+    "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
+    "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
+    "repoId": 1484793718,
+    "firstSeen": "2026-12-05T15:15:12.934Z"
+  },
   "chiduk.project-canvas@1.0.0": {
     "commit": "9b585deff66205ebf3d22c705668a0f36fe03757",
     "contentHash": "b2167d48a86b3f17c50947767991deaed86e346b87142bfa36dcc57b021ecf38",
@@ -9856,6 +9862,12 @@
     "contentHash": "d65631c7581e4aa97f13a14827c71a95094a692b37fd446a38679081ea540476",
     "repoId": 1484660908,
     "firstSeen": "2026-12-05T14:15:15.233Z"
+  },
+  "seigann.magpie-usage@0.2.27": {
+    "commit": "aec73c28437d915566dbe2fbbfa135e96e50bcab",
+    "contentHash": "dc5f979bead09573f1e8f5bdc5d7df40dafea7bd802f369253b05670204d9d0d",
+    "repoId": 1484660908,
+    "firstSeen": "2026-12-05T15:15:12.934Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",
