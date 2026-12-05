@@ -29603,8 +29603,8 @@
       "ownerId": 214596098,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/evanbiz08/feishu-agent-bridge/0.3.3"
+        "url": "https://github.com/evanbiz08/feishu-agent-bridge.git",
+        "ref": "v0.3.4"
       },
       "description": "将飞书 / Lark 机器人通过长连接接入本机 Orca Coding Agent（支持扫码一键创建）。使用方式：先打开任意会话/工作区，点击顶部主标签栏「+」选择 Feishu Agent Bridge，或展开右上角右侧布局选择机器人图标。",
       "categories": [
@@ -29613,6 +29613,78 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.4",
+          "commit": "c5f8f541855a7d6a57e710e249d3f356830b3639",
+          "contentHash": "e39914b7b4668321db38df793a0ae25c3de4906898472fc24f163fa8e253c291",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Feishu Agent Bridge",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feishu Bridge"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Show Connection Status"
+            },
+            {
+              "kind": "commands",
+              "name": "Feishu Bridge: Reconnect All Active Bots"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Feishu Agent Bridge",
+              "detail": ".feishu-bridge"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Feishu: idle"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read",
+            "agent:read"
+          ],
+          "fileTypes": [
+            "feishu-bridge"
+          ],
+          "editorFileTypes": [
+            "feishu-bridge"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/e721b8274e56b198.webp",
+              "alt": "Feishu Agent Bridge：飞书发任务，Orca 工作区执行，飞书流式卡片回复",
+              "sha256": "e721b8274e56b19858a467aab25db682d90b106040d1b9602c2398503fb8f227",
+              "width": 1536,
+              "height": 1024
+            },
+            "icon": {
+              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
+              "alt": "Feishu Agent Bridge icon",
+              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
+          "updatedAt": "2026-12-05T16:49:10+08:00"
+        },
         {
           "version": "0.3.3",
           "commit": "64e89c2c1651fa4f5c8dff258a992f3ba6db1e4d",
@@ -29890,73 +29962,6 @@
           "license": "MIT",
           "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
           "updatedAt": "2026-12-02T18:51:03+08:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "6145faba2cbda0f2ee5791c96d725002659be0c8",
-          "contentHash": "2bc874518ffc0486e120e27da6e3b485c2008f4c32019a28ec823fa373a64225",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Feishu Agent Bridge",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Feishu Bridge"
-            },
-            {
-              "kind": "commands",
-              "name": "Feishu Bridge: Show Connection Status"
-            },
-            {
-              "kind": "commands",
-              "name": "Feishu Bridge: Reconnect All Active Bots"
-            },
-            {
-              "kind": "customEditors",
-              "name": "Feishu Agent Bridge",
-              "detail": ".feishu-bridge"
-            },
-            {
-              "kind": "newFiles",
-              "name": "Feishu Agent Bridge",
-              "detail": ".feishu-bridge"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Feishu: idle"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "secrets:own",
-            "notifications:show",
-            "workspace:read"
-          ],
-          "fileTypes": [
-            "feishu-bridge"
-          ],
-          "editorFileTypes": [
-            "feishu-bridge"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/evanbiz08.feishu-agent-bridge/71de488968e6915a.webp",
-              "alt": "Feishu Bridge：连接飞书与 Orca，让工作更高效",
-              "sha256": "71de488968e6915a6a8d73cbea01fa23a888b5e9cce93e1303f3a9a8cdde1481",
-              "width": 1536,
-              "height": 1024
-            },
-            "icon": {
-              "path": "assets/evanbiz08.feishu-agent-bridge/21b3194561db6254.png",
-              "alt": "Feishu Agent Bridge icon",
-              "sha256": "21b3194561db6254259484db692a820bc6530f6dedc24a712c4a20ec6ddf8649",
-              "width": 512,
-              "height": 512
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/evanbiz08/feishu-agent-bridge",
-          "updatedAt": "2026-12-01T21:46:27+08:00"
         }
       ]
     },
@@ -35377,13 +35382,30 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ghoulghoulgo/orca-openclaw-chat.git",
-        "ref": "v0.2.16"
+        "ref": "v0.2.20"
       },
       "description": "Chat with your local OpenClaw agent from Orca's sidebar. The panel uses its own dedicated session (switchable in the Sessions tab), with a live model/usage header, a Control UI-style composer (attachments, session permission picker, model picker, effort slider), exec approval cards scoped to the cur",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.20",
+          "commit": "587f7c9e997bde735bfabd86b5648bb2a70dcdea",
+          "contentHash": "34d063b6d6bba72d8a3826666fc1f1f15e94d584cda151c2ce82b2002cdf25ab",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "OpenClaw Chat",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "OpenClaw Chat"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ghoulghoulgo/orca-openclaw-chat",
+          "updatedAt": "2026-12-05T17:12:21+08:00"
+        },
         {
           "version": "0.2.16",
           "commit": "33565cf3d89ce221cb6dff2a73b6570f637d140e",
@@ -54881,8 +54903,8 @@
       "ownerId": 42560742,
       "source": {
         "kind": "git",
-        "url": "https://github.com/li363920783/orca-tok-speed.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/li363920783/orca-tok-speed/0.2.0"
       },
       "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自本机 magpie 网关：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway.",
       "categories": [
@@ -62077,8 +62099,8 @@
       "ownerId": 40280036,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Mivimcrs/orca-Magic-Raw-Picture.git",
-        "ref": "v0.2.3"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mivimcrs/orca-magic-raw-picture/0.2.3"
       },
       "description": "多接口生图（云端图片 API / 本地 ComfyUI 工作流）：文生图、参考图生图、资产库管理；密钥加密存储。",
       "categories": [
@@ -64330,8 +64352,8 @@
       "ownerId": 76853281,
       "source": {
         "kind": "git",
-        "url": "https://github.com/mustafakylmz/orca-git-workbench.git",
-        "ref": "v1.5.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/mustafakylmz/orca-git-workbench/1.5.4"
       },
       "description": "Your workspace's Git in one panel, laid out like Orca's Source Control: the repository and branch pickers side by side on top of every tab, every worktree of the project, live changes with file icons and line counts whose diffs open in Orca's editor, commit (AI message, amend, Commit & Push), push, ",
       "categories": [
@@ -94204,7 +94226,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/toniim/orca-quick-notes.git",
-        "ref": "v1.0.0"
+        "ref": "v1.0.1"
       },
       "description": "A Markdown scratch pad in Orca's right sidebar, one note per workspace, for reviewing the plans your agents print.",
       "categories": [
@@ -94213,6 +94235,57 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "e10acde3160785762624e5039058ff8d4dd7a34a",
+          "contentHash": "96335807d1cb824a4d456acf8ededf2154c73c75202304ce154727f1ef06b9b1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Quick Notes",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quick Notes"
+            },
+            {
+              "kind": "commands",
+              "name": "Quick Notes: Open"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+J",
+              "detail": "quicknotes.open"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "agent:read",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/toniim.quick-notes/888451a4f7ad58b6.png",
+              "alt": "Quick Notes in the right sidebar: a Markdown plan in the editor and the same plan rendered in Preview, with the Insert & send menu",
+              "sha256": "888451a4f7ad58b623fc6ef9d5c06f7b07ac0b754eb49c09f4cb496b4c0f0aeb",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/toniim.quick-notes/97648eeeb6cda4a4.png",
+                "alt": "A tab note in Edit mode, the same note in Preview with a checklist and numbered list, and the Insert & send menu next to the Insert note button",
+                "sha256": "97648eeeb6cda4a4e500f9d45cd857cbf5749db49b5530a97bed06340b0b04da",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/toniim/orca-quick-notes",
+          "updatedAt": "2026-12-05T16:04:13+07:00"
+        },
         {
           "version": "1.0.0",
           "commit": "096d99d73e3ddbdec2811c5bd580ce841f02f3c4",
@@ -106581,8 +106654,8 @@
       "ownerId": 115708220,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ZL-Liu713/orca-terminal-session-title.git",
-        "ref": "v1.0.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zl-liu713/orca-terminal-session-title/1.0.0"
       },
       "description": "Automatically keeps Orca terminal tab and pane titles synced with the active AI agent session name across Antigravity, Codex, Claude Code, Trae, and all other Orca-supported agents — including live /resume and /rename updates.",
       "categories": [

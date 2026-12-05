@@ -3521,6 +3521,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-05T03:18:09.911Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.3.4": {
+    "commit": "c5f8f541855a7d6a57e710e249d3f356830b3639",
+    "contentHash": "e39914b7b4668321db38df793a0ae25c3de4906898472fc24f163fa8e253c291",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-05T09:16:26.978Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -4066,6 +4072,12 @@
     "contentHash": "bb6944a10fcae5e5390396dd748838519d70909518c3a8b0d6b7cce2890f9cd9",
     "repoId": 1483702052,
     "firstSeen": "2026-12-05T08:42:52.597Z"
+  },
+  "ghoulghoulgo.openclaw-chat@0.2.20": {
+    "commit": "587f7c9e997bde735bfabd86b5648bb2a70dcdea",
+    "contentHash": "34d063b6d6bba72d8a3826666fc1f1f15e94d584cda151c2ce82b2002cdf25ab",
+    "repoId": 1483702052,
+    "firstSeen": "2026-12-05T09:16:26.978Z"
   },
   "ghxxaqtv.agy-dart-monitor@0.1.0": {
     "commit": "a2cbc195c0c9f580226608ba44c33947b64a3d95",
@@ -11068,6 +11080,12 @@
     "contentHash": "01ce5139be3327d13dd7c111e9da9c5ba31dfeefdf3c30258e3b3c5c411820ff",
     "repoId": 1484302587,
     "firstSeen": "2026-12-05T08:42:52.597Z"
+  },
+  "toniim.quick-notes@1.0.1": {
+    "commit": "e10acde3160785762624e5039058ff8d4dd7a34a",
+    "contentHash": "96335807d1cb824a4d456acf8ededf2154c73c75202304ce154727f1ef06b9b1",
+    "repoId": 1484302587,
+    "firstSeen": "2026-12-05T09:16:26.978Z"
   },
   "tonykey.dashboard-os@0.1.0": {
     "commit": "82f5674a59cfd9a6fcd6f6ee0d0f2300947866ad",
