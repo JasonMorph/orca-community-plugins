@@ -480,6 +480,16 @@
         "anthony-fp.agent-inbox"
       ]
     },
+    "antonport/usage-monitor": {
+      "state": "rejected",
+      "ref": null,
+      "reasons": [
+        {
+          "category": "no-release-tag",
+          "detail": "no release tag: push a tag such as v1.0.0"
+        }
+      ]
+    },
     "antsht/phosphor-amber-orca": {
       "state": "listed",
       "ref": "refs/tags/antsht/phosphor-amber-orca/1.0.1",
