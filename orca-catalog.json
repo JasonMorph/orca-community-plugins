@@ -76898,8 +76898,8 @@
       "ownerId": 10086855,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rgarciade/orca-containers.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rgarciade/orca-containers/0.3.1"
       },
       "description": "Manage your Docker engine (Colima, Docker Desktop, OrbStack, Podman, Rancher Desktop or any Docker context) and the Compose stacks, containers, ports and logs of the active worktree from Orca's right sidebar.",
       "categories": [
