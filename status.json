@@ -1637,7 +1637,7 @@
     },
     "dos2locos/openspec-pulse": {
       "state": "listed",
-      "ref": "v0.2.3",
+      "ref": "refs/tags/dos2locos/openspec-pulse/0.2.3",
       "plugins": [
         "dos2locos.openspec-pulse"
       ]
@@ -4699,11 +4699,11 @@
     },
     "openartifactsai/open-artifacts-orca": {
       "state": "rejected",
-      "ref": "v0.22.0",
+      "ref": "v0.23.0",
       "reasons": [
         {
           "category": "identity-hold",
-          "detail": "moved from JimLiu/open-artifact-orca (jimliu.open-artifact) to openartifactsai/open-artifacts-orca (openartifactsai.open-artifact); new versions paused until a maintainer confirms the move in identity-moves.json"
+          "detail": "moved from JimLiu/open-artifact-orca (jimliu.open-artifact) to openartifactsai/open-artifacts-orca (openartifactsai.open-artifacts); new versions paused until a maintainer confirms the move in identity-moves.json"
         }
       ]
     },
@@ -5773,7 +5773,7 @@
     },
     "slg1119/orca-database-plugin": {
       "state": "rejected",
-      "ref": "v1.5.3",
+      "ref": "v1.5.4",
       "reasons": [
         {
           "category": "under-review",
