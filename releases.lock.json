@@ -6335,6 +6335,12 @@
     "repoId": 1484184293,
     "firstSeen": "2026-12-05T02:21:33.957Z"
   },
+  "lilykos.fishbone-themes@0.1.2": {
+    "commit": "d38d90f513c2060edacd0de639dcd14893c5f177",
+    "contentHash": "bde600fdf899cae395d1f88f62fb667e42985d39faa94036981df188dc822fb5",
+    "repoId": 1484184293,
+    "firstSeen": "2026-12-05T23:42:27.024Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",

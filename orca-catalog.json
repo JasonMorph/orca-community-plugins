@@ -14180,8 +14180,8 @@
       "ownerId": 352180109,
       "source": {
         "kind": "git",
-        "url": "https://github.com/CedarLoom/orca-cswap.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/cedarloom/orca-cswap/0.2.1"
       },
       "description": "Shows the active Claude account and its 5-hour, weekly and per-model usage from claude-swap (cswap).",
       "categories": [
@@ -56257,8 +56257,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lilykos/fishbone-themes/0.1.0"
+        "url": "https://github.com/Lilykos/fishbone-themes.git",
+        "ref": "v0.1.2"
       },
       "description": "The lightest dark, the darkest light. Six mid-tone themes for Orca, with matching terminal colours: Harbor Fog, Tidewater and Oyster are light themes dimmed down; Shoal, Steelhead and Bluefin are dark themes lifted up. More: https://github.com/Lilykos/fishbone-themes",
       "categories": [
@@ -56266,6 +56266,127 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "d38d90f513c2060edacd0de639dcd14893c5f177",
+          "contentHash": "bde600fdf899cae395d1f88f62fb667e42985d39faa94036981df188dc822fb5",
+          "execution": "data",
+          "minimumOrca": "1.4.274",
+          "name": "fishbone Themes",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "fishbone Harbor Fog"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Tidewater"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Oyster"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Shoal"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Steelhead"
+            },
+            {
+              "kind": "themes",
+              "name": "fishbone Bluefin"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Harbor Fog"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Tidewater"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Oyster"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Shoal"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Steelhead"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "fishbone Bluefin"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/lilykos.fishbone-themes/69b7691a0b173a9f.png",
+              "alt": "fishbone Themes, 'The lightest dark, the darkest light': mockups of Orca in Harbor Fog and Shoal over a blue wave.",
+              "sha256": "69b7691a0b173a9fe7a71a6ef81a8befd24cadd4689c80a5deca7c0dc7a5dc89",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/lilykos.fishbone-themes/9ff97ba47154a4f3.png",
+              "alt": "fishbone Themes icon",
+              "sha256": "9ff97ba47154a4f379609808e0287b88f7200dc0032425ac41ef04c68ec880b0",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/lilykos.fishbone-themes/9ad1355b41626308.png",
+                "alt": "fishbone Harbor Fog, a light theme in cool blue-grey, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "9ad1355b4162630834e6415ed66a6f6e7b821bf77f3f077e9be7ee7f616e7592",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/f7d41f5eef5c55b8.png",
+                "alt": "fishbone Tidewater, a light theme in teal-grey, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "f7d41f5eef5c55b8f968738b6663e19ddbab0f8ad1b0620d51698b039b402add",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/78019659828f04ca.png",
+                "alt": "fishbone Oyster, a light theme in neutral cool grey, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "78019659828f04caaee86178f34911cd39e8c5b1bf5c9b21f1ebb37d8e5287df",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/0e4cb97bff741005.png",
+                "alt": "fishbone Shoal, a dark theme in slate blue, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "0e4cb97bff7410059a0ad445c8d45a379f8b61eafd9df1cd81f00d88da8a37a5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/c885f3303c798d30.png",
+                "alt": "fishbone Steelhead, a dark theme in graphite, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "c885f3303c798d307d4faa342dee4f1de10a3ae8e1749eb55bc8e276d4d0bbbd",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/lilykos.fishbone-themes/6462af7f77d433dd.png",
+                "alt": "fishbone Bluefin, a dark theme in denim navy, on a mockup of Orca with an editor, file explorer and terminal.",
+                "sha256": "6462af7f77d433ddca26164f3f26d8f83a765778865ef07be8f06c82f1d0d751",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lilykos/fishbone-themes",
+          "updatedAt": "2026-12-06T00:27:25+01:00"
+        },
         {
           "version": "0.1.0",
           "commit": "ac7be653a11e70a808f9fa941893082296217a24",
@@ -77600,8 +77721,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v1.2.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/1.2.4"
       },
       "description": "A task board, todo list and kanban for you and your AI agents: scheduled Orca bots collect tasks from chat, email and trackers into one board. Hand any task to a bot or to Claude Code or Codex in a worktree, and let Triage with AI merge duplicates and plan the days.",
       "categories": [

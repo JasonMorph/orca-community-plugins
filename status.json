@@ -1031,7 +1031,7 @@
     },
     "cedarloom/orca-cswap": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/cedarloom/orca-cswap/0.2.1",
       "plugins": [
         "cedarloom.cswap"
       ]
@@ -3816,7 +3816,7 @@
     },
     "lilykos/fishbone-themes": {
       "state": "listed",
-      "ref": "refs/tags/lilykos/fishbone-themes/0.1.0",
+      "ref": "v0.1.2",
       "plugins": [
         "lilykos.fishbone-themes"
       ]
@@ -5284,7 +5284,7 @@
     },
     "rickyking/orca-tasks": {
       "state": "listed",
-      "ref": "v1.2.4",
+      "ref": "refs/tags/rickyking/orca-tasks/1.2.4",
       "plugins": [
         "rickyking.agent-tasks"
       ]
