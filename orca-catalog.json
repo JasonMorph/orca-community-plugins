@@ -4801,15 +4801,71 @@
       "ownerId": 16024029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/allgorithm/worktree-skills/0.1.1"
+        "url": "https://github.com/allgorithm/worktree-skills.git",
+        "ref": "v0.1.2"
       },
-      "description": "Shows each worktree's skills, disk usage, and running agents. Unload renames SKILL.md to SKILL.md.unloaded and deletes nothing.",
+      "description": "Shows each worktree's skills, disk use, and running agents. Icons unload a skill, copy its name, or copy a home skill into the active worktree. Nothing is deleted.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "333e64ed6829489866ed279ed39dbe01a84bff09",
+          "contentHash": "09379dd55515aa9855a71281505ef44b50b0e3fc9ba9f6728c4fa445bab3b791",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Worktree Skills",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Skills"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "workspace:write"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/allgorithm.worktree-skills/ab2938ffd206f953.jpg",
+              "alt": "Worktree Skills dashboard with metrics, the active worktree, and the SKILL.md to SKILL.md.unloaded toggle, connected to Claude, Cursor, Gemini, and Codex.",
+              "sha256": "ab2938ffd206f95332f0fda5a9544207b25521676715f5bfc14e2fc3f8533104",
+              "width": 1376,
+              "height": 768
+            },
+            "screenshots": [
+              {
+                "path": "assets/allgorithm.worktree-skills/4b631c57db56b47e.jpg",
+                "alt": "Scattered skill folders with warnings on the left; an overview with share bars, the active skill, and a toggle that deletes nothing on the right.",
+                "sha256": "4b631c57db56b47efbb2b3b1f2d4b0e0f4ce7684c327c97aa9359025d2cb52af",
+                "width": 1433,
+                "height": 800
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/allgorithm/worktree-skills",
+          "updatedAt": "2026-12-05T19:36:16+01:00"
+        },
         {
           "version": "0.1.1",
           "commit": "8c70b150cf600b58b1fd86066e63fb315161287c",
@@ -8821,6 +8877,85 @@
           "license": "MIT",
           "repository": "https://github.com/AZenking/pstack",
           "updatedAt": "2026-12-03T15:28:43+08:00"
+        }
+      ]
+    },
+    {
+      "id": "azmandios.gradianto",
+      "ownerId": 23055853,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Azmandios/orca-gradianto.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Port of Gradianto, the JetBrains theme contest winner: Nature Green, Dark Fuchsia, Deep Ocean and Midnight Blue, with colours taken from the original JetBrains scheme rather than picked by eye. App themes with matching terminal palettes and syntax colours.",
+      "categories": [
+        "themes",
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "d2d9d8b5a8c52cd237a31c3ce8df1dd5cb9fd283",
+          "contentHash": "ec40d0641624d488c44442fef1605d2d0b7f80eaf41e2efec16e133e3ab62537",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Gradianto",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Gradianto Nature Green"
+            },
+            {
+              "kind": "themes",
+              "name": "Gradianto Dark Fuchsia"
+            },
+            {
+              "kind": "themes",
+              "name": "Gradianto Deep Ocean"
+            },
+            {
+              "kind": "themes",
+              "name": "Gradianto Midnight Blue"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Gradianto Nature Green"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Gradianto Dark Fuchsia"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Gradianto Deep Ocean"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Gradianto Midnight Blue"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/azmandios.gradianto/40a3ceac89187854.png",
+              "alt": "Four Gradianto variants side by side: green, magenta, blue and violet themes, each with a code snippet, chat bubble and terminal palette.",
+              "sha256": "40a3ceac89187854ded76572cf1b5f116812ea70e1599e82b162ef7a3fe1201e",
+              "width": 1600,
+              "height": 860
+            },
+            "screenshots": [
+              {
+                "path": "assets/azmandios.gradianto/40a3ceac89187854.png",
+                "alt": "The four Gradianto variants with their editor colours, syntax highlighting and ANSI palettes.",
+                "sha256": "40a3ceac89187854ded76572cf1b5f116812ea70e1599e82b162ef7a3fe1201e",
+                "width": 1600,
+                "height": 860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Azmandios/orca-gradianto",
+          "updatedAt": "2026-12-05T21:19:30+03:00"
         }
       ]
     },
@@ -44842,8 +44977,8 @@
       "ownerId": 76615103,
       "source": {
         "kind": "git",
-        "url": "https://github.com/io-oi-ai/inplain-orca.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/io-oi-ai/inplain-orca/0.1.1"
       },
       "description": "Create decks, documents, and dashboards with the agents in Orca, then open and share them from an Inplain sidebar.",
       "categories": [
@@ -77284,8 +77419,8 @@
       "ownerId": 2820809,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rickyking/orca-tasks.git",
-        "ref": "v1.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rickyking/orca-tasks/1.2.0"
       },
       "description": "Scheduled bots collect tasks from your other apps into one board in Orca. From it, hand any task to a bot or start it in its project with a coding agent.",
       "categories": [

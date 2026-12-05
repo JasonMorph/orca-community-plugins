@@ -665,6 +665,12 @@
     "repoId": 1478610835,
     "firstSeen": "2026-12-01T14:22:18.180Z"
   },
+  "allgorithm.worktree-skills@0.1.2": {
+    "commit": "333e64ed6829489866ed279ed39dbe01a84bff09",
+    "contentHash": "09379dd55515aa9855a71281505ef44b50b0e3fc9ba9f6728c4fa445bab3b791",
+    "repoId": 1478610835,
+    "firstSeen": "2026-12-05T18:42:53.411Z"
+  },
   "alterdianne.inspo-board@1.0.0": {
     "commit": "dffa7676c10842aa9c528b9cb8e503f79e14b382",
     "contentHash": "d1f659cb7e3ae589148cb7a3c760de7ce4f46496c67e7a9de271971be55d9f62",
@@ -1210,6 +1216,12 @@
     "contentHash": "064fb3faab7af0f5ddf469779a9b5e77e62787a9b36cf03f06b7397816807089",
     "repoId": 1481794442,
     "firstSeen": "2026-12-03T10:23:07.313Z"
+  },
+  "azmandios.gradianto@0.1.0": {
+    "commit": "d2d9d8b5a8c52cd237a31c3ce8df1dd5cb9fd283",
+    "contentHash": "ec40d0641624d488c44442fef1605d2d0b7f80eaf41e2efec16e133e3ab62537",
+    "repoId": 1484980550,
+    "firstSeen": "2026-12-05T18:42:53.411Z"
   },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
