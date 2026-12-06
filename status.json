@@ -149,7 +149,7 @@
     },
     "adamthewilliam/orca-diff-breakdown": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.5.0",
       "plugins": [
         "adamthewilliam.diff-breakdown"
       ],
@@ -1592,7 +1592,7 @@
     },
     "devopsfortunato/orca-auto-compact": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.3.0",
       "plugins": [
         "devopsfortunato.auto-compact"
       ]
@@ -3098,7 +3098,16 @@
       "ref": "refs/tags/iosrxwy/chatstamp/1.8.1",
       "plugins": [
         "iosrxwy.chatstamp"
-      ]
+      ],
+      "update": {
+        "ref": "v1.8.2",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "code"
+          }
+        ]
+      }
     },
     "irozuku/backdrop": {
       "state": "listed",
@@ -4686,7 +4695,7 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.5.0",
+      "ref": "v0.5.1",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
       ]

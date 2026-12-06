@@ -8171,6 +8171,12 @@
     "repoId": 1477653813,
     "firstSeen": "2026-12-06T11:42:28.693Z"
   },
+  "ngoclinh93qt.bot-metrics@0.5.1": {
+    "commit": "19e3d0cda148c83f9b0ccef494f96ac2eb4e3c4b",
+    "contentHash": "4eeb83e3d9f3e51cef2948e337873bfa56cc48c6b91a2e68a965ae015f09e95e",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-06T12:42:22.722Z"
+  },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
     "contentHash": "9979fc762ca72da7f9cb48c049612334c6bd5ba675bab4095f8bb11e02e2552b",
