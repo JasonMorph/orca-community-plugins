@@ -678,8 +678,8 @@
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/0xskars/agent-report-umlando.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/0xskars/agent-report-umlando/0.1.1"
       },
       "description": "Agent report and work log for your coding agents: what each session changed, in which project, branch and hour, with a calendar, timeline, filters and summaries.",
       "categories": [
@@ -4515,6 +4515,218 @@
           "license": "MIT",
           "repository": "https://github.com/ainlee/Orca_zh-Hant",
           "updatedAt": "2026-12-01T11:30:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "aiurartanis.texzi-origami-orca",
+      "ownerId": 98091664,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/AiurArtanis/texzi-origami-orca.git",
+        "ref": "v1.1.0"
+      },
+      "description": "把 Texzi「折纸玻璃」设计 DNA 带进 Orca：「Texzi 外观」面板一键切换 5 套配色 × 浅/深（界面、编辑器、终端同步），不透明纸面、132° 外框洗色取样、z-ribbon 活动标签、文件类型徽章与无斜体 CJK 语法色。",
+      "categories": [
+        "panels",
+        "commands",
+        "themes",
+        "terminal-themes",
+        "icons"
+      ],
+      "releases": [
+        {
+          "version": "1.1.0",
+          "commit": "60a537dbe9378b29a27d4aa1d00bdc2e8fb11a31",
+          "contentHash": "50693c7657971fb025045d77b1f7b30b39299b7aaf3e0ab4c14b19fcb453e4ae",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Texzi Origami Glass",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Texzi 外观"
+            },
+            {
+              "kind": "commands",
+              "name": "Texzi：切换浅色 / 深色"
+            },
+            {
+              "kind": "commands",
+              "name": "Texzi 配色：柔光缎带"
+            },
+            {
+              "kind": "commands",
+              "name": "Texzi 配色：靛蓝夜海"
+            },
+            {
+              "kind": "commands",
+              "name": "Texzi 配色：秋日暖照"
+            },
+            {
+              "kind": "commands",
+              "name": "Texzi 配色：酒红琥珀"
+            },
+            {
+              "kind": "commands",
+              "name": "Texzi 配色：素白微岚"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 柔光缎带 · 浅色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 柔光缎带 · 深色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 靛蓝夜海 · 浅色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 靛蓝夜海 · 深色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 秋日暖照 · 浅色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 秋日暖照 · 深色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 酒红琥珀 · 浅色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 酒红琥珀 · 深色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 素白微岚 · 浅色"
+            },
+            {
+              "kind": "themes",
+              "name": "Texzi 素白微岚 · 深色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 柔光缎带 · 浅色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 柔光缎带 · 深色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 靛蓝夜海 · 浅色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 靛蓝夜海 · 深色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 秋日暖照 · 浅色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 秋日暖照 · 深色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 酒红琥珀 · 浅色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 酒红琥珀 · 深色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 素白微岚 · 浅色"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Texzi 素白微岚 · 深色"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Texzi 文件徽章 · 浅色"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Texzi 文件徽章 · 深色"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Texzi 笔记（带笔记属性）",
+              "detail": ".md"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Texzi DNA 交接卡（6 行）",
+              "detail": ".md"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "柔光缎带 · 浅色"
+            }
+          ],
+          "capabilities": [
+            "appearance:write",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/aiurartanis.texzi-origami-orca/644a8f9d112626fb.png",
+              "alt": "Texzi Origami Glass light and dark Orca themes with syntax highlighting, diff gutters, terminal palette, and five palette cards",
+              "sha256": "644a8f9d112626fb11645dbe8efcced91ce713b4faa03977f98223264240c9d7",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/aiurartanis.texzi-origami-orca/6067b88cf0c38d94.png",
+              "alt": "Texzi Origami Glass icon",
+              "sha256": "6067b88cf0c38d941eb7c0764e85bd74f22f6e5f9a96bd2051228c0da25cbcb6",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/aiurartanis.texzi-origami-orca/40ba3efaedf0fcd5.png",
+                "alt": "Texzi Appearance sidebar panel in Soft Ribbon Light, Indigo Sea Dark, and Burgundy Amber Dark showing dual-key mode and palette switches",
+                "sha256": "40ba3efaedf0fcd58254473d050421899ccba3cf5fbe1dc69f8e74b0c56575b5",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/aiurartanis.texzi-origami-orca/4b3c1e64ab2402ac.png",
+                "alt": "All five Texzi Origami Glass light themes showing code editor, diff lines and gutters, git decorations, and ANSI 16 terminal colors",
+                "sha256": "4b3c1e64ab2402acf3454c5d37fb4f4f15fd5f7566a3f0295c9a62ca98ee79ef",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/aiurartanis.texzi-origami-orca/1775829f60193eb1.png",
+                "alt": "All five Texzi Origami Glass dark themes showing code editor, diff lines and gutters, git decorations, and ANSI 16 terminal colors",
+                "sha256": "1775829f60193eb19c386d7ab78bb863b49c9526ef62fbc0d5dfd5b598c4fa4a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/aiurartanis.texzi-origami-orca/030ab3918c2c802e.png",
+                "alt": "Texzi File Chips light and dark icon sets with z-ribbon Markdown badges alongside the P0 to P3 Origami Glass material hierarchy",
+                "sha256": "030ab3918c2c802e45f34734cba29c031f54c7673daae04de6657522c9eceb3d",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/AiurArtanis/texzi-origami-orca",
+          "updatedAt": "2026-12-06T23:25:31+08:00"
         }
       ]
     },

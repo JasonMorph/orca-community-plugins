@@ -10,7 +10,7 @@
     },
     "0xskars/agent-report-umlando": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/0xskars/agent-report-umlando/0.1.1",
       "plugins": [
         "0xskars.umlando"
       ]
@@ -239,6 +239,13 @@
       ],
       "notes": [
         "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2461 protected strings are ignored; Orca always shows its own text for security dialogs"
+      ]
+    },
+    "aiurartanis/texzi-origami-orca": {
+      "state": "listed",
+      "ref": "v1.1.0",
+      "plugins": [
+        "aiurartanis.texzi-origami-orca"
       ]
     },
     "akitokunnn/crew-board": {

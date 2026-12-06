@@ -563,6 +563,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-05T02:42:36.160Z"
   },
+  "aiurartanis.texzi-origami-orca@1.1.0": {
+    "commit": "60a537dbe9378b29a27d4aa1d00bdc2e8fb11a31",
+    "contentHash": "50693c7657971fb025045d77b1f7b30b39299b7aaf3e0ab4c14b19fcb453e4ae",
+    "repoId": 1485914768,
+    "firstSeen": "2026-12-06T15:43:00.762Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",

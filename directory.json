@@ -338,12 +338,17 @@
     },
     {
       "id": "ahang008.review-board",
-      "stars": 21,
+      "stars": 22,
       "stats": null
     },
     {
       "id": "ainlee.zh-hant-full-patch",
       "stars": 1,
+      "stats": null
+    },
+    {
+      "id": "aiurartanis.texzi-origami-orca",
+      "stars": 0,
       "stats": null
     },
     {
@@ -428,7 +433,7 @@
     },
     {
       "id": "andreabuttarelli.feega-orca",
-      "stars": 0,
+      "stars": 1,
       "stats": null
     },
     {
