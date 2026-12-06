@@ -219,7 +219,7 @@
     },
     "ahang008/orca-review-board": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/ahang008/orca-review-board/0.1.0",
       "plugins": [
         "ahang008.review-board"
       ]
