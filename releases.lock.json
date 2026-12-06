@@ -1013,6 +1013,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-02T15:48:01.159Z"
   },
+  "aprilvkuo.bot-projects-board@0.5.0": {
+    "commit": "b1abb2da64c8bae7162accd0074ef9ebdd893a5a",
+    "contentHash": "2fe6e06d3d99fdad365dd385567cf5d9872c3be53c7ac4eb6d3beb29a834adfc",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-06T08:19:24.258Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -2866,6 +2872,12 @@
     "contentHash": "533c46188ddf13236817eb5d760f06b55565d4015301e5aeaf894bc0a491e206",
     "repoId": 1485409507,
     "firstSeen": "2026-12-06T05:15:38.073Z"
+  },
+  "dixitram.ticket-board@0.1.2": {
+    "commit": "90d0435fb7985964c1d689448d330c6b5367c2ab",
+    "contentHash": "e3c03057d8eb820ca2647dff87d98eb39ec8a9162008b6fad4ab7caa982c7219",
+    "repoId": 1485409507,
+    "firstSeen": "2026-12-06T08:19:24.258Z"
   },
   "dohaidang.living-ascii-themes@1.4.0": {
     "commit": "74b035f66f7f1f4559016caebf1b9874673d2af5",
@@ -12748,6 +12760,12 @@
     "contentHash": "5392a5f18fe75f20de31f6f19d53b1ebc0f1d860866444b811f8e8f4534169ba",
     "repoId": 1472951471,
     "firstSeen": "2026-12-02T07:02:00.596Z"
+  },
+  "zhucl1006.needs-you-inbox@0.1.1": {
+    "commit": "d64a70b02c45ba73c6cbe2dcf303b1536ba73e1c",
+    "contentHash": "70cc90579ba9cc8e94bc28c113d2f4b59e304b56cf33dccd8926eb5c9dab0719",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-06T08:19:24.258Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

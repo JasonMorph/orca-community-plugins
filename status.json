@@ -582,7 +582,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.2",
+      "ref": "v0.5.0",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -1639,7 +1639,7 @@
     },
     "dixitram/orca-ticket-board": {
       "state": "listed",
-      "ref": "refs/tags/dixitram/orca-ticket-board/0.1.1",
+      "ref": "v0.1.2",
       "plugins": [
         "dixitram.ticket-board"
       ]
@@ -1757,7 +1757,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.11",
+        "ref": "v0.5.12",
         "reasons": [
           {
             "category": "under-review",
@@ -6077,7 +6077,7 @@
     },
     "ssitgiminblue/orca-hwp-viewer": {
       "state": "rejected",
-      "ref": "v0.1.1",
+      "ref": "v0.2.0",
       "reasons": [
         {
           "category": "binary-files",
@@ -7207,6 +7207,13 @@
       "ref": "refs/tags/zhanxiaogao/orca-ai-usage/0.1.6",
       "plugins": [
         "zhanxiaogao.ai-usage"
+      ]
+    },
+    "zhucl1006/orca-needs-you-inbox": {
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "zhucl1006.needs-you-inbox"
       ]
     },
     "zifengjiang/orca-workspace-namer": {

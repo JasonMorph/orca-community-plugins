@@ -7571,15 +7571,49 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.4.2"
+        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
+        "ref": "v0.5.0"
       },
-      "description": "Right-sidebar dashboard that follows the active Orca bot, discovers and takes over both Orca-managed and external (agy/claude/codex) sessions, and supports auto/manual session classification, group-by views, and structured JSON analysis export.",
+      "description": "Right-sidebar Bot DAG Command Deck (机器人任务拓扑工坊) & Bot Projects Board: visualizes live Orca Items & Workers as animated SVG cyber-robots with auto-parsed dependency DAGs, Ready/Blocked filtering, and one-click toggle to full Bot Projects & Sessions Board.",
       "categories": [
         "panels",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "b1abb2da64c8bae7162accd0074ef9ebdd893a5a",
+          "contentHash": "2fe6e06d3d99fdad365dd385567cf5d9872c3be53c7ac4eb6d3beb29a834adfc",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Bot Projects Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot 项目看板"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/aprilvkuo/bot-projects-board",
+          "updatedAt": "2026-12-06T15:56:10+08:00"
+        },
         {
           "version": "0.4.2",
           "commit": "a37a4db19b5d356b55b4bfba5d65a5cbd4e05bf2",
@@ -7715,40 +7749,6 @@
           "license": "MIT",
           "repository": "https://github.com/aprilvkuo/bot-projects-board",
           "updatedAt": "2026-12-02T20:30:13+08:00"
-        },
-        {
-          "version": "0.2.0",
-          "commit": "ac8c3bd5834f1b411cae30b3c02656dcc8d28c3f",
-          "contentHash": "025289bc76bbbee41efcf28356e0b0a061ea5ee7da0ec520364026614dc6fa74",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.248",
-          "name": "Bot Projects Board",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Bot 项目看板"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.created"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.removed"
-            },
-            {
-              "kind": "events",
-              "name": "workspace.changed"
-            }
-          ],
-          "capabilities": [
-            "workspace:read",
-            "workspace:write",
-            "settings:own"
-          ],
-          "license": "MIT",
-          "repository": "https://github.com/aprilvkuo/bot-projects-board",
-          "updatedAt": "2026-12-02T19:35:14+08:00"
         }
       ]
     },
@@ -23749,8 +23749,8 @@
       "ownerId": 72870029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/dixitram/orca-ticket-board/0.1.1"
+        "url": "https://github.com/DixitRam/orca-ticket-board.git",
+        "ref": "v0.1.2"
       },
       "description": "A kanban ticket board in Orca. Move a ticket to In Progress and its agent starts in a fresh worktree; the agent reports back on the ticket (comments, checklist, questions) and moves it to Review when done.",
       "categories": [
@@ -23759,6 +23759,101 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "90d0435fb7985964c1d689448d330c6b5367c2ab",
+          "contentHash": "e3c03057d8eb820ca2647dff87d98eb39ec8a9162008b6fad4ab7caa982c7219",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Ticket Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Tickets"
+            },
+            {
+              "kind": "commands",
+              "name": "Ticket Board: Open board"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Ticket Board",
+              "detail": ".board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Tickets"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "tickets",
+              "detail": "http://127.0.0.1:47821/mcp"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "board"
+          ],
+          "editorFileTypes": [
+            "board"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dixitram.ticket-board/e07de40c5e475a94.png",
+              "alt": "A kanban board in Orca with Backlog, Todo, In Progress, Review and Done columns; one ticket in progress needs an answer",
+              "sha256": "e07de40c5e475a94e15b66025a30a820a0065fb7b1c6df4cac3618cbd11bbfd1",
+              "width": 1500,
+              "height": 844
+            },
+            "icon": {
+              "path": "assets/dixitram.ticket-board/b53c48c7a1508ecb.png",
+              "alt": "Ticket Board icon",
+              "sha256": "b53c48c7a1508ecb599bf7829442ad3be1c5aba75ad43d9ad519821375844bb1",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/dixitram.ticket-board/e07de40c5e475a94.png",
+                "alt": "The ticket board inside Orca, with agent tickets in In Progress and Review",
+                "sha256": "e07de40c5e475a94e15b66025a30a820a0065fb7b1c6df4cac3618cbd11bbfd1",
+                "width": 1500,
+                "height": 844
+              },
+              {
+                "path": "assets/dixitram.ticket-board/c69d10ca203c77ad.png",
+                "alt": "A ticket's thread: the agent's plan checklist, a question with two choices, the person's answer and the agent's summary",
+                "sha256": "c69d10ca203c77adb02aa737ecfb361fcc327e9e51a2794e3ed491251980c051",
+                "width": 1500,
+                "height": 844
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DixitRam/orca-ticket-board",
+          "updatedAt": "2026-12-06T13:18:05+05:30"
+        },
         {
           "version": "0.1.1",
           "commit": "a03b908ef0994719f3fa470775c9220e1e6c2c61",
@@ -108174,6 +108269,95 @@
           "license": "MIT",
           "repository": "https://github.com/Zhanxiaogao/orca-ai-usage",
           "updatedAt": "2026-11-26T18:13:30+08:00"
+        }
+      ]
+    },
+    {
+      "id": "zhucl1006.needs-you-inbox",
+      "ownerId": 20626268,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/zhucl1006/orca-needs-you-inbox.git",
+        "ref": "v0.1.1"
+      },
+      "description": "统一聚合所有 Orca Bot 待你审批/决策事项，支持底部状态栏计数、桌面通知与侧边栏一键批复。",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "d64a70b02c45ba73c6cbe2dcf303b1536ba73e1c",
+          "contentHash": "70cc90579ba9cc8e94bc28c113d2f4b59e304b56cf33dccd8926eb5c9dab0719",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Needs You Inbox",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Needs You Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Needs You Inbox"
+            },
+            {
+              "kind": "commands",
+              "name": "Refresh Needs You Inbox"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Needs You: 0"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/zhucl1006.needs-you-inbox/74de5ff4069ef86c.png",
+              "alt": "Needs You Inbox 插件封面：跨 Bot 待审批与决策事项统一收件箱，展示桌面通知、状态栏计数与一键批复面板",
+              "sha256": "74de5ff4069ef86c693ce67241a328b09cdc8de332400e82ed8e2ea1d75f5653",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/zhucl1006.needs-you-inbox/b915e4eb4c3cbf74.png",
+              "alt": "Needs You Inbox icon",
+              "sha256": "b915e4eb4c3cbf7468ece1de9867a409262678d5a7527381d195a81b66ff72bc",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/zhucl1006.needs-you-inbox/c7cbf276d3082172.png",
+                "alt": "Orca 右侧栏 Needs You Inbox 面板聚合多个 Bot 的待确认卡片，底部状态栏同步显示 Needs You: 2",
+                "sha256": "c7cbf276d308217230643266b38606b18e3b660115b03fdaff1e64ff336c703b",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zhucl1006.needs-you-inbox/6c35f32f8dd37eba.png",
+                "alt": "Needs You Inbox 多选决策勾选、补充批复说明提交与去重桌面通知提醒",
+                "sha256": "6c35f32f8dd37eba64eb1fb27eb19a62621ac53ceabf8bd6a377f0695c0eb26c",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/zhucl1006.needs-you-inbox/f18727e3efbc3344.png",
+                "alt": "Needs You Inbox 清零空状态面板、免重启热更新设置项与底部状态栏 Needs You: 0 中性态",
+                "sha256": "f18727e3efbc3344664f7d1c284b02a9cb3a47d247841179c75801652e26751c",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/zhucl1006/orca-needs-you-inbox",
+          "updatedAt": "2026-12-06T16:09:09+08:00"
         }
       ]
     },
