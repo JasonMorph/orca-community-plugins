@@ -9,13 +9,10 @@
       ]
     },
     "0xskars/agent-report-umlando": {
-      "state": "rejected",
-      "ref": "v0.1.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "0xskars.umlando"
       ]
     },
     "0xskars/todo-kanso": {
@@ -5488,7 +5485,7 @@
     },
     "rsedano/spotify-cd": {
       "state": "listed",
-      "ref": "v2.3.0",
+      "ref": "refs/tags/rsedano/spotify-cd/2.3.0",
       "plugins": [
         "rsedano.spotify-cd"
       ]

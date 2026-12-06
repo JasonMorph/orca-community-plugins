@@ -674,6 +674,150 @@
       ]
     },
     {
+      "id": "0xskars.umlando",
+      "ownerId": 234813250,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/0xskars/agent-report-umlando.git",
+        "ref": "v0.1.1"
+      },
+      "description": "Agent report and work log for your coding agents: what each session changed, in which project, branch and hour, with a calendar, timeline, filters and summaries.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
+          "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Agent Report Umlando",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Umlando"
+            },
+            {
+              "kind": "commands",
+              "name": "Umlando: Toggle sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Umlando: Open the worklog"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Worklog",
+              "detail": ".worklog, Worklog"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open Worklog",
+              "detail": ".worklog"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Worklog"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "umlando",
+              "detail": "http://127.0.0.1:41917/mcp"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "agent:launch",
+            "history:read"
+          ],
+          "fileTypes": [
+            "worklog"
+          ],
+          "editorFileTypes": [
+            "worklog"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/0xskars.umlando/1166cc95d0be9d86.webp",
+              "alt": "Agent Report Umlando: see what your agents did, where, when and in which session, beside its sidebar timeline, an entry's details and the day clock",
+              "sha256": "1166cc95d0be9d8683ce91a97a1816168ab955e22310f497a271d4f5c0435f89",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/0xskars.umlando/d674f27c7d0be81e.png",
+              "alt": "Agent Report Umlando icon",
+              "sha256": "d674f27c7d0be81e51d7c978cb17ae7de9c953d3cb249aa21f68ea34e7cd57f9",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/0xskars.umlando/17e68c0944cb25e5.webp",
+                "alt": "Every session, accounted for: the sidebar timeline with the agents working now, and an entry's details naming its project, branch, agent and session",
+                "sha256": "17e68c0944cb25e5a1d3c904d68eaa2d1a83c8569d35986154394c94fd391b74",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.umlando/0fb82e569c2ff81f.webp",
+                "alt": "Every session, accounted for: the sidebar timeline with the agents working now, and an entry's details naming its project, branch, agent and session",
+                "sha256": "0fb82e569c2ff81f304f0d3bc8d751521d98fe73ef54902dc2a7d1023c8ddd6c",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.umlando/ab50e7c02dcdb025.webp",
+                "alt": "Filter by project and hour: the worklog's day clock filtered to acme/web from 13:00 to 17:00, the hours shaded and other projects faded",
+                "sha256": "ab50e7c02dcdb025cba4e5708c795f07d2f158ca031cbc55d7f677427a520e1a",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.umlando/a23ca54975f2a741.webp",
+                "alt": "Filter by project and hour: the worklog's day clock filtered to acme/web from 13:00 to 17:00, the hours shaded and other projects faded",
+                "sha256": "a23ca54975f2a7415a8b85ae570f3636cde4c9e7159064c98c76c708226f62d3",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.umlando/c0e85a9222f79e3c.webp",
+                "alt": "The whole week at a glance: the worklog's Week view with seven day columns, a week digest and counts by project",
+                "sha256": "c0e85a9222f79e3c8a186c3277483845106e3d2bc2bb634ba38e299472e36a6a",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.umlando/4ccba45b5bf5afa1.webp",
+                "alt": "The whole week at a glance: the worklog's Week view with seven day columns, a week digest and counts by project",
+                "sha256": "4ccba45b5bf5afa12d349e4631c38e63fcd809d82ab2c1a65ce2c7532d51dd9b",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/0xskars/agent-report-umlando",
+          "updatedAt": "2026-12-06T22:09:12+07:00"
+        }
+      ]
+    },
+    {
       "id": "111e111.droid-usage",
       "ownerId": 127002122,
       "source": {
@@ -82107,8 +82251,8 @@
       "ownerId": 1515530,
       "source": {
         "kind": "git",
-        "url": "https://github.com/rsedano/spotify-cd.git",
-        "ref": "v2.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/rsedano/spotify-cd/2.3.0"
       },
       "description": "Your Spotify music as a vinyl record on a turntable in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics, your recent artists as records, playback and volume controls and a device menu for Spotify Connect, Bluetooth and AirPlay. Ask any agent to play ",
       "categories": [
