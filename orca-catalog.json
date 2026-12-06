@@ -68273,8 +68273,8 @@
       "ownerId": 55199882,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
-        "ref": "v0.5.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.5.1"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call, a milestone board and one place for everything the bots made. Reads Claude Code and Codex transcripts on this machine; sends nothing",
       "categories": [

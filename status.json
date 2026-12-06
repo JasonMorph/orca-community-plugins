@@ -4695,7 +4695,7 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "v0.5.1",
+      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.5.1",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
       ]
