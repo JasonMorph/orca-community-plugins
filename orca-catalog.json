@@ -14961,8 +14961,8 @@
       "ownerId": 23193969,
       "source": {
         "kind": "git",
-        "url": "https://github.com/chengzi0103/orca-workbuddy-balance.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/chengzi0103/orca-workbuddy-balance/0.2.1"
       },
       "description": "在 macOS 的 Orca 状态栏显示 WorkBuddy 总剩余积分。通过 Orca 内已登录的官网标签页后台刷新。",
       "categories": [],
@@ -22735,16 +22735,91 @@
       "ownerId": 57877156,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.1.0"
+        "url": "https://github.com/devopsfortunato/orca-auto-compact.git",
+        "ref": "v0.2.1"
       },
-      "description": "Automatically compacts idle CLI agent terminal sessions when live context usage crosses a configurable threshold (default 200k) across all Orca harnesses.",
+      "description": "Automatically compacts idle CLI agent terminal sessions when live context usage crosses a configurable threshold (default 200k, or 150k once prompt cache TTL expires), protects model pricing cliffs, queues unfocused workspaces until focused, and configures native Claude and Codex auto-compaction on ",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "613965a8ff8590d4104ba008d68ebda479c386e9",
+          "contentHash": "0163817f0c814f29ef1b9f4397c40712f9e516ee3d7f6e49f0a2b25e697eadd2",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Auto Compact",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Auto Compact"
+            },
+            {
+              "kind": "commands",
+              "name": "Auto Compact: Toggle On/Off"
+            },
+            {
+              "kind": "commands",
+              "name": "Auto Compact: Check Sessions Now"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Auto-Compact 200k"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "history:read",
+            "workspace:read",
+            "terminal:send",
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/devopsfortunato.auto-compact/bc2f9df0b1e8cc89.png",
+              "alt": "Auto Compact plugin for Orca showing live context window monitoring and automatic compaction across CLI coding harnesses",
+              "sha256": "bc2f9df0b1e8cc893fc622044d274da642ef98130bc7dbfda08824e5ad2e444d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/devopsfortunato.auto-compact/9b8f775bc93865dc.png",
+              "alt": "Auto Compact icon",
+              "sha256": "9b8f775bc93865dc09064e72d656d9b1f8fb06af565e246d582659ac2997ba7c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/devopsfortunato.auto-compact/46c33e1c2754ce95.png",
+                "alt": "Auto Compact live sidebar panel inside Orca showing rule controls and running CLI session context sizes",
+                "sha256": "46c33e1c2754ce959015be4a7819d3f4b3146c1f1ea25254ef4a69d25030a404",
+                "width": 1436,
+                "height": 1978
+              }
+            ]
+          },
+          "updatedAt": "2026-12-06T10:22:22+01:00",
+          "license": "MIT",
+          "repository": "https://github.com/devopsfortunato/orca-auto-compact"
+        },
         {
           "version": "0.1.0",
           "commit": "91e5fc9a12a0f004f14bb7715f3b1155a276771b",
@@ -45691,6 +45766,97 @@
       ]
     },
     {
+      "id": "isquyet.quota-forecast",
+      "ownerId": 223657322,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/IsQuyet/orca-quota-forecast.git",
+        "ref": "v0.2.0"
+      },
+      "description": "Codex, Claude, and Antigravity quota monitoring, capacity recovery forecast, and Direct CPA management for Orca.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "2fa764aa9b2e4b6d46cd9d41a0b74eb8f7dfec6d",
+          "contentHash": "448dfb90b128408d63cc01d03083b1bd073047c4516c571a8548c6fed0a34193",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.258",
+          "name": "Quota Forecast",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Quota Forecast"
+            },
+            {
+              "kind": "commands",
+              "name": "Quota Forecast: Open"
+            },
+            {
+              "kind": "commands",
+              "name": "Quota Forecast: Open Codex"
+            },
+            {
+              "kind": "commands",
+              "name": "Quota Forecast: Open Claude"
+            },
+            {
+              "kind": "commands",
+              "name": "Quota Forecast: Open Antigravity"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Codex —"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Claude —"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Antigravity —"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/isquyet.quota-forecast/408563199d43ba8a.png",
+              "alt": "Quota Forecast for Orca: Codex, Claude, and Antigravity capacity forecast curves, remaining quotas, and account controls.",
+              "sha256": "408563199d43ba8aa319bc6584dc18ee519c715bb2ad98b8976de26813f06a2d",
+              "width": 2400,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/isquyet.quota-forecast/5850895bca624f62.png",
+              "alt": "Quota Forecast icon",
+              "sha256": "5850895bca624f626c1250a0d881d5d5a1e22abde55a73fc763df97c70c755a5",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/isquyet.quota-forecast/27473ffff25dd99a.png",
+                "alt": "Forecast curves, Accounts overview, and Credential detail with Codex reset credit redemption (synthetic demo data).",
+                "sha256": "27473ffff25dd99a5863e112ff8b10a756fa8e618c17b9668f30eaf575d840c9",
+                "width": 1280,
+                "height": 920
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/IsQuyet/orca-quota-forecast",
+          "updatedAt": "2026-12-06T17:49:13+08:00"
+        }
+      ]
+    },
+    {
       "id": "ivanha-dev.openproject",
       "ownerId": 114482426,
       "source": {
@@ -55846,8 +56012,8 @@
       "ownerId": 42560742,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/li363920783/orca-tok-speed/0.3.0"
+        "url": "https://github.com/li363920783/orca-tok-speed.git",
+        "ref": "v0.4.0"
       },
       "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自 magpie 网关（可填多个地址，多机器汇总）：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway",
       "categories": [
@@ -55855,6 +56021,35 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "d2a963946288517d28cfb6eb50f38ef8cace59dd",
+          "contentHash": "b2562f0319f60b30c228f3bf90faafcccc3e8363b2f75f783f56b1b637346fb0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "模型速度 tok/s",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "模型速度 tok/s"
+            },
+            {
+              "kind": "commands",
+              "name": "模型速度：刷新用量并打开面板"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "tok/s"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "agent:read"
+          ],
+          "updatedAt": "2026-12-06T17:39:17+08:00",
+          "license": "MIT",
+          "repository": "https://github.com/li363920783/orca-tok-speed"
+        },
         {
           "version": "0.3.0",
           "commit": "4c3511a4202325c417690eee16e2e578f31ea946",
@@ -62537,6 +62732,124 @@
       ]
     },
     {
+      "id": "minyun-code.wei-orca-title",
+      "ownerId": 222644448,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/minyun-code/wei-orca-title.git",
+        "ref": "v0.1.0"
+      },
+      "description": "每轮对话后自动用最轻额度 CLI 维护 Orca 会话标题，支持自定义模型、手工锁定保护与用量统计。",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "47239fbe36d0bdf2ed1a128303017a96b809ec2a",
+          "contentHash": "30f52838a1ab1f584dec2a4f0fdd1284cd2afdf309f5e72e1101981fb890670a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Wei Orca Title",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "标题自动命名"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：暂停 / 恢复自动命名"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：预览当前会话标题"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：立即重命名当前会话"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：扫描并预览未规范旧会话"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：批量重命名未规范旧会话"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：锁定 / 解锁当前会话标题"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：手动重命名当前工作区显示名"
+            },
+            {
+              "kind": "commands",
+              "name": "Wei Orca Title：查看状态、当前模型与用量"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "status"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "settings:own",
+            "storage:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/minyun-code.wei-orca-title/df7389bc1ec90956.png",
+              "alt": "Wei Orca Title 插件封面：会话标题自动规范对比与右侧边栏自动路由面板",
+              "sha256": "df7389bc1ec90956e53246b0a0bf2444b2c5c598f527bd43c9dfb9a15bbeac1a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/minyun-code.wei-orca-title/7b72d33b9237d764.png",
+              "alt": "Wei Orca Title icon",
+              "sha256": "7b72d33b9237d764d27d43fb69b4cc74a8fa078841e64b11da6ed213fb2770c3",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/minyun-code.wei-orca-title/865cdb1368a64888.png",
+                "alt": "Wei Orca Title 控制面板深色外观三视图：自动路由与额度保护、手动选模与动态思考强度、快捷整理与近 30 天 Token 用量",
+                "sha256": "865cdb1368a648883d3f11481cb30cdd8ab0a21ded825ff7cf4315c3dc9e8cb0",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/minyun-code.wei-orca-title/7276479512aa3399.png",
+                "alt": "Wei Orca Title 控制面板浅色外观三视图：自动路由与额度保护、手动选模与动态思考强度、快捷整理与近 30 天 Token 用量",
+                "sha256": "7276479512aa3399edfaad38aea53dcad8785119a42b385855577a18bfb2b0c7",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/minyun-code/wei-orca-title",
+          "updatedAt": "2026-12-06T17:59:19+08:00"
+        }
+      ]
+    },
+    {
       "id": "miragon.bpmn-modeler",
       "ownerId": 58698887,
       "source": {
@@ -67644,14 +67957,80 @@
       "ownerId": 55199882,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.2.1"
+        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
+        "ref": "v0.3.0"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call. Reads Claude Code and Codex transcripts on this machine; sends nothing anywhere.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "e75a5085733651ddea918b8068ec61f7e8e3eeae",
+          "contentHash": "ec3a5b3b1e294f859cba9c562bfae5efdbcb16b4a94788ff25fa42f9a2bf6315",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Metrics",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Metrics"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ngoclinh93qt.bot-metrics/ba07d25710774532.jpg",
+              "alt": "Bot Metrics: a dark console showing 2.03B bot tokens in 7 days, 96% of them re-reading context, with a token timeline and a table of where the tokens went.",
+              "sha256": "ba07d25710774532e49125f70c55dd820eb4d054e4ff05e01db1695f83a44124",
+              "width": 1920,
+              "height": 1200
+            },
+            "screenshots": [
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/0601fea16197ad88.jpg",
+                "alt": "Usage view: tokens, calls, re-read share, start-up context and runs that found no work, with a timeline and top bots, models and runs.",
+                "sha256": "0601fea16197ad8867803aa4a73829860a0e8a7d61c585d0af092f2c1f5d254b",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/2b92d01b250cc56c.jpg",
+                "alt": "Optimize view: saving ideas ranked by tokens saved, each with how hard it is, the steps to take and the bots and stations that pay for it.",
+                "sha256": "2b92d01b250cc56c3041c35ca7a30df5cda8cddcf8f4186659bed18320060eac",
+                "width": 2400,
+                "height": 1980
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/71d6baa6c2e1af63.jpg",
+                "alt": "Canvas view: pipeline stages with their issues and PRs, the moves between them, bots at the stage they work in, and a timeline of every run.",
+                "sha256": "71d6baa6c2e1af634d2941d7a413072d624994d3c9786ecd2bc5c40bf17734b2",
+                "width": 2400,
+                "height": 1650
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/64a227c3ba867b27.jpg",
+                "alt": "Where tokens go: every category of context with the commands, files and lists inside it and how many times each was paid for.",
+                "sha256": "64a227c3ba867b275a689ba66b3e31772ad1c8936d754d51531df807de071e92",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/875f5a019c9facd9.jpg",
+                "alt": "Run replay: one run shown call by call, each bar the context that call re-read, coloured by what it held.",
+                "sha256": "875f5a019c9facd915000202997d8d0193fbd254d86b0a7f8d8e2689d795b1e4",
+                "width": 2400,
+                "height": 1860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ngoclinh93qt/orca-bot-metrics",
+          "updatedAt": "2026-12-06T17:03:09+07:00"
+        },
         {
           "version": "0.2.1",
           "commit": "c459098b5bf3644e57d7bc5a428ab1e5f7b5f10b",

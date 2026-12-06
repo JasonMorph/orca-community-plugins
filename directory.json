@@ -1012,7 +1012,7 @@
     },
     {
       "id": "devopsfortunato.auto-compact",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -1813,6 +1813,11 @@
       "stats": null
     },
     {
+      "id": "isquyet.quota-forecast",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "ivanha-dev.openproject",
       "stars": 2,
       "stats": null
@@ -2141,7 +2146,7 @@
     },
     {
       "id": "li363920783.tok-speed",
-      "stars": null,
+      "stars": 0,
       "stats": null
     },
     {
@@ -2378,6 +2383,11 @@
     },
     {
       "id": "mingi6292.emulator-panel",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "minyun-code.wei-orca-title",
       "stars": 0,
       "stats": null
     },

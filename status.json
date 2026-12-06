@@ -1124,7 +1124,7 @@
     },
     "chengzi0103/orca-workbuddy-balance": {
       "state": "listed",
-      "ref": "v0.2.1",
+      "ref": "refs/tags/chengzi0103/orca-workbuddy-balance/0.2.1",
       "plugins": [
         "chengzi0103.workbuddy-balance"
       ]
@@ -1585,19 +1585,10 @@
     },
     "devopsfortunato/orca-auto-compact": {
       "state": "listed",
-      "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.1.0",
+      "ref": "v0.2.1",
       "plugins": [
         "devopsfortunato.auto-compact"
-      ],
-      "update": {
-        "ref": "v0.2.1",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "diegohonorio/orca-painel": {
       "state": "listed",
@@ -1783,7 +1774,7 @@
         "duegin.ensemble"
       ],
       "update": {
-        "ref": "v0.5.12",
+        "ref": "v0.5.13",
         "reasons": [
           {
             "category": "under-review",
@@ -3125,6 +3116,13 @@
         "ishubhoshaha.apple-reminders"
       ]
     },
+    "isquyet/orca-quota-forecast": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "isquyet.quota-forecast"
+      ]
+    },
     "ivanha-dev/mcp-openproject": {
       "state": "listed",
       "ref": "refs/tags/ivanha-dev/mcp-openproject/0.1.4",
@@ -3773,19 +3771,10 @@
     },
     "li363920783/orca-tok-speed": {
       "state": "listed",
-      "ref": "refs/tags/li363920783/orca-tok-speed/0.3.0",
+      "ref": "v0.4.0",
       "plugins": [
         "li363920783.tok-speed"
-      ],
-      "update": {
-        "ref": "v0.4.0",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "update"
-          }
-        ]
-      }
+      ]
     },
     "lielinah/orca-pixel-office": {
       "state": "listed",
@@ -4415,6 +4404,13 @@
         }
       ]
     },
+    "minyun-code/wei-orca-title": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "minyun-code.wei-orca-title"
+      ]
+    },
     "miragon/orca-modelers": {
       "state": "listed",
       "ref": "refs/tags/miragon/orca-modelers/bpmn-modeler/0.8.1",
@@ -4692,7 +4688,7 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.2.1",
+      "ref": "v0.3.0",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
       ]
