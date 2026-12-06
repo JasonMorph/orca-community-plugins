@@ -12353,6 +12353,12 @@
     "repoId": 1475175914,
     "firstSeen": "2026-12-03T16:25:53.773Z"
   },
+  "x-taqu.japanese@0.2.6": {
+    "commit": "ae277a4a6a8141a49fce885c0609a1858d987614",
+    "contentHash": "b76c4330efe736490b1aa8492a304313dbac076906a282e030366b7583b98a72",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-06T06:23:48.007Z"
+  },
   "xclas721.xclas721-theme@0.3.1": {
     "commit": "ccacf6176840f7204ec3a25af54ab4906ff216d6",
     "contentHash": "15207468dad5d39c50bd1c61e2e9f4cca7ddc4e165d3d3db2b41c193842246ee",

@@ -811,7 +811,16 @@
       "ref": "v0.2.0",
       "plugins": [
         "blaylock1988.markdown-diff"
-      ]
+      ],
+      "update": {
+        "ref": "v0.3.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size"
+          }
+        ]
+      }
     },
     "bollekski/oxolotl": {
       "state": "rejected",
@@ -5051,6 +5060,16 @@
         "pinion05.todoist-viewer"
       ]
     },
+    "pippirium/orca-chat-tidy": {
+      "state": "rejected",
+      "ref": "v0.3.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "pippirium/orca-token-usage": {
       "state": "rejected",
       "ref": "v0.2.1",
@@ -7012,12 +7031,12 @@
     },
     "x-taqu/orca-japanese": {
       "state": "listed",
-      "ref": "refs/tags/x-taqu/orca-japanese/0.2.5",
+      "ref": "v0.2.6",
       "plugins": [
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 2229 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 2274 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/orca-java-plugin": {
