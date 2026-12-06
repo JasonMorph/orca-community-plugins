@@ -1168,7 +1168,8 @@
     {
       "id": "elonzh.fafa",
       "stars": null,
-      "stats": null
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "emamalet.git-log",

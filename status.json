@@ -582,7 +582,7 @@
     },
     "aprilvkuo/bot-projects-board": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/aprilvkuo/bot-projects-board/0.5.0",
       "plugins": [
         "aprilvkuo.bot-projects-board"
       ]
@@ -1639,7 +1639,7 @@
     },
     "dixitram/orca-ticket-board": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/dixitram/orca-ticket-board/0.1.2",
       "plugins": [
         "dixitram.ticket-board"
       ]
@@ -1882,19 +1882,11 @@
     },
     "elonzh/orca-fafa": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/elonzh/orca-fafa/0.1.0",
       "plugins": [
         "elonzh.fafa"
       ],
-      "update": {
-        "ref": "v0.1.0",
-        "reasons": [
-          {
-            "category": "version-locked",
-            "detail": "tag v0.1.0 moved: version 0.1.0 was first listed at commit b42036e11bfee2be3da68be196ff105113c9d644 and stays that release; publish a new version instead"
-          }
-        ]
-      }
+      "sourceUnavailable": true
     },
     "emamalet/orca-git-log-panel": {
       "state": "listed",
@@ -6509,7 +6501,7 @@
     },
     "tyrbok/http-deck": {
       "state": "rejected",
-      "ref": "v0.6.3",
+      "ref": "v0.6.4",
       "reasons": [
         {
           "category": "under-review",
@@ -7211,7 +7203,7 @@
     },
     "zhucl1006/orca-needs-you-inbox": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/zhucl1006/orca-needs-you-inbox/0.1.1",
       "plugins": [
         "zhucl1006.needs-you-inbox"
       ]

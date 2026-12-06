@@ -7571,8 +7571,8 @@
       "ownerId": 9441675,
       "source": {
         "kind": "git",
-        "url": "https://github.com/aprilvkuo/bot-projects-board.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/aprilvkuo/bot-projects-board/0.5.0"
       },
       "description": "Right-sidebar Bot DAG Command Deck (机器人任务拓扑工坊) & Bot Projects Board: visualizes live Orca Items & Workers as animated SVG cyber-robots with auto-parsed dependency DAGs, Ready/Blocked filtering, and one-click toggle to full Bot Projects & Sessions Board.",
       "categories": [
@@ -23749,8 +23749,8 @@
       "ownerId": 72870029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DixitRam/orca-ticket-board.git",
-        "ref": "v0.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dixitram/orca-ticket-board/0.1.2"
       },
       "description": "A kanban ticket board in Orca. Move a ticket to In Progress and its agent starts in a fresh worktree; the agent reports back on the ticket (comments, checklist, questions) and moves it to Review when done.",
       "categories": [
@@ -27639,8 +27639,8 @@
       "ownerId": 8749411,
       "source": {
         "kind": "git",
-        "url": "https://github.com/elonzh/orca-fafa.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/elonzh/orca-fafa/0.1.0"
       },
       "description": "Local-first Markdown publishing toolbox for WeChat Official Account drafts: preview, check, export, and push drafts directly from Orca.",
       "categories": [
@@ -27735,7 +27735,8 @@
           },
           "license": "MIT",
           "repository": "https://github.com/elonzh/orca-fafa",
-          "updatedAt": "2026-12-05T00:06:27+08:00"
+          "updatedAt": "2026-12-05T00:06:27+08:00",
+          "sourceUnavailable": true
         }
       ]
     },
@@ -108277,8 +108278,8 @@
       "ownerId": 20626268,
       "source": {
         "kind": "git",
-        "url": "https://github.com/zhucl1006/orca-needs-you-inbox.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/zhucl1006/orca-needs-you-inbox/0.1.1"
       },
       "description": "统一聚合所有 Orca Bot 待你审批/决策事项，支持底部状态栏计数、桌面通知与侧边栏一键批复。",
       "categories": [
