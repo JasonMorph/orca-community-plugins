@@ -108,8 +108,8 @@
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/0xskars/todo-kanso/0.2.2"
+        "url": "https://github.com/0xskars/todo-kanso.git",
+        "ref": "v0.3.0"
       },
       "description": "To-do list and kanban board for Orca, with projects, labels, priorities, markdown notes and tasks you can hand to your coding agents.",
       "categories": [
@@ -118,6 +118,125 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "65c0d1ef32da4a1c4c53fd3bc58fabf9f70b2238",
+          "contentHash": "ad5aacb17be2fb2022a75c9ec36df50fea3bdbeaf57a5fa4c2c6963dfa7edc2a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Todo Kanso",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Todo Kanso"
+            },
+            {
+              "kind": "commands",
+              "name": "Todo Kanso: Toggle sidebar"
+            },
+            {
+              "kind": "commands",
+              "name": "Todo Kanso: Reload to-dos from files"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "To-dos board",
+              "detail": ".todos, To-dos"
+            },
+            {
+              "kind": "newFiles",
+              "name": "Open To-dos board",
+              "detail": ".todos"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "To-dos"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "history:read",
+            "settings:own",
+            "terminal:send"
+          ],
+          "fileTypes": [
+            "todos"
+          ],
+          "editorFileTypes": [
+            "todos"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/0xskars.todo-kanso/76bfc7a1dfbf2a53.png",
+              "alt": "Todo Kanso: a quiet to-do list, board and notes for Orca, over its board",
+              "sha256": "76bfc7a1dfbf2a53e7c354d42f5bad13e27b05af692cb90167f194e48b5b997e",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/0xskars.todo-kanso/f510a7a4f7936605.png",
+              "alt": "Todo Kanso icon",
+              "sha256": "f510a7a4f793660550231bf30d7e05e770c3155bfe0457d99999bf35bd3a1d14",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/0xskars.todo-kanso/6641a485b9a929fa.png",
+                "alt": "The sidebar three ways: the list with notes, a to-do sent to a running agent, and projects with a markdown note",
+                "sha256": "6641a485b9a929fad39d0c54641f8f230ac59c5136eeb837aa39980a2bd56e0a",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/e4b68600fd1c388c.png",
+                "alt": "The sidebar three ways: the list with notes, a to-do sent to a running agent, and projects with a markdown note",
+                "sha256": "e4b68600fd1c388c11017f40c380ca054ad8ed836ab54e35f7cfeb928afa1c5f",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/1ebd8925e9339250.png",
+                "alt": "The board: five status columns of to-do cards with projects, priorities, labels, links, addresses and a running agent",
+                "sha256": "1ebd8925e93392509c0f5e734271673f3488d156b7fc60a754aa8c8ea29e3116",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/2ac2a3e778371b6a.png",
+                "alt": "The board: five status columns of to-do cards with projects, priorities, labels, links, addresses and a running agent",
+                "sha256": "2ac2a3e778371b6ac1570285d8a54d098bb65ce187ac61696fd02c05a14fa066",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/78f8f44c208fbca5.png",
+                "alt": "The sidebar: the Settings page, Manage projects with a project's menu open, and the focus menu with projects and repositories",
+                "sha256": "78f8f44c208fbca5ad900045b0ddad1f90bd4d2e1235cf1bb0d6693267a744d4",
+                "width": 2560,
+                "height": 1600
+              },
+              {
+                "path": "assets/0xskars.todo-kanso/8d187d1dfd5a66b3.png",
+                "alt": "The sidebar: the Settings page, Manage projects with a project's menu open, and the focus menu with projects and repositories",
+                "sha256": "8d187d1dfd5a66b3ee8e07c4f7b583af5218d2893991897808392a6d7486bb87",
+                "width": 2560,
+                "height": 1600
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/0xskars/todo-kanso",
+          "updatedAt": "2026-12-06T20:52:41+07:00"
+        },
         {
           "version": "0.2.2",
           "commit": "4bebb3f550885e0c512bd76bf310ad1c37c25581",
@@ -12400,8 +12519,8 @@
       "ownerId": 40207162,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/bzenky/yotei-orca/1.3.1"
+        "url": "https://github.com/bzenky/yotei-orca.git",
+        "ref": "v1.3.2"
       },
       "description": "Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.",
       "categories": [
@@ -12409,6 +12528,59 @@
         "terminal-themes"
       ],
       "releases": [
+        {
+          "version": "1.3.2",
+          "commit": "01b6a8c0b53d46fc1ec39c8b5d5fcf3ba9981601",
+          "contentHash": "267ad64ccb7cfcd5bf593c3d611cc93cb664e34b4e42d5bd8086cb687d49fbbc",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Yotei",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Yotei"
+            },
+            {
+              "kind": "themes",
+              "name": "Yotei Midnight"
+            },
+            {
+              "kind": "themes",
+              "name": "Yotei Dawn"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Yotei"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Yotei Midnight"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Yotei Dawn"
+            }
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/bzenky.yotei-theme/9d50f6607d859863.png",
+              "alt": "Yotei, Yotei Midnight and Yotei Dawn in an editor with a terminal",
+              "sha256": "9d50f6607d859863ea0f0ec9891e295c3bdd234a997171aecbb3bb7cb5562cef",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/bzenky.yotei-theme/ce327b8cf6040796.png",
+              "alt": "Yotei icon",
+              "sha256": "ce327b8cf60407966eb024c56345538204f1ac566de46ce265b8a715f9ed1420",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/bzenky/yotei-orca",
+          "updatedAt": "2026-12-06T11:07:16-03:00"
+        },
         {
           "version": "1.3.1",
           "commit": "884146b477690d33fb9c3a88932fed231bd9bc10",
@@ -26155,8 +26327,8 @@
       "ownerId": 81874051,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DueGin/orca-ensemble.git",
-        "ref": "v0.5.15"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/duegin/orca-ensemble/0.5.15"
       },
       "description": "Run a request with a team of agents: a lead that does intake, a shared task board, plan approval, messages and file claims (team mode), or splits the work across isolated members (delegation mode). Each role runs on its own agent CLI and model. Live data-flow dashboard, visual team editor, presets, ",
       "categories": [
@@ -34870,7 +35042,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/fireworkofsummer/smart-chat-namer.git",
-        "ref": "v1.0.0"
+        "ref": "v1.0.1"
       },
       "description": "AI-powered conversation naming for Orca native chats and terminal agents. Supports OpenAI, DeepSeek, OpenRouter, Gemini, Anthropic, Ollama, and local agent CLIs with automatic Windows/macOS proxy detection and ZH/EN UI.",
       "categories": [
@@ -34880,6 +35052,69 @@
         "keybindings"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "commit": "4391dcfb8f5f199546b568a06149454bf607448f",
+          "contentHash": "2707747cb005ec2f9363d85905ed551b9ef58c00a1d1d3f1eedf635978602f00",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Smart Chat Namer",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Smart Chat Namer"
+            },
+            {
+              "kind": "commands",
+              "name": "Smart Chat Namer: Rename Current Conversation"
+            },
+            {
+              "kind": "commands",
+              "name": "Smart Chat Namer: Rename All Unnamed Conversations"
+            },
+            {
+              "kind": "commands",
+              "name": "Smart Chat Namer: Toggle Auto-Naming"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+R",
+              "detail": "smartChatNamer.renameCurrent"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Namer"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "agent:read",
+            "storage:own",
+            "settings:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/fireworkofsummer.smart-chat-namer/1214e9f21f86db2b.png",
+              "alt": "Smart Chat Namer icon",
+              "sha256": "1214e9f21f86db2bbb0ede26f3489c5e91207280737176f132a3b458d9787726",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/fireworkofsummer/smart-chat-namer",
+          "updatedAt": "2026-12-06T16:49:13+03:00"
+        },
         {
           "version": "1.0.0",
           "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
@@ -98296,6 +98531,113 @@
           "license": "MIT",
           "repository": "https://github.com/truongthanhquan/orca-cloudflare-relay-plugin",
           "updatedAt": "2026-11-23T07:17:14+07:00"
+        }
+      ]
+    },
+    {
+      "id": "tsdsj.decision-gate",
+      "ownerId": 110711519,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Tsdsj/orca-decision-gate.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Structured human-in-the-loop decision cards for Orca coding agents via built-in MCP Server: review options, inspect linked docs, approve with keyboard shortcuts, and archive decisions.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "410255dfb1e0fd0932d8185e54c59d4579b19a1a",
+          "contentHash": "838e3c01157e133544360a8e4f009f41378f5c7eff4a2b953bb931f8c0c8002b",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Decision Gate",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Decision Gate"
+            },
+            {
+              "kind": "commands",
+              "name": "Decision Gate: Toggle Panel"
+            },
+            {
+              "kind": "commands",
+              "name": "Decision Gate: Show Agent Prompt Snippet"
+            },
+            {
+              "kind": "commands",
+              "name": "Decision Gate: Export Decisions to Workspace ADR"
+            },
+            {
+              "kind": "commands",
+              "name": "Decision Gate: Clear Archived Decisions"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Gate: 0"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "decision-gate",
+              "detail": "http://127.0.0.1:47831/mcp"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "notifications:show",
+            "workspace:read",
+            "workspace:write",
+            "agent:read"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/tsdsj.decision-gate/25f73c61097b50f6.png",
+              "alt": "Decision Gate for Orca showing built-in MCP setup and live multi-worktree agent decision cards",
+              "sha256": "25f73c61097b50f6ee790f5186779640d035a0483e590c6374b1b87f4597448d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/tsdsj.decision-gate/8ce361a17e78ca93.png",
+              "alt": "Decision Gate icon",
+              "sha256": "8ce361a17e78ca930510472932dda62940a628d4aa25057d3639e5bf9f647831",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/tsdsj.decision-gate/46acdaebc7fd7aa2.png",
+                "alt": "Decision Gate sidebar panel showing live waiting agent status, linked Markdown files, recommended and risk badges, pros and cons, and multi-worktree grouping",
+                "sha256": "46acdaebc7fd7aa259d8837f3c390b0975072b3e0b5f3831e2e630eff11b7db4",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/tsdsj.decision-gate/25f73c61097b50f6.png",
+                "alt": "Decision Gate empty-state rule snippet onboarding next to live pending decision cards",
+                "sha256": "25f73c61097b50f6ee790f5186779640d035a0483e590c6374b1b87f4597448d",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Tsdsj/orca-decision-gate",
+          "updatedAt": "2026-12-06T21:59:11+08:00"
         }
       ]
     },

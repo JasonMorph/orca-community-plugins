@@ -29,6 +29,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-04T09:43:08.564Z"
   },
+  "0xskars.todo-kanso@0.3.0": {
+    "commit": "65c0d1ef32da4a1c4c53fd3bc58fabf9f70b2238",
+    "contentHash": "ad5aacb17be2fb2022a75c9ec36df50fea3bdbeaf57a5fa4c2c6963dfa7edc2a",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-06T14:15:22.630Z"
+  },
   "111e111.droid-usage@1.1.0": {
     "commit": "45eda4ac668afdeb7cf302bb0435d565a3938087",
     "contentHash": "7a35f41024c56dce3c311c174a4b557e8e78fec614fd9b3e27b17c1c102133a3",
@@ -1540,6 +1546,12 @@
     "contentHash": "1bbbfeda2078e6a6b502f82ad6afcceb46944207e9eda123b018926198dd1ada",
     "repoId": 1467889412,
     "firstSeen": "2026-11-22T21:14:05.662Z"
+  },
+  "bzenky.yotei-theme@1.3.2": {
+    "commit": "01b6a8c0b53d46fc1ec39c8b5d5fcf3ba9981601",
+    "contentHash": "267ad64ccb7cfcd5bf593c3d611cc93cb664e34b4e42d5bd8086cb687d49fbbc",
+    "repoId": 1467889412,
+    "firstSeen": "2026-12-06T14:15:22.630Z"
   },
   "callumjmac.talkback@0.1.0": {
     "commit": "220822a037f421108b5b4a2672a0794ccd1ce069",
@@ -4042,6 +4054,12 @@
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
     "repoId": 1485806407,
     "firstSeen": "2026-12-06T13:42:39.500Z"
+  },
+  "fireworkofsummer.smart-chat-namer@1.0.1": {
+    "commit": "4391dcfb8f5f199546b568a06149454bf607448f",
+    "contentHash": "2707747cb005ec2f9363d85905ed551b9ef58c00a1d1d3f1eedf635978602f00",
+    "repoId": 1485806407,
+    "firstSeen": "2026-12-06T14:15:22.630Z"
   },
   "fladioarmandika.project-prs@0.2.0": {
     "commit": "3a0ca9c726b9c79cb09d9b1261f612c4ff2a21a1",
@@ -11590,6 +11608,12 @@
     "contentHash": "35daeece3508aba041a3f1183c618afc17445d0fc48add8a6a7f30f36f1392bd",
     "repoId": 1467387124,
     "firstSeen": "2026-11-23T06:34:23.126Z"
+  },
+  "tsdsj.decision-gate@0.1.0": {
+    "commit": "410255dfb1e0fd0932d8185e54c59d4579b19a1a",
+    "contentHash": "838e3c01157e133544360a8e4f009f41378f5c7eff4a2b953bb931f8c0c8002b",
+    "repoId": 1485829658,
+    "firstSeen": "2026-12-06T14:15:22.630Z"
   },
   "tterumiimurett.audio-preview@0.3.0": {
     "commit": "860e816dbdd870c5c42df99f288ce86be4dbcc30",

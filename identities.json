@@ -3998,6 +3998,12 @@
     "repository": "truongthanhquan/orca-cloudflare-relay-plugin",
     "firstSeen": "2026-11-23T00:40:09.202Z"
   },
+  "tsdsj.decision-gate": {
+    "repoId": 1485829658,
+    "ownerId": 110711519,
+    "repository": "Tsdsj/orca-decision-gate",
+    "firstSeen": "2026-12-06T14:15:22.630Z"
+  },
   "tterumiimurett.audio-preview": {
     "repoId": 1465363478,
     "ownerId": 77393436,

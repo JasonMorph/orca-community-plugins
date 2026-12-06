@@ -333,7 +333,7 @@
     },
     {
       "id": "ahang008.review-board",
-      "stars": 13,
+      "stars": 14,
       "stats": null
     },
     {
@@ -3437,6 +3437,11 @@
     {
       "id": "truongthanhquan.cloudflare-relay",
       "stars": 2,
+      "stats": null
+    },
+    {
+      "id": "tsdsj.decision-gate",
+      "stars": 0,
       "stats": null
     },
     {
