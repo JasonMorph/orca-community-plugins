@@ -551,7 +551,7 @@
     },
     "apple-ouyang/orca-antigravity-usage": {
       "state": "rejected",
-      "ref": "v1.2.9",
+      "ref": "v1.2.10",
       "reasons": [
         {
           "category": "under-review",
@@ -3807,7 +3807,7 @@
     },
     "lilykos/fishbone-progress": {
       "state": "rejected",
-      "ref": "v1.0.2",
+      "ref": "v1.0.3",
       "reasons": [
         {
           "category": "under-review",
