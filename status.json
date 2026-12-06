@@ -806,6 +806,13 @@
         "bigsy.milko"
       ]
     },
+    "blaylock1988/orca-markdown-diff": {
+      "state": "listed",
+      "ref": "v0.1.2",
+      "plugins": [
+        "blaylock1988.markdown-diff"
+      ]
+    },
     "bollekski/oxolotl": {
       "state": "rejected",
       "ref": "v0.1.2",
@@ -3961,19 +3968,10 @@
     },
     "luckjokerwang/nightwave-theme": {
       "state": "listed",
-      "ref": "refs/tags/luckjokerwang/nightwave-theme/0.2.0",
+      "ref": "v0.3.1",
       "plugins": [
         "luckjokerwang.nightwave-theme"
-      ],
-      "update": {
-        "ref": "v0.3.1",
-        "reasons": [
-          {
-            "category": "under-review",
-            "detail": "size, update"
-          }
-        ]
-      }
+      ]
     },
     "luckury/orca-backlog-md": {
       "state": "rejected",
@@ -3994,7 +3992,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "v0.1.29",
+      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.29",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -4330,13 +4328,10 @@
       ]
     },
     "miinwan/orca-vietnamese": {
-      "state": "rejected",
+      "state": "listed",
       "ref": "v1.7.0",
-      "reasons": [
-        {
-          "category": "under-review",
-          "detail": "size"
-        }
+      "plugins": [
+        "miinwan.vietnamese"
       ]
     },
     "mike623/kanagawa-orca-theme": {

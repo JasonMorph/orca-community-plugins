@@ -10719,6 +10719,51 @@
       ]
     },
     {
+      "id": "blaylock1988.markdown-diff",
+      "ownerId": 62247634,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Blaylock1988/orca-markdown-diff.git",
+        "ref": "v0.1.2"
+      },
+      "description": "Shows a workspace branch's changed Markdown files rendered, with removed text in red and added text in green.",
+      "categories": [
+        "panels"
+      ],
+      "releases": [
+        {
+          "version": "0.1.2",
+          "commit": "aae004971da6c974cd6e2a8923cde76b3ec8d19a",
+          "contentHash": "595eba9417a8556843052a6ad2c5f54dfd2add71cc1d8f1948914b8495461f92",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Markdown Diff",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Markdown Diff"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/blaylock1988.markdown-diff/97937b3d4a1ed70b.png",
+              "alt": "Markdown Diff icon",
+              "sha256": "97937b3d4a1ed70bd8b6063d522fc9da6bf328c3d6f5cfc92a5d0cdbed026411",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Blaylock1988/orca-markdown-diff",
+          "updatedAt": "2026-12-05T21:41:54-07:00"
+        }
+      ]
+    },
+    {
       "id": "bourras6ue.pi-token-usage",
       "ownerId": 110985817,
       "source": {
@@ -58088,15 +58133,122 @@
       "ownerId": 168917197,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/luckjokerwang/nightwave-theme/0.2.0"
+        "url": "https://github.com/luckjokerwang/nightwave-theme.git",
+        "ref": "v0.3.1"
       },
-      "description": "赛博朋克深色主题：品红与紫色主导，覆盖应用、Chat、编辑器与终端。",
+      "description": "赛博朋克主题套件：V3 黑曜石紫霓虹玻璃、Atmos 极光赛博都市、Aurora 纯净极光流、Matrix 代码雨、Daylight 浅色、V1/V2 全面升级版、Cyber 图标包与状态栏一键切主题。",
       "categories": [
+        "commands",
         "themes",
-        "terminal-themes"
+        "terminal-themes",
+        "icons"
       ],
       "releases": [
+        {
+          "version": "0.3.1",
+          "commit": "858258a9130bb000e0fb57921e5ea3b45036fc0a",
+          "contentHash": "3292479bd7660d38a17b0fe3a6950aed34901e5573c57af4843540cff9a2b384",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.254",
+          "name": "Nightwave",
+          "contributes": [
+            {
+              "kind": "commands",
+              "name": "Nightwave: Next Theme"
+            },
+            {
+              "kind": "commands",
+              "name": "Nightwave: Toggle DMS Wallpaper Sync"
+            },
+            {
+              "kind": "commands",
+              "name": "Nightwave: Sync DMS Wallpaper Colors Now"
+            },
+            {
+              "kind": "hooks",
+              "name": "workspace.create.after"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V3"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V3 Atmos"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V3 Aurora"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V3 Matrix"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V3 Daylight"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V2"
+            },
+            {
+              "kind": "themes",
+              "name": "Nightwave V1"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Nightwave V3"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Nightwave V3 Daylight"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Nightwave V2"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Nightwave V1"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Nightwave Cyber Icons"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "NW · 主题"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "NW · V3"
+            }
+          ],
+          "capabilities": [
+            "appearance:write",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/luckjokerwang.nightwave-theme/721e0175bfc9b79e.png",
+              "alt": "Nightwave V3 Obsidian Neon Glass theme showcase for Orca",
+              "sha256": "721e0175bfc9b79e8c55b9b51aa14e696c1899d5603a92010250cdb0a9c2ab7a",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/luckjokerwang.nightwave-theme/3ae309f0cdfd3152.png",
+              "alt": "Nightwave icon",
+              "sha256": "3ae309f0cdfd3152037535c3fc81bfcd58035232d721b7fe10a865b1c4a70407",
+              "width": 512,
+              "height": 512
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/luckjokerwang/nightwave-theme",
+          "updatedAt": "2026-12-06T11:55:01+08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "bf966ccb6249934097d2aff2cad321921c102728",
@@ -58194,8 +58346,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
-        "ref": "v0.1.29"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.29"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -61575,6 +61727,38 @@
           "license": "MIT",
           "repository": "https://github.com/MichelVelzr/ork-dbclient",
           "updatedAt": "2026-11-06T14:14:03-05:00"
+        }
+      ]
+    },
+    {
+      "id": "miinwan.vietnamese",
+      "ownerId": 186194717,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Miinwan/orca-vietnamese.git",
+        "ref": "v1.7.0"
+      },
+      "description": "Gói giao diện tiếng Việt cho Orca.",
+      "categories": [
+        "language-packs"
+      ],
+      "releases": [
+        {
+          "version": "1.7.0",
+          "commit": "e0b9a5d82780fe4d36c44e47bb50fdbf17f9f916",
+          "contentHash": "b7a8ced076584b8b1458961da624c0d0ee3b426e17dcd2260cf06f0b1a968c4d",
+          "execution": "data",
+          "minimumOrca": "1.4.291",
+          "name": "Tiếng Việt cho Orca",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "vi"
+            }
+          ],
+          "updatedAt": "2026-12-06T10:59:14+07:00",
+          "license": "MIT",
+          "repository": "https://github.com/Miinwan/orca-vietnamese"
         }
       ]
     },

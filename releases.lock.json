@@ -1391,6 +1391,12 @@
     "repoId": 1449717078,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "blaylock1988.markdown-diff@0.1.2": {
+    "commit": "aae004971da6c974cd6e2a8923cde76b3ec8d19a",
+    "contentHash": "595eba9417a8556843052a6ad2c5f54dfd2add71cc1d8f1948914b8495461f92",
+    "repoId": 1485232921,
+    "firstSeen": "2026-12-06T04:42:47.981Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -6491,6 +6497,12 @@
     "repoId": 1481783160,
     "firstSeen": "2026-12-03T07:28:45.285Z"
   },
+  "luckjokerwang.nightwave-theme@0.3.1": {
+    "commit": "858258a9130bb000e0fb57921e5ea3b45036fc0a",
+    "contentHash": "3292479bd7660d38a17b0fe3a6950aed34901e5573c57af4843540cff9a2b384",
+    "repoId": 1481783160,
+    "firstSeen": "2026-12-06T04:42:47.981Z"
+  },
   "lukechu88.weixin-clawbot@1.0.0": {
     "commit": "b2e6a6f698da1292879440ef2359f6c4c7f943c7",
     "contentHash": "707aa228efaa8fc6dfceb4a052013b0494b3e2c3ef18074ecdf463930463aeb1",
@@ -7024,6 +7036,12 @@
     "contentHash": "77ae0efcea4cd553a9ce3efea0b78e921d76b7820a4c21a530e8f2844f2ef3d4",
     "repoId": 1426611563,
     "firstSeen": "2026-11-24T04:42:27.643Z"
+  },
+  "miinwan.vietnamese@1.7.0": {
+    "commit": "e0b9a5d82780fe4d36c44e47bb50fdbf17f9f916",
+    "contentHash": "b7a8ced076584b8b1458961da624c0d0ee3b426e17dcd2260cf06f0b1a968c4d",
+    "repoId": 1426611563,
+    "firstSeen": "2026-12-06T04:42:47.981Z"
   },
   "mike623.kanagawa-theme@0.1.0": {
     "commit": "05c6b24f846cd4cf60dee831d3f766886f25a0e4",
