@@ -5039,6 +5039,12 @@
     "repoId": 1464976261,
     "firstSeen": "2026-11-21T00:36:21.088Z"
   },
+  "hongsw.elixir@1.0.0": {
+    "commit": "5419d0c6c9d17d030740a6e62c1b50290443715d",
+    "contentHash": "5da6e3e9648c713d75e63f08ed79667b965b034d59086bfbe1b5f679f2fdc1cd",
+    "repoId": 1485980916,
+    "firstSeen": "2026-12-06T16:42:55.331Z"
+  },
   "hoon25.pixel-office@1.0.0": {
     "commit": "0771ccb58641c50157107ba2d54f775d4b51b575",
     "contentHash": "f98c4b83c188a7c5b77d08372ccaa253ad55e95a9f365640ec3272db03f4b68d",

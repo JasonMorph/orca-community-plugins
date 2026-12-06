@@ -338,7 +338,7 @@
     },
     {
       "id": "ahang008.review-board",
-      "stars": 25,
+      "stars": 27,
       "stats": null
     },
     {
@@ -1689,6 +1689,11 @@
     },
     {
       "id": "hmdrams-dev.alias",
+      "stars": 0,
+      "stats": null
+    },
+    {
+      "id": "hongsw.elixir",
       "stars": 0,
       "stats": null
     },

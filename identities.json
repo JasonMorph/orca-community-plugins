@@ -1844,6 +1844,12 @@
     "repository": "HMDRAMS-DEV/orca-plugin-alias",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "hongsw.elixir": {
+    "repoId": 1485980916,
+    "ownerId": 1100974,
+    "repository": "hongsw/orca-elixir",
+    "firstSeen": "2026-12-06T16:42:55.331Z"
+  },
   "hoon25.pixel-office": {
     "repoId": 1484633859,
     "ownerId": 69202388,

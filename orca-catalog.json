@@ -43137,6 +43137,76 @@
       ]
     },
     {
+      "id": "hongsw.elixir",
+      "ownerId": 1100974,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/hongsw/orca-elixir.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Syntax highlighting for Elixir, EEx and HEEx (Phoenix) files, plus starter templates for a module, a GenServer, an ExUnit test and a HEEx component.",
+      "categories": [
+        "languages"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "5419d0c6c9d17d030740a6e62c1b50290443715d",
+          "contentHash": "5da6e3e9648c713d75e63f08ed79667b965b034d59086bfbe1b5f679f2fdc1cd",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Elixir Language",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Elixir",
+              "detail": ".ex, .exs, mix.lock"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Embedded Elixir (EEx)",
+              "detail": ".eex, .leex"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML (EEx/HEEx)",
+              "detail": ".heex, .html.eex, .html.leex"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Elixir module",
+              "detail": ".ex"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Elixir GenServer",
+              "detail": ".ex"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New ExUnit test",
+              "detail": ".exs"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New HEEx template",
+              "detail": ".heex"
+            }
+          ],
+          "fileTypes": [
+            "ex",
+            "exs",
+            "eex",
+            "leex",
+            "heex"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/hongsw/orca-elixir",
+          "updatedAt": "2026-12-07T01:31:54+09:00"
+        }
+      ]
+    },
+    {
       "id": "hoon25.pixel-office",
       "ownerId": 69202388,
       "source": {

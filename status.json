@@ -2914,6 +2914,16 @@
         "engines.orca: must be at least >=1.4.259, because worker/main.ts calls host method \"terminal.close\", which needs Orca 1.4.259; or guard the call with orca.host.has('terminal.close')"
       ]
     },
+    "hongsw/orca-elixir": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "hongsw.elixir"
+      ],
+      "notes": [
+        "publisher is deprecated and ignored: Orca derives it from the repository owner, like a Go module path. Remove it once engines.orca is at least >=1.4.246; until then it must equal the repository owner"
+      ]
+    },
     "hoon25/orca-pixel-office": {
       "state": "listed",
       "ref": "refs/tags/hoon25/orca-pixel-office/1.0.0",
