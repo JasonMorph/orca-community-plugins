@@ -3964,7 +3964,16 @@
       "ref": "refs/tags/luckjokerwang/nightwave-theme/0.2.0",
       "plugins": [
         "luckjokerwang.nightwave-theme"
-      ]
+      ],
+      "update": {
+        "ref": "v0.3.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "size, update"
+          }
+        ]
+      }
     },
     "luckury/orca-backlog-md": {
       "state": "rejected",
@@ -3985,7 +3994,7 @@
     },
     "lukkaz/orcaautopilot": {
       "state": "listed",
-      "ref": "refs/tags/lukkaz/orcaautopilot/0.1.28",
+      "ref": "v0.1.29",
       "plugins": [
         "lukkaz.autopilot"
       ],
@@ -4322,11 +4331,11 @@
     },
     "miinwan/orca-vietnamese": {
       "state": "rejected",
-      "ref": "v1.6.1",
+      "ref": "v1.7.0",
       "reasons": [
         {
-          "category": "validation",
-          "detail": "contributes.languagePacks \"vi\" (locales/vi.json): translation at bots.google.hostChoice.selfNote exceeds 80 characters (4x its English text, at least 64)"
+          "category": "under-review",
+          "detail": "size"
         }
       ]
     },
@@ -4825,7 +4834,7 @@
     },
     "openartifactsai/open-artifacts-orca": {
       "state": "rejected",
-      "ref": "v0.24.0",
+      "ref": "v0.25.0",
       "reasons": [
         {
           "category": "identity-hold",

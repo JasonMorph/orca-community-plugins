@@ -58194,8 +58194,8 @@
       "ownerId": 5005962,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/lukkaz/orcaautopilot/0.1.28"
+        "url": "https://github.com/Lukkaz/OrcaAutopilot.git",
+        "ref": "v0.1.29"
       },
       "description": "Track agent progress, coordinate GitHub work and automatically clean up eligible merged branches.",
       "categories": [
@@ -58204,6 +58204,85 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.1.29",
+          "commit": "68899ac698b7f4ba37e6e74a8e8c57151793fefe",
+          "contentHash": "aee54780c1849457c56fb3a5ece5885a6e9965845a3ef4385d609c8875ab47ed",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.287",
+          "name": "Autopilot for Orca",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Autopilot"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Create GitHub issue"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Designate issue ready"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Inspect studio readiness"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Choose automation mode"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Sync scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Start scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Pause scheduler"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Finish read-only setup"
+            },
+            {
+              "kind": "commands",
+              "name": "Autopilot: Set workstation presence"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Autopilot"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "workspace:write"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
+              "alt": "Autopilot for Orca icon",
+              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
+          "updatedAt": "2026-12-05T22:45:08-05:00"
+        },
         {
           "version": "0.1.28",
           "commit": "b1fa777e2668e2b906154a28a1a77baf261b663b",
@@ -58507,81 +58586,6 @@
           "license": "MIT",
           "repository": "https://github.com/Lukkaz/OrcaAutopilot",
           "updatedAt": "2026-12-04T22:01:25-05:00"
-        },
-        {
-          "version": "0.1.22",
-          "commit": "8785ceb68d455f2f7a1a8c40de4b5959d3a9d5d9",
-          "contentHash": "be9ffc5ac9854b7355b59ad25257b992cc57da14ccd2530fbe692bc915154b22",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.287",
-          "name": "Autopilot for Orca",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "Autopilot"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Create GitHub issue"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Designate issue ready"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Inspect studio readiness"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Choose automation mode"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Sync scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Start scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Pause scheduler"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Finish read-only setup"
-            },
-            {
-              "kind": "commands",
-              "name": "Autopilot: Set workstation presence"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Autopilot"
-            }
-          ],
-          "capabilities": [
-            "storage:own",
-            "workspace:read",
-            "workspace:create",
-            "agent:read",
-            "agent:launch",
-            "terminal:send",
-            "workspace:write"
-          ],
-          "images": {
-            "icon": {
-              "path": "assets/lukkaz.autopilot/de4eef2451c3aff3.png",
-              "alt": "Autopilot for Orca icon",
-              "sha256": "de4eef2451c3aff31784e35a3745806e7e82f2433e81be06d5b60cdd7b7fda09",
-              "width": 256,
-              "height": 256
-            }
-          },
-          "license": "MIT",
-          "repository": "https://github.com/Lukkaz/OrcaAutopilot",
-          "updatedAt": "2026-12-04T20:59:16-05:00"
         }
       ]
     },
