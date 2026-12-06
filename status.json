@@ -530,7 +530,8 @@
       "ref": "refs/tags/aoyamashou/workflowy-in-orca/0.1.2",
       "plugins": [
         "aoyamashou.workflowy-sidebar"
-      ]
+      ],
+      "sourceUnavailable": true
     },
     "apple-ouyang/orca-ai-tab-rename": {
       "state": "listed",
@@ -3816,7 +3817,7 @@
     },
     "lilykos/fishbone-themes": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/lilykos/fishbone-themes/0.1.2",
       "plugins": [
         "lilykos.fishbone-themes"
       ]

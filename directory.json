@@ -474,8 +474,9 @@
     },
     {
       "id": "aoyamashou.workflowy-sidebar",
-      "stars": 0,
-      "stats": null
+      "stars": null,
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "apple-ouyang.ai-tab-rename",

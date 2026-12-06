@@ -7200,7 +7200,8 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/aoyamashou/workflowy-in-orca",
-          "updatedAt": "2026-11-23T00:32:06+09:00"
+          "updatedAt": "2026-11-23T00:32:06+09:00",
+          "sourceUnavailable": true
         },
         {
           "version": "0.1.1",
@@ -7221,7 +7222,8 @@
           ],
           "license": "MIT",
           "repository": "https://github.com/aoyamashou/workflowy-in-orca",
-          "updatedAt": "2026-11-20T11:29:29+09:00"
+          "updatedAt": "2026-11-20T11:29:29+09:00",
+          "sourceUnavailable": true
         }
       ]
     },
@@ -56257,8 +56259,8 @@
       "ownerId": 2445433,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Lilykos/fishbone-themes.git",
-        "ref": "v0.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/lilykos/fishbone-themes/0.1.2"
       },
       "description": "The lightest dark, the darkest light. Six mid-tone themes for Orca, with matching terminal colours: Harbor Fog, Tidewater and Oyster are light themes dimmed down; Shoal, Steelhead and Bluefin are dark themes lifted up. More: https://github.com/Lilykos/fishbone-themes",
       "categories": [
