@@ -2849,6 +2849,12 @@
     "repoId": 1481872155,
     "firstSeen": "2026-12-03T10:23:07.313Z"
   },
+  "dixitram.ticket-board@0.1.1": {
+    "commit": "a03b908ef0994719f3fa470775c9220e1e6c2c61",
+    "contentHash": "533c46188ddf13236817eb5d760f06b55565d4015301e5aeaf894bc0a491e206",
+    "repoId": 1485409507,
+    "firstSeen": "2026-12-06T05:15:38.073Z"
+  },
   "dohaidang.living-ascii-themes@1.4.0": {
     "commit": "74b035f66f7f1f4559016caebf1b9874673d2af5",
     "contentHash": "db7707297bb09e419e82cfce57dcff344ee17df3544f7c00c1784e4fdda7fbbd",
@@ -9958,6 +9964,12 @@
     "contentHash": "dc5f979bead09573f1e8f5bdc5d7df40dafea7bd802f369253b05670204d9d0d",
     "repoId": 1484660908,
     "firstSeen": "2026-12-05T15:15:12.934Z"
+  },
+  "seigann.magpie-usage@0.2.28": {
+    "commit": "c4090a6254c294e5a06501a68b193a7ca5a2bcb6",
+    "contentHash": "eb1ac483867b73947853c2f2ba999532c97929f379e116b559af0f0af6872025",
+    "repoId": 1484660908,
+    "firstSeen": "2026-12-06T05:15:38.073Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",

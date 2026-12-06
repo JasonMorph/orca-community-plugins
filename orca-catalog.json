@@ -10723,8 +10723,8 @@
       "ownerId": 62247634,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Blaylock1988/orca-markdown-diff.git",
-        "ref": "v0.1.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/blaylock1988/orca-markdown-diff/0.1.2"
       },
       "description": "Shows a workspace branch's changed Markdown files rendered, with removed text in red and added text in green.",
       "categories": [
@@ -23643,6 +23643,118 @@
           "license": "MIT",
           "repository": "https://github.com/diwakersurya/orca-dwkr-bot",
           "updatedAt": "2026-12-03T15:07:14+05:30"
+        }
+      ]
+    },
+    {
+      "id": "dixitram.ticket-board",
+      "ownerId": 72870029,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/DixitRam/orca-ticket-board.git",
+        "ref": "v0.1.1"
+      },
+      "description": "A kanban ticket board in Orca. Move a ticket to In Progress and its agent starts in a fresh worktree; the agent reports back on the ticket (comments, checklist, questions) and moves it to Review when done.",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "a03b908ef0994719f3fa470775c9220e1e6c2c61",
+          "contentHash": "533c46188ddf13236817eb5d760f06b55565d4015301e5aeaf894bc0a491e206",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Ticket Board",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Tickets"
+            },
+            {
+              "kind": "commands",
+              "name": "Ticket Board: Open board"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Ticket Board",
+              "detail": ".board"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Tickets"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "tickets",
+              "detail": "http://127.0.0.1:47821/mcp"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "notifications:show"
+          ],
+          "fileTypes": [
+            "board"
+          ],
+          "editorFileTypes": [
+            "board"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/dixitram.ticket-board/e07de40c5e475a94.png",
+              "alt": "A kanban board in Orca with Backlog, Todo, In Progress, Review and Done columns; one ticket in progress needs an answer",
+              "sha256": "e07de40c5e475a94e15b66025a30a820a0065fb7b1c6df4cac3618cbd11bbfd1",
+              "width": 1500,
+              "height": 844
+            },
+            "icon": {
+              "path": "assets/dixitram.ticket-board/b53c48c7a1508ecb.png",
+              "alt": "Ticket Board icon",
+              "sha256": "b53c48c7a1508ecb599bf7829442ad3be1c5aba75ad43d9ad519821375844bb1",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/dixitram.ticket-board/e07de40c5e475a94.png",
+                "alt": "The ticket board inside Orca, with agent tickets in In Progress and Review",
+                "sha256": "e07de40c5e475a94e15b66025a30a820a0065fb7b1c6df4cac3618cbd11bbfd1",
+                "width": 1500,
+                "height": 844
+              },
+              {
+                "path": "assets/dixitram.ticket-board/c69d10ca203c77ad.png",
+                "alt": "A ticket's thread: the agent's plan checklist, a question with two choices, the person's answer and the agent's summary",
+                "sha256": "c69d10ca203c77adb02aa737ecfb361fcc327e9e51a2794e3ed491251980c051",
+                "width": 1500,
+                "height": 844
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DixitRam/orca-ticket-board",
+          "updatedAt": "2026-12-06T10:45:09+05:30"
         }
       ]
     },
@@ -58133,8 +58245,8 @@
       "ownerId": 168917197,
       "source": {
         "kind": "git",
-        "url": "https://github.com/luckjokerwang/nightwave-theme.git",
-        "ref": "v0.3.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/luckjokerwang/nightwave-theme/0.3.1"
       },
       "description": "赛博朋克主题套件：V3 黑曜石紫霓虹玻璃、Atmos 极光赛博都市、Aurora 纯净极光流、Matrix 代码雨、Daylight 浅色、V1/V2 全面升级版、Cyber 图标包与状态栏一键切主题。",
       "categories": [
@@ -61735,8 +61847,8 @@
       "ownerId": 186194717,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Miinwan/orca-vietnamese.git",
-        "ref": "v1.7.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/miinwan/orca-vietnamese/1.7.0"
       },
       "description": "Gói giao diện tiếng Việt cho Orca.",
       "categories": [
@@ -83476,15 +83588,70 @@
       "ownerId": 108256059,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/seigann/orca-magpie-usage/0.2.27"
+        "url": "https://github.com/seigann/orca-magpie-usage.git",
+        "ref": "v0.2.28"
       },
-      "description": "在 Orca 状态栏查看最近一次请求的模型、输出速度、首字耗时和总耗时。点击状态栏打开侧栏，切换主机即可查看该主机的模型用量、费用和剩余额度。",
+      "description": "在 Orca 状态栏查看最近一次请求的模型、输出速度、首字耗时和总耗时。点击状态栏打开侧栏，切换主机即可查看模型用量、缓存命中率、剩余额度与进行中的请求。",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.2.28",
+          "commit": "c4090a6254c294e5a06501a68b193a7ca5a2bcb6",
+          "contentHash": "eb1ac483867b73947853c2f2ba999532c97929f379e116b559af0f0af6872025",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.290",
+          "name": "Magpie Usage",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Magpie"
+            },
+            {
+              "kind": "commands",
+              "name": "Open Magpie Usage"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Magpie"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "storage:own",
+            "secrets:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/seigann.magpie-usage/0589e2785670f354.png",
+              "alt": "Magpie 侧栏显示模型用量与剩余额度，Orca 状态栏显示最近请求的模型、输出速度和耗时。",
+              "sha256": "0589e2785670f3542e6a52fcd7e1dc926a4db967b7a632ff9134e95d7df570e1",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/seigann.magpie-usage/3d5dce23ae5a6e4a.png",
+                "alt": "主机选择菜单旁的用量面板按模型显示费用、用量趋势和占比。",
+                "sha256": "3d5dce23ae5a6e4aeb5fb38cd9c278074f9bd76ac7224b247dab50e0f5c3bb9c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/seigann.magpie-usage/952c2596c0f3036a.png",
+                "alt": "额度卡片显示剩余比例和重置时间，最近请求表列出模型、首字耗时、总耗时和输出速度。",
+                "sha256": "952c2596c0f3036a3c1393b4d9afb9775b3c180e4a19c196fe616fcac0b415a7",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/seigann/orca-magpie-usage",
+          "updatedAt": "2026-12-06T05:08:06Z"
+        },
         {
           "version": "0.2.27",
           "commit": "aec73c28437d915566dbe2fbbfa135e96e50bcab",

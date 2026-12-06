@@ -808,7 +808,7 @@
     },
     "blaylock1988/orca-markdown-diff": {
       "state": "listed",
-      "ref": "v0.1.2",
+      "ref": "refs/tags/blaylock1988/orca-markdown-diff/0.1.2",
       "plugins": [
         "blaylock1988.markdown-diff"
       ]
@@ -1620,6 +1620,13 @@
           }
         ]
       }
+    },
+    "dixitram/orca-ticket-board": {
+      "state": "listed",
+      "ref": "v0.1.1",
+      "plugins": [
+        "dixitram.ticket-board"
+      ]
     },
     "dohaidang/orca-theme-plugin": {
       "state": "listed",
@@ -3968,7 +3975,7 @@
     },
     "luckjokerwang/nightwave-theme": {
       "state": "listed",
-      "ref": "v0.3.1",
+      "ref": "refs/tags/luckjokerwang/nightwave-theme/0.3.1",
       "plugins": [
         "luckjokerwang.nightwave-theme"
       ]
@@ -4329,7 +4336,7 @@
     },
     "miinwan/orca-vietnamese": {
       "state": "listed",
-      "ref": "v1.7.0",
+      "ref": "refs/tags/miinwan/orca-vietnamese/1.7.0",
       "plugins": [
         "miinwan.vietnamese"
       ]
@@ -5616,7 +5623,7 @@
     },
     "seigann/orca-magpie-usage": {
       "state": "listed",
-      "ref": "refs/tags/seigann/orca-magpie-usage/0.2.27",
+      "ref": "v0.2.28",
       "plugins": [
         "seigann.magpie-usage"
       ]
