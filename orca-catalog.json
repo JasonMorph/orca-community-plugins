@@ -4028,6 +4028,74 @@
       ]
     },
     {
+      "id": "ahang008.review-board",
+      "ownerId": 231811424,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/ahang008/orca-review-board.git",
+        "ref": "v0.1.0"
+      },
+      "description": "把助手已回复的对话留在「待我审查」中间态，直到你回复或手动确认完成；支持按工作区筛选、快捷回复与底栏提醒，已完成模块默认隐藏。",
+      "categories": [
+        "panels",
+        "commands",
+        "integrations",
+        "keybindings"
+      ],
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "8b6d07cb1cce472650459a00eeac7d1cd1502402",
+          "contentHash": "2feb393dba7e0b0d49f907635e035b1ba48ce8439813a78c40123ace57ab788c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "对话审查看板",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "审查看板"
+            },
+            {
+              "kind": "commands",
+              "name": "对话审查看板：打开或收起右侧栏"
+            },
+            {
+              "kind": "commands",
+              "name": "对话审查看板：立即刷新"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Alt+R",
+              "detail": "toggle-sidebar"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "审查看板"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "settings:own",
+            "agent:read",
+            "workspace:read",
+            "workspace:write",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/ahang008/orca-review-board",
+          "updatedAt": "2026-12-06T14:52:20+08:00"
+        }
+      ]
+    },
+    {
       "id": "ainlee.zh-hant-full-patch",
       "ownerId": 18187208,
       "source": {
@@ -76941,7 +77009,8 @@
           },
           "license": "MIT",
           "repository": "https://github.com/Rem021/workspace-naming-guard",
-          "updatedAt": "2026-11-15T00:21:20-08:00"
+          "updatedAt": "2026-11-15T00:21:20-08:00",
+          "sourceUnavailable": true
         },
         {
           "version": "1.1.1",
@@ -77016,7 +77085,8 @@
           },
           "license": "MIT",
           "repository": "https://github.com/Rem021/workspace-naming-guard",
-          "updatedAt": "2026-11-14T09:12:01-08:00"
+          "updatedAt": "2026-11-14T09:12:01-08:00",
+          "sourceUnavailable": true
         },
         {
           "version": "1.1.0",
@@ -77091,7 +77161,8 @@
           },
           "license": "MIT",
           "repository": "https://github.com/Rem021/workspace-naming-guard",
-          "updatedAt": "2026-11-14T01:04:10-08:00"
+          "updatedAt": "2026-11-14T01:04:10-08:00",
+          "sourceUnavailable": true
         }
       ]
     },

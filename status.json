@@ -217,6 +217,13 @@
         }
       ]
     },
+    "ahang008/orca-review-board": {
+      "state": "listed",
+      "ref": "v0.1.0",
+      "plugins": [
+        "ahang008.review-board"
+      ]
+    },
     "ainlee/orca_zh-hant": {
       "state": "listed",
       "ref": "refs/tags/ainlee/orca_zh-hant/1.4.290",
@@ -5269,7 +5276,8 @@
       "ref": "refs/tags/rem021/workspace-naming-guard/1.1.2",
       "plugins": [
         "rem021.workspace-naming-guard"
-      ]
+      ],
+      "sourceUnavailable": true
     },
     "renanleonel/vesper-orca": {
       "state": "listed",

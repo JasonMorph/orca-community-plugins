@@ -332,6 +332,11 @@
       "stats": null
     },
     {
+      "id": "ahang008.review-board",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "ainlee.zh-hant-full-patch",
       "stars": 1,
       "stats": null
@@ -2797,8 +2802,9 @@
     },
     {
       "id": "rem021.workspace-naming-guard",
-      "stars": 0,
-      "stats": null
+      "stars": null,
+      "stats": null,
+      "sourceUnavailable": true
     },
     {
       "id": "renanleonel.vesper-theme",
