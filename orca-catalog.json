@@ -14962,11 +14962,31 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/chengzi0103/orca-workbuddy-balance.git",
-        "ref": "v0.2.0"
+        "ref": "v0.2.1"
       },
       "description": "在 macOS 的 Orca 状态栏显示 WorkBuddy 总剩余积分。通过 Orca 内已登录的官网标签页后台刷新。",
       "categories": [],
       "releases": [
+        {
+          "version": "0.2.1",
+          "commit": "4433313a1ef916c943801d90ae16773bab8a38d9",
+          "contentHash": "9d5644bd799f733becd28c19123cfe3d7b5ebac6b60a077c02e12a827db18679",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.291",
+          "name": "WorkBuddy 积分余额（社区版）",
+          "contributes": [
+            {
+              "kind": "statusBarItems",
+              "name": "WorkBuddy 积分待读取"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/chengzi0103/orca-workbuddy-balance",
+          "updatedAt": "2026-12-06T17:32:17+08:00"
+        },
         {
           "version": "0.2.0",
           "commit": "0e53e5400176537512baab56b3945f6af86a3e24",

@@ -1124,7 +1124,7 @@
     },
     "chengzi0103/orca-workbuddy-balance": {
       "state": "listed",
-      "ref": "v0.2.0",
+      "ref": "v0.2.1",
       "plugins": [
         "chengzi0103.workbuddy-balance"
       ]
@@ -1588,7 +1588,16 @@
       "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.1.0",
       "plugins": [
         "devopsfortunato.auto-compact"
-      ]
+      ],
+      "update": {
+        "ref": "v0.2.1",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "diegohonorio/orca-painel": {
       "state": "listed",
@@ -3767,7 +3776,16 @@
       "ref": "refs/tags/li363920783/orca-tok-speed/0.3.0",
       "plugins": [
         "li363920783.tok-speed"
-      ]
+      ],
+      "update": {
+        "ref": "v0.4.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "lielinah/orca-pixel-office": {
       "state": "listed",
