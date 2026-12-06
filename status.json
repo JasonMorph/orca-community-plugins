@@ -8,9 +8,19 @@
         "0xskars.agent-monitor-mimamori"
       ]
     },
+    "0xskars/agent-report-umlando": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "size"
+        }
+      ]
+    },
     "0xskars/todo-kanso": {
       "state": "listed",
-      "ref": "v0.3.0",
+      "ref": "refs/tags/0xskars/todo-kanso/0.3.0",
       "plugins": [
         "0xskars.todo-kanso"
       ]
@@ -971,7 +981,7 @@
     },
     "bzenky/yotei-orca": {
       "state": "listed",
-      "ref": "v1.3.2",
+      "ref": "refs/tags/bzenky/yotei-orca/1.3.2",
       "plugins": [
         "bzenky.yotei-theme"
       ]
@@ -1512,7 +1522,7 @@
     },
     "dayinji/orca-claude-balancer": {
       "state": "rejected",
-      "ref": "v1.3.19",
+      "ref": "v1.3.20",
       "reasons": [
         {
           "category": "under-review",
@@ -2304,7 +2314,7 @@
     },
     "fireworkofsummer/smart-chat-namer": {
       "state": "listed",
-      "ref": "v1.0.1",
+      "ref": "refs/tags/fireworkofsummer/smart-chat-namer/1.0.1",
       "plugins": [
         "fireworkofsummer.smart-chat-namer"
       ]
@@ -5478,7 +5488,7 @@
     },
     "rsedano/spotify-cd": {
       "state": "listed",
-      "ref": "refs/tags/rsedano/spotify-cd/2.2.1",
+      "ref": "v2.3.0",
       "plugins": [
         "rsedano.spotify-cd"
       ]
@@ -6535,7 +6545,7 @@
     },
     "tsdsj/orca-decision-gate": {
       "state": "listed",
-      "ref": "v0.1.0",
+      "ref": "refs/tags/tsdsj/orca-decision-gate/0.1.0",
       "plugins": [
         "tsdsj.decision-gate"
       ]

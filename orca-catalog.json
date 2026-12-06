@@ -108,8 +108,8 @@
       "ownerId": 234813250,
       "source": {
         "kind": "git",
-        "url": "https://github.com/0xskars/todo-kanso.git",
-        "ref": "v0.3.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/0xskars/todo-kanso/0.3.0"
       },
       "description": "To-do list and kanban board for Orca, with projects, labels, priorities, markdown notes and tasks you can hand to your coding agents.",
       "categories": [
@@ -12519,8 +12519,8 @@
       "ownerId": 40207162,
       "source": {
         "kind": "git",
-        "url": "https://github.com/bzenky/yotei-orca.git",
-        "ref": "v1.3.2"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/bzenky/yotei-orca/1.3.2"
       },
       "description": "Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.",
       "categories": [
@@ -35041,8 +35041,8 @@
       "ownerId": 113152549,
       "source": {
         "kind": "git",
-        "url": "https://github.com/fireworkofsummer/smart-chat-namer.git",
-        "ref": "v1.0.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/fireworkofsummer/smart-chat-namer/1.0.1"
       },
       "description": "AI-powered conversation naming for Orca native chats and terminal agents. Supports OpenAI, DeepSeek, OpenRouter, Gemini, Anthropic, Ollama, and local agent CLIs with automatic Windows/macOS proxy detection and ZH/EN UI.",
       "categories": [
@@ -82107,15 +82107,110 @@
       "ownerId": 1515530,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/rsedano/spotify-cd/2.2.1"
+        "url": "https://github.com/rsedano/spotify-cd.git",
+        "ref": "v2.3.0"
       },
-      "description": "Your Spotify music as a vinyl record on a turntable in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics, your recent artists as records, playback controls and a device menu for Spotify Connect, Bluetooth and AirPlay. Ask any agent to play a song, and",
+      "description": "Your Spotify music as a vinyl record on a turntable in Orca's sidebar, with a wave that moves to the bass and drums in the cover's colors, karaoke lyrics, your recent artists as records, playback and volume controls and a device menu for Spotify Connect, Bluetooth and AirPlay. Ask any agent to play ",
       "categories": [
         "panels",
         "commands"
       ],
       "releases": [
+        {
+          "version": "2.3.0",
+          "commit": "7222d1c40ae10e504a012f2895bfb3a3387a4c9d",
+          "contentHash": "40a279131507cedaf21d9fc555338a28b6a2cb9c7041f5061f68354495e6a293",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.276",
+          "name": "Turntable for Spotify",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Turntable"
+            },
+            {
+              "kind": "commands",
+              "name": "Turntable for Spotify: Play or pause"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Spotify"
+            },
+            {
+              "kind": "mcpServers",
+              "name": "spotify",
+              "detail": "http://127.0.0.1:39417/mcp"
+            }
+          ],
+          "capabilities": [
+            "settings:own",
+            "secrets:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/rsedano.spotify-cd/ea0aeaed88989054.jpg",
+              "alt": "A vinyl record with album art on its label, spinning on a turntable in the Turntable for Spotify panel, next to the headline Your music, spinning in Orca.",
+              "sha256": "ea0aeaed889890540d8feb5b820bc2f317051a39bb4bbd17317e3770d042577d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/rsedano.spotify-cd/770b67d16bb71ab4.png",
+              "alt": "Turntable for Spotify icon",
+              "sha256": "770b67d16bb71ab4d9bf20e4209988b0194ca1081a29f5d9488fe0a844bcad8c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/rsedano.spotify-cd/3bd555273a03bffd.jpg",
+                "alt": "The panel playing a song: its name above a turntable playing a record with the album art on its label, and previous, pause and next buttons.",
+                "sha256": "3bd555273a03bffd8c9b263b44d4d6173458839e23016be6a4b12ba212a713e1",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/32c066241767f2cb.jpg",
+                "alt": "Two panels with a glowing wave around the record in the colors of each album cover.",
+                "sha256": "32c066241767f2cb32c9de5801e5bc55e68d6005d76494e83b2be3ca8ff225ed",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/986ed51882acece6.jpg",
+                "alt": "The panel with lyrics under the turntable; the line being sung fills in word by word in a color from the album art.",
+                "sha256": "986ed51882acece6e5aec59d6446342b85fa22c56bd1cc81f42b2845b9331a51",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/b3bd6c3aa2227de6.jpg",
+                "alt": "The panel with a shelf of eight small vinyl records under the turntable, each with an artist's photo on its label.",
+                "sha256": "b3bd6c3aa2227de6628df57b176f061e34b427b5f246e0da2f9ea515dd0f75c2",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/686ad94ce862d641.jpg",
+                "alt": "An agent prompt asking to play a song, the spotify_play tool answering, and the panel showing that song.",
+                "sha256": "686ad94ce862d64123e67248adc2ae10007e51dfad4f4f639fa77116e52c1d60",
+                "width": 1440,
+                "height": 900
+              },
+              {
+                "path": "assets/rsedano.spotify-cd/b7f30b2b0917244f.jpg",
+                "alt": "Two panels: one with its device menu open, listing Spotify devices and the Mac's sound outputs (speakers, Bluetooth and AirPlay), and one playing on this Mac.",
+                "sha256": "b7f30b2b0917244f2843ba619fa8663ca63391139cafb5663a1bc4262815ba3e",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/rsedano/spotify-cd",
+          "updatedAt": "2026-12-06T15:41:07+01:00"
+        },
         {
           "version": "2.2.1",
           "commit": "6e2b779c1e10cc417fbde5413ac5e939d7af0e4c",
@@ -82495,94 +82590,6 @@
           "license": "MIT",
           "repository": "https://github.com/rsedano/spotify-cd",
           "updatedAt": "2026-11-28T17:31:16+01:00"
-        },
-        {
-          "version": "1.3.0",
-          "commit": "718e70420f32a36f567808f67893c5c1af9acd8e",
-          "contentHash": "e885262d3a7ebf329c24961db00cf5e80275dcc6c0fa0559cf9de1e04d569d1c",
-          "execution": "trusted-worker",
-          "minimumOrca": "1.4.276",
-          "name": "CD Player for Spotify",
-          "contributes": [
-            {
-              "kind": "panels",
-              "name": "CD Player"
-            },
-            {
-              "kind": "commands",
-              "name": "CD Player for Spotify: Play or pause"
-            },
-            {
-              "kind": "statusBarItems",
-              "name": "Spotify"
-            },
-            {
-              "kind": "mcpServers",
-              "name": "spotify",
-              "detail": "http://127.0.0.1:39417/mcp"
-            }
-          ],
-          "capabilities": [
-            "settings:own",
-            "secrets:own",
-            "storage:own"
-          ],
-          "images": {
-            "cover": {
-              "path": "assets/rsedano.spotify-cd/91382df8066eba4b.jpg",
-              "alt": "A CD with album art spinning in the CD Player for Spotify panel, next to the headline Your music, spinning in Orca.",
-              "sha256": "91382df8066eba4b2ddbed8f091d9cd40d2048f5a82f00e77ceda290fe5740e5",
-              "width": 1600,
-              "height": 1000
-            },
-            "icon": {
-              "path": "assets/rsedano.spotify-cd/d1760e9deb4f4d23.png",
-              "alt": "CD Player for Spotify icon",
-              "sha256": "d1760e9deb4f4d23fadc8b4a69ed7dee2ef52d7359ba13bbaa9e550515d71c83",
-              "width": 256,
-              "height": 256
-            },
-            "screenshots": [
-              {
-                "path": "assets/rsedano.spotify-cd/099dc3d5e0e5740c.jpg",
-                "alt": "The panel playing a song: its name above a spinning CD printed with the album art, and previous, pause and next buttons.",
-                "sha256": "099dc3d5e0e5740c3240d60e8835915e751eea8f0c11471a68dc129332db01c9",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/rsedano.spotify-cd/9f4e0a29d099c5f4.jpg",
-                "alt": "The panel with lyrics under the CD; the line being sung fills in word by word in a color from the album art.",
-                "sha256": "9f4e0a29d099c5f4dc8a475b3d3f8352ac0b6b1861b3018f6fc01e1b68835606",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/rsedano.spotify-cd/fc0d5b04d646349b.jpg",
-                "alt": "An agent prompt asking to play a song, the spotify_play tool answering, and the panel showing that song.",
-                "sha256": "fc0d5b04d646349b2a58c60406c44de215236d0b0f5a427a014b5639b4a4a49c",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/rsedano.spotify-cd/538620e81e1df2a2.jpg",
-                "alt": "Two panels: one playing on an iPhone with a Play on this Mac button, and one playing on this Mac.",
-                "sha256": "538620e81e1df2a2040451b0fd8201f31f409e5e21690d7a9a3cde569f52dbb6",
-                "width": 1440,
-                "height": 900
-              },
-              {
-                "path": "assets/rsedano.spotify-cd/7f2511ddd754d4d9.jpg",
-                "alt": "The setup card in a light theme: create a Spotify app, add the redirect URI and paste the Client ID.",
-                "sha256": "7f2511ddd754d4d9282aed1fad6d13a2dd8ae3c7b50dda6a7081679b9b9a5f56",
-                "width": 1440,
-                "height": 900
-              }
-            ]
-          },
-          "license": "MIT",
-          "repository": "https://github.com/rsedano/spotify-cd",
-          "updatedAt": "2026-11-28T15:38:47+01:00"
         }
       ]
     },
@@ -98539,8 +98546,8 @@
       "ownerId": 110711519,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Tsdsj/orca-decision-gate.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/tsdsj/orca-decision-gate/0.1.0"
       },
       "description": "Structured human-in-the-loop decision cards for Orca coding agents via built-in MCP Server: review options, inspect linked docs, approve with keyboard shortcuts, and archive decisions.",
       "categories": [
