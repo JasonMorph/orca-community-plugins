@@ -234,6 +234,16 @@
         "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2466 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
+    "akitokunnn/crew-board": {
+      "state": "rejected",
+      "ref": "v0.1.0",
+      "reasons": [
+        {
+          "category": "under-review",
+          "detail": "code"
+        }
+      ]
+    },
     "albuquerquesz/orca-github-dark-theme": {
       "state": "listed",
       "ref": "refs/tags/albuquerquesz/orca-github-dark-theme/1.0.4",
@@ -1110,6 +1120,13 @@
       "ref": "refs/tags/charleypeng/orca-arkts/0.1.1",
       "plugins": [
         "charleypeng.arkts"
+      ]
+    },
+    "chengzi0103/orca-workbuddy-balance": {
+      "state": "listed",
+      "ref": "v0.2.0",
+      "plugins": [
+        "chengzi0103.workbuddy-balance"
       ]
     },
     "chiduk/orca-canvas": {

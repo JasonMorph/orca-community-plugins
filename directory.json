@@ -776,6 +776,11 @@
       "stats": null
     },
     {
+      "id": "chengzi0103.workbuddy-balance",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "chiduk.project-canvas",
       "stars": 0,
       "stats": null
@@ -2463,7 +2468,7 @@
     },
     {
       "id": "mswdev.fleet-monitor",
-      "stars": 59,
+      "stars": 60,
       "stats": null
     },
     {

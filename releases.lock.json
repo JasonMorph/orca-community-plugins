@@ -1883,6 +1883,12 @@
     "repoId": 1484793718,
     "firstSeen": "2026-12-05T15:15:12.934Z"
   },
+  "chengzi0103.workbuddy-balance@0.2.0": {
+    "commit": "0e53e5400176537512baab56b3945f6af86a3e24",
+    "contentHash": "e1a2cf72e9c9486b30429752b1bf7e7cf58916b35a295f60c6be44b46db9b95c",
+    "repoId": 1485584374,
+    "firstSeen": "2026-12-06T09:16:28.197Z"
+  },
   "chiduk.project-canvas@1.0.0": {
     "commit": "9b585deff66205ebf3d22c705668a0f36fe03757",
     "contentHash": "b2167d48a86b3f17c50947767991deaed86e346b87142bfa36dcc57b021ecf38",
