@@ -1776,7 +1776,7 @@
     },
     "duegin/orca-ensemble": {
       "state": "listed",
-      "ref": "refs/tags/duegin/orca-ensemble/0.5.14",
+      "ref": "v0.5.15",
       "plugins": [
         "duegin.ensemble"
       ]
@@ -2300,6 +2300,13 @@
       "ref": "refs/tags/fernando24164/vault-secrets/0.1.0",
       "plugins": [
         "fernando24164.vault-secrets"
+      ]
+    },
+    "fireworkofsummer/smart-chat-namer": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "fireworkofsummer.smart-chat-namer"
       ]
     },
     "fladioarmandika/orca-gh-plugin": {

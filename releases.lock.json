@@ -3113,6 +3113,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-06T10:43:05.469Z"
   },
+  "duegin.ensemble@0.5.15": {
+    "commit": "be9e38ddf24249a8abb96fdf458f83f24143b124",
+    "contentHash": "0932fe0167c4948961a9867f5d46059ad653fbcf688c77e94b6edc94d6f9a1c8",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-06T13:42:39.500Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -4030,6 +4036,12 @@
     "contentHash": "19df048c7bfcd6978756e5a796ed1a2129d7ac0ab328a2e1590930e84411667d",
     "repoId": 1483458605,
     "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
+  "fireworkofsummer.smart-chat-namer@1.0.0": {
+    "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
+    "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
+    "repoId": 1485806407,
+    "firstSeen": "2026-12-06T13:42:39.500Z"
   },
   "fladioarmandika.project-prs@0.2.0": {
     "commit": "3a0ca9c726b9c79cb09d9b1261f612c4ff2a21a1",
