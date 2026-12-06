@@ -149,7 +149,7 @@
     },
     "adamthewilliam/orca-diff-breakdown": {
       "state": "listed",
-      "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.4.0",
+      "ref": "v0.5.0",
       "plugins": [
         "adamthewilliam.diff-breakdown"
       ],
@@ -1592,7 +1592,7 @@
     },
     "devopsfortunato/orca-auto-compact": {
       "state": "listed",
-      "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.2.1",
+      "ref": "v0.3.0",
       "plugins": [
         "devopsfortunato.auto-compact"
       ]
@@ -4686,7 +4686,7 @@
     },
     "ngoclinh93qt/orca-bot-metrics": {
       "state": "listed",
-      "ref": "v0.5.0",
+      "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.5.0",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
       ]
@@ -5214,7 +5214,7 @@
     },
     "quanghau123/orca-setup-assistant": {
       "state": "rejected",
-      "ref": "v0.1.4",
+      "ref": "v0.1.5",
       "reasons": [
         {
           "category": "under-review",
@@ -6906,13 +6906,30 @@
         "websolutionfalcon.ai-factory"
       ]
     },
-    "wedgey/command-queue": {
+    "wedgey/orca-plugins": {
       "state": "rejected",
       "ref": "v0.1.0",
-      "reasons": [
+      "reasons": [],
+      "plugins": [
         {
-          "category": "under-review",
-          "detail": "code"
+          "path": "plugins/session-activity",
+          "id": "session-activity",
+          "reasons": [
+            {
+              "category": "licence",
+              "detail": "no licence: add an SPDX \"license\" to orca-plugin.json or a LICENSE file"
+            }
+          ]
+        },
+        {
+          "path": "plugins/command-queue",
+          "id": "command-queue",
+          "reasons": [
+            {
+              "category": "under-review",
+              "detail": "code"
+            }
+          ]
         }
       ]
     },

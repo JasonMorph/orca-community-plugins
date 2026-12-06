@@ -2435,14 +2435,74 @@
       "ownerId": 24702294,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/adamthewilliam/orca-diff-breakdown/0.4.0"
+        "url": "https://github.com/adamthewilliam/orca-diff-breakdown.git",
+        "ref": "v0.5.0"
       },
-      "description": "See a branch's changes broken down by kind: runtime, tests, contracts, DB migrations, CI/CD, config, dependencies and docs, with each kind's share of the changed lines. Reads repositories on this computer; remote workspaces aren’t supported yet.",
+      "description": "See a branch's changes broken down by kind: runtime, tests, contracts, DB migrations, CI/CD, config, dependencies, AI agents and docs, with each kind's share of the changed lines. Reads repositories on this computer; remote workspaces aren’t supported yet.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.5.0",
+          "commit": "305a68f765686c5e129dc4e1ca24ffa3c3736a20",
+          "contentHash": "87eb56096842624a4c73cfea3c0cb74c3c809b3f25bc448de791209d671741d9",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Diff Breakdown",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Diff Breakdown"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Diff",
+              "detail": ".breakdown.diff"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "settings:own",
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/adamthewilliam.diff-breakdown/98e0e10b370ffd9b.png",
+              "alt": "The Diff Breakdown panel, collapsed and expanded, beside the list of change kinds it sorts files into",
+              "sha256": "98e0e10b370ffd9bfbb6e2e1ffd9d57c4834a90cbb5b980d819e198e6c3d4eea",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/adamthewilliam.diff-breakdown/7229a4af5f63fcb9.png",
+              "alt": "Diff Breakdown icon",
+              "sha256": "7229a4af5f63fcb9e9d3ac2eaa1c46d649664d2f363e957f68efef64b4d836c3",
+              "width": 512,
+              "height": 512
+            },
+            "screenshots": [
+              {
+                "path": "assets/adamthewilliam.diff-breakdown/cdaf35e724211000.png",
+                "alt": "The panel showing a branch's changes as a share bar and one row per kind, from Runtime to Generated",
+                "sha256": "cdaf35e724211000c35ccd269330391750f6b9f2315c4443a88751940c6e7c40",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/adamthewilliam.diff-breakdown/d89a62b091dc12d1.png",
+                "alt": "The panel with its groups open, listing each changed file with its folder, lines changed and status",
+                "sha256": "d89a62b091dc12d123532200a4f54c044b3525737041949d6bcd871eee2e6acc",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/adamthewilliam/orca-diff-breakdown",
+          "updatedAt": "2026-12-06T12:02:29Z"
+        },
         {
           "version": "0.4.0",
           "commit": "20d9ef204ab553d8f306c39fbf2b019f2bf3fb4f",
@@ -22791,16 +22851,99 @@
       "ownerId": 57877156,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.2.1"
+        "url": "https://github.com/devopsfortunato/orca-auto-compact.git",
+        "ref": "v0.3.0"
       },
-      "description": "Automatically compacts idle CLI agent terminal sessions when live context usage crosses a configurable threshold (default 200k, or 150k once prompt cache TTL expires), protects model pricing cliffs, queues unfocused workspaces until focused, and configures native Claude and Codex auto-compaction on ",
+      "description": "Intelligently compacts idle CLI agent terminal sessions with structured anchor focus prompts, phase-aware and stale-cache timing, adaptive prefix-relative thresholds, model pricing-cliff protection, optional Claude Read guardrails, and native launch configuration.",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.3.0",
+          "commit": "0678712278e13cab4a9a7609103680a8367d3f34",
+          "contentHash": "5e687c5753a295f30ad77ab500dfb5e239a7d1efa1a176fe9fa9ba0f2b7eb0e6",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Auto Compact",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Auto Compact"
+            },
+            {
+              "kind": "commands",
+              "name": "Auto Compact: Toggle On/Off"
+            },
+            {
+              "kind": "commands",
+              "name": "Auto Compact: Check Sessions Now"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.tool.after"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Auto-Compact Auto"
+            }
+          ],
+          "capabilities": [
+            "agent:read",
+            "history:read",
+            "workspace:read",
+            "terminal:send",
+            "storage:own",
+            "settings:own",
+            "notifications:show"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/devopsfortunato.auto-compact/bc2f9df0b1e8cc89.png",
+              "alt": "Auto Compact plugin for Orca showing live context window monitoring and automatic compaction across CLI coding harnesses",
+              "sha256": "bc2f9df0b1e8cc893fc622044d274da642ef98130bc7dbfda08824e5ad2e444d",
+              "width": 1600,
+              "height": 1000
+            },
+            "icon": {
+              "path": "assets/devopsfortunato.auto-compact/9b8f775bc93865dc.png",
+              "alt": "Auto Compact icon",
+              "sha256": "9b8f775bc93865dc09064e72d656d9b1f8fb06af565e246d582659ac2997ba7c",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/devopsfortunato.auto-compact/46c33e1c2754ce95.png",
+                "alt": "Auto Compact live sidebar panel inside Orca showing rule controls and running CLI session context sizes",
+                "sha256": "46c33e1c2754ce959015be4a7819d3f4b3146c1f1ea25254ef4a69d25030a404",
+                "width": 1436,
+                "height": 1978
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/devopsfortunato/orca-auto-compact",
+          "updatedAt": "2026-12-06T13:06:46+01:00"
+        },
         {
           "version": "0.2.1",
           "commit": "613965a8ff8590d4104ba008d68ebda479c386e9",
@@ -68130,8 +68273,8 @@
       "ownerId": 55199882,
       "source": {
         "kind": "git",
-        "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
-        "ref": "v0.5.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/ngoclinh93qt/orca-bot-metrics/0.5.0"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call, a milestone board and one place for everything the bots made. Reads Claude Code and Codex transcripts on this machine; sends nothing",
       "categories": [
