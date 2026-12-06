@@ -7031,7 +7031,7 @@
     },
     "x-taqu/orca-japanese": {
       "state": "listed",
-      "ref": "v0.2.6",
+      "ref": "refs/tags/x-taqu/orca-japanese/0.2.6",
       "plugins": [
         "x-taqu.japanese"
       ],

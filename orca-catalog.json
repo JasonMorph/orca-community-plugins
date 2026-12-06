@@ -103722,8 +103722,8 @@
       "ownerId": 332784777,
       "source": {
         "kind": "git",
-        "url": "https://github.com/x-taqu/orca-japanese.git",
-        "ref": "v0.2.6"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/x-taqu/orca-japanese/0.2.6"
       },
       "description": "Orca の画面を日本語で表示します。内蔵の日本語訳にない文言を DeepL の機械翻訳で補う、非公式のコミュニティ翻訳です。",
       "categories": [
