@@ -1596,9 +1596,9 @@
               }
             ]
           },
-          "updatedAt": "2026-12-04T16:08:55+01:00",
           "license": "MIT",
-          "repository": "https://github.com/ablause/orca-github-pull-requests"
+          "repository": "https://github.com/ablause/orca-github-pull-requests",
+          "updatedAt": "2026-12-04T16:08:55+01:00"
         },
         {
           "version": "0.1.0",
@@ -5920,6 +5920,62 @@
           "license": "MIT",
           "repository": "https://github.com/and3r817/orca-skills-update",
           "updatedAt": "2026-11-27T00:48:43+01:00"
+        }
+      ]
+    },
+    {
+      "id": "andreabuttarelli.feega-orca",
+      "ownerId": 49411143,
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/andreabuttarelli/feega-orca.git",
+        "ref": "v1.0.0"
+      },
+      "description": "Click any element of your running app and edit it. Feega writes the change to your code.",
+      "categories": [
+        "panels",
+        "commands"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "7cc986d5084d7dfa7d8debff4ce3d9a4200a3350",
+          "contentHash": "c7ce2482b06f737497092f7358f37109b4fdf20c163a0719cb3ca2bc77cf57e1",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.291",
+          "name": "Feega",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Feega"
+            },
+            {
+              "kind": "commands",
+              "name": "Feega: Start"
+            },
+            {
+              "kind": "commands",
+              "name": "Feega: Stop"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "terminal:send",
+            "terminal:read",
+            "storage:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/andreabuttarelli.feega-orca/8b20ac7cb84e192a.png",
+              "alt": "Feega icon",
+              "sha256": "8b20ac7cb84e192a0e08f6bb46a944821b01cc1e47d08134b669fd9555b6a685",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/andreabuttarelli/feega-orca",
+          "updatedAt": "2026-12-06T11:51:14+01:00"
         }
       ]
     },
@@ -22816,9 +22872,9 @@
               }
             ]
           },
-          "updatedAt": "2026-12-06T10:22:22+01:00",
           "license": "MIT",
-          "repository": "https://github.com/devopsfortunato/orca-auto-compact"
+          "repository": "https://github.com/devopsfortunato/orca-auto-compact",
+          "updatedAt": "2026-12-06T10:22:22+01:00"
         },
         {
           "version": "0.1.0",
@@ -25956,8 +26012,8 @@
       "ownerId": 81874051,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DueGin/orca-ensemble.git",
-        "ref": "v0.5.14"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/duegin/orca-ensemble/0.5.14"
       },
       "description": "Run a request with a team of agents: a lead that does intake, a shared task board, plan approval, messages and file claims (team mode), or splits the work across isolated members (delegation mode). Each role runs on its own agent CLI and model. Live data-flow dashboard, visual team editor, presets, ",
       "categories": [
@@ -56163,9 +56219,9 @@
             "settings:own",
             "agent:read"
           ],
-          "updatedAt": "2026-12-06T17:39:17+08:00",
           "license": "MIT",
-          "repository": "https://github.com/li363920783/orca-tok-speed"
+          "repository": "https://github.com/li363920783/orca-tok-speed",
+          "updatedAt": "2026-12-06T17:39:17+08:00"
         },
         {
           "version": "0.3.0",
@@ -62427,9 +62483,9 @@
               "name": "vi"
             }
           ],
-          "updatedAt": "2026-12-06T10:59:14+07:00",
           "license": "MIT",
-          "repository": "https://github.com/Miinwan/orca-vietnamese"
+          "repository": "https://github.com/Miinwan/orca-vietnamese",
+          "updatedAt": "2026-12-06T10:59:14+07:00"
         }
       ]
     },
@@ -65303,9 +65359,9 @@
               }
             ]
           },
-          "updatedAt": "2026-12-05T12:08:22+01:00",
           "license": "MIT",
-          "repository": "https://github.com/mrksoftware/orca-pod"
+          "repository": "https://github.com/mrksoftware/orca-pod",
+          "updatedAt": "2026-12-05T12:08:22+01:00"
         },
         {
           "version": "0.3.3",
@@ -76429,8 +76485,8 @@
       "ownerId": 185668253,
       "source": {
         "kind": "git",
-        "url": "https://github.com/Quanghau123/orca-openvpn-auto.git",
-        "ref": "v0.1.4"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/quanghau123/orca-openvpn-auto/0.1.4"
       },
       "description": "Kết nối OpenVPN gọn nhẹ với trình đọc QR & TOTP tự động (pass + OTP) và tự đăng nhập lại khi hết hạn.",
       "categories": [
@@ -76547,8 +76603,8 @@
       "ownerId": 185668253,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/quanghau123/orca-vps-manager/0.1.4"
+        "url": "https://github.com/Quanghau123/orca-vps-manager.git",
+        "ref": "v0.1.5"
       },
       "description": "Quản lý danh sách VPS, lưu thông tin xác thực an toàn, kết nối SSH 1 chạm trong Terminal Orca, Snippets và Xuất/Nhập cấu hình sạch.",
       "categories": [
@@ -76556,6 +76612,39 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.5",
+          "commit": "c092d5774ee0b683020e7e058ba416226360ad4d",
+          "contentHash": "f48b2bacba2be0abfdde657c7392b7c0b0d6f732e25d4ed2e49c541e3148be58",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "VPS Manager",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "VPS Manager"
+            },
+            {
+              "kind": "commands",
+              "name": "VPS Manager: Làm mới danh sách VPS & Terminal"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "VPS: 0 máy chủ"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show",
+            "workspace:read",
+            "workspace:write",
+            "terminal:send"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Quanghau123/orca-vps-manager",
+          "updatedAt": "2026-12-06T18:11:30+07:00"
+        },
         {
           "version": "0.1.4",
           "commit": "9b4cacefbc8bd2065e81f8c7d316def69973964f",

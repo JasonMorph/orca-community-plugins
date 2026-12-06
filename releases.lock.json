@@ -755,6 +755,12 @@
     "repoId": 1473779371,
     "firstSeen": "2026-11-27T00:36:53.221Z"
   },
+  "andreabuttarelli.feega-orca@1.0.0": {
+    "commit": "7cc986d5084d7dfa7d8debff4ce3d9a4200a3350",
+    "contentHash": "c7ce2482b06f737497092f7358f37109b4fdf20c163a0719cb3ca2bc77cf57e1",
+    "repoId": 1485661068,
+    "firstSeen": "2026-12-06T11:14:22.089Z"
+  },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
     "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
@@ -9118,6 +9124,12 @@
     "contentHash": "1c96032a7482c33c8806106ac4f6843f166b57b03e953022e5f1d05434daf62b",
     "repoId": 1482244341,
     "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
+  "quanghau123.vps-manager@0.1.5": {
+    "commit": "c092d5774ee0b683020e7e058ba416226360ad4d",
+    "contentHash": "f48b2bacba2be0abfdde657c7392b7c0b0d6f732e25d4ed2e49c541e3148be58",
+    "repoId": 1482244341,
+    "firstSeen": "2026-12-06T11:14:22.089Z"
   },
   "quddlr9015.ai-token-ranking@1.0.0": {
     "commit": "2f00c08e60fd2728945ff09098c6b2bba630598f",

@@ -231,7 +231,7 @@
         "ainlee.zh-hant-full-patch"
       ],
       "notes": [
-        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2466 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"zh-Hant\" (locales/zh-Hant.json): 2461 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "akitokunnn/crew-board": {
@@ -443,6 +443,13 @@
           }
         ]
       }
+    },
+    "andreabuttarelli/feega-orca": {
+      "state": "listed",
+      "ref": "v1.0.0",
+      "plugins": [
+        "andreabuttarelli.feega-orca"
+      ]
     },
     "andypeters/orca-changes-and-pr": {
       "state": "listed",
@@ -1769,7 +1776,7 @@
     },
     "duegin/orca-ensemble": {
       "state": "listed",
-      "ref": "v0.5.14",
+      "ref": "refs/tags/duegin/orca-ensemble/0.5.14",
       "plugins": [
         "duegin.ensemble"
       ]
@@ -3658,7 +3665,7 @@
         "kvdecvlt.russian-language"
       ],
       "notes": [
-        "contributes.languagePacks \"ru-RU\" (locales/ru-RU.json): 56 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ru-RU\" (locales/ru-RU.json): 43 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "ky1ezer0/orca-git-graph": {
@@ -4074,7 +4081,7 @@
         "mancunianez.ukrainian"
       ],
       "notes": [
-        "contributes.languagePacks \"uk\" (locales/uk.json): 135 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"uk\" (locales/uk.json): 132 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "manish-107/orca-dock-containers": {
@@ -4682,7 +4689,16 @@
       "ref": "v0.4.0",
       "plugins": [
         "ngoclinh93qt.bot-metrics"
-      ]
+      ],
+      "update": {
+        "ref": "v0.5.0",
+        "reasons": [
+          {
+            "category": "under-review",
+            "detail": "update"
+          }
+        ]
+      }
     },
     "ngxuancam/orca-backlog": {
       "state": "listed",
@@ -4815,7 +4831,7 @@
     },
     "oah8-leh/oah": {
       "state": "rejected",
-      "ref": "v0.12.1",
+      "ref": "v0.13.1",
       "reasons": [
         {
           "category": "identity-hold",
@@ -5200,7 +5216,7 @@
     },
     "quanghau123/orca-openvpn-auto": {
       "state": "listed",
-      "ref": "v0.1.4",
+      "ref": "refs/tags/quanghau123/orca-openvpn-auto/0.1.4",
       "plugins": [
         "quanghau123.openvpn-auto"
       ]
@@ -5217,7 +5233,7 @@
     },
     "quanghau123/orca-vps-manager": {
       "state": "listed",
-      "ref": "refs/tags/quanghau123/orca-vps-manager/0.1.4",
+      "ref": "v0.1.5",
       "plugins": [
         "quanghau123.vps-manager"
       ]
@@ -7058,7 +7074,7 @@
         "x-taqu.japanese"
       ],
       "notes": [
-        "contributes.languagePacks \"ja\" (locales/ja.json): 2274 protected strings are ignored; Orca always shows its own text for security dialogs"
+        "contributes.languagePacks \"ja\" (locales/ja.json): 2270 protected strings are ignored; Orca always shows its own text for security dialogs"
       ]
     },
     "xclas721/orca-java-plugin": {

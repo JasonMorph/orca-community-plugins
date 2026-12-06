@@ -422,6 +422,11 @@
       "stats": null
     },
     {
+      "id": "andreabuttarelli.feega-orca",
+      "stars": 0,
+      "stats": null
+    },
+    {
       "id": "andypeters.changes-and-pr-sidebar",
       "stars": 0,
       "stats": null
@@ -1779,7 +1784,7 @@
     },
     {
       "id": "incompletebiped.localdock",
-      "stars": 4,
+      "stars": 5,
       "stats": null
     },
     {
@@ -2528,7 +2533,7 @@
     },
     {
       "id": "ngoclinh93qt.bot-metrics",
-      "stars": 6,
+      "stars": null,
       "stats": null
     },
     {
