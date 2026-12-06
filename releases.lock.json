@@ -3089,6 +3089,12 @@
     "repoId": 1455043795,
     "firstSeen": "2026-11-12T09:11:14.306Z"
   },
+  "duegin.ensemble@0.5.14": {
+    "commit": "5a4c0b13fbcbbb13377b21da3c9466f482068179",
+    "contentHash": "5096463b93f51eaf99a90f5d48042c874c89fbd4dd0ef17b264c046bb7abe9b0",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-06T10:43:05.469Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -8135,6 +8141,12 @@
     "repoId": 1477653813,
     "firstSeen": "2026-12-06T10:15:28.600Z"
   },
+  "ngoclinh93qt.bot-metrics@0.4.0": {
+    "commit": "b7ac3af0ba179795f80362d73f8930a7e34db5dc",
+    "contentHash": "cc079d6a33f3fd628c756aee4c538b91f18fb40ce314019fa912ecb88aa235c0",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-06T10:43:05.469Z"
+  },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
     "contentHash": "9979fc762ca72da7f9cb48c049612334c6bd5ba675bab4095f8bb11e02e2552b",
@@ -9094,6 +9106,12 @@
     "contentHash": "88862b561cf8a22cb2413d38f3f86e1ba7bd2a81576714e73bc6ff792eaa15c4",
     "repoId": 1482004313,
     "firstSeen": "2026-12-03T12:55:09.590Z"
+  },
+  "quanghau123.openvpn-auto@0.1.4": {
+    "commit": "9359aacc95aba3d0ac1731b3c1f7bb67ccf0317e",
+    "contentHash": "bd0e6afbd95f2a83baa2018ccc7dab16ae0a0079d265d0e21580cf5573a95b8c",
+    "repoId": 1482004313,
+    "firstSeen": "2026-12-06T10:43:05.469Z"
   },
   "quanghau123.vps-manager@0.1.4": {
     "commit": "9b4cacefbc8bd2065e81f8c7d316def69973964f",

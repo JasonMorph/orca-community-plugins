@@ -22735,8 +22735,8 @@
       "ownerId": 57877156,
       "source": {
         "kind": "git",
-        "url": "https://github.com/devopsfortunato/orca-auto-compact.git",
-        "ref": "v0.2.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/devopsfortunato/orca-auto-compact/0.2.1"
       },
       "description": "Automatically compacts idle CLI agent terminal sessions when live context usage crosses a configurable threshold (default 200k, or 150k once prompt cache TTL expires), protects model pricing cliffs, queues unfocused workspaces until focused, and configures native Claude and Codex auto-compaction on ",
       "categories": [
@@ -25956,8 +25956,8 @@
       "ownerId": 81874051,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/duegin/orca-ensemble/0.5.5"
+        "url": "https://github.com/DueGin/orca-ensemble.git",
+        "ref": "v0.5.14"
       },
       "description": "Run a request with a team of agents: a lead that does intake, a shared task board, plan approval, messages and file claims (team mode), or splits the work across isolated members (delegation mode). Each role runs on its own agent CLI and model. Live data-flow dashboard, visual team editor, presets, ",
       "categories": [
@@ -25966,6 +25966,123 @@
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.5.14",
+          "commit": "5a4c0b13fbcbbb13377b21da3c9466f482068179",
+          "contentHash": "5096463b93f51eaf99a90f5d48042c874c89fbd4dd0ef17b264c046bb7abe9b0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.259",
+          "name": "Ensemble",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Ensemble"
+            },
+            {
+              "kind": "commands",
+              "name": "Ensemble: Open the latest run report"
+            },
+            {
+              "kind": "commands",
+              "name": "Ensemble: Install the orca-ensemble command (drive teams from other agents)"
+            },
+            {
+              "kind": "commands",
+              "name": "Ensemble: Start a team session"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.launch.before"
+            },
+            {
+              "kind": "hooks",
+              "name": "agent.prompt.before"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Team",
+              "detail": ".team.json"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Run report",
+              "detail": ".team-run.json"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "Teams"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "workspace:create",
+            "agent:read",
+            "agent:launch",
+            "terminal:send",
+            "terminal:read",
+            "notifications:show",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/duegin.ensemble/86e2b7f0a1b16271.png",
+              "alt": "Run report of a team run: members and the live data flow to the brief, task board, plan approval, team board and file claims",
+              "sha256": "86e2b7f0a1b1627107102a3b69e78f012390b15d917378e4dd5577b237725308",
+              "width": 1400,
+              "height": 870
+            },
+            "icon": {
+              "path": "assets/duegin.ensemble/7602e47bf724030b.png",
+              "alt": "Ensemble icon",
+              "sha256": "7602e47bf724030bf7ea59f17c25a372fb332255ada0d0f65cbaefca18881977",
+              "width": 256,
+              "height": 256
+            },
+            "screenshots": [
+              {
+                "path": "assets/duegin.ensemble/86e2b7f0a1b16271.png",
+                "alt": "Run report of a team run: members, the live data-flow diagram and the latest flows",
+                "sha256": "86e2b7f0a1b1627107102a3b69e78f012390b15d917378e4dd5577b237725308",
+                "width": 1400,
+                "height": 870
+              },
+              {
+                "path": "assets/duegin.ensemble/10ee1b0d85baf25d.png",
+                "alt": "Team editor: collaboration mode cards, agent language, the lead's agent and model, and fixed roles",
+                "sha256": "10ee1b0d85baf25d1821a035a3ef918d8e06a04fdd58c69a896d5334593f3333",
+                "width": 1400,
+                "height": 1200
+              },
+              {
+                "path": "assets/duegin.ensemble/465394be688d78f7.png",
+                "alt": "Run report in Chinese: the lead and two members with the data flow to the parts of team mode",
+                "sha256": "465394be688d78f74545f8b7b031e8a9a5b0ea00e1b85bd4561097ab38e5c2e9",
+                "width": 1400,
+                "height": 1100
+              },
+              {
+                "path": "assets/duegin.ensemble/cdd748aad638afea.png",
+                "alt": "Team editor in Chinese",
+                "sha256": "cdd748aad638afeab511661262575f6dfe626523bf12f0d1dbb4fde3382c2b2f",
+                "width": 1300,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/DueGin/orca-ensemble",
+          "updatedAt": "2026-12-06T18:26:41+08:00"
+        },
         {
           "version": "0.5.5",
           "commit": "aac1f1ba8fce3c6d23de1176d5d4c86cadbb44a2",
@@ -45770,8 +45887,8 @@
       "ownerId": 223657322,
       "source": {
         "kind": "git",
-        "url": "https://github.com/IsQuyet/orca-quota-forecast.git",
-        "ref": "v0.2.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/isquyet/orca-quota-forecast/0.2.0"
       },
       "description": "Codex, Claude, and Antigravity quota monitoring, capacity recovery forecast, and Direct CPA management for Orca.",
       "categories": [
@@ -56012,8 +56129,8 @@
       "ownerId": 42560742,
       "source": {
         "kind": "git",
-        "url": "https://github.com/li363920783/orca-tok-speed.git",
-        "ref": "v0.4.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/li363920783/orca-tok-speed/0.4.0"
       },
       "description": "在 Orca 右栏和状态栏实时显示每个大模型请求的生成速度（tok/s），并显示网关统计的用量（今日/7 天/30 天的花费、调用数、token、Top 模型、配额）。数据来自 magpie 网关（可填多个地址，多机器汇总）：进行中请求按运行中的 token 估计计算实时速率，完成的请求用精确输出 token ÷ 解码耗时。Live tok/s and usage (cost, calls, tokens, quota) for model requests in the Orca panel and status bar, read from the local magpie gateway",
       "categories": [
@@ -62736,8 +62853,8 @@
       "ownerId": 222644448,
       "source": {
         "kind": "git",
-        "url": "https://github.com/minyun-code/wei-orca-title.git",
-        "ref": "v0.1.0"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/minyun-code/wei-orca-title/0.1.0"
       },
       "description": "每轮对话后自动用最轻额度 CLI 维护 Orca 会话标题，支持自定义模型、手工锁定保护与用量统计。",
       "categories": [
@@ -67958,13 +68075,79 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/ngoclinh93qt/orca-bot-metrics.git",
-        "ref": "v0.3.0"
+        "ref": "v0.4.0"
       },
       "description": "See where your agents' tokens go: start-up context, tool output, re-reads and runs that found no work, per bot, station, PR and run, with a replay of every model call. Reads Claude Code and Codex transcripts on this machine; sends nothing anywhere.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.4.0",
+          "commit": "b7ac3af0ba179795f80362d73f8930a7e34db5dc",
+          "contentHash": "cc079d6a33f3fd628c756aee4c538b91f18fb40ce314019fa912ecb88aa235c0",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.246",
+          "name": "Bot Metrics",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Bot Metrics"
+            }
+          ],
+          "capabilities": [
+            "storage:own"
+          ],
+          "images": {
+            "cover": {
+              "path": "assets/ngoclinh93qt.bot-metrics/ba07d25710774532.jpg",
+              "alt": "Bot Metrics: a dark console showing 2.03B bot tokens in 7 days, 96% of them re-reading context, with a token timeline and a table of where the tokens went.",
+              "sha256": "ba07d25710774532e49125f70c55dd820eb4d054e4ff05e01db1695f83a44124",
+              "width": 1920,
+              "height": 1200
+            },
+            "screenshots": [
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/0601fea16197ad88.jpg",
+                "alt": "Usage view: tokens, calls, re-read share, start-up context and runs that found no work, with a timeline and top bots, models and runs.",
+                "sha256": "0601fea16197ad8867803aa4a73829860a0e8a7d61c585d0af092f2c1f5d254b",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/2b92d01b250cc56c.jpg",
+                "alt": "Optimize view: saving ideas ranked by tokens saved, each with how hard it is, the steps to take and the bots and stations that pay for it.",
+                "sha256": "2b92d01b250cc56c3041c35ca7a30df5cda8cddcf8f4186659bed18320060eac",
+                "width": 2400,
+                "height": 1980
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/71d6baa6c2e1af63.jpg",
+                "alt": "Canvas view: pipeline stages with their issues and PRs, the moves between them, bots at the stage they work in, and a timeline of every run.",
+                "sha256": "71d6baa6c2e1af634d2941d7a413072d624994d3c9786ecd2bc5c40bf17734b2",
+                "width": 2400,
+                "height": 1650
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/64a227c3ba867b27.jpg",
+                "alt": "Where tokens go: every category of context with the commands, files and lists inside it and how many times each was paid for.",
+                "sha256": "64a227c3ba867b275a689ba66b3e31772ad1c8936d754d51531df807de071e92",
+                "width": 2400,
+                "height": 1800
+              },
+              {
+                "path": "assets/ngoclinh93qt.bot-metrics/875f5a019c9facd9.jpg",
+                "alt": "Run replay: one run shown call by call, each bar the context that call re-read, coloured by what it held.",
+                "sha256": "875f5a019c9facd915000202997d8d0193fbd254d86b0a7f8d8e2689d795b1e4",
+                "width": 2400,
+                "height": 1860
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/ngoclinh93qt/orca-bot-metrics",
+          "updatedAt": "2026-12-06T17:22:00+07:00"
+        },
         {
           "version": "0.3.0",
           "commit": "e75a5085733651ddea918b8068ec61f7e8e3eeae",
@@ -76246,8 +76429,8 @@
       "ownerId": 185668253,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/quanghau123/orca-openvpn-auto/0.1.3"
+        "url": "https://github.com/Quanghau123/orca-openvpn-auto.git",
+        "ref": "v0.1.4"
       },
       "description": "Kết nối OpenVPN gọn nhẹ với trình đọc QR & TOTP tự động (pass + OTP) và tự đăng nhập lại khi hết hạn.",
       "categories": [
@@ -76255,6 +76438,40 @@
         "commands"
       ],
       "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "9359aacc95aba3d0ac1731b3c1f7bb67ccf0317e",
+          "contentHash": "bd0e6afbd95f2a83baa2018ccc7dab16ae0a0079d265d0e21580cf5573a95b8c",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "VPN Auto",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "VPN Auto"
+            },
+            {
+              "kind": "commands",
+              "name": "VPN Auto: Kết nối / Ngắt kết nối profile đang chọn"
+            },
+            {
+              "kind": "commands",
+              "name": "VPN Auto: Ngắt kết nối VPN"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "VPN: Chưa kết nối"
+            }
+          ],
+          "capabilities": [
+            "storage:own",
+            "secrets:own",
+            "notifications:show"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Quanghau123/orca-openvpn-auto",
+          "updatedAt": "2026-12-06T17:41:05+07:00"
+        },
         {
           "version": "0.1.3",
           "commit": "42c32a34d783601733a2857d8183ef36fe69e3b5",
