@@ -1397,6 +1397,12 @@
     "repoId": 1485232921,
     "firstSeen": "2026-12-06T04:42:47.981Z"
   },
+  "blaylock1988.markdown-diff@0.2.0": {
+    "commit": "304d63d1d672750a3f7ab7831b7c1f850d467793",
+    "contentHash": "cbf65d1dbd71acbf944dd78c9c59b30baba9c47b1951d60a84730d41e4c60d12",
+    "repoId": 1485232921,
+    "firstSeen": "2026-12-06T05:42:52.178Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",

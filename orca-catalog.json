@@ -10723,14 +10723,44 @@
       "ownerId": 62247634,
       "source": {
         "kind": "git",
-        "url": "https://github.com/stablyai/orca-community-mirror.git",
-        "ref": "refs/tags/blaylock1988/orca-markdown-diff/0.1.2"
+        "url": "https://github.com/Blaylock1988/orca-markdown-diff.git",
+        "ref": "v0.2.0"
       },
       "description": "Shows a workspace branch's changed Markdown files rendered, with removed text in red and added text in green.",
       "categories": [
         "panels"
       ],
       "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "304d63d1d672750a3f7ab7831b7c1f850d467793",
+          "contentHash": "cbf65d1dbd71acbf944dd78c9c59b30baba9c47b1951d60a84730d41e4c60d12",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.248",
+          "name": "Markdown Diff",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Markdown Diff"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "storage:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/blaylock1988.markdown-diff/97937b3d4a1ed70b.png",
+              "alt": "Markdown Diff icon",
+              "sha256": "97937b3d4a1ed70bd8b6063d522fc9da6bf328c3d6f5cfc92a5d0cdbed026411",
+              "width": 256,
+              "height": 256
+            }
+          },
+          "license": "MIT",
+          "repository": "https://github.com/Blaylock1988/orca-markdown-diff",
+          "updatedAt": "2026-12-05T22:30:37-07:00"
+        },
         {
           "version": "0.1.2",
           "commit": "aae004971da6c974cd6e2a8923cde76b3ec8d19a",
@@ -23651,8 +23681,8 @@
       "ownerId": 72870029,
       "source": {
         "kind": "git",
-        "url": "https://github.com/DixitRam/orca-ticket-board.git",
-        "ref": "v0.1.1"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/dixitram/orca-ticket-board/0.1.1"
       },
       "description": "A kanban ticket board in Orca. Move a ticket to In Progress and its agent starts in a fresh worktree; the agent reports back on the ticket (comments, checklist, questions) and moves it to Review when done.",
       "categories": [
@@ -83588,8 +83618,8 @@
       "ownerId": 108256059,
       "source": {
         "kind": "git",
-        "url": "https://github.com/seigann/orca-magpie-usage.git",
-        "ref": "v0.2.28"
+        "url": "https://github.com/stablyai/orca-community-mirror.git",
+        "ref": "refs/tags/seigann/orca-magpie-usage/0.2.28"
       },
       "description": "在 Orca 状态栏查看最近一次请求的模型、输出速度、首字耗时和总耗时。点击状态栏打开侧栏，切换主机即可查看模型用量、缓存命中率、剩余额度与进行中的请求。",
       "categories": [

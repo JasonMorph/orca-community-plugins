@@ -808,7 +808,7 @@
     },
     "blaylock1988/orca-markdown-diff": {
       "state": "listed",
-      "ref": "refs/tags/blaylock1988/orca-markdown-diff/0.1.2",
+      "ref": "v0.2.0",
       "plugins": [
         "blaylock1988.markdown-diff"
       ]
@@ -1623,7 +1623,7 @@
     },
     "dixitram/orca-ticket-board": {
       "state": "listed",
-      "ref": "v0.1.1",
+      "ref": "refs/tags/dixitram/orca-ticket-board/0.1.1",
       "plugins": [
         "dixitram.ticket-board"
       ]
@@ -5623,7 +5623,7 @@
     },
     "seigann/orca-magpie-usage": {
       "state": "listed",
-      "ref": "v0.2.28",
+      "ref": "refs/tags/seigann/orca-magpie-usage/0.2.28",
       "plugins": [
         "seigann.magpie-usage"
       ]
