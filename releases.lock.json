@@ -5165,6 +5165,12 @@
     "repoId": 1450798059,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "hadisd.markdown-colorize@1.4.2": {
+    "commit": "be1084cf193110e3ab1c90ca75ca920cdb083c8c",
+    "contentHash": "28c8c31a5a49bfdfa02bc453a1b622669057f9e493b62d7c16e8448968a18851",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-07T23:43:04.493Z"
+  },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
     "contentHash": "0d5788a8b5a69889373e0234385e8d0f18d19ade776b1a72d4edf7a0b75adf56",
