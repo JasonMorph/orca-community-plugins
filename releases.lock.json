@@ -1019,6 +1019,12 @@
     "repoId": 1478830115,
     "firstSeen": "2026-12-04T02:44:04.471Z"
   },
+  "apple-ouyang.workspace-all-done-notify@1.0.0": {
+    "commit": "e7bbe98a8fdae9607284a78bf77d0c69e8dff7bb",
+    "contentHash": "438bed894326bdb44c15c1989c1b9578bc9d6d0e3ba520f30c4ee7889a5488b2",
+    "repoId": 1486701734,
+    "firstSeen": "2026-12-07T07:49:25.843Z"
+  },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
     "contentHash": "351ac30412405535eb765a80f4c24136a34034f7960923f6353ac7fd405b7ba0",
@@ -9437,6 +9443,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T07:15:20.932Z"
   },
+  "quddlr9015.ai-token-ranking@1.6.2": {
+    "commit": "ea7d382d05ac8aa07ea9ea5795cd36d62003af72",
+    "contentHash": "1f2a7e9ae2c06b3617c56a4d0094aeb549d76109765e77c7e7b6c6984f955087",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T07:49:25.843Z"
+  },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
     "contentHash": "8f814aa4792c9f3fc2bd04a9299bd68c8fae4862d5df48684602e6ffc0470acd",
@@ -13162,6 +13174,12 @@
     "contentHash": "98a0cc5676221faa83fd5328656d7fabe2e3301b1ebab000db84b16c890dc98e",
     "repoId": 1486631399,
     "firstSeen": "2026-12-07T06:33:39.138Z"
+  },
+  "zjarlin.agent-wrap-up@0.3.1": {
+    "commit": "88c18b693c65e4411a0cc89592f4382f7a8a2e47",
+    "contentHash": "1cf8ef2a47c24ca6625e469fac1ab6f4d41d36dd3d97f57bca21201fa459aff1",
+    "repoId": 1486631399,
+    "firstSeen": "2026-12-07T07:49:25.843Z"
   },
   "zl-liu713.terminal-session-title@1.0.0": {
     "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
