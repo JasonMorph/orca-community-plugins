@@ -11777,6 +11777,12 @@
     "repoId": 1452855004,
     "firstSeen": "2026-11-17T23:12:53.941Z"
   },
+  "sofiacnm.inside-the-black-box@0.3.3": {
+    "commit": "1e80723781eba8810d987d2c4e12d52cb75a8779",
+    "contentHash": "83d2b5bb966798641560e4009983694c79443825634edd1a4fb2d3ad8e424b69",
+    "repoId": 1452855004,
+    "firstSeen": "2026-12-07T20:05:20.776Z"
+  },
   "sonthh.pitwall@0.1.0": {
     "commit": "4ac49d134aa12a882096b5a3a37a52c2709f0c21",
     "contentHash": "5704ec17a88d9e510a9759f8dbd94d84d0616f5e8199f6123295c5b07887c95b",
