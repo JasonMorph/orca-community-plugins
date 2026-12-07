@@ -6719,6 +6719,12 @@
     "repoId": 1454916811,
     "firstSeen": "2026-11-18T23:13:07.938Z"
   },
+  "liuqhahah.work-dashboard@0.1.0": {
+    "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
+    "contentHash": "3ca9814fd16bbb840b07ca3975a74e39ddd92935ccb72f9f911a039b5ccec6d9",
+    "repoId": 1486744954,
+    "firstSeen": "2026-12-07T08:39:54.976Z"
+  },
   "lkgilgamesh.ayu@1.0.0": {
     "commit": "037c09a609184a4b3bae876abf2ce7556e833768",
     "contentHash": "4c53bf83bac9aaa95adef82ff5204ad6d7105c4d21f5af40c993db48751e993a",
@@ -9479,6 +9485,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T08:22:58.851Z"
   },
+  "quddlr9015.ai-token-ranking@1.6.4": {
+    "commit": "33b719f7061d5f24631c1619f52edc217373c664",
+    "contentHash": "31b56bb8e46f6fbd81b408c996c08882773612c1bea0995a80195395aa55bd7a",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T08:39:54.976Z"
+  },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
     "contentHash": "8f814aa4792c9f3fc2bd04a9299bd68c8fae4862d5df48684602e6ffc0470acd",
@@ -12227,6 +12239,12 @@
     "repoId": 1451390238,
     "firstSeen": "2026-11-09T14:15:49.138Z"
   },
+  "vietnguyen1103.session-backup@0.2.0": {
+    "commit": "1f70e268bd84f442a329ae4219a3fc6b462e123a",
+    "contentHash": "df98d7e64ecec45ce9b013fe883c383c6ed6d21bb65d816557a41bc81aa0874c",
+    "repoId": 1486756259,
+    "firstSeen": "2026-12-07T08:39:54.976Z"
+  },
   "vincentferniot.catppuccin-icons@0.2.0": {
     "commit": "03651507a43480232fd0466f5e76c2edbf68b905",
     "contentHash": "981bae65e4c2bd381e0fbb3ca16032dd2616212b26c5c54008185e71c9017693",
@@ -13210,6 +13228,12 @@
     "contentHash": "1cf8ef2a47c24ca6625e469fac1ab6f4d41d36dd3d97f57bca21201fa459aff1",
     "repoId": 1486631399,
     "firstSeen": "2026-12-07T07:49:25.843Z"
+  },
+  "zjarlin.agent-wrap-up@0.4.0": {
+    "commit": "e70b8dd0cffd89a8556623454e939b176c46ac11",
+    "contentHash": "56cb09d419d888e0f7ee0c57b85313dd1a2c7ba50fafa8aa96296258653723b9",
+    "repoId": 1486631399,
+    "firstSeen": "2026-12-07T08:39:54.976Z"
   },
   "zl-liu713.terminal-session-title@1.0.0": {
     "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
