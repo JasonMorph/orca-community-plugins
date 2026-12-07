@@ -1025,6 +1025,12 @@
     "repoId": 1483824647,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "appricoder.teamwork-orca@1.0.1": {
+    "commit": "1859175ba576b3cdc1954db86174a407d7a26456",
+    "contentHash": "165bc5dc29d1bf039b47c4d0bd86954fd97dbf1e0214fa22a2175c63270fd8ac",
+    "repoId": 1483824647,
+    "firstSeen": "2026-12-07T07:33:58.137Z"
+  },
   "aprilvkuo.bot-projects-board@0.1.0": {
     "commit": "8793f2f1ea0e45396996f4043bac1f6f3dd5c854",
     "contentHash": "bbeb072833c1b860a2cdf65d0c4c3e745d4f41e09efa1907e22c9db5652e0de9",
@@ -8128,6 +8134,12 @@
     "contentHash": "e4d9198d5c983743b8999ce3f42be6fd3ed68172603c7cdcd7145dce96fcc24c",
     "repoId": 1486286266,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "mtsakharov.piu@0.3.1": {
+    "commit": "2f3e8e47f48c80dd6fb9843f4efc7095993d0d8d",
+    "contentHash": "f62a0bb40769ce33df83cc34228f3178803a42603e3c2b324eac9c0be5106443",
+    "repoId": 1486286266,
+    "firstSeen": "2026-12-07T07:33:58.137Z"
   },
   "mustafakylmz.git-workbench@1.0.0": {
     "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
