@@ -1550,6 +1550,12 @@
     "repository": "funnysomething/IdleOrca",
     "firstSeen": "2026-12-04T05:42:48.894Z"
   },
+  "gabolaev.amber-crt-screen": {
+    "repoId": 1244489243,
+    "ownerId": 10693243,
+    "repository": "gabolaev/amber-crt-screen",
+    "firstSeen": "2026-12-07T06:33:39.138Z"
+  },
   "gabrielalmir.clickup": {
     "repoId": 1475478648,
     "ownerId": 98054504,
@@ -4477,6 +4483,12 @@
     "ownerId": 63494980,
     "repository": "zifengjiang/orca-workspace-namer",
     "firstSeen": "2026-11-14T14:12:35.695Z"
+  },
+  "zjarlin.agent-wrap-up": {
+    "repoId": 1486631399,
+    "ownerId": 67467679,
+    "repository": "zjarlin/orca-agent-wrap-up",
+    "firstSeen": "2026-12-07T06:33:39.138Z"
   },
   "zl-liu713.terminal-session-title": {
     "repoId": 1484470964,

@@ -2165,6 +2165,12 @@
     "repoId": 1444201316,
     "firstSeen": "2026-11-23T13:42:33.749Z"
   },
+  "cmdaltctr.openspec@0.4.0": {
+    "commit": "c9a3128d8e59a8d8424ccdf079de4fcdacd59626",
+    "contentHash": "c456aef61b4c4db755464da332470441c49d22c23339520de12918dbae657f2b",
+    "repoId": 1444201316,
+    "firstSeen": "2026-12-07T06:33:39.138Z"
+  },
   "cmdaltctr.release-status@0.1.2": {
     "commit": "acd8eef9a612cde66a25a49f833898886b4342bb",
     "contentHash": "86e89f073abf58892fe6eb619d4868fc5f5178749f6086d433815febf7d7fd2e",
@@ -4198,6 +4204,12 @@
     "contentHash": "17c8775ba9b85156d02b41f1545a40be59fc3d50d26df27967ad417683cb7dd0",
     "repoId": 1483058046,
     "firstSeen": "2026-12-04T05:42:48.894Z"
+  },
+  "gabolaev.amber-crt-screen@0.1.6": {
+    "commit": "5ac785edb21ce0eb61127fd1e57d1e83ccfecc1e",
+    "contentHash": "d6d04605928b6baf09d4fadb1d575a34d61cdce093b9ae561755fb20f22ad345",
+    "repoId": 1244489243,
+    "firstSeen": "2026-12-07T06:33:39.138Z"
   },
   "gabrielalmir.clickup@0.1.0": {
     "commit": "2574e96812ac8cc60acb16a83a7b8f8cc1f223e3",
@@ -13078,6 +13090,12 @@
     "contentHash": "e0846ffa2c12f03eea4a5f059decd29f4e5ef5ebda6c494dee35718539cc94e7",
     "repoId": 1457809652,
     "firstSeen": "2026-11-17T10:14:58.602Z"
+  },
+  "zjarlin.agent-wrap-up@0.1.0": {
+    "commit": "2e0dd79e58dc83909e6031d5d77c2c9e28e6e364",
+    "contentHash": "98a0cc5676221faa83fd5328656d7fabe2e3301b1ebab000db84b16c890dc98e",
+    "repoId": 1486631399,
+    "firstSeen": "2026-12-07T06:33:39.138Z"
   },
   "zl-liu713.terminal-session-title@1.0.0": {
     "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
