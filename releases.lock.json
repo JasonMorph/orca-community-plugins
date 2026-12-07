@@ -5519,6 +5519,12 @@
     "repoId": 1465869478,
     "firstSeen": "2026-11-29T11:42:20.876Z"
   },
+  "icaceresc.b-side@2.7.0": {
+    "commit": "f4086a1f2366936ec4d2e5e19e36f4ac4f329e1c",
+    "contentHash": "2f3802b23644ab2cb954a916b03a4e977361e906213238eecadc97a133bac5dd",
+    "repoId": 1465869478,
+    "firstSeen": "2026-12-07T15:17:25.780Z"
+  },
   "icaceresc.pixtuoid-office@3.0.0": {
     "commit": "d62550a1c7ebb3f04fd4b62f34394002d02e475d",
     "contentHash": "4643d9bdc66c285475a1837ee7cf55329c007412c7698306b1af35d4d3b2c17b",
@@ -6784,6 +6790,12 @@
     "contentHash": "2eab9eec6faca02068301c58738f6350e1de32cd429683fd73f34581579e2eec",
     "repoId": 1456960610,
     "firstSeen": "2026-11-16T12:58:37.347Z"
+  },
+  "lincq-cn.package-scripts@1.1.15": {
+    "commit": "8a2d543ad986b235a8f40c2dc4bb932a614c8074",
+    "contentHash": "e7aecc1518beecfefe8ce1dfc010e88fb471cfaf791200e8c05488d85aeb4870",
+    "repoId": 1487206359,
+    "firstSeen": "2026-12-07T15:17:25.780Z"
   },
   "lindoo67.drawio@0.1.5": {
     "commit": "4ca1f4e301b149f06d0252111406611c74947116",
@@ -9725,6 +9737,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T11:16:51.907Z"
   },
+  "quddlr9015.ai-token-ranking@1.8.0": {
+    "commit": "7acf42d1577065f57f1307eabd27a9529ab1cc91",
+    "contentHash": "dd5a7222fe3e66bebf5a827c9139f42030be27d860429ce6c720c3b2bc2f983a",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T15:17:25.780Z"
+  },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
     "contentHash": "8f814aa4792c9f3fc2bd04a9299bd68c8fae4862d5df48684602e6ffc0470acd",
@@ -11303,6 +11321,12 @@
     "repoId": 1487137552,
     "firstSeen": "2026-12-07T14:18:20.038Z"
   },
+  "sorasukiawa.session-cockpit@1.0.1": {
+    "commit": "200fc1f10ef224cceaa39af156e5a681064e8ec9",
+    "contentHash": "677695ddc1699b6df0cf8d848f19bfd093ba9b2cc55a37340e4b74c4c803c7f2",
+    "repoId": 1487137552,
+    "firstSeen": "2026-12-07T15:17:25.780Z"
+  },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
     "contentHash": "4a7d7316b9bceeeabc0f2d5ed248a6db1fa2f1fd279846fe60e30cbfb224decf",
@@ -12310,6 +12334,12 @@
     "contentHash": "a14d0716e96bb443052c8277a8438836b4772a3a583e6b2b054a78d8e31b4f39",
     "repoId": 1477268685,
     "firstSeen": "2026-12-04T02:23:59.473Z"
+  },
+  "valaciel.doc-stats@1.3.2": {
+    "commit": "5ea7e006b015f95e99a16670f4042762651e2772",
+    "contentHash": "c7a8d769e51d92f09df62aec2135ae5b89781c73763ef169df906f899546dc07",
+    "repoId": 1477268685,
+    "firstSeen": "2026-12-07T15:17:25.780Z"
   },
   "vale-c.arc-blueberry@1.0.0": {
     "commit": "020f6a8c18ed37e93fc66255041ff23b06d0aba2",
