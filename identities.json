@@ -3134,6 +3134,12 @@
     "repository": "omerfarukgzr/orca-git-plugin",
     "firstSeen": "2026-11-16T07:02:04.819Z"
   },
+  "onderaktas54.agent-handoff": {
+    "repoId": 1487092739,
+    "ownerId": 216087579,
+    "repository": "onderaktas54/agent-handoff",
+    "firstSeen": "2026-12-07T13:42:53.500Z"
+  },
   "orvillelim.code-explainer": {
     "repoId": 1458765176,
     "ownerId": 14125451,
@@ -4165,6 +4171,12 @@
     "ownerId": 70469740,
     "repository": "TuNa-eTech/gitgraph-orca",
     "firstSeen": "2026-11-10T07:15:44.809Z"
+  },
+  "tupo-xiaoman.assets-gallery": {
+    "repoId": 1487020251,
+    "ownerId": 347208011,
+    "repository": "Tupo-Xiaoman/orca-assets-gallery",
+    "firstSeen": "2026-12-07T13:42:53.500Z"
   },
   "turingfx.omp-usage": {
     "repoId": 1451354007,
