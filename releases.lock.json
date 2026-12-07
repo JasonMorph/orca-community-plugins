@@ -7325,6 +7325,12 @@
     "repoId": 1487229865,
     "firstSeen": "2026-12-07T16:43:36.064Z"
   },
+  "matteoeusebi.project-notes@0.6.0": {
+    "commit": "221258e99ca864115b126387960bfe2e5ca32b29",
+    "contentHash": "add5b7c1f465521fa73e9e6afdd6bb6a2c891dce10a2b84bc323b8c2c0ef8e14",
+    "repoId": 1487229865,
+    "firstSeen": "2026-12-07T17:16:13.733Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",
@@ -7342,6 +7348,12 @@
     "contentHash": "777422c7f3df31ee9e378955537b30e39f9a973347f7594c7e96f22555988ddd",
     "repoId": 1487230153,
     "firstSeen": "2026-12-07T16:43:36.064Z"
+  },
+  "matteoeusebi.workspace-guard@1.1.0": {
+    "commit": "6edf0460c23b025c9352eb61933a04e8134e0103",
+    "contentHash": "f31181c5734affe904ee92523fb971b92fddd64d1bc2b928dff8fbc293994d23",
+    "repoId": 1487230153,
+    "firstSeen": "2026-12-07T17:16:13.733Z"
   },
   "mattguetta.superset-dark-theme@0.1.0": {
     "commit": "5aa444829431392bbc9c540c0ab32df361ebdb42",
@@ -9809,6 +9821,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T16:43:36.064Z"
   },
+  "quddlr9015.ai-token-ranking@1.9.1": {
+    "commit": "08aeffe725992053ee93daddfd33f2c1677cb6c5",
+    "contentHash": "1e1bcbabe39613017da824cb8e423fb6eb265db32fb29d8ca8c84a443157da27",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T17:16:13.733Z"
+  },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
     "contentHash": "8f814aa4792c9f3fc2bd04a9299bd68c8fae4862d5df48684602e6ffc0470acd",
@@ -11404,6 +11422,12 @@
     "contentHash": "677695ddc1699b6df0cf8d848f19bfd093ba9b2cc55a37340e4b74c4c803c7f2",
     "repoId": 1487137552,
     "firstSeen": "2026-12-07T15:17:25.780Z"
+  },
+  "sorasukiawa.session-cockpit@1.0.2": {
+    "commit": "3770d95df02bc9b2a3123f75e6d1bb34cd9418a6",
+    "contentHash": "a2a49c74aa9f384d3a79f0db3ea0962c5d8b84df1b6a8a89a746d98ecb9c5604",
+    "repoId": 1487137552,
+    "firstSeen": "2026-12-07T17:16:13.733Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
