@@ -2786,6 +2786,12 @@
     "repository": "Mel0day/agent-auto-recover",
     "firstSeen": "2026-12-01T11:46:41.767Z"
   },
+  "mel0day.env-monitor": {
+    "repoId": 1487128221,
+    "ownerId": 3293883,
+    "repository": "Mel0day/env-monitor",
+    "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
   "meteorpark.devtools": {
     "repoId": 1486034440,
     "ownerId": 8869584,
@@ -3877,6 +3883,18 @@
     "ownerId": 26635607,
     "repository": "sooster910/orca-xcode-dark",
     "firstSeen": "2026-12-05T17:42:44.413Z"
+  },
+  "sorasukiawa.claude-paper-deep": {
+    "repoId": 1487137417,
+    "ownerId": 209449977,
+    "repository": "Sorasukiawa/orca-claude-paper-deep",
+    "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
+  "sorasukiawa.session-cockpit": {
+    "repoId": 1487137552,
+    "ownerId": 209449977,
+    "repository": "Sorasukiawa/orca-session-cockpit",
+    "firstSeen": "2026-12-07T14:18:20.038Z"
   },
   "sotoru.designmd": {
     "repoId": 1469016897,

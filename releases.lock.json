@@ -47,6 +47,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-07T12:44:28.617Z"
   },
+  "0xskars.todo-kanso@0.4.1": {
+    "commit": "0da21a5c6185a63c51c9c30118ee234b810487b1",
+    "contentHash": "6f502e29690377322dffad21567bfaf7848985ec04f85c0a2afed696326856de",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
   "0xskars.umlando@0.1.1": {
     "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
     "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
@@ -1060,6 +1066,12 @@
     "contentHash": "0921a981cb8bda316c0794d0e6d40e014eac4bb1e0e0dfef46dad01c1fd39bf7",
     "repoId": 1486701734,
     "firstSeen": "2026-12-07T12:22:57.596Z"
+  },
+  "apple-ouyang.workspace-all-done-notify@1.4.2": {
+    "commit": "62feda766b2d4e4defa7cba5261aaf1750ca43a2",
+    "contentHash": "be1abf9d403d31ea6c12ba0e741dcea1105817cf419c173abefba98798400916",
+    "repoId": 1486701734,
+    "firstSeen": "2026-12-07T14:18:20.038Z"
   },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
@@ -7421,6 +7433,12 @@
     "repoId": 1479216196,
     "firstSeen": "2026-12-02T02:31:17.210Z"
   },
+  "mel0day.env-monitor@1.0.1": {
+    "commit": "988e5ce1c4c67ba39b34786b1e20668de8d5f393",
+    "contentHash": "0fa42ec5c9be3b2387c72160d6d411ac562189f4845b8baaed385b8aef8d132f",
+    "repoId": 1487128221,
+    "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
   "meteorpark.devtools@0.2.0": {
     "commit": "a5ababf1318dbaa07ed471c7f0b902ac7d4d314a",
     "contentHash": "e61b03b12b0c847e1344bd498e554829d3f97ea5ea80d8410dcb25a7a8f3febd",
@@ -8986,6 +9004,12 @@
     "contentHash": "a958caf40fe203a531f0f8849d7e13cdd97dd376de1e21cb3da31c5e6e6979cf",
     "repoId": 1487092739,
     "firstSeen": "2026-12-07T13:42:53.500Z"
+  },
+  "onderaktas54.agent-handoff@0.2.1": {
+    "commit": "68327c38d0f254f1852ff3defc7355823dd70b48",
+    "contentHash": "a558540c485d33e69ed7cb66431f38ceadd0ea64abb385754fc09b991c795219",
+    "repoId": 1487092739,
+    "firstSeen": "2026-12-07T14:18:20.038Z"
   },
   "orvillelim.code-explainer@1.0.2": {
     "commit": "fb14a773afae189db519c8ba75f198b2da68c2d6",
@@ -11254,6 +11278,18 @@
     "contentHash": "2d114129a91dfa99e6a7cd058ef3824f9a11837a43837d5675a3088b9e4fd63c",
     "repoId": 1484943026,
     "firstSeen": "2026-12-05T17:42:44.413Z"
+  },
+  "sorasukiawa.claude-paper-deep@1.0.0": {
+    "commit": "1c945151def7409d9f475fa7e792aa2b0358cdc5",
+    "contentHash": "260b8a4231cf30e6121ba04a71896a9569e69693c025fcd96db0d5494a0205e2",
+    "repoId": 1487137417,
+    "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
+  "sorasukiawa.session-cockpit@1.0.0": {
+    "commit": "d11d961ebe2e5bb34db02b0e78d9219381af8520",
+    "contentHash": "18e5fe35e055accfe536351329a1e224fb0c363d489494630301a20999178445",
+    "repoId": 1487137552,
+    "firstSeen": "2026-12-07T14:18:20.038Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
