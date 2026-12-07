@@ -3089,6 +3089,12 @@
     "repoId": 1485409507,
     "firstSeen": "2026-12-06T08:19:24.258Z"
   },
+  "dnl555.agent-progress-bar@0.1.1": {
+    "commit": "64b26e76c8724f65e479b03650f0c0e835654285",
+    "contentHash": "e75e678575f37fc980da0b22db5cbb9621696b1811e064234e11c37c16a29c39",
+    "repoId": 1487219264,
+    "firstSeen": "2026-12-07T15:43:16.590Z"
+  },
   "dohaidang.living-ascii-themes@1.4.0": {
     "commit": "74b035f66f7f1f4559016caebf1b9874673d2af5",
     "contentHash": "db7707297bb09e419e82cfce57dcff344ee17df3544f7c00c1784e4fdda7fbbd",
@@ -7283,11 +7289,23 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-07T11:42:46.162Z"
   },
+  "matteoeusebi.project-notes@0.4.0": {
+    "commit": "c983377988f53767e38cd1211bdefe619f75b840",
+    "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
+    "repoId": 1487229865,
+    "firstSeen": "2026-12-07T15:43:16.590Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",
     "repoId": 1458358057,
     "firstSeen": "2026-11-15T02:19:48.080Z"
+  },
+  "matteoeusebi.workspace-guard@1.0.0": {
+    "commit": "845d325f837e32fab7be945bed4462ea526d903f",
+    "contentHash": "4464df7609ab0f914037a547a503209adda8c20e06ccdeb90770f28c20a8a4c1",
+    "repoId": 1487230153,
+    "firstSeen": "2026-12-07T15:43:16.590Z"
   },
   "mattguetta.superset-dark-theme@0.1.0": {
     "commit": "5aa444829431392bbc9c540c0ab32df361ebdb42",
@@ -9742,6 +9760,12 @@
     "contentHash": "dd5a7222fe3e66bebf5a827c9139f42030be27d860429ce6c720c3b2bc2f983a",
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T15:17:25.780Z"
+  },
+  "quddlr9015.ai-token-ranking@1.8.1": {
+    "commit": "2fb4d2acb867f2e47bf2da5b66777b7a5be26a87",
+    "contentHash": "cfe609e2d82ebe2b2d3d2ff9c07d6d324193244445068c68d3001803711cc1b3",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T15:43:16.590Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",

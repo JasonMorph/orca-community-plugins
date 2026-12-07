@@ -1097,6 +1097,12 @@
     "repository": "DixitRam/orca-ticket-board",
     "firstSeen": "2026-12-06T05:15:38.073Z"
   },
+  "dnl555.agent-progress-bar": {
+    "repoId": 1487219264,
+    "ownerId": 411594,
+    "repository": "dnl555/orca-progress-bar",
+    "firstSeen": "2026-12-07T15:43:16.590Z"
+  },
   "dohaidang.living-ascii-themes": {
     "repoId": 1445009325,
     "ownerId": 41058561,
@@ -2720,11 +2726,23 @@
     "repository": "matteoeusebi/orca-italiano",
     "firstSeen": "2026-11-12T12:21:15.853Z"
   },
+  "matteoeusebi.project-notes": {
+    "repoId": 1487229865,
+    "ownerId": 263868399,
+    "repository": "matteoeusebi/project-notes",
+    "firstSeen": "2026-12-07T15:43:16.590Z"
+  },
   "matteoeusebi.pulse": {
     "repoId": 1458358057,
     "ownerId": 263868399,
     "repository": "matteoeusebi/orca-pulse",
     "firstSeen": "2026-11-15T02:19:48.080Z"
+  },
+  "matteoeusebi.workspace-guard": {
+    "repoId": 1487230153,
+    "ownerId": 263868399,
+    "repository": "matteoeusebi/workspace-guard",
+    "firstSeen": "2026-12-07T15:43:16.590Z"
   },
   "mattguetta.superset-dark-theme": {
     "repoId": 1465487677,
