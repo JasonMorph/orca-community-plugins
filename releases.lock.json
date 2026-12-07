@@ -10145,6 +10145,12 @@
     "repoId": 1487172221,
     "firstSeen": "2026-12-07T16:18:39.247Z"
   },
+  "robithyusuf.agent-board@0.2.1": {
+    "commit": "d6bc4124c98d91d7057305530f99c5f44606c2ba",
+    "contentHash": "ef7909fa3e400930e8bffa6c5b4c5561fb1e8800ace32ee85a159cf44e33e8c2",
+    "repoId": 1487172221,
+    "firstSeen": "2026-12-07T18:20:09.505Z"
+  },
   "robmarcopolo.moonlight-theme@1.0.0": {
     "commit": "8f2bd1cf7a1054f016615fd3ec299b4b9b9043d9",
     "contentHash": "d98fab3b2225be9108a6e9e5ccdf630fdceb70ae8ee90e373e1766c2d4ea25cf",
