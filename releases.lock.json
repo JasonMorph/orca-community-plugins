@@ -2567,6 +2567,12 @@
     "repoId": 1481368944,
     "firstSeen": "2026-12-03T03:51:01.465Z"
   },
+  "crow-rojas.treile@0.3.0": {
+    "commit": "7e9f9eb35743c1add93b4b27936b99947b8db146",
+    "contentHash": "5e5f8be1b782edd1a6f93e213bfa1c111acffd84765acd92ab1c86d93cd74db7",
+    "repoId": 1481368944,
+    "firstSeen": "2026-12-07T19:47:24.387Z"
+  },
   "crsthn-slv.spaces@0.1.0": {
     "commit": "67767463ee1c8c3bc4b53bac80961edfc5178860",
     "contentHash": "0390ad51d9aa37b2e23a9ea70c63bb7a041e0ff0714990dbc5e723ff4a5ac5d3",
@@ -2638,6 +2644,12 @@
     "contentHash": "9fbd348446f6d21b304fde02350c991003f43c238211299e3314d9b48836bec5",
     "repoId": 1455967225,
     "firstSeen": "2026-11-13T00:35:20.128Z"
+  },
+  "csavur.simple-todo@0.3.2": {
+    "commit": "636d69532acd118781c3a795ed31733a04550ed4",
+    "contentHash": "414986f8ed9b02d5f0decba015438315c4c262e878b279e581588f1474ca5136",
+    "repoId": 1455967225,
+    "firstSeen": "2026-12-07T19:47:24.387Z"
   },
   "csic21.finpulse@0.1.0": {
     "commit": "dfa4384c0dd9a361d1002a4cfae14fa2188df6cb",
@@ -7307,6 +7319,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "lukkaz.autopilot@0.1.31": {
+    "commit": "9094451b9914344cfd8fd06183bb37293d753eb6",
+    "contentHash": "d5d6f36cb23479dc08aa59ed5a6050ff0473655e4e7b63234315115aa3bb4b4b",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-07T19:47:24.387Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -9322,6 +9340,12 @@
     "contentHash": "2ead0b2789d0ccea2529469259dc4d80c2efc1d225c54a5747f282440f2cabeb",
     "repoId": 1473995815,
     "firstSeen": "2026-12-07T08:55:28.862Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.295": {
+    "commit": "302e9b12c94b0ea59cb5a4161eb3e423156606a1",
+    "contentHash": "f20b1d191b6b432d3291a08284ef96e0493fc5008e1bcb69124452223eac21ce",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-07T19:47:24.387Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
