@@ -875,6 +875,12 @@
     "repoId": 1486036636,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "aniket-508.monid@0.1.1": {
+    "commit": "0256150329b363d4a3f7cbebc190b7da50f64626",
+    "contentHash": "6018fab264b4ddc8ce64fe06be173a8716f364c8571aaad69363a1319e41f622",
+    "repoId": 1484803086,
+    "firstSeen": "2026-12-07T08:22:58.851Z"
+  },
   "anndii.cliproxyapi-usage@0.1.0": {
     "commit": "5aa23229fb02d9ec0b21d3045870f4b88837edf0",
     "contentHash": "1100b0f7c88e8a7af5aacc48b1ecbc1f3eeab101c85d264c7139d98dde4d3aa1",
@@ -6479,6 +6485,12 @@
     "repoId": 1471961907,
     "firstSeen": "2026-11-26T08:21:26.584Z"
   },
+  "leo-ni88.agent-island@1.0.3": {
+    "commit": "d21885d58aeb4aeecf8772a09c437d96ea6c1833",
+    "contentHash": "ffd0b56cd62a3d11fac56f065f5f1019cc1fcd3e2541f30741c08d4714b15237",
+    "repoId": 1471961907,
+    "firstSeen": "2026-12-07T08:22:58.851Z"
+  },
   "leo-ni88.multica@0.2.0": {
     "commit": "210e2737ac5a59c7cfd0349bf314dd42c816b719",
     "contentHash": "addbc15069a9ec47a1960d5d652da9316c629a25b3ac9db7a612eb0f7dcb86a3",
@@ -6508,6 +6520,12 @@
     "contentHash": "68b9f87d2a12d4713380608f9e72c3b50fd15ecd2a4700235d50d0e92efc3222",
     "repoId": 1460156950,
     "firstSeen": "2026-11-20T12:43:27.252Z"
+  },
+  "li363920783.office-panel@0.1.1": {
+    "commit": "78cc3a4dfa9fd4fd8849a19ac24cf5a5ffc3f2d9",
+    "contentHash": "e9fce08722e971104bbc65c234f95c73670000865a476b2630f64ac04fc79b47",
+    "repoId": 1486728325,
+    "firstSeen": "2026-12-07T08:22:58.851Z"
   },
   "li363920783.tapd-todo@0.2.0": {
     "commit": "42739c18f044ebe08ddc6583fe32d7b6e50c84ea",
@@ -9161,6 +9179,12 @@
     "repoId": 1474078540,
     "firstSeen": "2026-12-07T06:53:40.071Z"
   },
+  "peterhiroshi-hub.cyber-hq-radar@0.6.2": {
+    "commit": "8186748216c804fa45a4d41ef406a83daa0ee5b3",
+    "contentHash": "d11864583df4c58bfb5dd2d50d5c40fb3f04850bab1fbba833973dd04342cec4",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-07T08:22:58.851Z"
+  },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
     "contentHash": "d944306de98147ceaecfc5a1bb52eda8efc8ff28a1ffb4fc06c8ea658f323ea4",
@@ -9448,6 +9472,12 @@
     "contentHash": "1f2a7e9ae2c06b3617c56a4d0094aeb549d76109765e77c7e7b6c6984f955087",
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T07:49:25.843Z"
+  },
+  "quddlr9015.ai-token-ranking@1.6.3": {
+    "commit": "a4d8a0219f8b5dbba7566aec70aa34ef4dd73dcc",
+    "contentHash": "9fd237fa3ecd3d2b98f7173a3aba3271491def471644ed7b4a0736f0024d6504",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T08:22:58.851Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
