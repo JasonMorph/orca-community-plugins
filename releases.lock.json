@@ -5753,6 +5753,12 @@
     "repoId": 1487391334,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "icaceresc.walkie@1.2.0": {
+    "commit": "6263137bbbf093f3400f578acf7a67e1cb67ffb4",
+    "contentHash": "da64bbad2033a63419b3fbc6038ce7ab675d05f7705cae5c84b03b3b32e6b072",
+    "repoId": 1487391334,
+    "firstSeen": "2026-12-07T19:55:35.411Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
