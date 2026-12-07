@@ -2750,6 +2750,12 @@
     "repository": "mberetvas/orca-dbt-syntax",
     "firstSeen": "2026-12-03T13:48:14.370Z"
   },
+  "mberetvas.marimo-notebooks": {
+    "repoId": 1482179354,
+    "ownerId": 100215730,
+    "repository": "mberetvas/orca-marimo",
+    "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
   "mbirepinte.asciidoc-viewer": {
     "repoId": 1439885549,
     "ownerId": 113261345,
@@ -3955,6 +3961,18 @@
     "ownerId": 4907036,
     "repository": "Tagliatti/orca-openapi",
     "firstSeen": "2026-11-16T08:16:25.574Z"
+  },
+  "takboo.frost-sakura": {
+    "repoId": 1487023875,
+    "ownerId": 7644218,
+    "repository": "takboo/orca-theme",
+    "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
+  "takboo.moonlit-aurora": {
+    "repoId": 1487023875,
+    "ownerId": 7644218,
+    "repository": "takboo/orca-theme",
+    "firstSeen": "2026-12-07T13:18:42.293Z"
   },
   "taplioofficial.taplio-for-linkedin": {
     "repoId": 1480775048,

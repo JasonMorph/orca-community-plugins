@@ -5,6 +5,12 @@
     "repoId": 1482354591,
     "firstSeen": "2026-12-03T17:21:53.489Z"
   },
+  "0xskars.agent-monitor-mimamori@0.1.1": {
+    "commit": "e3da0cd7236cab32d063c7bba5e6230861e99e8f",
+    "contentHash": "24899af9aab41615bc8fda26688957d1db3b1d746fdd8cff7bca7bc83b44d11d",
+    "repoId": 1482354591,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
   "0xskars.todo-kanso@0.1.0": {
     "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
     "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
@@ -2878,6 +2884,12 @@
     "contentHash": "cdc3a7ad3f55ea3b2d5873b43f64b0927f0b63f6b6370a65633f2b8a68ab944d",
     "repoId": 1486857929,
     "firstSeen": "2026-12-07T10:18:02.481Z"
+  },
+  "dflow-sh.dflow@1.0.1": {
+    "commit": "2043362fa28d1c4656d8aa345e072e6dab529ecd",
+    "contentHash": "d46b0d5f52c4af24e42ab749d6a21e5b5aa7756be6fa0ee725646e942f53eb0c",
+    "repoId": 1486857929,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
   },
   "diegohonorio.painel-trabalho@0.3.0": {
     "commit": "37904fe3f0c41719f09185ed2f77728b62816903",
@@ -6857,6 +6869,12 @@
     "repoId": 1486764824,
     "firstSeen": "2026-12-07T12:44:28.617Z"
   },
+  "longnm2704.vietnamese@1.1.1": {
+    "commit": "15d1bbfc06372b744b3a19abb8a749574375fcb2",
+    "contentHash": "c28d263438424f595cf7da419a6ff4e11832375c817f70154f1fc5e784798e9c",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
     "contentHash": "e28a427cf9e1fc0d6471a37faeefd5fb08eb3866f4fb673218815cbf8d9bfb67",
@@ -7306,6 +7324,18 @@
     "contentHash": "ba0a90d6e90e2e6c35a2a78ceef1f5d8188e81f995448b64a8a3d712cc865c3a",
     "repoId": 1482195951,
     "firstSeen": "2026-12-03T13:48:14.370Z"
+  },
+  "mberetvas.dbt-syntax@0.1.1": {
+    "commit": "6df17e2c3a9d0e7441dcc63bf748b4df9ad1c973",
+    "contentHash": "1a356c508f4952aec4b9cd853b198950ee51b085776b1c318780a547fe72b87b",
+    "repoId": 1482195951,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
+  "mberetvas.marimo-notebooks@0.1.1": {
+    "commit": "27e0e8330564dfd6eafeb921a5cb467c29f9a75d",
+    "contentHash": "610b570e479660f7e7c4e036507784ad9ee66e62a0695d1a69c38e66282dae98",
+    "repoId": 1482179354,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
   },
   "mbirepinte.asciidoc-viewer@0.1.0": {
     "commit": "00681a638bb154b9c818a348b1f57b687055b286",
@@ -11500,6 +11530,18 @@
     "contentHash": "8a8fb8b7ce97e7624cda7c05411df80bcfdeb7c15010a6729480bed0e002ed56",
     "repoId": 1457071871,
     "firstSeen": "2026-11-17T20:54:18.281Z"
+  },
+  "takboo.frost-sakura@1.1.0": {
+    "commit": "b127e105e9e76608864fb2dc5725b241bc095ce8",
+    "contentHash": "fe4ade1bd372433afa8aed72ac3361d04f920a539f301e37675a34481dc506f2",
+    "repoId": 1487023875,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
+  "takboo.moonlit-aurora@2.1.0": {
+    "commit": "b127e105e9e76608864fb2dc5725b241bc095ce8",
+    "contentHash": "3e930acd13330ec62324a1b32015fbb68ea388dbf41ce63cb9f3474eef23db2f",
+    "repoId": 1487023875,
+    "firstSeen": "2026-12-07T13:18:42.293Z"
   },
   "taplioofficial.taplio-for-linkedin@1.0.0": {
     "commit": "6dd29d4ade98c798b71717b857cff9dedf8fa716",
