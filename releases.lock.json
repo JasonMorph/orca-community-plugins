@@ -3497,6 +3497,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-04T16:42:37.049Z"
   },
+  "ebbop.italiano@1.4.295": {
+    "commit": "750784cf9889151d3e0e262334e819f5e271d406",
+    "contentHash": "f0419001e62b0b79670eae8fcf462d4350acef35db456740aa93cb5ec3a560f1",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -6803,6 +6809,18 @@
     "repoId": 1487206359,
     "firstSeen": "2026-12-07T15:17:25.780Z"
   },
+  "lincq-cn.package-scripts@1.1.16": {
+    "commit": "c72a91200a26439c128b6614cd08127709ced4aa",
+    "contentHash": "7d0ff5448975ba0d88d42f08f7d914cb60c1d34a70cc8c26aa5c36cfc1f95f20",
+    "repoId": 1487206359,
+    "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
+  "lincq-cn.ttft-tps@0.1.0": {
+    "commit": "e27630fb2ab55062877b932956f58f3ef65bf278",
+    "contentHash": "e511adc4224ee9c85b1e808027def5463ed825485ca61ffd6ed80b285eec525e",
+    "repoId": 1487280331,
+    "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
   "lindoo67.drawio@0.1.5": {
     "commit": "4ca1f4e301b149f06d0252111406611c74947116",
     "contentHash": "0e7240c3280f5e099b2400f6ecc13e7d99f2fa21b6a7e94eabf5adc0136dd7b2",
@@ -10079,6 +10097,12 @@
     "repoId": 1472466419,
     "firstSeen": "2026-11-26T08:47:35.948Z"
   },
+  "robithyusuf.agent-board@0.2.0": {
+    "commit": "2417722331712f9d697de2481f5ead3f8a809a6f",
+    "contentHash": "0fcc07b1a5c1eb98b357ffd142bfb0a481b69f3247f85b12c5767c391dad480b",
+    "repoId": 1487172221,
+    "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
   "robmarcopolo.moonlight-theme@1.0.0": {
     "commit": "8f2bd1cf7a1054f016615fd3ec299b4b9b9043d9",
     "contentHash": "d98fab3b2225be9108a6e9e5ccdf630fdceb70ae8ee90e373e1766c2d4ea25cf",
@@ -12574,6 +12598,12 @@
     "contentHash": "166bb4c58874c92f13e38cf7e6bd65042f092a0c3b6d6957f2269e50c4900b47",
     "repoId": 1486756259,
     "firstSeen": "2026-12-07T09:22:20.730Z"
+  },
+  "vietnguyen1103.session-backup@0.3.0": {
+    "commit": "5e6fad69b65c149daa6dc811f4f2baf0181c4f70",
+    "contentHash": "bf9bf2a4a982030f8299e4b08516b8de53121a251b6031cd2e7eca866971addb",
+    "repoId": 1486756259,
+    "firstSeen": "2026-12-07T16:18:39.247Z"
   },
   "vincentferniot.catppuccin-icons@0.2.0": {
     "commit": "03651507a43480232fd0466f5e76c2edbf68b905",

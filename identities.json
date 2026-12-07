@@ -2576,6 +2576,12 @@
     "repository": "lincq-cn/orca-package-scripts",
     "firstSeen": "2026-12-07T15:17:25.780Z"
   },
+  "lincq-cn.ttft-tps": {
+    "repoId": 1487280331,
+    "ownerId": 42197244,
+    "repository": "lincq-cn/orca-ttft-tps",
+    "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
   "lindoo67.drawio": {
     "repoId": 1440632874,
     "ownerId": 268206566,
@@ -3493,6 +3499,12 @@
     "ownerId": 111752404,
     "repository": "rmrfmybrain/orca-session-tree",
     "firstSeen": "2026-11-26T00:37:12.114Z"
+  },
+  "robithyusuf.agent-board": {
+    "repoId": 1487172221,
+    "ownerId": 93523118,
+    "repository": "RobithYusuf/orca-agent-board",
+    "firstSeen": "2026-12-07T16:18:39.247Z"
   },
   "robmarcopolo.moonlight-theme": {
     "repoId": 1463480826,
