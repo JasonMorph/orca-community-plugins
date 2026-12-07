@@ -455,6 +455,12 @@
     "repository": "atherrehan/orca-vapi",
     "firstSeen": "2026-11-25T10:17:47.584Z"
   },
+  "atimhome.work-checklist": {
+    "repoId": 1486840766,
+    "ownerId": 9845045,
+    "repository": "atimhome/orca-work-checklist",
+    "firstSeen": "2026-12-07T10:18:02.481Z"
+  },
   "augustovicente.pipeline": {
     "repoId": 1458999950,
     "ownerId": 41742354,
@@ -1036,6 +1042,12 @@
     "ownerId": 57877156,
     "repository": "devopsfortunato/orca-auto-compact",
     "firstSeen": "2026-11-28T21:42:37.329Z"
+  },
+  "dflow-sh.dflow": {
+    "repoId": 1486857929,
+    "ownerId": 220517094,
+    "repository": "dflow-sh/orca-plugin",
+    "firstSeen": "2026-12-07T10:18:02.481Z"
   },
   "diegohonorio.painel-trabalho": {
     "repoId": 1450403143,
