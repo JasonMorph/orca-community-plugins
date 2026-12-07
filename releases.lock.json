@@ -1079,6 +1079,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-07T06:53:40.071Z"
   },
+  "aprilvkuo.bot-projects-board@0.5.5": {
+    "commit": "b94907a3c6722c8df6e0ce1b7fcfa9508181e2cc",
+    "contentHash": "46e0dd195247c74a558a220fa47935f9509c049c875062e301c6dac653140c68",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-07T07:15:20.932Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -4781,6 +4787,12 @@
     "repoId": 1443689564,
     "firstSeen": "2026-11-03T02:20:17.984Z"
   },
+  "gzw-creator.cstcloud-latex-sync@0.2.0": {
+    "commit": "267f675666f9bba41975ccb3d832ebc5a385fe1d",
+    "contentHash": "91f1cea472a052a1e89cf8e47c7c15f687cc57c5b0f620164b4434a5a025b20c",
+    "repoId": 1485588218,
+    "firstSeen": "2026-12-07T07:15:20.932Z"
+  },
   "h00ns.test-runner@0.1.0": {
     "commit": "401c0f6989612dcaae956ff4b53f97aac05f7d94",
     "contentHash": "b5bb540e35794a3e3f685e514faabd04070cca61d55841865fdda71e5a4db4b4",
@@ -7271,6 +7283,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-04T08:20:57.739Z"
   },
+  "meteorpark.looknmedam@0.9.2": {
+    "commit": "1f69255f3809cc30e03ea28f24efde96a78943cb",
+    "contentHash": "22eda7c8df5a12eba23d120cac5970c1f94f9eddf485aa4cca51217837a9500f",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-07T07:15:20.932Z"
+  },
   "michelvelzr.ork-dbclient@0.1.0": {
     "commit": "0e7ce33aea23bc4bbfd742960a7e369361ea3a12",
     "contentHash": "9a775f19962635530797f91443ee509c69909e819e6c7fc5da9e282a29a767ea",
@@ -9400,6 +9418,12 @@
     "contentHash": "c71a12198d3d5225e3a88a1a99ee862fd7c1cec0afc9fd712031f11118031f7d",
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T06:53:40.071Z"
+  },
+  "quddlr9015.ai-token-ranking@1.6.1": {
+    "commit": "42af7aa2758c4ad175ac66b85f9b2725c98c477d",
+    "contentHash": "f48ed87f895f84a2c84a6781596509c46d31230669c3894f53ee1e56ab0bf5c7",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T07:15:20.932Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
