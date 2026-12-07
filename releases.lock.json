@@ -6989,6 +6989,12 @@
     "repoId": 1452944727,
     "firstSeen": "2026-11-10T17:12:20.405Z"
   },
+  "mancunianez.ukrainian@0.1.2": {
+    "commit": "ac6934d341545de2c901340553f36a9baebfc761",
+    "contentHash": "9a7bcd2969171039480544b3721eab328bf2de79faa3dbf6391ffe356efd9252",
+    "repoId": 1452944727,
+    "firstSeen": "2026-12-07T11:42:46.162Z"
+  },
   "manomilano.mascots@1.0.2": {
     "commit": "efe2892b503c0a3a0cde54d9211a30f0246d4f0c",
     "contentHash": "6a33c1ddcab460f0e664436771a7220f586671c12cb3bde7b9da501a5c521b7b",
@@ -7198,6 +7204,12 @@
     "contentHash": "33086b75e4b15d993f4b3e766b866d99dc2935e283126d8753c1d317756c146c",
     "repoId": 1455231145,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "matteoeusebi.italiano@1.4.295": {
+    "commit": "7aa73cdd2a5ce43b221240198207e628ab2ff811",
+    "contentHash": "14e70d98250a84746d1bc0bc656aa00eec9c95bdfd0c80ba4876155f0ee0b57b",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-07T11:42:46.162Z"
   },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
@@ -9280,6 +9292,12 @@
     "contentHash": "17b72188dad91b1fc7c7cede8e515fd3e3725d099714f6b652da561484bfd17c",
     "repoId": 1474078540,
     "firstSeen": "2026-12-07T11:16:51.907Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar@0.6.5": {
+    "commit": "45b8b1609cee3aba64a03047f5ec26cb059eb1f6",
+    "contentHash": "84ee15b210bf43425886b5db7857247eeb523a65c047021734da29b0276a063e",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-07T11:42:46.162Z"
   },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
