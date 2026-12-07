@@ -6749,6 +6749,12 @@
     "repoId": 1486744954,
     "firstSeen": "2026-12-07T08:39:54.976Z"
   },
+  "liuqhahah.work-dashboard@0.1.1": {
+    "commit": "7665b256df95d3aaec46fa205db6e2825c6f1342",
+    "contentHash": "90c1e382da07d7520a0ca3959595b6b80b21aaf1249380087808314a0ba6b606",
+    "repoId": 1486744954,
+    "firstSeen": "2026-12-07T09:43:28.013Z"
+  },
   "lkgilgamesh.ayu@1.0.0": {
     "commit": "037c09a609184a4b3bae876abf2ce7556e833768",
     "contentHash": "4c53bf83bac9aaa95adef82ff5204ad6d7105c4d21f5af40c993db48751e993a",
@@ -11801,6 +11807,12 @@
     "repoId": 1484302587,
     "firstSeen": "2026-12-05T14:42:48.280Z"
   },
+  "toniim.quick-notes@1.0.4": {
+    "commit": "dba967cc38ecfd808a0d9f6bbe637f944987d458",
+    "contentHash": "ff67bc836c2672de1fde4563945dc6a6f3e4caef9de5b0499b0142c6647cd7df",
+    "repoId": 1484302587,
+    "firstSeen": "2026-12-07T09:43:28.013Z"
+  },
   "tonykey.dashboard-os@0.1.0": {
     "commit": "82f5674a59cfd9a6fcd6f6ee0d0f2300947866ad",
     "contentHash": "241ff9f6e2aced37173d24c5a7da58dfe6fc349d65e6e7824f4f9b77edb44594",
@@ -12641,6 +12653,12 @@
     "repoId": 1453595219,
     "firstSeen": "2026-12-05T03:18:09.911Z"
   },
+  "wilsonliu123.token-pulse@0.2.14": {
+    "commit": "419a40fc23607dbabb07dfbdf08e17dcb4795f9e",
+    "contentHash": "531cfe915397a30013d7b407b0265142be321ab46310ff25eeeeee3747981666",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-07T09:43:28.013Z"
+  },
   "wilsonliu123.token-pulse@0.2.2": {
     "commit": "824baad15a9d8bbce94c0feef19aff83c50d8028",
     "contentHash": "b50ed6bad41ca6944f2dc62ee4b5d0804b63ed55acbd6cfde3e43488093e1700",
@@ -13306,6 +13324,12 @@
     "contentHash": "b6a3d6582ff97c2946454cd211601c7dc56159fab091de101b62275ae0d57137",
     "repoId": 1486631399,
     "firstSeen": "2026-12-07T09:22:20.730Z"
+  },
+  "zjarlin.agent-wrap-up@0.4.3": {
+    "commit": "d720279fa77f893bd7b8d75d8b9bb2afa31e24ec",
+    "contentHash": "322b8a9ad448d33dea3ea86c8c7089fb96506a572a25e65701b6f641230cee3b",
+    "repoId": 1486631399,
+    "firstSeen": "2026-12-07T09:43:28.013Z"
   },
   "zl-liu713.terminal-session-title@1.0.0": {
     "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
