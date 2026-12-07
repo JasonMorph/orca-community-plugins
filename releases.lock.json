@@ -1043,6 +1043,12 @@
     "repoId": 1486701734,
     "firstSeen": "2026-12-07T10:42:57.309Z"
   },
+  "apple-ouyang.workspace-all-done-notify@1.4.1": {
+    "commit": "8642d3c09a3ae2267d7465b889c000724e5779de",
+    "contentHash": "0921a981cb8bda316c0794d0e6d40e014eac4bb1e0e0dfef46dad01c1fd39bf7",
+    "repoId": 1486701734,
+    "firstSeen": "2026-12-07T12:22:57.596Z"
+  },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
     "contentHash": "351ac30412405535eb765a80f4c24136a34034f7960923f6353ac7fd405b7ba0",
