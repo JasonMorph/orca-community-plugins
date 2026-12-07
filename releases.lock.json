@@ -8843,6 +8843,12 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-07T18:49:23.710Z"
   },
+  "n9896027.doctor@1.1.1": {
+    "commit": "35f116ea1ee0458f952eb590976aabd575ad5ce9",
+    "contentHash": "8a737499cc7fae3d18dbded764570027cd3f9d3713bcdb1192cd5d1c5635e6bc",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-07T20:42:49.270Z"
+  },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
     "contentHash": "cdf916472c38c992505ec74e9dd8e9d6f5684baea69e4d794b1064b2493228f8",
