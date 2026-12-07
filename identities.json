@@ -305,6 +305,12 @@
     "repository": "AnhVanGiang/orca-agent-accounts",
     "firstSeen": "2026-11-10T19:12:32.854Z"
   },
+  "anhvangiang.litellm-usage": {
+    "repoId": 1486036636,
+    "ownerId": 27738449,
+    "repository": "AnhVanGiang/orca-litellm-usage",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
   "anndii.cliproxyapi-usage": {
     "repoId": 1451123629,
     "ownerId": 7313239,
@@ -377,6 +383,12 @@
     "repository": "apple-ouyang/orca-office-preview",
     "firstSeen": "2026-12-01T05:24:12.188Z"
   },
+  "appricoder.teamwork-orca": {
+    "repoId": 1483824647,
+    "ownerId": 120172308,
+    "repository": "appricoder/teamwork-orca",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
   "aprilvkuo.bot-projects-board": {
     "repoId": 1480629058,
     "ownerId": 9441675,
@@ -418,6 +430,12 @@
     "ownerId": 18931813,
     "repository": "asterysk/Orca-Flightdeck",
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "atherrehan.postgres-studio": {
+    "repoId": 1483384873,
+    "ownerId": 45193628,
+    "repository": "atherrehan/orca-postgres",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
   },
   "atherrehan.vapi": {
     "repoId": 1469824571,
@@ -694,6 +712,12 @@
     "ownerId": 54279573,
     "repository": "ChandraLiuswanto/orca-subagent-graph",
     "firstSeen": "2026-11-09T14:15:49.138Z"
+  },
+  "chang-hai.lowrefusal": {
+    "repoId": 1486152409,
+    "ownerId": 55697153,
+    "repository": "Chang-Hai/lowrefusal-integrations",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
   },
   "chantawatthanyaphattharin.pixel-base": {
     "repoId": 1472122569,
@@ -1102,6 +1126,12 @@
     "ownerId": 5439830,
     "repository": "drecchia/orca-telegram-bridge",
     "firstSeen": "2026-11-26T18:42:36.309Z"
+  },
+  "dsbugaev.slicemap": {
+    "repoId": 1486287837,
+    "ownerId": 59249561,
+    "repository": "dsbugaev/orca-plugin-slicemap",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
   },
   "duck1eee.void-glow": {
     "repoId": 1455043795,
@@ -2096,6 +2126,12 @@
     "repository": "jameslatajan/orca-svn",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "janiceho96.branch-map": {
+    "repoId": 1486173516,
+    "ownerId": 102181178,
+    "repository": "janiceho96/orca-plugin-branch-map",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
   "jargez.docker-vm": {
     "repoId": 1392323464,
     "ownerId": 17633366,
@@ -2684,6 +2720,12 @@
     "repository": "Mel0day/agent-auto-recover",
     "firstSeen": "2026-12-01T11:46:41.767Z"
   },
+  "meteorpark.devtools": {
+    "repoId": 1486034440,
+    "ownerId": 8869584,
+    "repository": "meteorpark/devtools-orca",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
   "meteorpark.looknmedam": {
     "repoId": 1483065336,
     "ownerId": 8869584,
@@ -2833,6 +2875,12 @@
     "ownerId": 11341771,
     "repository": "mswdev/orca-fleet-monitor",
     "firstSeen": "2026-11-12T07:30:06.871Z"
+  },
+  "mtsakharov.piu": {
+    "repoId": 1486286266,
+    "ownerId": 29816731,
+    "repository": "mtsakharov/piu-orca",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
   },
   "mustafakylmz.git-workbench": {
     "repoId": 1483546981,
@@ -3049,6 +3097,12 @@
     "ownerId": 20598460,
     "repository": "OstKost/avari-glow-orca-tweaks",
     "firstSeen": "2026-11-12T21:13:05.981Z"
+  },
+  "othmanadi.md-audio-speech": {
+    "repoId": 1486091390,
+    "ownerId": 78882424,
+    "repository": "OthmanAdi/md-audio-orca-plugin",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
   },
   "ozzy-e.agent-headquarters": {
     "repoId": 1475028507,
@@ -4075,6 +4129,12 @@
     "ownerId": 38095267,
     "repository": "uttam-gelot/orca-todos",
     "firstSeen": "2026-11-16T06:36:40.519Z"
+  },
+  "v1cferr.git-sync": {
+    "repoId": 1486340728,
+    "ownerId": 118637092,
+    "repository": "v1cferr/orca-git-sync",
+    "firstSeen": "2026-12-07T06:11:55.422Z"
   },
   "valaciel.doc-stats": {
     "repoId": 1477268685,
