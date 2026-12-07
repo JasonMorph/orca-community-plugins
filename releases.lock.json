@@ -35,6 +35,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-06T14:15:22.630Z"
   },
+  "0xskars.todo-kanso@0.4.0": {
+    "commit": "ae0c903b3eddf88bf9636eb14c7a501046e9f4bd",
+    "contentHash": "6cdbe635b886d56e8acebc5c4fbabcb3f45b84e70ce195063b58d2e55fc5d1d3",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-07T12:44:28.617Z"
+  },
   "0xskars.umlando@0.1.1": {
     "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
     "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
@@ -6844,6 +6850,12 @@
     "contentHash": "c58327921cef5237d5bda4e6a99894766d2a809c17544889a62938a8fb11af83",
     "repoId": 1484301620,
     "firstSeen": "2026-12-05T04:42:33.977Z"
+  },
+  "longnm2704.vietnamese@1.1.0": {
+    "commit": "8718d7513033dbee700f7ef652265eba1501717e",
+    "contentHash": "bede7cd904076fe6d36789a95df8fa4081d408d3785b03d76bb0ff6e6da15836",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-07T12:44:28.617Z"
   },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
