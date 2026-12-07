@@ -3095,6 +3095,12 @@
     "repoId": 1487219264,
     "firstSeen": "2026-12-07T15:43:16.590Z"
   },
+  "dnl555.agent-progress-bar@0.1.3": {
+    "commit": "2110482ffa10ae0eaf93480f58e2c516d5251ae2",
+    "contentHash": "598035a0f5982b118b00bd8c6a35f19dfe4446302c6176a8c940f44245b6b50e",
+    "repoId": 1487219264,
+    "firstSeen": "2026-12-07T16:43:36.064Z"
+  },
   "dohaidang.living-ascii-themes@1.4.0": {
     "commit": "74b035f66f7f1f4559016caebf1b9874673d2af5",
     "contentHash": "db7707297bb09e419e82cfce57dcff344ee17df3544f7c00c1784e4fdda7fbbd",
@@ -7313,6 +7319,12 @@
     "repoId": 1487229865,
     "firstSeen": "2026-12-07T15:43:16.590Z"
   },
+  "matteoeusebi.project-notes@0.5.0": {
+    "commit": "28f9ed83caade1244fc04874b638b47ed3e736b6",
+    "contentHash": "7d7da78e7f48de450b547135471ade1bc5c32ededefb739249a4f43e8df3d08d",
+    "repoId": 1487229865,
+    "firstSeen": "2026-12-07T16:43:36.064Z"
+  },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
     "contentHash": "79a2ca8ade63f08bd5de8f168620b2af4613bb26660968bf0cf336a34a9fc04b",
@@ -7324,6 +7336,12 @@
     "contentHash": "4464df7609ab0f914037a547a503209adda8c20e06ccdeb90770f28c20a8a4c1",
     "repoId": 1487230153,
     "firstSeen": "2026-12-07T15:43:16.590Z"
+  },
+  "matteoeusebi.workspace-guard@1.0.1": {
+    "commit": "d7d8e7cc4261bf676f2eb0633e7f3db783c4b8a7",
+    "contentHash": "777422c7f3df31ee9e378955537b30e39f9a973347f7594c7e96f22555988ddd",
+    "repoId": 1487230153,
+    "firstSeen": "2026-12-07T16:43:36.064Z"
   },
   "mattguetta.superset-dark-theme@0.1.0": {
     "commit": "5aa444829431392bbc9c540c0ab32df361ebdb42",
@@ -9785,6 +9803,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T15:43:16.590Z"
   },
+  "quddlr9015.ai-token-ranking@1.9.0": {
+    "commit": "9342ce77046beec67ca3b59fcb156de16002db14",
+    "contentHash": "d415648657d5ef6e52efb47ad501fe3bb1de220bd8ad232bb9814c36bcfe18c2",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T16:43:36.064Z"
+  },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
     "contentHash": "8f814aa4792c9f3fc2bd04a9299bd68c8fae4862d5df48684602e6ffc0470acd",
@@ -11362,6 +11386,12 @@
     "contentHash": "260b8a4231cf30e6121ba04a71896a9569e69693c025fcd96db0d5494a0205e2",
     "repoId": 1487137417,
     "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
+  "sorasukiawa.claude-paper-deep@1.0.1": {
+    "commit": "97c11a213e72850eeed98152fc5f784d414ca7c2",
+    "contentHash": "c2559d311fcbb3f556ef9ea58b356f57279cb327c1561677598eae6f138bd83b",
+    "repoId": 1487137417,
+    "firstSeen": "2026-12-07T16:43:36.064Z"
   },
   "sorasukiawa.session-cockpit@1.0.0": {
     "commit": "d11d961ebe2e5bb34db02b0e78d9219381af8520",
