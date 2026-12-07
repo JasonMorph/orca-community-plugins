@@ -1073,6 +1073,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "aprilvkuo.bot-projects-board@0.5.4": {
+    "commit": "fb23f36a1f268e95f218c9d63b3ce2406744773e",
+    "contentHash": "6bc3d55d9933092ca8f4e255a78141c35d094dafa88c070f5968eca7b50b86d3",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-07T06:53:40.071Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -4535,6 +4541,12 @@
     "repoId": 1450372557,
     "firstSeen": "2026-11-25T18:45:39.695Z"
   },
+  "gongxliang.claude-paper@0.7.0": {
+    "commit": "69402534b4d91976862a5dd8b1887abc0c9b41a7",
+    "contentHash": "61f3e1f983e6372a2de9750b1cbf84fe355fd999dbfbe68245c4f38dfd57e17f",
+    "repoId": 1450372557,
+    "firstSeen": "2026-12-07T06:53:40.071Z"
+  },
   "gook-lab.agent-scheduler@0.11.2": {
     "commit": "263eceac9ccdd8131b156ceea469801b3a75a185",
     "contentHash": "2dc5cdb1c46a77baea0c5715c380123cb88883e2131948eb54b5b637b5b4477e",
@@ -6130,6 +6142,12 @@
     "contentHash": "93dc9d414fc7367701797c9e2dcc6d1bb9a8154b62859c22c717e5c5f0f89dc0",
     "repoId": 1471043244,
     "firstSeen": "2026-11-26T16:42:41.570Z"
+  },
+  "kennedytedesco.wake@0.3.1": {
+    "commit": "2a0fa69a3e9b1cd107da0f3483a1630e151883e3",
+    "contentHash": "a55bf4c380718d30538f07eb720575c43b01c7979436ab607e147d21fc1a3c07",
+    "repoId": 1471043244,
+    "firstSeen": "2026-12-07T06:53:40.071Z"
   },
   "kianxm.luau-syntax@1.0.2": {
     "commit": "de2bdd778acb3925b2e024f8a0465ca429697e0f",
@@ -9101,6 +9119,12 @@
     "repoId": 1474078540,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "peterhiroshi-hub.cyber-hq-radar@0.6.1": {
+    "commit": "0baabbaaade09d8248c306f3fc259ec0fb29fca6",
+    "contentHash": "8cba1d5b4c4e21b52119bb1790c1586ceb883cbeae6da1f5dc8caa0a4f4d2bdd",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-07T06:53:40.071Z"
+  },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
     "contentHash": "d944306de98147ceaecfc5a1bb52eda8efc8ff28a1ffb4fc06c8ea658f323ea4",
@@ -9370,6 +9394,12 @@
     "contentHash": "09916f17596f16cd1a7eec6242243a98fc32da04f2244daabb1d869646ec016f",
     "repoId": 1477619710,
     "firstSeen": "2026-11-30T13:19:19.181Z"
+  },
+  "quddlr9015.ai-token-ranking@1.6.0": {
+    "commit": "190ea06865ab24a9b0017c6373e2b953cdffb4cb",
+    "contentHash": "c71a12198d3d5225e3a88a1a99ee862fd7c1cec0afc9fd712031f11118031f7d",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T06:53:40.071Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
