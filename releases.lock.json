@@ -5663,6 +5663,12 @@
     "repoId": 1479428950,
     "firstSeen": "2026-12-02T12:30:50.702Z"
   },
+  "jakarta1024.metal-gray-theme@0.1.0": {
+    "commit": "023a328f9e6c47b46143ff5f179857dfa2674d41",
+    "contentHash": "f0791aba8e6f5a66ec9e2192ed2f66591663ce5e4f16a4e74901ace75abddab5",
+    "repoId": 1486911400,
+    "firstSeen": "2026-12-07T11:16:51.907Z"
+  },
   "jake-101.ahakey@0.1.8": {
     "commit": "0a9a1303996b4fa030204b6c66c5d6d4f020e837",
     "contentHash": "8e679a33a3e3a764b4adf43442bb150242a600c5ff61b91aea15b289a4bf3911",
@@ -9269,6 +9275,12 @@
     "repoId": 1474078540,
     "firstSeen": "2026-12-07T08:55:28.862Z"
   },
+  "peterhiroshi-hub.cyber-hq-radar@0.6.4": {
+    "commit": "cf2479a7e5030fa385e2707a585f7d1c8cec922a",
+    "contentHash": "17b72188dad91b1fc7c7cede8e515fd3e3725d099714f6b652da561484bfd17c",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-07T11:16:51.907Z"
+  },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
     "contentHash": "d944306de98147ceaecfc5a1bb52eda8efc8ff28a1ffb4fc06c8ea658f323ea4",
@@ -9592,6 +9604,12 @@
     "contentHash": "1dc6f68f165cd901da459cf06ad7d731ef2cec14e324598b68432780eb96879f",
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T10:42:57.309Z"
+  },
+  "quddlr9015.ai-token-ranking@1.7.3": {
+    "commit": "fc0d366e85c6701e21266187deba26a35357cb3d",
+    "contentHash": "175cce677470cda26eead4d4a37e79826aace2d98abfc8652c991f53baee7a4d",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-07T11:16:51.907Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
