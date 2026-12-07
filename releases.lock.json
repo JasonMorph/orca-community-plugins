@@ -6395,6 +6395,12 @@
     "repoId": 1473252385,
     "firstSeen": "2026-11-30T21:18:06.569Z"
   },
+  "jxd-ltd.hcl@1.0.0": {
+    "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
+    "contentHash": "d1e3fa339ca9ec1da235b54dc6ceace2f5ddc938d2c3e436a179e5aa698289b1",
+    "repoId": 1487540263,
+    "firstSeen": "2026-12-07T20:16:56.365Z"
+  },
   "k22pr.arctic-night-theme@1.0.7": {
     "commit": "323feaeb9bb4caa739941e245427a37d1dadda5a",
     "contentHash": "63f8a769971124fc1d2b4cbc88e7c892543f8fe67d6896f30a9888a2cca08472",
@@ -7330,6 +7336,12 @@
     "contentHash": "d5d6f36cb23479dc08aa59ed5a6050ff0473655e4e7b63234315115aa3bb4b4b",
     "repoId": 1482667120,
     "firstSeen": "2026-12-07T19:47:24.387Z"
+  },
+  "lukkaz.autopilot@0.1.32": {
+    "commit": "b094c417441e80cb4ab826e107472083b2786b19",
+    "contentHash": "66cda2e8aead3e850b1c49b5b3b7cb2edb80cc9e070b57ac33ca71fcb3683998",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-07T20:16:56.365Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
