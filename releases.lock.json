@@ -5555,6 +5555,12 @@
     "repoId": 1463948053,
     "firstSeen": "2026-11-23T04:42:50.863Z"
   },
+  "icaceresc.walkie@1.0.3": {
+    "commit": "9b1f8be3a03f83378cc412835179bcae6116857b",
+    "contentHash": "2600b7d5e92a0ee9cc2a7cc7e4f83e69cee3dd090e621a25a96ea3b262a54d7c",
+    "repoId": 1487391334,
+    "firstSeen": "2026-12-07T18:49:23.710Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
@@ -8518,6 +8524,12 @@
     "contentHash": "ad94a9f78828fe46e0fccd9533426a7d8721b84d10bd3a1b68cd81165c786d89",
     "repoId": 1473869070,
     "firstSeen": "2026-11-27T02:22:17.757Z"
+  },
+  "n9896027.doctor@1.0.1": {
+    "commit": "008826316eabd1d1fa2243091016e87f3ce44d80",
+    "contentHash": "cb650f7bb9a991fcde9e41597758e4831158ad19dcd771882c2cfa0332cee38d",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-07T18:49:23.710Z"
   },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",

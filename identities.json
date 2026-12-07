@@ -2018,6 +2018,12 @@
     "repository": "icaceresc/pixtuoid-orca-windows",
     "firstSeen": "2026-11-21T17:43:08.726Z"
   },
+  "icaceresc.walkie": {
+    "repoId": 1487391334,
+    "ownerId": 103128282,
+    "repository": "icaceresc/orca-walkie-talkie",
+    "firstSeen": "2026-12-07T18:49:23.710Z"
+  },
   "im-adarsh.herdr-style": {
     "repoId": 1438372971,
     "ownerId": 46880961,
@@ -3001,6 +3007,12 @@
     "ownerId": 12036014,
     "repository": "mz-jy/orca-sql-workbench",
     "firstSeen": "2026-11-27T02:22:17.757Z"
+  },
+  "n9896027.doctor": {
+    "repoId": 1487428674,
+    "ownerId": 279150030,
+    "repository": "n9896027/orca-doctor",
+    "firstSeen": "2026-12-07T18:49:23.710Z"
   },
   "naitsric.claude-procesos": {
     "repoId": 1456855616,
