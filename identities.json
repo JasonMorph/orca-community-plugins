@@ -2714,6 +2714,12 @@
     "repository": "Lilykos/fishbone-api-usage",
     "firstSeen": "2026-12-04T15:17:42.993Z"
   },
+  "lilykos.fishbone-progress": {
+    "repoId": 1472270082,
+    "ownerId": 2445433,
+    "repository": "Lilykos/fishbone-progress",
+    "firstSeen": "2026-12-08T02:09:59.574Z"
+  },
   "lilykos.fishbone-themes": {
     "repoId": 1484184293,
     "ownerId": 2445433,
@@ -4039,6 +4045,12 @@
     "ownerId": 109649700,
     "repository": "SerjD1t/reverse-ssh-for-orca",
     "firstSeen": "2026-11-24T08:42:52.411Z"
+  },
+  "sgerner.pr-rail": {
+    "repoId": 1487807181,
+    "ownerId": 12703463,
+    "repository": "sgerner/orca-pr-rail",
+    "firstSeen": "2026-12-08T02:09:59.574Z"
   },
   "shakechi.prs": {
     "repoId": 1469599029,

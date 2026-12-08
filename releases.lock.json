@@ -7019,6 +7019,12 @@
     "repoId": 1483624256,
     "firstSeen": "2026-12-04T17:16:25.620Z"
   },
+  "lilykos.fishbone-progress@1.0.7": {
+    "commit": "f11a6e013a3c5207afbbfb5750b506ba4851650a",
+    "contentHash": "248a61cb945bd52fcc89608786264c2ee3fd8d248bf528a8431e3ba69d86d3cb",
+    "repoId": 1472270082,
+    "firstSeen": "2026-12-08T02:09:59.574Z"
+  },
   "lilykos.fishbone-themes@0.1.0": {
     "commit": "ac7be653a11e70a808f9fa941893082296217a24",
     "contentHash": "3e25bec749773862d948d28d20455a5ea53fe5a84372e01fb1159a53846e45a7",
@@ -7900,6 +7906,12 @@
     "contentHash": "9b149cb44b9afb01ad3e7c03313604f563467b58b4ecb5aa5fb51fd8b5d4379a",
     "repoId": 1477686131,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "mhkang25.bot-bell@0.5.0": {
+    "commit": "5883f5efbfc083fb2a3eba32ea6d001257f0ea6b",
+    "contentHash": "856d13c18a159bce38690383d1ce6c65b7aebb5176ea19913d9a301e6afeefe3",
+    "repoId": 1477686131,
+    "firstSeen": "2026-12-08T02:09:59.574Z"
   },
   "michelvelzr.ork-dbclient@0.1.0": {
     "commit": "0e7ce33aea23bc4bbfd742960a7e369361ea3a12",
@@ -11434,6 +11446,12 @@
     "contentHash": "327c7eeab052af8162b27056b5ae4dfae3eba2cf2b8ff1e58b64430668170afb",
     "repoId": 1469873517,
     "firstSeen": "2026-11-24T08:42:52.411Z"
+  },
+  "sgerner.pr-rail@0.5.1": {
+    "commit": "b7f259b04618e5c0d96c4a672ea370950c54f72a",
+    "contentHash": "3e5a560f74a4a828358963f8c72be21523fc29884ae112e31d22ac4e7e3ce4f7",
+    "repoId": 1487807181,
+    "firstSeen": "2026-12-08T02:09:59.574Z"
   },
   "shakechi.prs@0.1.0": {
     "commit": "f1479a3992f577dd881050b33514ee45de2e024a",
