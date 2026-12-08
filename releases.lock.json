@@ -10133,6 +10133,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-07T19:47:24.387Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.299": {
+    "commit": "510acf7fbb63fe8eb80ed9539ad769f14f1bae32",
+    "contentHash": "9baa264edb558fe207630e14da06afbc13e5a45a642d50e6f8bc756671089493",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-08T19:43:01.583Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
@@ -11086,6 +11092,12 @@
     "contentHash": "a2ee5e0e35beda0b290803ff09ed8cc5325527f1f658caf949ae6c57b9e8e5b1",
     "repoId": 1467702888,
     "firstSeen": "2026-11-22T15:42:28.664Z"
+  },
+  "reddiedev.cliproxyapi-usage-bar@0.1.0": {
+    "commit": "6cf4a0e1d2c22754f8eae1475ad6924d5feff254",
+    "contentHash": "abed6b93b157257ab229fe37b33cc2eeafea244082876e6e6d7a5bbf969edef6",
+    "repoId": 1488931779,
+    "firstSeen": "2026-12-08T19:43:01.583Z"
   },
   "reisen7.opencode-tps@0.4.0": {
     "commit": "34d5fd3399e1dd82f6c42ff2f628b83d0afbcabb",
