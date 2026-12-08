@@ -461,6 +461,12 @@
     "repository": "aprilvkuo/host-resource-board",
     "firstSeen": "2026-12-08T10:57:34.851Z"
   },
+  "aprilvkuo.kaggle-results-board": {
+    "repoId": 1488609728,
+    "ownerId": 9441675,
+    "repository": "aprilvkuo/kaggle-results-board",
+    "firstSeen": "2026-12-08T15:10:36.505Z"
+  },
   "arifirdaus3.session-insights": {
     "repoId": 1488258286,
     "ownerId": 46409331,
@@ -2395,6 +2401,12 @@
     "ownerId": 24875026,
     "repository": "jdflament/orca-coordinator",
     "firstSeen": "2026-11-14T07:39:35.652Z"
+  },
+  "jecyxyf.tps-plugin": {
+    "repoId": 1449216058,
+    "ownerId": 89952284,
+    "repository": "jecyxyf/Orca-TPS-Plugin",
+    "firstSeen": "2026-12-08T15:10:36.505Z"
   },
   "jecyxyf.tps-stats": {
     "repoId": 1449216058,
