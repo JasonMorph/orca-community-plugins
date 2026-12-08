@@ -461,6 +461,12 @@
     "repository": "aprilvkuo/host-resource-board",
     "firstSeen": "2026-12-08T10:57:34.851Z"
   },
+  "arifirdaus3.session-insights": {
+    "repoId": 1488258286,
+    "ownerId": 46409331,
+    "repository": "arifirdaus3/session-insights",
+    "firstSeen": "2026-12-08T12:09:42.787Z"
+  },
   "arnaudrinquin.pomodoro": {
     "repoId": 1452447007,
     "ownerId": 228886,
@@ -2893,6 +2899,12 @@
     "ownerId": 57706625,
     "repository": "lwwtl/orca-worker-model-console",
     "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
+  "maartennieuwelink.botplaza": {
+    "repoId": 1487462867,
+    "ownerId": 42844828,
+    "repository": "maartennieuwelink/bitlings",
+    "firstSeen": "2026-12-08T12:09:42.787Z"
   },
   "manasbhati24.before-after": {
     "repoId": 1455952849,

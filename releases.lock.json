@@ -1307,6 +1307,12 @@
     "repoId": 1488235194,
     "firstSeen": "2026-12-08T10:57:34.851Z"
   },
+  "arifirdaus3.session-insights@0.2.0": {
+    "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
+    "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
+    "repoId": 1488258286,
+    "firstSeen": "2026-12-08T12:09:42.787Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -7709,6 +7715,12 @@
     "repoId": 1483326185,
     "firstSeen": "2026-12-08T10:16:44.115Z"
   },
+  "maartennieuwelink.botplaza@0.1.0": {
+    "commit": "073ab4dca836b7459413ebef6094602a85629ff9",
+    "contentHash": "28ec1a798e4dc5be6e046af75b9a693c353a1481eb9bd88726c91f71a60fa82f",
+    "repoId": 1487462867,
+    "firstSeen": "2026-12-08T12:09:42.787Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -7828,6 +7840,12 @@
     "contentHash": "3e4907317eafaf18e4759b8aec5f1c99b100b62b5a9a1a60f642ed98f232f4f6",
     "repoId": 1486323744,
     "firstSeen": "2026-12-08T01:08:18.974Z"
+  },
+  "matrix7095.owlgate@1.7.1": {
+    "commit": "73c055be611fcd8b8a304c1d85e2968f30b37225",
+    "contentHash": "9668ab50d3002b15f09edc45869038a54cc1cf894d79392eb9d8381061997331",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-08T12:09:42.787Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -10876,6 +10894,12 @@
     "contentHash": "668e70a4c5b7f78e090f355709cd73cea2c93c6b2c4f9c2d25154767fe4cb4d9",
     "repoId": 1488353164,
     "firstSeen": "2026-12-08T11:29:22.716Z"
+  },
+  "renzheng0415.bot-garden@1.0.1": {
+    "commit": "8af5299fc054bd50f9162b171bbcc18c9b7da6ef",
+    "contentHash": "98163d8ef0d735476c6a6b38bfa01413a80fa50a55ea64255bff2c7599442134",
+    "repoId": 1488353164,
+    "firstSeen": "2026-12-08T12:09:42.787Z"
   },
   "rgarciade.containers@0.1.1": {
     "commit": "b378065f81db7cc1998147bdc1ef89fa5e92c29f",
