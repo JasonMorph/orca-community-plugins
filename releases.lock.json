@@ -1283,6 +1283,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-08T10:16:44.115Z"
   },
+  "aprilvkuo.host-resource-board@0.3.1": {
+    "commit": "0e7a9fc964036a6d862fac329f2cec9af5f13e64",
+    "contentHash": "d84ec6656788d156060bddd1c88917b54af218204cf533d85d8359270309031c",
+    "repoId": 1488235194,
+    "firstSeen": "2026-12-08T10:57:34.851Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -14356,6 +14362,12 @@
     "contentHash": "1ef52192acebe5d8bd7f24f00e4b12450ad31a1e867a21325e85972e3e84c8dd",
     "repoId": 1488134976,
     "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
+  "yakwu.feishu-bots@0.1.2": {
+    "commit": "cf8fd912f0045fa32cfc9dedf65258156fe90491",
+    "contentHash": "1abeb5b57fdc916036e5ac4d93829134b2515fadda8f5ab50885bc7a53e8435b",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-08T10:57:34.851Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
