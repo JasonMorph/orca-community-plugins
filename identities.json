@@ -635,6 +635,12 @@
     "repository": "Brekit/kanban-for-bot",
     "firstSeen": "2026-12-04T13:17:52.589Z"
   },
+  "brentbin.thingweave": {
+    "repoId": 1488083623,
+    "ownerId": 13606785,
+    "repository": "Brentbin/orca-plugin-thingweave",
+    "firstSeen": "2026-12-08T07:17:47.565Z"
+  },
   "brezzashen.account-keys": {
     "repoId": 1452471179,
     "ownerId": 239109312,
@@ -3619,6 +3625,12 @@
     "ownerId": 879675,
     "repository": "plozmun/orca-redmine",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "pomelo2000.multi-repo-cards": {
+    "repoId": 1488096372,
+    "ownerId": 366012799,
+    "repository": "pomelo2000/multi-repo-cards",
+    "firstSeen": "2026-12-08T07:17:47.565Z"
   },
   "pr1p.mermaid-editor": {
     "repoId": 1439803990,
