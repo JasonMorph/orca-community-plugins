@@ -71,6 +71,12 @@
     "repoId": 1485849202,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "0xskars.umlando@0.1.4": {
+    "commit": "ec6a4331a2822e9cdbebe05f8d3ca7325daaee18",
+    "contentHash": "c484da76c8b5d83ab08cc7024128ea40f3e63bd807fa6847b06d69c946d44ed5",
+    "repoId": 1485849202,
+    "firstSeen": "2026-12-08T15:18:36.283Z"
+  },
   "111e111.droid-usage@1.1.0": {
     "commit": "45eda4ac668afdeb7cf302bb0435d565a3938087",
     "contentHash": "7a35f41024c56dce3c311c174a4b557e8e78fec614fd9b3e27b17c1c102133a3",
