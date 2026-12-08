@@ -467,6 +467,12 @@
     "repository": "aprilvkuo/kaggle-results-board",
     "firstSeen": "2026-12-08T15:10:36.505Z"
   },
+  "arieladasme.git-sync": {
+    "repoId": 1487206342,
+    "ownerId": 8727808,
+    "repository": "arieladasme/orca-git-sync",
+    "firstSeen": "2026-12-08T21:09:36.040Z"
+  },
   "arifirdaus3.session-insights": {
     "repoId": 1488258286,
     "ownerId": 46409331,
@@ -5263,6 +5269,12 @@
     "ownerId": 115708220,
     "repository": "ZL-Liu713/orca-terminal-session-title",
     "firstSeen": "2026-12-05T08:42:52.597Z"
+  },
+  "zosea231.ai-token-monitor": {
+    "repoId": 1477330273,
+    "ownerId": 136473289,
+    "repository": "zosea231/ai-token-monitor",
+    "firstSeen": "2026-12-08T21:09:36.040Z"
   },
   "zwbx.nextcode": {
     "repoId": 1471634005,

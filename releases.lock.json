@@ -1367,6 +1367,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-08T16:42:20.379Z"
   },
+  "arieladasme.git-sync@0.1.1": {
+    "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
+    "contentHash": "815bab589d1ea7add585770fb27a74e7a53df2a47f397e4abe450424acaa91a8",
+    "repoId": 1487206342,
+    "firstSeen": "2026-12-08T21:09:36.040Z"
+  },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
     "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
@@ -1828,6 +1834,12 @@
     "contentHash": "fe9854e41e659b5261349df1a0f686c6307fdd86fd338938f9a1d887db1c4f7a",
     "repoId": 1488385746,
     "firstSeen": "2026-12-08T17:43:15.539Z"
+  },
+  "bogusweb.project-brain@0.1.1": {
+    "commit": "51cdf29ebaf76b6043601497acd91620b710e50d",
+    "contentHash": "dd92c028e81383242ea9a8f245a0b45f2e5fbf2bd155060b72310263581b5ecc",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-08T21:09:36.040Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -10151,6 +10163,12 @@
     "repoId": 1463118601,
     "firstSeen": "2026-11-18T21:47:04.044Z"
   },
+  "omarshahine.goals@1.2.12": {
+    "commit": "adecd24192661eae6c3037f1c020f9a30b5b2af0",
+    "contentHash": "2c5e06476fd05d756961f706849771f8b49d780292d8297256ad036babdca4e3",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-08T21:09:36.040Z"
+  },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
     "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
@@ -15286,6 +15304,12 @@
     "contentHash": "b6d6a8f1d85e7fe07c577542957adeeec04b93e07e548bfbccad53fa424f9cad",
     "repoId": 1484470964,
     "firstSeen": "2026-12-08T12:24:47.720Z"
+  },
+  "zosea231.ai-token-monitor@1.8.0": {
+    "commit": "a537c288ab8e7e9c05b000d52f8aef3e9bdfae03",
+    "contentHash": "28d1302817368d24cfc41a8baad75cb6f7720501deb3df65964ff9fdd2362311",
+    "repoId": 1477330273,
+    "firstSeen": "2026-12-08T21:09:36.040Z"
   },
   "zwbx.nextcode@0.1.1": {
     "commit": "01b5a7b6a7d748d062a73e1adf0a500b3c23305e",
