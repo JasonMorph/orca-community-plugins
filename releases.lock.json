@@ -7253,6 +7253,12 @@
     "repoId": 1482986727,
     "firstSeen": "2026-12-06T10:15:28.600Z"
   },
+  "liberalchang.work-modes@0.1.0": {
+    "commit": "7080441fe0870a731fbbbc785bb3c5c3947be138",
+    "contentHash": "69c12f2ad8990a10f1d7f136279dbfba6b571b9b3f2ae23de63af0c120447fcb",
+    "repoId": 1488463235,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
   "lielinah.pixel-office@0.1.1": {
     "commit": "fcb5328fe00681f3adb219423966e822e7fb966e",
     "contentHash": "da1c06d81b89571d51383ebf57dc8ea0812affb3b3e330d2bfb45fbecabaef14",
@@ -7726,6 +7732,12 @@
     "contentHash": "f5ce53612fe71ec1e8c61f52bfecf65a948b6e91de06e95f9cd234e0f899e571",
     "repoId": 1487462867,
     "firstSeen": "2026-12-08T12:43:54.390Z"
+  },
+  "maartennieuwelink.bitlings@0.1.2": {
+    "commit": "e9719f71f90924c29f63ceaec0794ecc445a2b59",
+    "contentHash": "79eb979da995af06af724b6fa497328c2576ad5be9d937580c6ef856b089593b",
+    "repoId": 1487462867,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
   },
   "maartennieuwelink.botplaza@0.1.0": {
     "commit": "073ab4dca836b7459413ebef6094602a85629ff9",
@@ -8255,6 +8267,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-08T07:17:47.565Z"
   },
+  "meteorpark.looknmedam@0.11.0": {
+    "commit": "d7e68880baa44ae51fe8ebc7dbec64fd644b9532",
+    "contentHash": "90d23ad4a47fd251e4c64d55ddffe7b6159cbaa95d07dec2ea24fc5ae9464c8e",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -8704,6 +8722,12 @@
     "contentHash": "a6cc58a9eeda61523d11ffc33a6e25a295abe4679af72c10070111b7b33fcf99",
     "repoId": 1446885777,
     "firstSeen": "2026-12-02T15:21:59.109Z"
+  },
+  "miragon.bpmn-modeler@0.9.0": {
+    "commit": "cf12a664bf77a0672611b3adf559e6b506433ad2",
+    "contentHash": "7d3e117a9a9f7eba4fd7dba81f99da11c8b94047c3ff0526ae80ddaa203dedaa",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
   },
   "miragon.business-model-canvas-modeler@0.1.0": {
     "commit": "a48ac12512a8e1919b48f680559a838dd51c6348",
@@ -11501,6 +11525,12 @@
     "repoId": 1466497908,
     "firstSeen": "2026-11-21T12:20:51.564Z"
   },
+  "santigamo.purser@0.2.0": {
+    "commit": "538c80fc7ddcd9914ec77e1f533a2b12cbb003a1",
+    "contentHash": "2e8e5a1ca94c5422bb1fcf455ab06f754c0d2737e0aa37f3f4fd5a42dcdaec44",
+    "repoId": 1466497908,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
   "santii90.artifact-viewer@0.1.0": {
     "commit": "c068a842e85a9fcba5206b2905b1c090487f28d5",
     "contentHash": "abc0ba9a0e07731d6edeeb83b440eeedfcb925ab8c362d3b0e590c8639127dd3",
@@ -11932,6 +11962,12 @@
     "contentHash": "92f4957d1ebcf2d12c780afe4a83e584b57d7330b7b8d56a29bc41e4e55169f6",
     "repoId": 1488280387,
     "firstSeen": "2026-12-08T11:12:55.555Z"
+  },
+  "sergekruf.cache-timer@0.2.2": {
+    "commit": "9af597c1eacf6665440b9a6062f137f72186915f",
+    "contentHash": "33057a1742240cb8b471e5735ec361743c4dbe862943161f557b17e8cfa27e4e",
+    "repoId": 1488280387,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
   },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
@@ -13181,6 +13217,12 @@
     "repoId": 1468094794,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "tmauc.theme-studio@0.1.0": {
+    "commit": "a10291c07d36b9605a27c19c435188178fc231c1",
+    "contentHash": "e9099a147459dea726164706d7f6bc2ad84c92948668454cea52b9a5ba9fad0d",
+    "repoId": 1488281488,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
   "tomasmarik-sys.czech@0.1.2": {
     "commit": "dbf8c2d615b86de003797b774ff4485ea3dc169d",
     "contentHash": "3003098d37bc187203236bf9997400a89f2ab6e5f5eb14ff8a0cc6fe436ab52d",
@@ -14242,6 +14284,12 @@
     "contentHash": "9ba10d9900744488e7549509f8e6bfc4e5e393823d7f5596f166f5d32274b7e4",
     "repoId": 1472358248,
     "firstSeen": "2026-11-27T13:43:22.794Z"
+  },
+  "wizhelp.proxmox-visualizer@0.7.0": {
+    "commit": "edb5a234032405b5ce9318729f8efb298c597255",
+    "contentHash": "38d68806548b7c939babb54998efe64415029c908bed04992422a4dc7a0bf3f3",
+    "repoId": 1472358248,
+    "firstSeen": "2026-12-08T13:12:12.324Z"
   },
   "woodfishhhh.better-project-tree@0.1.0": {
     "commit": "c49207bb17f0c9fc3f4b8aa825dcc9947f3ccaf2",
