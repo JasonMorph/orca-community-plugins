@@ -2960,6 +2960,12 @@
     "repository": "mars-crater/orca-jsonnet-syntax",
     "firstSeen": "2026-11-03T12:40:04.830Z"
   },
+  "matercomus.agent-gif-proof": {
+    "repoId": 1483342772,
+    "ownerId": 59767028,
+    "repository": "matercomus/gif-proof",
+    "firstSeen": "2026-12-08T11:12:55.555Z"
+  },
   "mathiassol.notes": {
     "repoId": 1461449993,
     "ownerId": 114577027,
@@ -4117,6 +4123,12 @@
     "ownerId": 131901981,
     "repository": "Sergei-Popov/orca-media-viewer",
     "firstSeen": "2026-11-14T08:39:05.935Z"
+  },
+  "sergekruf.cache-timer": {
+    "repoId": 1488280387,
+    "ownerId": 7687924,
+    "repository": "sergekruf/orca-cache-timer",
+    "firstSeen": "2026-12-08T11:12:55.555Z"
   },
   "serhii-f8.docker": {
     "repoId": 1452618076,
