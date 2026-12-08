@@ -617,6 +617,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-05T02:42:36.160Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.297": {
+    "commit": "742832bd3620b45f683b9826809aaedbdfc3e216",
+    "contentHash": "706479fdfb67fa80b483256c424a763d8bac3b53a523c07356d4cdd97f2161c0",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-08T05:17:08.678Z"
+  },
   "aiurartanis.texzi-origami-orca@1.1.0": {
     "commit": "60a537dbe9378b29a27d4aa1d00bdc2e8fb11a31",
     "contentHash": "50693c7657971fb025045d77b1f7b30b39299b7aaf3e0ab4c14b19fcb453e4ae",
@@ -1210,6 +1216,12 @@
     "contentHash": "c14b70e4caf347eb8260ec41e91f93245aa482195acd87f422dbe5fdfc3646ba",
     "repoId": 1480629058,
     "firstSeen": "2026-12-08T04:42:17.226Z"
+  },
+  "aprilvkuo.bot-projects-board@0.5.8": {
+    "commit": "90d764d6e0add6144f81638d31e42a4341fa497e",
+    "contentHash": "2f34643ad55b9847100639e3885b08d4cb8d7680588624f97a70b921b2adc86f",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-08T05:17:08.678Z"
   },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
@@ -13630,6 +13642,12 @@
     "contentHash": "531cfe915397a30013d7b407b0265142be321ab46310ff25eeeeee3747981666",
     "repoId": 1453595219,
     "firstSeen": "2026-12-07T09:43:28.013Z"
+  },
+  "wilsonliu123.token-pulse@0.2.15": {
+    "commit": "76bb91cf3ae5096e074479dde613bd65367d6dab",
+    "contentHash": "fa51ae6c82ebd23b8c320b261c06cb0307fc6750f55284068859f3985fd6af40",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-08T05:17:08.678Z"
   },
   "wilsonliu123.token-pulse@0.2.2": {
     "commit": "824baad15a9d8bbce94c0feef19aff83c50d8028",
