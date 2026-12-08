@@ -1727,6 +1727,12 @@
     "repoId": 1449717078,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "blackfyre.blackfyre-theme@1.0.0": {
+    "commit": "ed5eb0765915ff186d9ca940f7a37603dd802d17",
+    "contentHash": "bc60df5537d6f5d9d6de3f167e03185cfead95edbb4cd52b34a0c54ff3974632",
+    "repoId": 1488516782,
+    "firstSeen": "2026-12-08T13:42:46.369Z"
+  },
   "blaylock1988.markdown-diff@0.1.2": {
     "commit": "aae004971da6c974cd6e2a8923cde76b3ec8d19a",
     "contentHash": "595eba9417a8556843052a6ad2c5f54dfd2add71cc1d8f1948914b8495461f92",
@@ -6040,6 +6046,12 @@
     "contentHash": "911ff0f26a4a32420d2c967636a58b938f10d0468827fb7c88163cd492ebe30c",
     "repoId": 1487391334,
     "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
+  "icaceresc.walkie@1.2.7": {
+    "commit": "e296bf353b93bb1668133e7a1ac5d8a75cf80a27",
+    "contentHash": "6bc35df9ff3bf7718c305e24b26baaeee17d5172ddcc0111bd78f3acd2172ac2",
+    "repoId": 1487391334,
+    "firstSeen": "2026-12-08T13:42:46.369Z"
   },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
@@ -13528,6 +13540,18 @@
     "contentHash": "ba609745329ba0764b4c8e9c179024779e45ffaaa25b4e761fcadcfce33d2b9e",
     "repoId": 1471680012,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "tyrbok.http-requests@0.6.5": {
+    "commit": "f126bd595934deb61b414e12477258b33df8d17b",
+    "contentHash": "0c220b6fcde7370b2ddb2d35be56edd0ca01e13f93e2eebb9d8b8816ca2656ab",
+    "repoId": 1471680012,
+    "firstSeen": "2026-12-08T13:42:46.369Z"
+  },
+  "undevun.jetbrains-icons@0.1.0": {
+    "commit": "1ef416fbf5b771f8e975a816234fae33bbf88608",
+    "contentHash": "e4825229c0266aee4ad273768227ab3e07595d7aff26650baa55dcc3f10c28db",
+    "repoId": 1488457578,
+    "firstSeen": "2026-12-08T13:42:46.369Z"
   },
   "unisol1020.sleeping-worktrees@0.1.1": {
     "commit": "d09b1bd9e8bd2f1869249a2dc22065354f4999dc",

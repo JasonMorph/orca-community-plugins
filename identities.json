@@ -635,6 +635,12 @@
     "repository": "Bigsy/milko",
     "firstSeen": "2026-11-08T11:11:49.282Z"
   },
+  "blackfyre.blackfyre-theme": {
+    "repoId": 1488516782,
+    "ownerId": 1991410,
+    "repository": "blackfyre/orca-blackfyre",
+    "firstSeen": "2026-12-08T13:42:46.369Z"
+  },
   "blaylock1988.markdown-diff": {
     "repoId": 1485232921,
     "ownerId": 62247634,
@@ -4717,6 +4723,12 @@
     "ownerId": 55250,
     "repository": "Tyrbok/http-deck",
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "undevun.jetbrains-icons": {
+    "repoId": 1488457578,
+    "ownerId": 366389924,
+    "repository": "undevun/orca-jetbrains-icons",
+    "firstSeen": "2026-12-08T13:42:46.369Z"
   },
   "unisol1020.sleeping-worktrees": {
     "repoId": 1480883826,
