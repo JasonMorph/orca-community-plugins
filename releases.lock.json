@@ -6035,6 +6035,12 @@
     "repoId": 1487391334,
     "firstSeen": "2026-12-07T21:18:00.093Z"
   },
+  "icaceresc.walkie@1.2.6": {
+    "commit": "4eb5547e9fd2ed633ff8208b4feb8edae552205b",
+    "contentHash": "911ff0f26a4a32420d2c967636a58b938f10d0468827fb7c88163cd492ebe30c",
+    "repoId": 1487391334,
+    "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
@@ -10613,6 +10619,12 @@
     "repoId": 1476798083,
     "firstSeen": "2026-11-30T03:22:38.103Z"
   },
+  "purp1le.swarm-graph@0.3.3": {
+    "commit": "6c8c2364ea82fd012e42806c69f8acf0b890acfd",
+    "contentHash": "dcc3648e0cd27f3d2d831c744db2a5637bee8f0a2e17fa8194feadb6269302cf",
+    "repoId": 1488164624,
+    "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
   "qobyn.s-git@0.0.7": {
     "commit": "e7e00ae69c9b93a7b17d5fcaefdf71d7dfc1866b",
     "contentHash": "9cdfc22a113608c27d922568375be59766e231531bcb1ced3afc48760b3ea82a",
@@ -10972,6 +10984,12 @@
     "contentHash": "c8e2703c43775009ff6caaa240132a8cb087a046f83d64404b795c542a94771b",
     "repoId": 1446899420,
     "firstSeen": "2026-12-05T22:14:29.137Z"
+  },
+  "rgarciade.containers@0.3.2": {
+    "commit": "e69de151ae07744ca6489ae58871d0515e7a01c9",
+    "contentHash": "004f3035e97aa82d86b4d3d4aa50bbc3eba08f17964e7611d2177e97c36db8ed",
+    "repoId": 1446899420,
+    "firstSeen": "2026-12-08T13:23:59.735Z"
   },
   "ricardo-benicio.docker-containers@0.8.0": {
     "commit": "b5f27432d7cfa7f8f687f800a3cb6b27e8ed8232",
@@ -11339,6 +11357,12 @@
     "repoId": 1488037331,
     "firstSeen": "2026-12-08T09:10:25.840Z"
   },
+  "rs-zlk.reader@0.2.0": {
+    "commit": "b6c8b09fa4f273c31af0e3db94b988ae5d034f7e",
+    "contentHash": "1c4ad5fff43c75cd098136dce7942c9a15816de0beb42e8548a9fe84eb8873e2",
+    "repoId": 1488037331,
+    "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
   "rsedano.spotify-cd@1.0.0": {
     "commit": "8017d9f4531acb38ae89a0cf0d157c44641da493",
     "contentHash": "b9207e804c6d2f3ae508161d2c2bcbc8f7a1642ed67fd72b752f8057587f0b61",
@@ -11494,6 +11518,12 @@
     "contentHash": "26955839f1e32cde473dc7d71bf7c3a5f6642d9ec0fbd9ff8f4c747783dd7f01",
     "repoId": 1453962022,
     "firstSeen": "2026-11-28T00:35:31.586Z"
+  },
+  "samwei12.maple-theme@0.3.0": {
+    "commit": "13695f7444a89b2c9aa9dc4b074fa0ca0fc95013",
+    "contentHash": "4675b62702d22e11d722c504bc0e2acee0152ed66db7badfc2a0c277c716c64d",
+    "repoId": 1488485411,
+    "firstSeen": "2026-12-08T13:23:59.735Z"
   },
   "sanchman21.brain-rot-premium@0.1.0": {
     "commit": "0e3720c71e43ed458e270f2f9ed6d11849f25f6e",
@@ -11800,6 +11830,12 @@
     "contentHash": "799da7bb266452ce79fa12896819363986514f3a045c4f1df0013e5951ec6d68",
     "repoId": 1484660908,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "seigann.magpie-usage@0.2.31": {
+    "commit": "1159dadf996a7a644ed43577bb0f61a755800239",
+    "contentHash": "d6e9fd3200243ebcdeac3cc9f011e91258dd403abd5d3fa643358f5972067647",
+    "repoId": 1484660908,
+    "firstSeen": "2026-12-08T13:23:59.735Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",

@@ -3740,6 +3740,12 @@
     "repository": "psaren/orca-magpie-monitor",
     "firstSeen": "2026-11-29T16:16:22.669Z"
   },
+  "purp1le.swarm-graph": {
+    "repoId": 1488164624,
+    "ownerId": 100129656,
+    "repository": "purp1le/orca-swarm-graph",
+    "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
   "qobyn.s-git": {
     "repoId": 1347202632,
     "ownerId": 270818317,
@@ -4039,6 +4045,12 @@
     "ownerId": 13818206,
     "repository": "samfaina/orca-kickoff",
     "firstSeen": "2026-11-24T11:16:41.590Z"
+  },
+  "samwei12.maple-theme": {
+    "repoId": 1488485411,
+    "ownerId": 12758352,
+    "repository": "samwei12/orca-maple-theme",
+    "firstSeen": "2026-12-08T13:23:59.735Z"
   },
   "sanchman21.brain-rot-premium": {
     "repoId": 1480018260,
