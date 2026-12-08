@@ -1295,6 +1295,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-08T11:12:55.555Z"
   },
+  "aprilvkuo.bot-projects-board@0.8.1": {
+    "commit": "d4d009f1b1ef184df21e2884a6557222579510a3",
+    "contentHash": "f7cec538115ff3da01e85e2d56ac2efe9b4bff5890e8d7ab039f6df91236f5fc",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-08T11:43:42.185Z"
+  },
   "aprilvkuo.host-resource-board@0.3.1": {
     "commit": "0e7a9fc964036a6d862fac329f2cec9af5f13e64",
     "contentHash": "d84ec6656788d156060bddd1c88917b54af218204cf533d85d8359270309031c",
@@ -8621,6 +8627,12 @@
     "repoId": 1477222857,
     "firstSeen": "2026-12-08T11:29:22.716Z"
   },
+  "minjae9010.weekly-project-budget@0.9.1": {
+    "commit": "c5c548fcc392af5313932c364217c4cec670731f",
+    "contentHash": "41e6d74ed192cfeedc5f73f89a2a6dd9f955005f9ee56edcfb4300f938c5944f",
+    "repoId": 1477222857,
+    "firstSeen": "2026-12-08T11:43:42.185Z"
+  },
   "minyun-code.wei-orca-title@0.1.0": {
     "commit": "47239fbe36d0bdf2ed1a128303017a96b809ec2a",
     "contentHash": "30f52838a1ab1f584dec2a4f0fdd1284cd2afdf309f5e72e1101981fb890670a",
@@ -10492,6 +10504,12 @@
     "contentHash": "06326989ac9a5875514bafb4cc331ac071506688e91f5760281346df50dcc924",
     "repoId": 1488096372,
     "firstSeen": "2026-12-08T07:17:47.565Z"
+  },
+  "pomelo2000.multi-repo-cards@0.2.0": {
+    "commit": "d79d246743b1f9b4a362f9b2e2669540ec692ab5",
+    "contentHash": "69d554ea1a76f3a17208219aa6e98989518f4062054ada5d7990f07d7ccc346d",
+    "repoId": 1488096372,
+    "firstSeen": "2026-12-08T11:43:42.185Z"
   },
   "pr1p.mermaid-editor@0.3.1": {
     "commit": "d9acc95731c13f04dbe38766d202cfff36db0750",
