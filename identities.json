@@ -1127,6 +1127,12 @@
     "repository": "Ddoobyddooby/orca-retro-theme",
     "firstSeen": "2026-11-25T01:18:31.688Z"
   },
+  "deaglepc.telegram-bridge": {
+    "repoId": 1488842743,
+    "ownerId": 37633686,
+    "repository": "DeaglePC/orca-telegram",
+    "firstSeen": "2026-12-08T18:07:52.022Z"
+  },
   "decadance-dance.plane": {
     "repoId": 1456682852,
     "ownerId": 86170544,
@@ -1777,6 +1783,12 @@
     "ownerId": 44836297,
     "repository": "gaspardmoindrot/orca-worktree-load",
     "firstSeen": "2026-11-25T11:42:36.368Z"
+  },
+  "gbshadow.aura-theme": {
+    "repoId": 1488835878,
+    "ownerId": 45005219,
+    "repository": "GBShadow/orca-aura-theme",
+    "firstSeen": "2026-12-08T18:07:52.022Z"
   },
   "gdulamat.ork-db": {
     "repoId": 1461742878,
@@ -2749,6 +2761,12 @@
     "ownerId": 22562898,
     "repository": "lazyjerry/todo-for-orca",
     "firstSeen": "2026-11-09T04:18:32.114Z"
+  },
+  "lciop123.turn-metrics": {
+    "repoId": 1488772597,
+    "ownerId": 273055555,
+    "repository": "lciop123/orca-turn-metrics",
+    "firstSeen": "2026-12-08T18:07:52.022Z"
   },
   "leeleelee3264.spyhop-orca": {
     "repoId": 1460948798,

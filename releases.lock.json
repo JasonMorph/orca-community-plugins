@@ -3221,6 +3221,12 @@
     "repoId": 1469879192,
     "firstSeen": "2026-11-30T05:43:07.956Z"
   },
+  "deaglepc.telegram-bridge@0.1.0": {
+    "commit": "1009fff713961fe53b28640f96774e34b8f854c4",
+    "contentHash": "1438c0aa092401ba585cc60bc97590d4b60f23a93b8476958900b3df3fd04e88",
+    "repoId": 1488842743,
+    "firstSeen": "2026-12-08T18:07:52.022Z"
+  },
   "decadance-dance.plane@0.2.1": {
     "commit": "a925a25b89cab5be36cabab709eb1ba9ca500209",
     "contentHash": "c06997c633a9a3d8e1e68068991de09abec2952783b453d1c47de08d9b9fd3f9",
@@ -4871,6 +4877,12 @@
     "repoId": 1471639998,
     "firstSeen": "2026-11-25T17:43:16.133Z"
   },
+  "gbshadow.aura-theme@1.0.0": {
+    "commit": "f4ed1da3f264a968a9e846dca582e871e7c7270d",
+    "contentHash": "2b6ef8dac87d23779cd36bf43e262567d38c5cf189ed56be4527ce8be610bc49",
+    "repoId": 1488835878,
+    "firstSeen": "2026-12-08T18:07:52.022Z"
+  },
   "gdulamat.ork-db@0.6.0": {
     "commit": "ed3573e5faeada9883f416bb651a82ccbbd0647c",
     "contentHash": "8e291e904a4a620f3e07b55aac1dc8ba3e7e17885fc1f15cf2d489b933e33ac9",
@@ -5290,6 +5302,12 @@
     "contentHash": "aa55ee5d2c832908d19ee9cb8468f299be2698b35b9fd2d4b892d91ee4bf2785",
     "repoId": 1488430516,
     "firstSeen": "2026-12-08T17:43:15.539Z"
+  },
+  "grblank.tds@0.1.2": {
+    "commit": "0fc606909bf9e2e293fd293958d3f96bd438f82b",
+    "contentHash": "985e6d50d2bf0b046edbcdc448d01be334b38ebbaa8f1f7e2014903f578545af",
+    "repoId": 1488430516,
+    "firstSeen": "2026-12-08T18:07:52.022Z"
   },
   "gri-i.obsidian-chat-export@0.3.2": {
     "commit": "1b915d6899e7050c9a97df91ec1b2527cceafa4f",
@@ -7288,6 +7306,12 @@
     "contentHash": "39d49d79f5efa240b8f0d08e750f956a10d64ea0b5be246fcc88abdb1f334649",
     "repoId": 1450910676,
     "firstSeen": "2026-11-12T13:28:50.788Z"
+  },
+  "lciop123.turn-metrics@1.0.0": {
+    "commit": "063650728432b6fa41f156e1a4b3ddd2e7e4a682",
+    "contentHash": "8c971f72d52dc33566666a493b57795702eebfd79ca5a4ffdc9949cb8a900e72",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-08T18:07:52.022Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
