@@ -1271,6 +1271,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-08T05:17:08.678Z"
   },
+  "aprilvkuo.bot-projects-board@0.7.0": {
+    "commit": "07c969bce7d443ae533869f49b1693a1c14b36a7",
+    "contentHash": "4c42bfc81d9c01d75990b030bb38defb3a3a1891494c26b7eb3a8379ff2a7df6",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -2650,6 +2656,12 @@
     "contentHash": "0c16462db3043110cc3061d72801ac0357a024f109ddea6311b885831eb60991",
     "repoId": 1487867670,
     "firstSeen": "2026-12-08T08:28:10.741Z"
+  },
+  "conlabx1.snow-miku@0.3.6": {
+    "commit": "ce19ad90aa8ff138392e22b3d091ebb8ed8230eb",
+    "contentHash": "9678a2062c5e9876469e04ffd31b08bdec63dfde493126650fa1a4a72e54f6c3",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
   },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
@@ -6761,6 +6773,12 @@
     "repoId": 1488187558,
     "firstSeen": "2026-12-08T09:10:25.840Z"
   },
+  "kimrotti.rdf-syntax@0.1.2": {
+    "commit": "c2a4da35a11cf34821eff9385cb9ad197c4ce3f7",
+    "contentHash": "7c70224553dba558876814e45b237ec739386f66803ae3df5d575a977fc5ae09",
+    "repoId": 1488187558,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
   "klausbegnis.agent-center@0.1.0": {
     "commit": "c726b5c81798cf1ccc0d3a44e4dee0f1cad071c4",
     "contentHash": "92a41e8a73f6675680890878ced01a1f56c9247e35514712002a1174474a90db",
@@ -7475,6 +7493,12 @@
     "repoId": 1481682840,
     "firstSeen": "2026-12-03T06:36:39.549Z"
   },
+  "lornezhang66.read-aloud@0.1.0": {
+    "commit": "52b1f3744efeb7267d7808205219e10592b5a2ec",
+    "contentHash": "e7d06ab5cf9aa2f818c41968bad7492eff1c517037e4e7f6dd53741d66e241ff",
+    "repoId": 1488279032,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
     "contentHash": "7638d58125bd72623e7617edfda929d937799630034a4e6f028f66229b9330af",
@@ -7636,6 +7660,12 @@
     "contentHash": "64d77f19f77a9a71944ce0bedbcfc11b3dbe700c439754995b926cf8edf3d99a",
     "repoId": 1483326185,
     "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
+  "lwwtl.worker-model@1.2.4": {
+    "commit": "4c0339aae0c94fc90bf50104cb8509672526d34a",
+    "contentHash": "40418a146becf11a664e942a135682e2601bb693ac465bcc36b91e61a5fc5940",
+    "repoId": 1483326185,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
   },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
@@ -7894,6 +7924,12 @@
     "contentHash": "a1d93f34dc5de7980c24363ed8d4f23b0843fa86938170527a207ce2947f2c78",
     "repoId": 1455231145,
     "firstSeen": "2026-12-07T23:15:59.236Z"
+  },
+  "matteoeusebi.italiano@1.4.299": {
+    "commit": "b7493521df5c4beeae523a993a8ee4d017019588",
+    "contentHash": "4f5e3007853230ea70e68252c75d17a3f4c7159aba02e5a16a5597b85ac8d887",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
   },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
@@ -14302,6 +14338,12 @@
     "contentHash": "f292ea00945e09b15453b28f41608da68eac58300115e1c97965e04495e9704e",
     "repoId": 1488134976,
     "firstSeen": "2026-12-08T08:42:47.993Z"
+  },
+  "yakwu.feishu-bots@0.1.1": {
+    "commit": "0488690cb05d8e775742f5f8bdfddb60840a0f9c",
+    "contentHash": "1ef52192acebe5d8bd7f24f00e4b12450ad31a1e867a21325e85972e3e84c8dd",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-08T10:16:44.115Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
