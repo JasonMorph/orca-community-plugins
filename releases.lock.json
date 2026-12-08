@@ -4217,6 +4217,12 @@
     "repoId": 1470289922,
     "firstSeen": "2026-11-24T15:17:26.118Z"
   },
+  "fantding.wecom-bot-bridge@0.1.0": {
+    "commit": "cccd074b0590ace2047986135f426e1e9fbbc7b8",
+    "contentHash": "faf5e68c0eea3e31e0815fcf1ac1b929c7ff97747e80650a1ba3c3e1741676a4",
+    "repoId": 1487809602,
+    "firstSeen": "2026-12-08T01:44:01.302Z"
+  },
   "fatjyc.english-branches@0.2.1": {
     "commit": "5ec7c052874dd3566ad04543c2da05d2b3ea7b60",
     "contentHash": "7fccc1d1aa0bd29147ec6013ef88fcf17db2ec5cc6bf9ad3716d31b409d65791",
