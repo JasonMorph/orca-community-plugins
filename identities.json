@@ -3107,43 +3107,43 @@
   "miragon.bpmn-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-08T13:12:03.745Z"
   },
   "miragon.business-model-canvas-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-11T13:39:19.593Z"
   },
   "miragon.context-maps-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-07T08:07:58.652Z"
   },
   "miragon.event-storming-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-07T08:07:58.652Z"
   },
   "miragon.team-topologies-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-07T08:27:44.427Z"
   },
   "miragon.value-chain-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-07T08:07:58.652Z"
   },
   "miragon.wardley-maps-modeler": {
     "repoId": 1446885777,
     "ownerId": 58698887,
-    "repository": "Miragon/orca-modelers",
+    "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-07T08:07:58.652Z"
   },
   "mivimcrs.magic-raw-picture": {

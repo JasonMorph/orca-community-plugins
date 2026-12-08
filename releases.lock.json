@@ -2933,6 +2933,12 @@
     "repoId": 1481592679,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "dayinji.claude-balancer@1.3.25": {
+    "commit": "340d754c65a695cbf9adc146205b754a8fd7b410",
+    "contentHash": "f1f62b2b6138cac71649b2ed3f17ac03d063f61a25e5abffa350c9c48ad8db99",
+    "repoId": 1481592679,
+    "firstSeen": "2026-12-08T07:42:57.028Z"
+  },
   "dbraum.tapd-sidebar@0.2.0": {
     "commit": "9da5f47e48098205594d382d6d0e4d21d7a93c75",
     "contentHash": "571c464da2790229aaa03d4ca6d9a9252b9ce4648d677df9bdaef3d9afcbc1ec",
@@ -8015,6 +8021,12 @@
     "repoId": 1487128221,
     "firstSeen": "2026-12-07T14:18:20.038Z"
   },
+  "mel0day.env-monitor@1.0.2": {
+    "commit": "db2b8a7b619a6c3639f99ac372b7354e59e5c088",
+    "contentHash": "0f4b2532e584ff8cc51a8500600b63b32ec9c275696ed7107a9dd5e5ede96afc",
+    "repoId": 1487128221,
+    "firstSeen": "2026-12-08T07:42:57.028Z"
+  },
   "mercs600.cezar-monitor@0.6.0": {
     "commit": "d5c606545b8fc328c8341ffbcb42b93b45fbae45",
     "contentHash": "86323d009ef89febca26eb2f72175b921f36f30eece0c13154802f61678443cd",
@@ -10078,6 +10090,12 @@
     "contentHash": "4f7671470cea7f3d6747c2289b58f2def3ac60ea35b0816c082a069c091cf44b",
     "repoId": 1486646999,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "pghoya2956.decision-queue@0.4.2": {
+    "commit": "6bd1e3d8e70c0ce3318dccb6cc13682625486d2c",
+    "contentHash": "17c6f310d49936d930346452d65eb996e2fbff23bc1e9c987296c578300e4fae",
+    "repoId": 1486646999,
+    "firstSeen": "2026-12-08T07:42:57.028Z"
   },
   "pharosdigital.file-browser@1.7.2": {
     "commit": "7d2cfdceab67f6b0a1277e766c6202be996a6dde",
@@ -13396,6 +13414,12 @@
     "contentHash": "6203334570153b205889cca9c398fd4d9fc49b6ed35034b3bde62613e6bf22ea",
     "repoId": 1486756259,
     "firstSeen": "2026-12-08T06:47:16.179Z"
+  },
+  "vietnguyen1103.session-backup@0.1.5": {
+    "commit": "1234cdf0f739eefb6e8d690f9bde9faa24c51ab8",
+    "contentHash": "d1c826e038bf54c52f7fc20f89dec83adcdfb81fe7280a736f5a529d4032567a",
+    "repoId": 1486756259,
+    "firstSeen": "2026-12-08T07:42:57.028Z"
   },
   "vietnguyen1103.session-backup@0.2.0": {
     "commit": "1f70e268bd84f442a329ae4219a3fc6b462e123a",
