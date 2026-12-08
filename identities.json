@@ -413,6 +413,12 @@
     "repository": "apple-ouyang/orca-ai-tab-rename",
     "firstSeen": "2026-12-01T02:30:40.856Z"
   },
+  "apple-ouyang.git-atlas": {
+    "repoId": 1488179846,
+    "ownerId": 45086632,
+    "repository": "apple-ouyang/orca-git-atlas",
+    "firstSeen": "2026-12-08T08:42:47.993Z"
+  },
   "apple-ouyang.live-usage": {
     "repoId": 1478830540,
     "ownerId": 45086632,
@@ -4963,6 +4969,12 @@
     "ownerId": 144904149,
     "repository": "XueZhengyu2005/orca-cot-zh",
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "yakwu.feishu-bots": {
+    "repoId": 1488134976,
+    "ownerId": 195412331,
+    "repository": "yakwu/orca-feishu-bots",
+    "firstSeen": "2026-12-08T08:42:47.993Z"
   },
   "yeleup.agent-queue-kit-probe": {
     "repoId": 1470360939,

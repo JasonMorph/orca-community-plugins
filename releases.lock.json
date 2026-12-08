@@ -1109,6 +1109,12 @@
     "repoId": 1478677203,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "apple-ouyang.git-atlas@1.0.0": {
+    "commit": "8b1997ae945799c806eb9937114a0a44fc4f08d0",
+    "contentHash": "795339a600832e5f478b34a9b337f047b339d2ea91935b0dd729e5a827cf4f5d",
+    "repoId": 1488179846,
+    "firstSeen": "2026-12-08T08:42:47.993Z"
+  },
   "apple-ouyang.live-usage@1.0.0": {
     "commit": "06bed07f49d910ac2a49e7f957231bce42a5cc4f",
     "contentHash": "b78e44a6473b81527b8b4be85b2f47d0fbec87fb6e32c20d6883966a1cea11ad",
@@ -9173,6 +9179,12 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-07T20:42:49.270Z"
   },
+  "n9896027.doctor@1.2.0": {
+    "commit": "c5ebdbe92096ac949299885fbf9092e103db086e",
+    "contentHash": "cd4ba899c60da8dbc3e2a60119a3315df32c01fe3764f61dbde9b8038e85afac",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-08T08:42:47.993Z"
+  },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
     "contentHash": "cdf916472c38c992505ec74e9dd8e9d6f5684baea69e4d794b1064b2493228f8",
@@ -14230,6 +14242,12 @@
     "contentHash": "0068f4c67140370f1a58ee1701e186a17975663f3c55f8a11f770bc8e2406399",
     "repoId": 1480977827,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "yakwu.feishu-bots@0.1.0": {
+    "commit": "eb57d7c815a66208fc39991c67aa694765739363",
+    "contentHash": "f292ea00945e09b15453b28f41608da68eac58300115e1c97965e04495e9704e",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-08T08:42:47.993Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
