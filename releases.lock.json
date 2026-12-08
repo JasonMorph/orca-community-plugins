@@ -1469,6 +1469,12 @@
     "repoId": 1488689611,
     "firstSeen": "2026-12-08T16:18:58.904Z"
   },
+  "atme0627.md-spotlight@0.2.1": {
+    "commit": "77ef10fe72eda6a16a3b4ea345e0d8a33068a9a2",
+    "contentHash": "a33da94b3ccd733658eb9011878d9a71d7e9a40d5a59156fd6f2aed93fc7da0d",
+    "repoId": 1488689611,
+    "firstSeen": "2026-12-08T17:43:15.539Z"
+  },
   "augustovicente.pipeline@0.1.0": {
     "commit": "9383c5af62b059e42a3d76730fdbc67a571a8b17",
     "contentHash": "c5317a7fa0ab1584032972ee372f5a1e51c1875931f2622534ea83f62eed36a0",
@@ -1816,6 +1822,12 @@
     "contentHash": "e8c0f2c2efb95252e385a55c989ca62ef8f11b9f8ad28067a93af7c67bc2257d",
     "repoId": 1485232921,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "bogusweb.project-brain@0.1.0": {
+    "commit": "9bcd3d74e7a4941f17105bdc36deb72ec22926d8",
+    "contentHash": "fe9854e41e659b5261349df1a0f686c6307fdd86fd338938f9a1d887db1c4f7a",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-08T17:43:15.539Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -5273,6 +5285,12 @@
     "repoId": 1488430516,
     "firstSeen": "2026-12-08T17:16:00.555Z"
   },
+  "grblank.tds@0.1.1": {
+    "commit": "a1f0911771dd7a156d26948c90524434a16318ce",
+    "contentHash": "aa55ee5d2c832908d19ee9cb8468f299be2698b35b9fd2d4b892d91ee4bf2785",
+    "repoId": 1488430516,
+    "firstSeen": "2026-12-08T17:43:15.539Z"
+  },
   "gri-i.obsidian-chat-export@0.3.2": {
     "commit": "1b915d6899e7050c9a97df91ec1b2527cceafa4f",
     "contentHash": "e3955f6eec18ef21a305ec83539a442a6a9d479cb5a1dd52e9dbbf4d22c8fbae",
@@ -8224,6 +8242,12 @@
     "contentHash": "add5b7c1f465521fa73e9e6afdd6bb6a2c891dce10a2b84bc323b8c2c0ef8e14",
     "repoId": 1487229865,
     "firstSeen": "2026-12-07T17:16:13.733Z"
+  },
+  "matteoeusebi.project-notes@0.7.0": {
+    "commit": "ff586476ffd48b406d4ae54c718b17eac4277859",
+    "contentHash": "3edfe934c11dee9b9eae96d82f0fc24151e34b2ae1228494bc8c50c3af303292",
+    "repoId": 1487229865,
+    "firstSeen": "2026-12-08T17:43:15.539Z"
   },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
