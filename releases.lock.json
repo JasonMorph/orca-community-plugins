@@ -1205,6 +1205,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-08T04:08:21.918Z"
   },
+  "aprilvkuo.bot-projects-board@0.5.7": {
+    "commit": "659bf7d3b4ea850da8304e668778111a264bf098",
+    "contentHash": "c14b70e4caf347eb8260ec41e91f93245aa482195acd87f422dbe5fdfc3646ba",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-08T04:42:17.226Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -1276,6 +1282,12 @@
     "contentHash": "2346670b3a9d9e08a34b1d974d026aa481da2e3fc8418f0104bade1a25b29bd3",
     "repoId": 1483384873,
     "firstSeen": "2026-12-08T04:08:21.918Z"
+  },
+  "atherrehan.postgres-studio@0.1.3": {
+    "commit": "a4ab4b9f72715b1a2340879e8cbcdbc2eb3299bd",
+    "contentHash": "7c30ebe16e7c304571595238434783983443ea134bb22d06cccc5d5b0da915ce",
+    "repoId": 1483384873,
+    "firstSeen": "2026-12-08T04:42:17.226Z"
   },
   "atherrehan.vapi@0.1.0": {
     "commit": "3c54d77f451c6d02e0aeecf995497b6169c2cd99",
