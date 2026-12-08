@@ -17,6 +17,12 @@
     "repoId": 1482354591,
     "firstSeen": "2026-12-08T15:10:36.505Z"
   },
+  "0xskars.agent-monitor-mimamori@0.1.3": {
+    "commit": "a79afe95bc26c9691b4ad362e7867ba6dab9a483",
+    "contentHash": "1490dffc06bedeb8221446a5223d8cf6adc3c7f8b0a20d0b396dabfc7e1977a4",
+    "repoId": 1482354591,
+    "firstSeen": "2026-12-08T15:43:16.859Z"
+  },
   "0xskars.todo-kanso@0.1.0": {
     "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
     "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
@@ -1319,11 +1325,23 @@
     "repoId": 1488235194,
     "firstSeen": "2026-12-08T10:57:34.851Z"
   },
+  "aprilvkuo.host-resource-board@0.4.0": {
+    "commit": "dc2f9e9dda20d1e1efd77faec034ebc7bdd3a059",
+    "contentHash": "64aa7282996fac36e76a05867a151a33d981d22e11dfe9bf637b2416fcc114c1",
+    "repoId": 1488235194,
+    "firstSeen": "2026-12-08T15:43:16.859Z"
+  },
   "aprilvkuo.kaggle-results-board@0.1.0": {
     "commit": "31e1a88a3492b45aaa2bccbfb92ab0545bcd9e90",
     "contentHash": "a2d13bcc7c4cdc000e2d52c68ac9fab2a21857952218f7b48ff4fb6fd7b3bf02",
     "repoId": 1488609728,
     "firstSeen": "2026-12-08T15:10:36.505Z"
+  },
+  "aprilvkuo.kaggle-results-board@0.2.0": {
+    "commit": "b5e684c74e41a26c798f266529c5f1e0fdb1341a",
+    "contentHash": "57f3f4d034d8e08a83fdefa41b2cd8b507e886273619bb8b8269f8324b8f327a",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-08T15:43:16.859Z"
   },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
@@ -3875,6 +3893,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-08T09:10:25.840Z"
   },
+  "ebbop.italiano@1.4.299": {
+    "commit": "6f61565ba3fefaa61227ca41703e0258c9d553fd",
+    "contentHash": "88a73ef445dcefbfe851137641c9a9a3ab155de5eabf3d78694506a352a15731",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-08T15:43:16.859Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -5818,6 +5842,12 @@
     "contentHash": "171d7e56974068115d5a95b9d0e45a0f7da4ca2a190b7c7fe8381d22993590ef",
     "repoId": 1456793946,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "hygeia1992.prompt-clipboard@0.1.0": {
+    "commit": "30e3202f8b6c793165974e76a80b88af1ff1a91a",
+    "contentHash": "4a1df8fc930f770e4f86a4c481fc66d7218989946ad39d42b458d00d6da2613a",
+    "repoId": 1488670890,
+    "firstSeen": "2026-12-08T15:43:16.859Z"
   },
   "hygorfragas.sftp-bridge@0.3.2": {
     "commit": "915cc15219c6b01d819abffeb5cb37333319ca0e",
@@ -7954,6 +7984,12 @@
     "contentHash": "b69917c10eb4f7d8232f44088041ff9f590cb4052e7b084c1472d5aa99db51fd",
     "repoId": 1486323744,
     "firstSeen": "2026-12-08T15:10:36.505Z"
+  },
+  "matrix7095.owlgate@1.9.1": {
+    "commit": "2a46cc74876ad2f3166a2abf26ad1ba1d3082e57",
+    "contentHash": "d296bb88b5fbf2b53c72f4ef3bddc480908c35a85ff763fd2e8617467b0f0aba",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-08T15:43:16.859Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",

@@ -2144,6 +2144,12 @@
     "repository": "hyein-cbio/openrig-on-orca",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "hygeia1992.prompt-clipboard": {
+    "repoId": 1488670890,
+    "ownerId": 366423991,
+    "repository": "hygeia1992/orca-prompt-clipboard",
+    "firstSeen": "2026-12-08T15:43:16.859Z"
+  },
   "hygorfragas.sftp-bridge": {
     "repoId": 1470316484,
     "ownerId": 49405898,
