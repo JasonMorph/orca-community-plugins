@@ -647,6 +647,12 @@
     "repoId": 1485561609,
     "firstSeen": "2026-12-08T06:17:12.358Z"
   },
+  "akitokunnn.crew-board@0.2.2": {
+    "commit": "82d18bd7c60183d21107bb678605e4be4d693afb",
+    "contentHash": "e7c17b807ce08e125d827355752e5fc1061f57badcac148a0e6f3a32f1618ef7",
+    "repoId": 1485561609,
+    "firstSeen": "2026-12-08T06:47:16.179Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -2585,6 +2591,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-08T06:17:12.358Z"
   },
+  "conlabx1.snow-miku@0.3.1": {
+    "commit": "d1830231b069babf560bd3912536662d70ae2d34",
+    "contentHash": "9acf87a4cd596d339645b96def79da86fc47b9bb26a446dedcbba6482c59500b",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-08T06:47:16.179Z"
+  },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
     "contentHash": "7fca7f144cea615c2be9ee32594903e8e6d60cc29c7e101e709fe74b0f54b0e8",
@@ -2770,6 +2782,12 @@
     "contentHash": "3919aa4b603160b1cdc9a9ee4ee28221087d9bcb2ee0a653fb1838f4a817ce65",
     "repoId": 1481537197,
     "firstSeen": "2026-12-08T06:28:27.389Z"
+  },
+  "csic21.finpulse@0.4.1": {
+    "commit": "83e6022920a5a9274d27193e10bceef3ab90f2c8",
+    "contentHash": "38d552eaed26972fc8784c6810999d2c444d7cfadbbee402cfe9d5fc10419098",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-08T06:47:16.179Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -13342,6 +13360,12 @@
     "contentHash": "6544871ba6c56e1569505967f971e2917d64a1eec3773d7b992f78ca6d843ad7",
     "repoId": 1486756259,
     "firstSeen": "2026-12-08T06:28:27.389Z"
+  },
+  "vietnguyen1103.session-backup@0.1.4": {
+    "commit": "8228843ce1450c933311e553a8cd8ca9743a8662",
+    "contentHash": "6203334570153b205889cca9c398fd4d9fc49b6ed35034b3bde62613e6bf22ea",
+    "repoId": 1486756259,
+    "firstSeen": "2026-12-08T06:47:16.179Z"
   },
   "vietnguyen1103.session-backup@0.2.0": {
     "commit": "1f70e268bd84f442a329ae4219a3fc6b462e123a",
