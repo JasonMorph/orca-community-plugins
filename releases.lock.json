@@ -7721,6 +7721,12 @@
     "repoId": 1483326185,
     "firstSeen": "2026-12-08T10:16:44.115Z"
   },
+  "maartennieuwelink.bitlings@0.1.1": {
+    "commit": "15538016e78ab976af39157da40e83479d65db5d",
+    "contentHash": "f5ce53612fe71ec1e8c61f52bfecf65a948b6e91de06e95f9cd234e0f899e571",
+    "repoId": 1487462867,
+    "firstSeen": "2026-12-08T12:43:54.390Z"
+  },
   "maartennieuwelink.botplaza@0.1.0": {
     "commit": "073ab4dca836b7459413ebef6094602a85629ff9",
     "contentHash": "28ec1a798e4dc5be6e046af75b9a693c353a1481eb9bd88726c91f71a60fa82f",
@@ -10684,6 +10690,12 @@
     "contentHash": "d9a412e152ca2cb4fe353087f06fa36dd96b72fc09ff3e15037a39aa886c57ab",
     "repoId": 1477619710,
     "firstSeen": "2026-12-08T09:43:05.224Z"
+  },
+  "quddlr9015.ai-token-ranking@1.13.3": {
+    "commit": "633fdda91524ff97aa02b3873948626117867a12",
+    "contentHash": "02048a2de2c9beb099c4ae09d703f2471d7214773f00890e2542cf73747f5117",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-08T12:43:54.390Z"
   },
   "quddlr9015.ai-token-ranking@1.3.0": {
     "commit": "8b65c2d4d4779129bf42d9ae10558848df1cb98f",
