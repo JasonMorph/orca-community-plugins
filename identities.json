@@ -2840,6 +2840,12 @@
     "repository": "luxiangze/plasmid-viewer",
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "lwwtl.worker-model": {
+    "repoId": 1483326185,
+    "ownerId": 57706625,
+    "repository": "lwwtl/orca-worker-model-console",
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "manasbhati24.before-after": {
     "repoId": 1455952849,
     "ownerId": 284469418,
@@ -4154,6 +4160,12 @@
     "repository": "sim0nj/orca-gemini-quota",
     "firstSeen": "2026-12-04T07:18:59.783Z"
   },
+  "sim0nj.viewer-3d": {
+    "repoId": 1488027943,
+    "ownerId": 25130004,
+    "repository": "sim0nj/orca-3d-viewer",
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "simplycreatecode.companion-chat": {
     "repoId": 1466935711,
     "ownerId": 359530843,
@@ -4417,6 +4429,12 @@
     "ownerId": 93583813,
     "repository": "Thanhh2615/datanoa",
     "firstSeen": "2026-11-20T09:43:15.339Z"
+  },
+  "thanhh2615.utilix": {
+    "repoId": 1487985087,
+    "ownerId": 93583813,
+    "repository": "Thanhh2615/utilix",
+    "firstSeen": "2026-12-08T06:17:12.358Z"
   },
   "thanhtrung5763.git-graph": {
     "repoId": 1457539965,

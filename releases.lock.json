@@ -641,6 +641,12 @@
     "repoId": 1485561609,
     "firstSeen": "2026-12-08T05:43:00.670Z"
   },
+  "akitokunnn.crew-board@0.2.1": {
+    "commit": "2bba8b660381d15890d17e8a3bb54e5ac82eebc3",
+    "contentHash": "845dc3a86cb05cda2fc92e911f2f30e7e9fb3c2d1311d23a198c6e5425ff0163",
+    "repoId": 1485561609,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -2573,6 +2579,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-08T04:08:21.918Z"
   },
+  "conlabx1.snow-miku@0.3.0": {
+    "commit": "8b924c647719e58d91689be979d320ef3b183d98",
+    "contentHash": "83668175b3b7101ef0a4aea547c67e54417a4976bc3fe1b2870482355762800f",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
     "contentHash": "7fca7f144cea615c2be9ee32594903e8e6d60cc29c7e101e709fe74b0f54b0e8",
@@ -4366,6 +4378,12 @@
     "contentHash": "8339cd797912cbb0cb55688e58354a2f756d23161caf1dce7e0d20b9b5e1f661",
     "repoId": 1469824307,
     "firstSeen": "2026-11-24T08:21:32.059Z"
+  },
+  "feifeifeimoon.neo-brutalism@1.0.1": {
+    "commit": "7a77d43254ccd7094b889c3f648011da46943ec6",
+    "contentHash": "de0af989ff0d7c2e177b60581d78b8dceca1f8c947719fec3c2f02f860b204f0",
+    "repoId": 1469824307,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
   },
   "felipemayerdev.omarchy-sync@0.1.1": {
     "commit": "442031374deb424e64dfc5435e85fd27c0316a8f",
@@ -6989,6 +7007,12 @@
     "repoId": 1486728325,
     "firstSeen": "2026-12-07T09:22:20.730Z"
   },
+  "li363920783.office-panel@0.3.0": {
+    "commit": "8ef493c729c92f194e4b92f62f26c7ccc4bfa47d",
+    "contentHash": "642a98bdcf55bbece42fb0eef2736d4b770849e0987570fa4ee9d98cb4a2042f",
+    "repoId": 1486728325,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "li363920783.tapd-todo@0.2.0": {
     "commit": "42739c18f044ebe08ddc6583fe32d7b6e50c84ea",
     "contentHash": "10c0c03c8fdf74f2355579922d00b732a701483ba3f41c8c495fcf35ed7f5966",
@@ -7486,6 +7510,12 @@
     "contentHash": "03ca5cb2160a6820d89e7d0a5aa3e157ff4f9be3a613307f048da87ba1f064ba",
     "repoId": 1474437404,
     "firstSeen": "2026-12-02T08:28:32.589Z"
+  },
+  "lwwtl.worker-model@1.2.3": {
+    "commit": "cc7bf7ad6f7e0bbaf0f1bce179f7441c2bc4b1b5",
+    "contentHash": "64d77f19f77a9a71944ce0bedbcfc11b3dbe700c439754995b926cf8edf3d99a",
+    "repoId": 1483326185,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
   },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
@@ -10283,6 +10313,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-08T05:43:00.670Z"
   },
+  "quddlr9015.ai-token-ranking@1.11.0": {
+    "commit": "a2acb4eed6050faeb064454c2c1ad929766e982a",
+    "contentHash": "53d5ea73c2bca6dcd89eed4185338cb3fe24d1bf69fd297494aae6514461f114",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "quddlr9015.ai-token-ranking@1.3.0": {
     "commit": "8b65c2d4d4779129bf42d9ae10558848df1cb98f",
     "contentHash": "23d870750418148420e38c0350db1d7bfb7e0a9c71e8f6bc0bf558c77603a277",
@@ -11831,6 +11867,12 @@
     "repoId": 1483141319,
     "firstSeen": "2026-12-04T07:18:59.783Z"
   },
+  "sim0nj.viewer-3d@0.1.0": {
+    "commit": "b3b7c2317cf464afbc81df90e43003fcc0481208",
+    "contentHash": "06c7caf40c0ba87573231b5ff3e1bfe51c3d3033198e955a7b65312751a2d0c3",
+    "repoId": 1488027943,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
+  },
   "simplycreatecode.companion-chat@0.2.0": {
     "commit": "f516c55e74a73043b0873542d67093980a1ec931",
     "contentHash": "1126a480fbef808dc32240496a71f0999fb3d585a855056b80e4b6082cedb989",
@@ -12508,6 +12550,12 @@
     "contentHash": "7e5cc9650b35a3d39e97394cbef4a39e25e4f4190f05cd2b365da2bfbe7fa0af",
     "repoId": 1463963913,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "thanhh2615.utilix@1.0.0": {
+    "commit": "cd5753d819f696b910d979f2941a02e0eba6dbc2",
+    "contentHash": "886dbf32bc124cff66585fda6917cf707791143bd373f3d39d794b44a51d7caf",
+    "repoId": 1487985087,
+    "firstSeen": "2026-12-08T06:17:12.358Z"
   },
   "thanhtrung5763.git-graph@0.1.1": {
     "commit": "b2a4d1aec915c1e1f6cc810470ead3cefcd6a8bf",
