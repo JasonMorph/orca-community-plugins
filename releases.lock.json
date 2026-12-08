@@ -65,6 +65,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-07T14:18:20.038Z"
   },
+  "0xskars.todo-kanso@0.4.2": {
+    "commit": "4dacc2d07751fce9c251d4a2af932ae3909b9dd8",
+    "contentHash": "68438f4524f36daa3affb1ba678677ffd841fd1443ba31c8ee2778a7f3f7a48c",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-08T16:18:58.904Z"
+  },
   "0xskars.umlando@0.1.1": {
     "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
     "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
@@ -1091,6 +1097,12 @@
     "repoId": 1482440721,
     "firstSeen": "2026-12-05T17:42:44.413Z"
   },
+  "aorz.bot-market@1.0.4": {
+    "commit": "305c1e867db0193325622a6ffadf7bea741f6006",
+    "contentHash": "40eee145489a943c6a1a34ed4b0571d12baede90bdae8d2b1c9720dfba63fbdb",
+    "repoId": 1482440721,
+    "firstSeen": "2026-12-08T16:18:58.904Z"
+  },
   "aorz.prism-ricochet@1.0.0": {
     "commit": "63fb9539783ce1e7b1353ca80e600e7a675c768f",
     "contentHash": "93f8e60009bd03a498fae868881a4a919d8bbb7687cc688e16ca5c5637cbd29f",
@@ -1343,6 +1355,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-08T15:43:16.859Z"
   },
+  "aprilvkuo.kaggle-results-board@0.3.0": {
+    "commit": "89aad7c71f198352515ad4a3f987aca30a2313f3",
+    "contentHash": "3786870aa0e3f691be8487e378963f4e0382a2697c376ea587691ae92e75cf02",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-08T16:18:58.904Z"
+  },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
     "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
@@ -1438,6 +1456,12 @@
     "contentHash": "4a9f0d384498d677b30f2c41ea5dd895a3ca6b5a3dd79058c4af3428b5b60ef3",
     "repoId": 1486840766,
     "firstSeen": "2026-12-07T10:18:02.481Z"
+  },
+  "atme0627.md-spotlight@0.2.0": {
+    "commit": "4f250f4eabbfd07fc6fc6e81b12c3cbd4f88ec52",
+    "contentHash": "c2aa23deb2e046595183851e0a68c9cb3998ed4867961177cc583809939d788a",
+    "repoId": 1488689611,
+    "firstSeen": "2026-12-08T16:18:58.904Z"
   },
   "augustovicente.pipeline@0.1.0": {
     "commit": "9383c5af62b059e42a3d76730fdbc67a571a8b17",
@@ -5848,6 +5872,12 @@
     "contentHash": "4a1df8fc930f770e4f86a4c481fc66d7218989946ad39d42b458d00d6da2613a",
     "repoId": 1488670890,
     "firstSeen": "2026-12-08T15:43:16.859Z"
+  },
+  "hygeia1992.prompt-clipboard@0.1.1": {
+    "commit": "620b985d52b3560456b40dd44e499b9a78c07dad",
+    "contentHash": "05650f63b82a65169f9f8aea6a0cafc2884a8f03f1ca095ac5b64f42ba71a040",
+    "repoId": 1488670890,
+    "firstSeen": "2026-12-08T16:18:58.904Z"
   },
   "hygorfragas.sftp-bridge@0.3.2": {
     "commit": "915cc15219c6b01d819abffeb5cb37333319ca0e",
