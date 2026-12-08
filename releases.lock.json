@@ -1373,6 +1373,12 @@
     "repoId": 1487206342,
     "firstSeen": "2026-12-08T21:09:36.040Z"
   },
+  "arieladasme.git-sync@0.1.2": {
+    "commit": "e28bf7df6bd7bc1b4ac9fbf58c52970eab0b05d2",
+    "contentHash": "3bbb35ceae17ac4267fcc9e3e6f02dfd4a033c68b39a5d28d4339315bccf957c",
+    "repoId": 1487206342,
+    "firstSeen": "2026-12-08T21:42:53.019Z"
+  },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
     "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
@@ -1840,6 +1846,12 @@
     "contentHash": "dd92c028e81383242ea9a8f245a0b45f2e5fbf2bd155060b72310263581b5ecc",
     "repoId": 1488385746,
     "firstSeen": "2026-12-08T21:09:36.040Z"
+  },
+  "bogusweb.project-brain@0.1.2": {
+    "commit": "54050957e1816703d4c793a2633361b8de14ebe9",
+    "contentHash": "34b5d056ff816971cb1597f8ab36b5d275aa85c8862d24113f2b4c147e08279f",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-08T21:42:53.019Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -6382,6 +6394,12 @@
     "contentHash": "473fde8a88452b01aabf7ddb49e2e1955baeaf2350b04dc2148d03ba20b150bd",
     "repoId": 1443441615,
     "firstSeen": "2026-11-15T07:39:00.603Z"
+  },
+  "j-nack.needs-review@0.1.0": {
+    "commit": "e68ada955b52df20ab2ac561e5afef0dd4901313",
+    "contentHash": "f76903fc507eea8e97a4afb9cd085a95f8ca0615708ff623a6a54e573b655d51",
+    "repoId": 1489045507,
+    "firstSeen": "2026-12-08T21:42:53.019Z"
   },
   "j7-dev.gherkin-syntax@0.1.0": {
     "commit": "44a203ee8a866ccbd81aa8610b9c6c90afb1a54c",
