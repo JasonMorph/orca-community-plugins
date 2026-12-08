@@ -2501,6 +2501,12 @@
     "repoId": 1480492607,
     "firstSeen": "2026-12-03T02:31:28.099Z"
   },
+  "chrisg32.plaintasks@1.0.0": {
+    "commit": "d54780466132f4a86725044cdcd75d51559d5a10",
+    "contentHash": "c979a565f3efdd7e715f50457501c6bea65c5880a0b8baab84b5b09b966830aa",
+    "repoId": 1489072583,
+    "firstSeen": "2026-12-08T23:42:46.519Z"
+  },
   "chrisluo5311.claude-trajectory@1.0.0": {
     "commit": "c59eb0b69833e07ec0293db81afd5da5019b3507",
     "contentHash": "28312754897ff673c02b128e7c0a8b86fc5b0fdc6796b31666057850fcd555bb",
@@ -5308,6 +5314,12 @@
     "contentHash": "43169e907ba4faadea11c785d18e0d36aa54eb6048e6ea3515fdefa4d2d768de",
     "repoId": 1460739421,
     "firstSeen": "2026-12-02T04:25:41.330Z"
+  },
+  "gook-lab.agent-scheduler@0.15.0": {
+    "commit": "09ec77fdcb0d694f5e41c1fb64cfcb04c80c4607",
+    "contentHash": "5ccfba6dfc80af29b76252ed277338d65c4e8c5588fc485a81504234fdaa8607",
+    "repoId": 1460739421,
+    "firstSeen": "2026-12-08T23:42:46.519Z"
   },
   "gook-lab.agent-scheduler@0.9.11": {
     "commit": "a197a8d0315bbd65b674b6454759994f93e76bb8",
