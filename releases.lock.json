@@ -7037,6 +7037,12 @@
     "repoId": 1484184293,
     "firstSeen": "2026-12-05T23:42:27.024Z"
   },
+  "lilykos.fishbone-themes@0.2.0": {
+    "commit": "2f5dd6fad03931cc7569e0af0602fd383963ddd6",
+    "contentHash": "6d3d47752dafd6dd57419fbab2424a810ebd64daa3a235a1e8fa5c98997eb6c9",
+    "repoId": 1484184293,
+    "firstSeen": "2026-12-08T02:21:58.020Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
@@ -13756,6 +13762,12 @@
     "contentHash": "1a12d452daccaf4a83cebb7d498c41699727cb0278207a569a15da1a9ff79190",
     "repoId": 1443828386,
     "firstSeen": "2026-11-12T08:19:19.885Z"
+  },
+  "wurenrumian.mist-white@1.0.0": {
+    "commit": "44353944c9f68a99073d808c6ad645b3265d0161",
+    "contentHash": "94d79d3b99e19ff8d3bbf99a6ff8876209607593ca8f540eb70a5deea0b5ea7a",
+    "repoId": 1487846012,
+    "firstSeen": "2026-12-08T02:21:58.020Z"
   },
   "wurenrumian.night-owl-custom@1.0.0": {
     "commit": "b13e75840312447b1df6f9b24d8ded9b7b2aec2e",
