@@ -2849,6 +2849,12 @@
     "repoId": 1466873134,
     "firstSeen": "2026-12-05T17:42:44.413Z"
   },
+  "cryptosecco.regia@0.9.3": {
+    "commit": "e424ba7cf8ff1db98c1d4f9d89880494a74c3080",
+    "contentHash": "d1ac4f9b5f989df88c172775d370c944f134ead52a7d28ad4fa64d86e4f0467f",
+    "repoId": 1466873134,
+    "firstSeen": "2026-12-08T14:43:12.780Z"
+  },
   "csavur.simple-todo@0.1.0": {
     "commit": "67c24295b2d458a5ce92ff8b4b24f4f2e63dd850",
     "contentHash": "9fbd348446f6d21b304fde02350c991003f43c238211299e3314d9b48836bec5",
