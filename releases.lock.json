@@ -5267,6 +5267,12 @@
     "repoId": 1466550558,
     "firstSeen": "2026-11-21T13:14:14.264Z"
   },
+  "grblank.tds@0.1.0": {
+    "commit": "c368716fb34231fa6a2b769348946b72b55b8159",
+    "contentHash": "13e7e6059312037667bcadf909960c0a3bd0714cd709722b3df08cad714a65d5",
+    "repoId": 1488430516,
+    "firstSeen": "2026-12-08T17:16:00.555Z"
+  },
   "gri-i.obsidian-chat-export@0.3.2": {
     "commit": "1b915d6899e7050c9a97df91ec1b2527cceafa4f",
     "contentHash": "e3955f6eec18ef21a305ec83539a442a6a9d479cb5a1dd52e9dbbf4d22c8fbae",
@@ -6520,6 +6526,12 @@
     "contentHash": "b704875786bc1e3561432f3df10453c30c169518a9108e56dd9a718092456b37",
     "repoId": 1424680336,
     "firstSeen": "2026-11-05T14:40:06.953Z"
+  },
+  "jerryul.bot-board@1.0.0": {
+    "commit": "755952bcffaa7ec03bd741cd011761378d12adc5",
+    "contentHash": "571b818dd54d1431533a0792fc0652b4e84d8f6e411dedce29fb4c03849f6da8",
+    "repoId": 1488768995,
+    "firstSeen": "2026-12-08T17:16:00.555Z"
   },
   "jiang-xiaoxing.quiet-usage@1.0.1": {
     "commit": "8195fc80455e2aab604efed66c64b126567580ba",
@@ -7834,6 +7846,12 @@
     "contentHash": "0f9af61f2688ef2f97c873d14c758686ddfe4a3d5bf6bcc6a89146a214b6643a",
     "repoId": 1482667120,
     "firstSeen": "2026-12-08T00:35:56.871Z"
+  },
+  "lukkaz.autopilot@0.1.34": {
+    "commit": "300d6c914bf1b4e02a9b349099337ca873a9f575",
+    "contentHash": "8f54515a04ab57aeba148c96a7721f7bed75d2a5eb4a979aefbb5e37bd191086",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-08T17:16:00.555Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",

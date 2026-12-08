@@ -1868,6 +1868,12 @@
     "repository": "gOps132/gray-orca",
     "firstSeen": "2026-11-21T13:14:14.264Z"
   },
+  "grblank.tds": {
+    "repoId": 1488430516,
+    "ownerId": 193901712,
+    "repository": "grblank/tds-orca",
+    "firstSeen": "2026-12-08T17:16:00.555Z"
+  },
   "gri-i.obsidian-chat-export": {
     "repoId": 1485996070,
     "ownerId": 25513989,
@@ -2443,6 +2449,12 @@
     "ownerId": 297254608,
     "repository": "jerrazuw/orca-gallery-panel",
     "firstSeen": "2026-11-05T14:40:06.953Z"
+  },
+  "jerryul.bot-board": {
+    "repoId": 1488768995,
+    "ownerId": 33928313,
+    "repository": "JerryUL/orca-bot-radar",
+    "firstSeen": "2026-12-08T17:16:00.555Z"
   },
   "jiang-xiaoxing.quiet-usage": {
     "repoId": 1472998788,
