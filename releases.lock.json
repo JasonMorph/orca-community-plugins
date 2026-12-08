@@ -2441,6 +2441,12 @@
     "repoId": 1457826992,
     "firstSeen": "2026-12-03T08:28:47.232Z"
   },
+  "coderhyh.git-graph@0.1.6": {
+    "commit": "7c7de300bf212b4a94a8ad787047ba4867144093",
+    "contentHash": "bffb64d901bf0e18fc1ff7595b0f227e589a4cb0d1bb1267bc82679f349cfca9",
+    "repoId": 1487867384,
+    "firstSeen": "2026-12-08T04:19:11.835Z"
+  },
   "coffeepy.swampling@0.2.0": {
     "commit": "cde83e6c58d199075e161f20181a7676a62a811e",
     "contentHash": "49ecce892eadce7a0872e5182b886bd93303ec831f0d6de29967eeff36266763",
