@@ -2699,6 +2699,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-08T10:16:44.115Z"
   },
+  "conlabx1.snow-miku@0.4.1": {
+    "commit": "b2c273fb337e9b9424eca143741b351a9397693a",
+    "contentHash": "400b1245a9f18354b42b3839f2d846a30d9068eae8d32dc0d306b0eb6433556f",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-08T12:24:47.720Z"
+  },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
     "contentHash": "7fca7f144cea615c2be9ee32594903e8e6d60cc29c7e101e709fe74b0f54b0e8",
@@ -7847,6 +7853,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-08T12:09:42.787Z"
   },
+  "matrix7095.owlgate@1.7.2": {
+    "commit": "8e6e7c0042de4ac4340cf4e69700a33b89fd320e",
+    "contentHash": "60ce92cab3aee7d5fdebc69b0de301df801c8ea20b242b9e596d409a9e14394b",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-08T12:24:47.720Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -12377,6 +12389,12 @@
     "repoId": 1483149209,
     "firstSeen": "2026-12-04T14:43:26.232Z"
   },
+  "slg1119.rabbitmq-visualizer@1.3.0": {
+    "commit": "c6d52d1c21d5b05752509afe869a8d63499347fd",
+    "contentHash": "0df4ea369714cb37962389cd22446269d9900d119b3a2cab67214fd60f4d71e1",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-08T12:24:47.720Z"
+  },
   "sloweyyy.codex-import-cleanup@0.1.0": {
     "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
     "contentHash": "df32f8948466ee07840104150322a70a01b948da67a19e548441d4e037a84872",
@@ -14884,6 +14902,12 @@
     "contentHash": "3b63e2f739e969872611cbbb61c10862071d07a30c63885dc8cd5bef22ae5e62",
     "repoId": 1484470964,
     "firstSeen": "2026-12-05T08:42:52.597Z"
+  },
+  "zl-liu713.terminal-session-title@1.0.1": {
+    "commit": "ef7748f0046ef7958dce28d2f592711e65632e65",
+    "contentHash": "b6d6a8f1d85e7fe07c577542957adeeec04b93e07e548bfbccad53fa424f9cad",
+    "repoId": 1484470964,
+    "firstSeen": "2026-12-08T12:24:47.720Z"
   },
   "zwbx.nextcode@0.1.1": {
     "commit": "01b5a7b6a7d748d062a73e1adf0a500b3c23305e",
