@@ -1853,6 +1853,12 @@
     "repoId": 1488385746,
     "firstSeen": "2026-12-08T21:42:53.019Z"
   },
+  "bogusweb.project-brain@0.1.3": {
+    "commit": "2b5f4c6405347779043d5fd44afb39d216a6e806",
+    "contentHash": "3b3bf06fc386d8cecd09e73ad951610baf27bde27adf89cd7f11410f9b9177b5",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-08T22:14:39.238Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -9484,6 +9490,12 @@
     "contentHash": "a7f8dc8bc96715214642f63715a6c7720cfebeb7438938e67430f0c645aece98",
     "repoId": 1454660025,
     "firstSeen": "2026-11-25T06:47:57.839Z"
+  },
+  "mswdev.fleet-monitor@1.6.0": {
+    "commit": "6691ca143306b9c5a73d2097e0a2065b7cb5a487",
+    "contentHash": "fa22f952da2904e5a660d8b60714040711175290db00586171c35235a5a0c276",
+    "repoId": 1454660025,
+    "firstSeen": "2026-12-08T22:14:39.238Z"
   },
   "mtsakharov.piu@0.3.0": {
     "commit": "782fee4d0973c20f449c6fcffac9a78ea0c460e3",
