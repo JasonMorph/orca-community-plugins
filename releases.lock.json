@@ -1259,6 +1259,12 @@
     "repoId": 1483384873,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "atherrehan.postgres-studio@0.1.1": {
+    "commit": "5e582f1bb4b524e3cfdb5dbc84c44ab16b8269ec",
+    "contentHash": "9d2a96f6be3c62fe99b66da4bf3ed88ab1e3ba103c06c0a8af780540df1fb947",
+    "repoId": 1483384873,
+    "firstSeen": "2026-12-08T03:42:27.710Z"
+  },
   "atherrehan.vapi@0.1.0": {
     "commit": "3c54d77f451c6d02e0aeecf995497b6169c2cd99",
     "contentHash": "afca1972094616c3814096b1bb92bc970eabffb592b233b89b2f7f436dfbe95d",
