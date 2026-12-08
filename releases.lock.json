@@ -2501,6 +2501,12 @@
     "repoId": 1449361888,
     "firstSeen": "2026-11-17T14:41:07.648Z"
   },
+  "christianlemer.nushell-syntax@0.1.2": {
+    "commit": "0e276ea4aaa756df07ba64316cd447e5f6bf9b9f",
+    "contentHash": "4dd40f40706e2742f57e94429edd1f56cf7d6b17c7cce4155873f19716dac2bb",
+    "repoId": 1449361888,
+    "firstSeen": "2026-12-08T18:43:05.026Z"
+  },
   "christinaxvg.care-lens@0.1.0": {
     "commit": "020cd25b1f6e80815fdee296048f6259baf459d0",
     "contentHash": "21f7e364ad5f0f3e36bec955d77098cce33f4014e4e61e15912b30368ec6123a",
