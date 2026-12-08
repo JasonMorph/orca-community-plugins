@@ -5969,6 +5969,12 @@
     "repoId": 1486911400,
     "firstSeen": "2026-12-07T11:16:51.907Z"
   },
+  "jakarta1024.metal-gray-theme@0.1.1": {
+    "commit": "6bb8e231b5d04812860f0921e1774a57b0a34968",
+    "contentHash": "11fefdd573c59733ae168302538dcca072be5b5210396613bf21ec5934b06ebc",
+    "repoId": 1486911400,
+    "firstSeen": "2026-12-08T03:24:10.303Z"
+  },
   "jake-101.ahakey@0.1.8": {
     "commit": "0a9a1303996b4fa030204b6c66c5d6d4f020e837",
     "contentHash": "8e679a33a3e3a764b4adf43442bb150242a600c5ff61b91aea15b289a4bf3911",
@@ -6754,6 +6760,12 @@
     "contentHash": "c715260c5dc0f9ec61121d9e4be769672e4ba4033b737db3625f7852141e174e",
     "repoId": 1462856636,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "lazy9sascha.p-999k@0.3.13": {
+    "commit": "5b5d2db305d4768531af5b279510d4cf2302db65",
+    "contentHash": "903cd92f1c053ba6d078be5bbfa2defc41480743295046f991405ee4405f55b1",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-08T03:24:10.303Z"
   },
   "lazy9sascha.p-999k@0.3.2": {
     "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
