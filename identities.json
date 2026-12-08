@@ -1229,6 +1229,12 @@
     "repository": "dom8509/pi-workflow-status",
     "firstSeen": "2026-11-22T18:18:02.808Z"
   },
+  "dong4j.magpie-router": {
+    "repoId": 1482186376,
+    "ownerId": 20341123,
+    "repository": "dong4j/orca-magpie",
+    "firstSeen": "2026-12-08T14:12:05.404Z"
+  },
   "dong4j.makefile": {
     "repoId": 1482212536,
     "ownerId": 20341123,
@@ -4051,6 +4057,12 @@
     "ownerId": 13818206,
     "repository": "samfaina/orca-kickoff",
     "firstSeen": "2026-11-24T11:16:41.590Z"
+  },
+  "samwei12.laurel-theme": {
+    "repoId": 1488519988,
+    "ownerId": 12758352,
+    "repository": "samwei12/orca-laurel-theme",
+    "firstSeen": "2026-12-08T14:12:05.404Z"
   },
   "samwei12.maple-theme": {
     "repoId": 1488485411,
