@@ -2576,6 +2576,12 @@
     "repository": "kianxm/orca-luau",
     "firstSeen": "2026-11-05T00:35:49.772Z"
   },
+  "kihongchoi.tex-preview": {
+    "repoId": 1487970597,
+    "ownerId": 13398884,
+    "repository": "kihongChoi/orca-tex-preview",
+    "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
   "klausbegnis.agent-center": {
     "repoId": 1455824267,
     "ownerId": 68127491,
@@ -2869,6 +2875,12 @@
     "ownerId": 75548110,
     "repository": "manomilano/orca-mascots",
     "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "maolouis.doubao-acp": {
+    "repoId": 1477402530,
+    "ownerId": 150697653,
+    "repository": "maolouis/orca-plugin-doubao",
+    "firstSeen": "2026-12-08T08:13:40.372Z"
   },
   "marcelofrau.confluence": {
     "repoId": 1472836959,
