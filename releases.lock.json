@@ -2507,6 +2507,12 @@
     "repoId": 1468933815,
     "firstSeen": "2026-11-30T10:19:13.744Z"
   },
+  "conlabx1.snow-miku@0.1.0": {
+    "commit": "c847e0a388a26eddb8cb7beb235c7f56616e009a",
+    "contentHash": "433c2802485cefa070d2a20115f50f002d909f1f7468f839c04563d8de048d8f",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-08T03:09:57.013Z"
+  },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
     "contentHash": "7fca7f144cea615c2be9ee32594903e8e6d60cc29c7e101e709fe74b0f54b0e8",
