@@ -1187,6 +1187,12 @@
     "repoId": 1486701734,
     "firstSeen": "2026-12-08T09:10:25.840Z"
   },
+  "apple-ouyang.workspace-all-done-notify@1.6.5": {
+    "commit": "444ec49cf553b28562aff9a3d20023ddf90b4d48",
+    "contentHash": "34e3e52bb026dc857442e3876747e9db3e77ca2fb64c0fb35075d8b8648363e7",
+    "repoId": 1486701734,
+    "firstSeen": "2026-12-08T11:29:22.716Z"
+  },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
     "contentHash": "351ac30412405535eb765a80f4c24136a34034f7960923f6353ac7fd405b7ba0",
@@ -8183,6 +8189,12 @@
     "repoId": 1487128221,
     "firstSeen": "2026-12-08T07:42:57.028Z"
   },
+  "mel0day.env-monitor@1.0.3": {
+    "commit": "2cd25b373a8108529c093b585910c0e2a6bba5b9",
+    "contentHash": "d44bfa5cbde6dd6caacabe83fde75d61e5d742578f2b78d2abdfe314d374115a",
+    "repoId": 1487128221,
+    "firstSeen": "2026-12-08T11:29:22.716Z"
+  },
   "mercs600.cezar-monitor@0.6.0": {
     "commit": "d5c606545b8fc328c8341ffbcb42b93b45fbae45",
     "contentHash": "86323d009ef89febca26eb2f72175b921f36f30eece0c13154802f61678443cd",
@@ -8602,6 +8614,12 @@
     "contentHash": "dbbbc6a45910165b6e8043f460716f430bd464a753dcdd665b3d7571b7510796",
     "repoId": 1477222857,
     "firstSeen": "2026-12-08T00:11:23.352Z"
+  },
+  "minjae9010.weekly-project-budget@0.9.0": {
+    "commit": "c0b9ee6bec81cb390ab4063e8e79e006966e5bf2",
+    "contentHash": "cddd238c42d35e511378a3945be86adb4b31ed1034f928a1a8f556574c802b91",
+    "repoId": 1477222857,
+    "firstSeen": "2026-12-08T11:29:22.716Z"
   },
   "minyun-code.wei-orca-title@0.1.0": {
     "commit": "47239fbe36d0bdf2ed1a128303017a96b809ec2a",
@@ -10834,6 +10852,12 @@
     "contentHash": "3e5f89d826a829e42e84c19cfc35075eff8800b436413fe4079d10819894d2e8",
     "repoId": 1476326328,
     "firstSeen": "2026-11-29T07:17:11.853Z"
+  },
+  "renzheng0415.bot-garden@1.0.0": {
+    "commit": "a10c170ac8810d2eddb9f42197a106ca1b3d4749",
+    "contentHash": "668e70a4c5b7f78e090f355709cd73cea2c93c6b2c4f9c2d25154767fe4cb4d9",
+    "repoId": 1488353164,
+    "firstSeen": "2026-12-08T11:29:22.716Z"
   },
   "rgarciade.containers@0.1.1": {
     "commit": "b378065f81db7cc1998147bdc1ef89fa5e92c29f",
