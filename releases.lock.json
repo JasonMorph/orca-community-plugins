@@ -8237,6 +8237,12 @@
     "repoId": 1476425577,
     "firstSeen": "2026-11-30T06:35:29.513Z"
   },
+  "minjae9010.weekly-project-budget@0.8.8": {
+    "commit": "d07d71752fa5a053eb8c750ea9423cadc87597b1",
+    "contentHash": "dbbbc6a45910165b6e8043f460716f430bd464a753dcdd665b3d7571b7510796",
+    "repoId": 1477222857,
+    "firstSeen": "2026-12-08T00:11:23.352Z"
+  },
   "minyun-code.wei-orca-title@0.1.0": {
     "commit": "47239fbe36d0bdf2ed1a128303017a96b809ec2a",
     "contentHash": "30f52838a1ab1f584dec2a4f0fdd1284cd2afdf309f5e72e1101981fb890670a",
