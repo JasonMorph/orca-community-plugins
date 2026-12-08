@@ -7361,6 +7361,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-07T20:16:56.365Z"
   },
+  "lukkaz.autopilot@0.1.33": {
+    "commit": "e9bce330eb32518722fa8bed84cd508f0c5ed398",
+    "contentHash": "0f9af61f2688ef2f97c873d14c758686ddfe4a3d5bf6bcc6a89146a214b6643a",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-08T00:35:56.871Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -14218,6 +14224,12 @@
     "contentHash": "2aef0d50b2a22758d1b38e1c0b4a720b9fe2ef8902c276709ef88f0ad0b1865d",
     "repoId": 1486631399,
     "firstSeen": "2026-12-07T10:18:02.481Z"
+  },
+  "zjarlin.agent-wrap-up@0.4.6": {
+    "commit": "1d02393461c42749d8b05558cf4f2729be7d6886",
+    "contentHash": "e58bba1e13f5fe09b828824eefd07d4bd706f30892a8b837091e5ecf5a085463",
+    "repoId": 1486631399,
+    "firstSeen": "2026-12-08T00:35:56.871Z"
   },
   "zl-liu713.terminal-session-title@1.0.0": {
     "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
