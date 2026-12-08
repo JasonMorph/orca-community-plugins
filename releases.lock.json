@@ -1163,6 +1163,12 @@
     "repoId": 1486701734,
     "firstSeen": "2026-12-08T08:13:40.372Z"
   },
+  "apple-ouyang.workspace-all-done-notify@1.6.2": {
+    "commit": "d590be8a4a760bedec8b5c6553799770b7b59283",
+    "contentHash": "000cdf9e792f17f02d40960d8c8ff17d75d4672726ccec75bb114eec5f42cdf1",
+    "repoId": 1486701734,
+    "firstSeen": "2026-12-08T08:28:10.741Z"
+  },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
     "contentHash": "351ac30412405535eb765a80f4c24136a34034f7960923f6353ac7fd405b7ba0",
@@ -2626,6 +2632,12 @@
     "contentHash": "b67e834aa8d302de611f39b9ac5a2b939b4cf8b8f2df37a9c4e99a3ae613f663",
     "repoId": 1487867670,
     "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
+  "conlabx1.snow-miku@0.3.5": {
+    "commit": "c49694ecc94204f2bff4e9e52916d71ca521675f",
+    "contentHash": "0c16462db3043110cc3061d72801ac0357a024f109ddea6311b885831eb60991",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-08T08:28:10.741Z"
   },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
