@@ -2894,6 +2894,12 @@
     "repository": "mathiassol/orca-sweep",
     "firstSeen": "2026-12-03T21:19:32.172Z"
   },
+  "matrix7095.owlgate": {
+    "repoId": 1486323744,
+    "ownerId": 31301894,
+    "repository": "matrix7095/owlgate",
+    "firstSeen": "2026-12-08T01:08:18.974Z"
+  },
   "matteoeusebi.italiano": {
     "repoId": 1455231145,
     "ownerId": 263868399,
@@ -3379,6 +3385,12 @@
     "ownerId": 22567629,
     "repository": "omar227/orca-peon-ping",
     "firstSeen": "2026-11-18T21:47:04.044Z"
+  },
+  "omarshahine.goals": {
+    "repoId": 1484127774,
+    "ownerId": 10343873,
+    "repository": "omarshahine/orca-goals",
+    "firstSeen": "2026-12-08T01:08:18.974Z"
   },
   "omerfarukgzr.git-panel": {
     "repoId": 1459212452,

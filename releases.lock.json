@@ -7487,6 +7487,12 @@
     "repoId": 1482683148,
     "firstSeen": "2026-12-03T21:19:32.172Z"
   },
+  "matrix7095.owlgate@1.0.0": {
+    "commit": "b5431d9b516cee1c65868df66973b93797fdf942",
+    "contentHash": "3e4907317eafaf18e4759b8aec5f1c99b100b62b5a9a1a60f642ed98f232f4f6",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-08T01:08:18.974Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -9418,6 +9424,12 @@
     "contentHash": "8c8f94863243714ad2a1ec72783747f7559e052d4f4ef02fb428d21f2558aabd",
     "repoId": 1463118601,
     "firstSeen": "2026-11-18T21:47:04.044Z"
+  },
+  "omarshahine.goals@1.2.7": {
+    "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
+    "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-08T01:08:18.974Z"
   },
   "omerfarukgzr.git-panel@0.1.10": {
     "commit": "84673dcf27dd819c44d8bed391f7598778dcf42e",
