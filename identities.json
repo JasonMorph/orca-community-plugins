@@ -2588,6 +2588,12 @@
     "repository": "kihongChoi/orca-tex-preview",
     "firstSeen": "2026-12-08T08:13:40.372Z"
   },
+  "kimrotti.rdf-syntax": {
+    "repoId": 1488187558,
+    "ownerId": 83882825,
+    "repository": "KIMROTTI/orca-rdf-syntax",
+    "firstSeen": "2026-12-08T09:10:25.840Z"
+  },
   "klausbegnis.agent-center": {
     "repoId": 1455824267,
     "ownerId": 68127491,
@@ -3889,6 +3895,12 @@
     "ownerId": 24721832,
     "repository": "rr235/orca-task-launcher",
     "firstSeen": "2026-11-08T00:37:57.772Z"
+  },
+  "rs-zlk.reader": {
+    "repoId": 1488037331,
+    "ownerId": 127219266,
+    "repository": "RS-zlk/orca-reader",
+    "firstSeen": "2026-12-08T09:10:25.840Z"
   },
   "rsedano.spotify-cd": {
     "repoId": 1475605572,

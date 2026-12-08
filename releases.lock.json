@@ -1175,6 +1175,12 @@
     "repoId": 1486701734,
     "firstSeen": "2026-12-08T08:28:10.741Z"
   },
+  "apple-ouyang.workspace-all-done-notify@1.6.4": {
+    "commit": "7bf03b3f7a512535411fe1561a95ea03d4392e81",
+    "contentHash": "034a8e4740fcbed9591500fbf07ab0937fc44ec5f8375b7c1f25d9e121d8153d",
+    "repoId": 1486701734,
+    "firstSeen": "2026-12-08T09:10:25.840Z"
+  },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
     "contentHash": "351ac30412405535eb765a80f4c24136a34034f7960923f6353ac7fd405b7ba0",
@@ -3772,6 +3778,12 @@
     "contentHash": "f0419001e62b0b79670eae8fcf462d4350acef35db456740aa93cb5ec3a560f1",
     "repoId": 1448741097,
     "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
+  "ebbop.italiano@1.4.298": {
+    "commit": "33d4024050dee1de3350c36476fa61d832dd80e1",
+    "contentHash": "56f037fbe72b65381cc92e5ef96f1f85558e461b0dce820ea87186fb53872995",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-08T09:10:25.840Z"
   },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
@@ -6737,6 +6749,12 @@
     "repoId": 1487970597,
     "firstSeen": "2026-12-08T08:13:40.372Z"
   },
+  "kimrotti.rdf-syntax@0.1.1": {
+    "commit": "0e7fc511cd3dfd38da7c36827d4878cf1eb78d0c",
+    "contentHash": "10a8a0750e8650f21d8792ca29f1596dd2bd97c46a0795210a636605ba528514",
+    "repoId": 1488187558,
+    "firstSeen": "2026-12-08T09:10:25.840Z"
+  },
   "klausbegnis.agent-center@0.1.0": {
     "commit": "c726b5c81798cf1ccc0d3a44e4dee0f1cad071c4",
     "contentHash": "92a41e8a73f6675680890878ced01a1f56c9247e35514712002a1174474a90db",
@@ -9185,6 +9203,12 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-08T08:42:47.993Z"
   },
+  "n9896027.doctor@1.2.1": {
+    "commit": "637fb3b8a5c1245d96f528a0d107d09309e3c686",
+    "contentHash": "df4cf13b320ae3b94dfcac1d24ef9589484b38818ca59f43fe94645f8f1b36a3",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-08T09:10:25.840Z"
+  },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
     "contentHash": "cdf916472c38c992505ec74e9dd8e9d6f5684baea69e4d794b1064b2493228f8",
@@ -10499,6 +10523,12 @@
     "repoId": 1477619710,
     "firstSeen": "2026-12-08T08:13:40.372Z"
   },
+  "quddlr9015.ai-token-ranking@1.13.0": {
+    "commit": "02d649a36e2ff919a697f718141f9b10c3bc9a9a",
+    "contentHash": "5f2d778311a0ef248565fadc536854dcefc87503830414042d221397f99e23ab",
+    "repoId": 1477619710,
+    "firstSeen": "2026-12-08T09:10:25.840Z"
+  },
   "quddlr9015.ai-token-ranking@1.3.0": {
     "commit": "8b65c2d4d4779129bf42d9ae10558848df1cb98f",
     "contentHash": "23d870750418148420e38c0350db1d7bfb7e0a9c71e8f6bc0bf558c77603a277",
@@ -11098,6 +11128,12 @@
     "contentHash": "441251f6bd135fa8b38763bb9be9296602369595b78242f4d8697b45a3921d5e",
     "repoId": 1449838805,
     "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
+  "rs-zlk.reader@0.1.2": {
+    "commit": "146036ca4d76c2633c3f069a67820f6f0dbca488",
+    "contentHash": "ddb292091d4e2cce4bcda41364033814898f88975d8d92bbdfbc2bc8bf9b8fec",
+    "repoId": 1488037331,
+    "firstSeen": "2026-12-08T09:10:25.840Z"
   },
   "rsedano.spotify-cd@1.0.0": {
     "commit": "8017d9f4531acb38ae89a0cf0d157c44641da493",
