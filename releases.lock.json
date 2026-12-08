@@ -14207,6 +14207,12 @@
     "repoId": 1472951471,
     "firstSeen": "2026-12-02T07:02:00.596Z"
   },
+  "zhanxiaogao.ai-usage@0.1.7": {
+    "commit": "4f842a77ef281520095ebc2626b9b52db2fa8059",
+    "contentHash": "77e5154e0be0de06947313ba507feb5b1ab5bf2ff73fbf3aee177899960c8496",
+    "repoId": 1472951471,
+    "firstSeen": "2026-12-08T02:43:04.660Z"
+  },
   "zhucl1006.needs-you-inbox@0.1.1": {
     "commit": "d64a70b02c45ba73c6cbe2dcf303b1536ba73e1c",
     "contentHash": "70cc90579ba9cc8e94bc28c113d2f4b59e304b56cf33dccd8926eb5c9dab0719",
