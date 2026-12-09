@@ -977,6 +977,12 @@
     "repository": "cmdaltctr/orca-plugin-prs-actions-releases-status",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "cmoussalli.dotnetorca": {
+    "repoId": 1487943397,
+    "ownerId": 1109827,
+    "repository": "cmoussalli/OrcaPlugin-DotNet",
+    "firstSeen": "2026-12-09T12:10:52.833Z"
+  },
   "cnzgray.mattpocock-workflow": {
     "repoId": 1457826992,
     "ownerId": 5411281,
@@ -2749,6 +2755,12 @@
     "ownerId": 13398884,
     "repository": "kihongChoi/orca-tex-preview",
     "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
+  "kimnt93.ccusage-watch": {
+    "repoId": 1489631740,
+    "ownerId": 7200322,
+    "repository": "kimnt93/ccusage-watch",
+    "firstSeen": "2026-12-09T12:10:52.833Z"
   },
   "kimnt93.pod-watch": {
     "repoId": 1488145824,
@@ -4633,6 +4645,18 @@
     "ownerId": 262143292,
     "repository": "StructWorks/richdown-orca",
     "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "stuccw.glm-balance": {
+    "repoId": 1489828517,
+    "ownerId": 53553483,
+    "repository": "stuccw/orca-glm-balance",
+    "firstSeen": "2026-12-09T12:10:52.833Z"
+  },
+  "stuccw.session-tokens": {
+    "repoId": 1489828941,
+    "ownerId": 53553483,
+    "repository": "stuccw/orca-session-tokens",
+    "firstSeen": "2026-12-09T12:10:52.833Z"
   },
   "sumonta056.better-markdown-preview": {
     "repoId": 1450274489,
