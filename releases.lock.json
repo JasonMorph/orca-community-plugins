@@ -653,6 +653,18 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-08T05:17:08.678Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.299": {
+    "commit": "458af65d6db652318a854332aca6296d269582f0",
+    "contentHash": "f29282f25293e06d79205582af6e3d17bf51064a30e41c3e7972c7637a41e195",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-09T02:45:15.428Z"
+  },
+  "aiua-dev.freehand-acp-bridge@0.2.0": {
+    "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
+    "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
+    "repoId": 1489285491,
+    "firstSeen": "2026-12-09T02:45:15.428Z"
+  },
   "aiurartanis.texzi-origami-orca@1.1.0": {
     "commit": "60a537dbe9378b29a27d4aa1d00bdc2e8fb11a31",
     "contentHash": "50693c7657971fb025045d77b1f7b30b39299b7aaf3e0ab4c14b19fcb453e4ae",
@@ -1888,6 +1900,12 @@
     "contentHash": "95dd10bf6b9f7cf25d74f35c2ceb29b0bd0c0d82fa0200fc6d07181381f95a84",
     "repoId": 1488385746,
     "firstSeen": "2026-12-09T01:09:40.351Z"
+  },
+  "bogusweb.project-brain@0.1.8": {
+    "commit": "c4535b2ec9d24618e56a4a028326123b05c1f17d",
+    "contentHash": "dec4d0b5c3173024cbfafe04e3b063010ffd3406d78df7b74758c276e07b1627",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-09T02:45:15.428Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -14969,6 +14987,12 @@
     "repoId": 1453629377,
     "firstSeen": "2026-11-12T03:16:34.956Z"
   },
+  "xianyuspadding.dolly-stock@0.1.0": {
+    "commit": "06fad79fc05bb873b3f5d06b31992af784e6e74b",
+    "contentHash": "7d92d080939872af41abe85d68fdf19be81b186a5d2258c788dc126ab29bf6d9",
+    "repoId": 1489278558,
+    "firstSeen": "2026-12-09T02:45:15.428Z"
+  },
   "xiaoclovemoney.idea-new-ui-themes@1.1.5": {
     "commit": "cdf816393fc588f262ef4829c922571f477c92c3",
     "contentHash": "a357f852c0eba8121fa0f22b120702129eea5bfeb31a4c0ead28aa82bd0e8b63",
@@ -15040,6 +15064,12 @@
     "contentHash": "76b45684cd8e152f3b5ebf23b528c65cbb2bcb1f5386434b4d5349a37b69e79d",
     "repoId": 1488134976,
     "firstSeen": "2026-12-08T11:12:55.555Z"
+  },
+  "yakwu.feishu-bots@0.2.0": {
+    "commit": "5f9152f6a099d769c79b5fa71f1d9d449a2b9f4f",
+    "contentHash": "50a89e755bc8a9fe25a5dcbdc1b598257fe084bba73d270ec4948890ac506098",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-09T02:45:15.428Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",

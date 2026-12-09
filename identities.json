@@ -197,6 +197,12 @@
     "repository": "ainlee/Orca_zh-Hant",
     "firstSeen": "2026-11-23T01:44:27.729Z"
   },
+  "aiua-dev.freehand-acp-bridge": {
+    "repoId": 1489285491,
+    "ownerId": 188162945,
+    "repository": "aiua-dev/freehand-acp-bridge",
+    "firstSeen": "2026-12-09T02:45:15.428Z"
+  },
   "aiurartanis.texzi-origami-orca": {
     "repoId": 1485914768,
     "ownerId": 98091664,
@@ -5185,6 +5191,12 @@
     "ownerId": 190682545,
     "repository": "xclas721/xclas721-theme",
     "firstSeen": "2026-11-11T10:02:52.458Z"
+  },
+  "xianyuspadding.dolly-stock": {
+    "repoId": 1489278558,
+    "ownerId": 25860736,
+    "repository": "xianyusPadding/orca-dolly-stock",
+    "firstSeen": "2026-12-09T02:45:15.428Z"
   },
   "xiaoclovemoney.idea-new-ui-themes": {
     "repoId": 1464012806,
