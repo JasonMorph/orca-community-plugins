@@ -5969,6 +5969,12 @@
     "repoId": 1489406402,
     "firstSeen": "2026-12-09T05:45:31.844Z"
   },
+  "haxudev.foundry-hosted-agents@0.1.2": {
+    "commit": "609071aff7e84809fdcb2ba59f6ceaf490a18beb",
+    "contentHash": "98c5752b20368b3c9d45e972cdd1cf925bde7cf7baec53882dec1f2a62e09adc",
+    "repoId": 1489406402,
+    "firstSeen": "2026-12-09T08:45:29.405Z"
+  },
   "hds-vdomingos.github-explorer@0.7.10": {
     "commit": "65393d888ead5afb0f5ca9944ef7bd279f825fc6",
     "contentHash": "b55063517f491e31dbce6dff9e66da1776a35995aad0861b25cb1eb5c508532a",
@@ -12412,6 +12418,12 @@
     "contentHash": "3df9e431d645352299c302ee1ab8ab5ec2eedc48b8b5e565ed3cbe8191c01e73",
     "repoId": 1446721393,
     "firstSeen": "2026-12-02T05:23:29.571Z"
+  },
+  "satangbudsai.git-control@0.14.0": {
+    "commit": "d69462907fdedb2d19a101f9270097863429f5e1",
+    "contentHash": "2ebed194735b062341a75b54b1ba3afc12f823a4852974227c6c9599560e211e",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-09T08:45:29.405Z"
   },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
