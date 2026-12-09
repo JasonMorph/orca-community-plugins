@@ -1439,6 +1439,12 @@
     "repoId": 1488258286,
     "firstSeen": "2026-12-09T07:45:11.334Z"
   },
+  "arifirdaus3.session-insights@0.4.1": {
+    "commit": "73075373c7a0dec73a42f4ec64962660f9949eb8",
+    "contentHash": "7ca25df7ea66a1d7eac291389a9898b1393af74d74628b0b4e0f0e11a3888095",
+    "repoId": 1488258286,
+    "firstSeen": "2026-12-09T09:21:16.993Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -7577,6 +7583,12 @@
     "repoId": 1462856636,
     "firstSeen": "2026-12-08T03:24:10.303Z"
   },
+  "lazy9sascha.p-999k@0.3.14": {
+    "commit": "85b6bb452deac662d8f4e5f384d2cfbd7127a32d",
+    "contentHash": "4942947cf7a1133108ce70ea69c6d718958ad7fec008ebb8290df07668ad20c0",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-09T09:21:16.993Z"
+  },
   "lazy9sascha.p-999k@0.3.2": {
     "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
     "contentHash": "1718d533f0088ffc1eb4bdd461f35bee46851ddc737872a10d782426251892c2",
@@ -9814,6 +9826,12 @@
     "contentHash": "18508b1a02fdfd2054df046fd48ad96caf12261ed06a453ffdfc5ca8cd4d1e49",
     "repoId": 1488454725,
     "firstSeen": "2026-12-09T04:11:01.861Z"
+  },
+  "moyf.session-deck@0.1.7": {
+    "commit": "8a8332386ef023b6f61bfee29dc524dfd50d9e9d",
+    "contentHash": "8615b57c72324a9e2b48eabd695053b08642ff9695c24bb33ca48922cbd95158",
+    "repoId": 1488454725,
+    "firstSeen": "2026-12-09T09:21:16.993Z"
   },
   "mqnoy.antigravity-flow@1.0.1": {
     "commit": "d0659dc6f0f12e1a0eda57c123fd4b0b154c7fe0",
