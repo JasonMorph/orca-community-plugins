@@ -2999,6 +2999,12 @@
     "repoId": 1450018509,
     "firstSeen": "2026-11-12T20:14:53.374Z"
   },
+  "commarla.teamclaude@0.1.0": {
+    "commit": "2c5ecc5209232f5f4d52de773beb94362e7af5bd",
+    "contentHash": "e295751613ba3e25d9e99375ff2224acbc1fb569068bc84e4cec96a3fa4ab42d",
+    "repoId": 1490393988,
+    "firstSeen": "2026-12-09T20:34:45.217Z"
+  },
   "computerhof.merge-review@0.1.0": {
     "commit": "3a57fb0133645a319c3bd08a0e8f4e4e265b2861",
     "contentHash": "dff99faffb77767052026995c57a4eaedcc62a2bb1ec01111922b5fd162162c4",
