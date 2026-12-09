@@ -3197,6 +3197,12 @@
     "repoId": 1481592679,
     "firstSeen": "2026-12-08T07:42:57.028Z"
   },
+  "dayinji.claude-balancer@1.3.27": {
+    "commit": "56a41160cc882f53117de974d1220b297a86ff0f",
+    "contentHash": "b157f76b5079f57406988e6a5b0be29ab7279abcd8d0987060fd3e249bf711b6",
+    "repoId": 1481592679,
+    "firstSeen": "2026-12-09T01:17:27.563Z"
+  },
   "dbraum.tapd-sidebar@0.2.0": {
     "commit": "9da5f47e48098205594d382d6d0e4d21d7a93c75",
     "contentHash": "571c464da2790229aaa03d4ca6d9a9252b9ce4648d677df9bdaef3d9afcbc1ec",
