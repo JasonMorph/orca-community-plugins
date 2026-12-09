@@ -2678,6 +2678,12 @@
     "repository": "jookebawx/orca-bastion",
     "firstSeen": "2026-12-01T13:24:32.813Z"
   },
+  "josehenriqueventura.svn-panel": {
+    "repoId": 1490296072,
+    "ownerId": 2358940,
+    "repository": "josehenriqueventura/orca-svn-plugin",
+    "firstSeen": "2026-12-09T18:42:49.338Z"
+  },
   "jozoko.agy-swarm": {
     "repoId": 1474899615,
     "ownerId": 8778425,
