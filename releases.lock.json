@@ -6413,6 +6413,12 @@
     "repoId": 1472833723,
     "firstSeen": "2026-11-26T08:47:35.948Z"
   },
+  "huynhhuy1401.agent-inspector@0.1.0": {
+    "commit": "47396dc821de038d86073c78893b99bb4b1eec3e",
+    "contentHash": "11a895b15d174fe5a7950c555a749f0141f29868db82701ec6490a25071efff5",
+    "repoId": 1490255841,
+    "firstSeen": "2026-12-09T21:42:44.799Z"
+  },
   "hyein-cbio.openrig-for-orca@0.1.2": {
     "commit": "9f1be20e8c518eca9316f6f66cc83e62e07970b4",
     "contentHash": "171d7e56974068115d5a95b9d0e45a0f7da4ca2a190b7c7fe8381d22993590ef",
@@ -8560,6 +8566,12 @@
     "contentHash": "db10e45d5ad9ece6e5bccf3328744c973656b9ebb689b1c122afb0032b2d2b8d",
     "repoId": 1482667120,
     "firstSeen": "2026-12-09T21:21:35.821Z"
+  },
+  "lukkaz.autopilot@0.1.36": {
+    "commit": "d46d12fdac16f681d0d22953231a5b8538d6b2d5",
+    "contentHash": "fe40ff309f5888577ad696be23842d144b6d9ce6abb538b00894eaf16dc7784d",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-09T21:42:44.799Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
