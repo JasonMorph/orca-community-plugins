@@ -8033,6 +8033,12 @@
     "repoId": 1487462867,
     "firstSeen": "2026-12-08T12:09:42.787Z"
   },
+  "maliot100x.gta6-autoclipper-agent@1.0.4": {
+    "commit": "d7a819210eddf1726842162ee4c3197239d0c75e",
+    "contentHash": "7baea33a189c853deed693fa780e7395c643ac11c77eeee6aa4db713b5153a9f",
+    "repoId": 1464925810,
+    "firstSeen": "2026-12-09T00:36:11.523Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
