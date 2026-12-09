@@ -1013,6 +1013,12 @@
     "repoId": 1486036636,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "anhvangiang.neovim@0.3.0": {
+    "commit": "ed54055907bcc23864fe2616dc5de5fb26698617",
+    "contentHash": "44f12a63f7a646a3c59f02629d96728aeb724d446e43880f9af9018589fcb690",
+    "repoId": 1489655985,
+    "firstSeen": "2026-12-09T10:10:08.555Z"
+  },
   "aniket-508.monid@0.1.1": {
     "commit": "0256150329b363d4a3f7cbebc190b7da50f64626",
     "contentHash": "6018fab264b4ddc8ce64fe06be173a8716f364c8571aaad69363a1319e41f622",
@@ -5986,6 +5992,12 @@
     "contentHash": "98c5752b20368b3c9d45e972cdd1cf925bde7cf7baec53882dec1f2a62e09adc",
     "repoId": 1489406402,
     "firstSeen": "2026-12-09T08:45:29.405Z"
+  },
+  "haxudev.foundry-hosted-agents@0.1.3": {
+    "commit": "904f56c6ced08d3796c939d98eea1a33e27df56a",
+    "contentHash": "908b3727fa7022c320e4346e76ab60b2b3eda309a57e78623d6bdb221187cc3a",
+    "repoId": 1489406402,
+    "firstSeen": "2026-12-09T10:10:08.555Z"
   },
   "hds-vdomingos.github-explorer@0.7.10": {
     "commit": "65393d888ead5afb0f5ca9944ef7bd279f825fc6",
@@ -15538,6 +15550,12 @@
     "contentHash": "4153ba33c7b6ff47149f08b788089291fc7f6055ed66f5169315aa2a66a8ce0c",
     "repoId": 1488134976,
     "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
+  "yakwu.feishu-bots@0.3.1": {
+    "commit": "b0b34edf841bfa8696fb3c78b50ce1f599116dcd",
+    "contentHash": "ce29deb283cf2c0a0ddc61b11336af26fdd03bf9e1713d5035671ba90694f0e6",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-09T10:10:08.555Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
