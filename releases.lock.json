@@ -2975,6 +2975,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-09T05:20:48.289Z"
   },
+  "conlabx1.snow-miku@0.4.6": {
+    "commit": "60d1e4668cda75903c2d52d6927fadb9f05b5c60",
+    "contentHash": "1ec5228657b00ac2017b49d78517c94bf013b1f605c1e81adcf9fc1d2a990c1c",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
     "contentHash": "7fca7f144cea615c2be9ee32594903e8e6d60cc29c7e101e709fe74b0f54b0e8",
@@ -3190,6 +3196,12 @@
     "contentHash": "b6c66561508d75948dcceaea340f7ee204164ab4d619faeab77bfefb44901d11",
     "repoId": 1481537197,
     "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
+  "csic21.finpulse@0.6.3": {
+    "commit": "b94e7e2a21924bade6ab174cfb93f4b728a2a5a9",
+    "contentHash": "5120ca6f5abc5b2f868af5f8f2b74195e13977f9ad48c8810af26c78e2cdd98c",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-09T07:10:30.403Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -8459,6 +8471,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-09T05:20:48.289Z"
   },
+  "matrix7095.owlgate@1.10.5": {
+    "commit": "7feea155e5238e74f20197228565a3f5e71eae56",
+    "contentHash": "6d83cbd73477f958e855332efcdf606326233257d3ac8aaa1f3492e184ad7039",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
   "matrix7095.owlgate@1.7.1": {
     "commit": "73c055be611fcd8b8a304c1d85e2968f30b37225",
     "contentHash": "9668ab50d3002b15f09edc45869038a54cc1cf894d79392eb9d8381061997331",
@@ -10882,6 +10900,12 @@
     "contentHash": "63bdf14fed68ca96940a0aefa58220850c81c1b58329112ea80c4d934010c188",
     "repoId": 1453447879,
     "firstSeen": "2026-11-11T03:16:45.666Z"
+  },
+  "pcccccc.angel-mobilebridge@1.0.2": {
+    "commit": "59c9bae85de5c44a613ac489fec934d9f01a7697",
+    "contentHash": "c494f0d679325e11392477361701398f4d8877e3feff00161115098b774925be",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-09T07:10:30.403Z"
   },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
@@ -15376,6 +15400,12 @@
     "contentHash": "d516c1721bf6543b4c05f2b735b268cba5cf4f45387a71ab122b0cb533806268",
     "repoId": 1488134976,
     "firstSeen": "2026-12-09T06:55:16.237Z"
+  },
+  "yakwu.feishu-bots@0.2.4": {
+    "commit": "c0a7b1bfc9c3c0816fcc292264f75b935ccbd560",
+    "contentHash": "4153ba33c7b6ff47149f08b788089291fc7f6055ed66f5169315aa2a66a8ce0c",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-09T07:10:30.403Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
