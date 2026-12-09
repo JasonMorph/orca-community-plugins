@@ -7007,6 +7007,12 @@
     "repoId": 1490048320,
     "firstSeen": "2026-12-09T16:45:35.345Z"
   },
+  "javiersanzg.worktree-review@0.4.0": {
+    "commit": "b02464c85eeb4d4c674a4edf39928b6e8216426c",
+    "contentHash": "f8f1e0b14e7677ba0a453c241a77da4bfff7c97ce8103ab9ca3532e908859b5d",
+    "repoId": 1490048320,
+    "firstSeen": "2026-12-09T18:21:33.936Z"
+  },
   "javiervinus.vinus-arcade@0.2.0": {
     "commit": "898c7b3bf32103a92dae28f1f9cd83adc5152431",
     "contentHash": "b463cfae0ce5b0335414bb30643db3d08859a7daba9643a222836530ae6faa68",
