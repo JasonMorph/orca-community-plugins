@@ -791,6 +791,12 @@
     "repository": "ccmax-ai/quota-monitor",
     "firstSeen": "2026-12-01T15:48:05.182Z"
   },
+  "ccyet.token-monitor": {
+    "repoId": 1488651752,
+    "ownerId": 20716994,
+    "repository": "ccyet/orca-token-monitor",
+    "firstSeen": "2026-12-09T02:21:44.862Z"
+  },
   "cd3vane.jetbrains-themes": {
     "repoId": 1444412158,
     "ownerId": 50383155,
@@ -1318,6 +1324,12 @@
     "ownerId": 81874051,
     "repository": "DueGin/orca-ensemble",
     "firstSeen": "2026-11-21T09:16:27.576Z"
+  },
+  "duknd.workspace-script-runner": {
+    "repoId": 1489243060,
+    "ownerId": 82128934,
+    "repository": "duknd/orca-workspace-script-runner",
+    "firstSeen": "2026-12-09T02:21:44.862Z"
   },
   "dungnt95.flexoki-theme": {
     "repoId": 1472566798,

@@ -1391,6 +1391,12 @@
     "repoId": 1488258286,
     "firstSeen": "2026-12-08T12:09:42.787Z"
   },
+  "arifirdaus3.session-insights@0.2.1": {
+    "commit": "74ad05fb82b90ff76af3ba60bc702d196595b980",
+    "contentHash": "d8119d5c75b2e12849fddc48528a241ce604f0b4b5671640880e557c3b8f7144",
+    "repoId": 1488258286,
+    "firstSeen": "2026-12-09T02:21:44.862Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -2261,6 +2267,12 @@
     "repoId": 1479505816,
     "firstSeen": "2026-12-01T15:48:05.182Z"
   },
+  "ccyet.token-monitor@0.2.0": {
+    "commit": "fa8ba39cc3ab388bd9fbe7e633f7853ae0ed1f1b",
+    "contentHash": "848c0e78099f0e42b6819c3e073e871aa99103da94c20ab57ad6dd232ba3993f",
+    "repoId": 1488651752,
+    "firstSeen": "2026-12-09T02:21:44.862Z"
+  },
   "cd3vane.jetbrains-themes@1.0.0": {
     "commit": "dbc699d0af71121dbe6a0b0ad7713204897f16e7",
     "contentHash": "0bb7897de59c641707fa134c600767d96614948c17a2317f059a4f74866c85b1",
@@ -3059,6 +3071,12 @@
     "repoId": 1481537197,
     "firstSeen": "2026-12-08T06:47:16.179Z"
   },
+  "csic21.finpulse@0.6.0": {
+    "commit": "5109cd48bc3db438714b89551786ac9a3026fbac",
+    "contentHash": "351f26caf9c0245296924c0ac685e915975972db06bfedba2c1306708acc09ed",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-09T02:21:44.862Z"
+  },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
     "contentHash": "4c18e78204d8603e79704c9c03cb6deb11c753397159184f51232ab39b370873",
@@ -3838,6 +3856,12 @@
     "contentHash": "7da706a1cd7481c81916c0072a3ce6b7bb3eef53250f6888f152d4b3b9de3558",
     "repoId": 1459957480,
     "firstSeen": "2026-11-22T07:42:51.088Z"
+  },
+  "duknd.workspace-script-runner@0.1.0": {
+    "commit": "cc1dc54b059cb5078b4a0fd27db931376e3df4f3",
+    "contentHash": "971abf60918135208e70cd8c5b85b922b1c1ab0908db5934af0f8ed6fbfce87e",
+    "repoId": 1489243060,
+    "firstSeen": "2026-12-09T02:21:44.862Z"
   },
   "dungnt95.flexoki-theme@1.0.0": {
     "commit": "85fa472b405916d07eea8133bb5f8440feb09b46",
@@ -8194,6 +8218,12 @@
     "contentHash": "cfc10733dc7cf8a06b47661b26176f3eb8d645b6a1182585478c2b3bfaa9467b",
     "repoId": 1486323744,
     "firstSeen": "2026-12-09T01:09:40.351Z"
+  },
+  "matrix7095.owlgate@1.10.1": {
+    "commit": "b1b74711ead59ab0e37da01e1b8a074c7797f0fd",
+    "contentHash": "9f406a7cd7aa91d895b5e162e155bf6f4576c1fb09b8f1128cd3171618a2fcb9",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-09T02:21:44.862Z"
   },
   "matrix7095.owlgate@1.7.1": {
     "commit": "73c055be611fcd8b8a304c1d85e2968f30b37225",
