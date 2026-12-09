@@ -2720,6 +2720,18 @@
     "repository": "keltuo/touchbar-claude-orca",
     "firstSeen": "2026-12-01T10:23:17.133Z"
   },
+  "ken18675953458-boop.glm-balance": {
+    "repoId": 1489750039,
+    "ownerId": 327178678,
+    "repository": "ken18675953458-boop/orca-glm-balance",
+    "firstSeen": "2026-12-09T10:57:29.219Z"
+  },
+  "ken18675953458-boop.session-tokens": {
+    "repoId": 1489750235,
+    "ownerId": 327178678,
+    "repository": "ken18675953458-boop/orca-session-tokens",
+    "firstSeen": "2026-12-09T10:57:29.219Z"
+  },
   "kennedytedesco.wake": {
     "repoId": 1471043244,
     "ownerId": 999232,
