@@ -3347,6 +3347,12 @@
     "repoId": 1453841336,
     "firstSeen": "2026-11-11T11:13:12.346Z"
   },
+  "cynosure159.tab-auto-rename@0.1.0": {
+    "commit": "fd660ec34a420eff7e0fd667cf1f9bd7b63e4186",
+    "contentHash": "9858218a0aaf84a9f85d2e5a2913fe864088974b2fe39fc5e345094523a40c37",
+    "repoId": 1489905854,
+    "firstSeen": "2026-12-09T15:20:03.049Z"
+  },
   "danielcech.jira-branch-link@1.2.0": {
     "commit": "019e421b92e55e097b8c6a6858f396fd08e31fc0",
     "contentHash": "47692561719d361223df1fca8af2da8bb8e3c4e7a4c4e7a2c97e91e9b3a5e56b",
@@ -6953,6 +6959,12 @@
     "repoId": 1458187205,
     "firstSeen": "2026-11-15T11:39:44.091Z"
   },
+  "javiersanzg.worktree-review@0.2.1": {
+    "commit": "9904b9d3f2d263c724e8c16684a2d2126f32baf8",
+    "contentHash": "62dcc89448331ca0071d158e88048fb7f95ee1c21d3aa0977d917c069e3f3424",
+    "repoId": 1490048320,
+    "firstSeen": "2026-12-09T15:20:03.049Z"
+  },
   "javiervinus.vinus-arcade@0.2.0": {
     "commit": "898c7b3bf32103a92dae28f1f9cd83adc5152431",
     "contentHash": "b463cfae0ce5b0335414bb30643db3d08859a7daba9643a222836530ae6faa68",
@@ -9935,6 +9947,12 @@
     "repoId": 1473108793,
     "firstSeen": "2026-12-04T10:17:10.931Z"
   },
+  "moilolon.sfcc-tools@0.4.5": {
+    "commit": "9a9398a64e6f60687a60fd656808801cf545fa08",
+    "contentHash": "62eed8806e8ef44aeb674b1437ad7fd12aa84a36b46fac70c8a3bed2c8c4e903",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-09T15:20:03.049Z"
+  },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",
     "contentHash": "b176aeeb20d1347d9ab7e1d45fc0aa4705caf41995ee63e8edb0bd4be3261e2e",
@@ -11170,6 +11188,12 @@
     "contentHash": "c494f0d679325e11392477361701398f4d8877e3feff00161115098b774925be",
     "repoId": 1488264217,
     "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
+  "pcccccc.angel-mobilebridge@1.1.0": {
+    "commit": "a98344c8f5402ad05950ebe5b33f76d349ce7197",
+    "contentHash": "c21fa27e878fbec423d1f5d7a1429c08a2f81311206d03800cf6bca86000eb8f",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-09T15:20:03.049Z"
   },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
@@ -14266,6 +14290,12 @@
     "contentHash": "8757f04579f4e231509439fd2fc8ee7a058b5bc15f68bf4d80f1028288f5a204",
     "repoId": 1457798171,
     "firstSeen": "2026-11-14T14:39:02.611Z"
+  },
+  "tienne.jira-tasks@0.2.0": {
+    "commit": "ce453e28fda65f8c45cd0667da34be3f4992c411",
+    "contentHash": "c41025bf40ba39cb5c068ec748cd677b02168be52253f6cd88cfe1a95fb46740",
+    "repoId": 1457798171,
+    "firstSeen": "2026-12-09T15:20:03.049Z"
   },
   "tienne.landmark-island@0.1.0": {
     "commit": "d5adbf32ea120e4ed9228f963ef285236f45801c",

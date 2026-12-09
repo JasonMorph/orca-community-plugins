@@ -1097,6 +1097,12 @@
     "repository": "cuni0716/monokai-pro-orca",
     "firstSeen": "2026-11-11T11:13:12.346Z"
   },
+  "cynosure159.tab-auto-rename": {
+    "repoId": 1489905854,
+    "ownerId": 29699738,
+    "repository": "Cynosure159/orca-tab-auto-rename",
+    "firstSeen": "2026-12-09T15:20:03.049Z"
+  },
   "danielcech.jira-branch-link": {
     "repoId": 1472968634,
     "ownerId": 3081522,
@@ -2509,6 +2515,12 @@
     "ownerId": 55992061,
     "repository": "javierorp/orca-nan-credits",
     "firstSeen": "2026-11-15T11:39:44.091Z"
+  },
+  "javiersanzg.worktree-review": {
+    "repoId": 1490048320,
+    "ownerId": 246171146,
+    "repository": "javiersanzg/worktree-review-orca",
+    "firstSeen": "2026-12-09T15:20:03.049Z"
   },
   "javiervinus.vinus-arcade": {
     "repoId": 1455830705,
