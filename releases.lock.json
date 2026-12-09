@@ -1361,6 +1361,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-08T11:43:42.185Z"
   },
+  "aprilvkuo.bot-projects-board@0.9.0": {
+    "commit": "31a90b1f779e1fa5b6dcae17c6f96edd76539715",
+    "contentHash": "1935ba5f9c07cceed1a5591f96ceb015385b51793f31acc1f64ab11b56f03a90",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-09T14:20:56.301Z"
+  },
   "aprilvkuo.host-resource-board@0.3.1": {
     "commit": "0e7a9fc964036a6d862fac329f2cec9af5f13e64",
     "contentHash": "d84ec6656788d156060bddd1c88917b54af218204cf533d85d8359270309031c",
@@ -1372,6 +1378,12 @@
     "contentHash": "64aa7282996fac36e76a05867a151a33d981d22e11dfe9bf637b2416fcc114c1",
     "repoId": 1488235194,
     "firstSeen": "2026-12-08T15:43:16.859Z"
+  },
+  "aprilvkuo.host-resource-board@0.5.0": {
+    "commit": "e706c124d66eee88ac93c3ee466bee33a561706c",
+    "contentHash": "29a664dc656d048e63600b71e1f5bde1fb11a2b5556fe06741c7eb790a77da35",
+    "repoId": 1488235194,
+    "firstSeen": "2026-12-09T14:20:56.301Z"
   },
   "aprilvkuo.kaggle-results-board@0.1.0": {
     "commit": "31e1a88a3492b45aaa2bccbfb92ab0545bcd9e90",
@@ -1427,6 +1439,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-09T13:10:42.716Z"
   },
+  "aprilvkuo.kaggle-results-board@0.8.0": {
+    "commit": "1d18bbce8c17fc1fd5cf5e2b4f1111aedbc99c2a",
+    "contentHash": "5f9687dc290d1520a3571042020b0a37e43ab68fcd1916ae87442353c19021b4",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-09T14:20:56.301Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
@@ -1438,6 +1456,12 @@
     "contentHash": "8e4e2d94e932d2c563a1a517f20bcfc96471b849723d40473a10b8927c51dd5c",
     "repoId": 1489849911,
     "firstSeen": "2026-12-09T13:10:42.716Z"
+  },
+  "aprilvkuo.rsi-experiments-board@0.3.0": {
+    "commit": "f94f5d016aed00a30792b94f05f933aaf273913f",
+    "contentHash": "b1b6353e2f660ea02cc42e1960dd96c48342167e42db7c6e732871e6ed2627db",
+    "repoId": 1489849911,
+    "firstSeen": "2026-12-09T14:20:56.301Z"
   },
   "arieladasme.git-sync@0.1.1": {
     "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
@@ -1966,6 +1990,12 @@
     "contentHash": "018a8f459c915dade851e345e504bab73d704d7b9008cfcdf00c3f03b87f2327",
     "repoId": 1488385746,
     "firstSeen": "2026-12-09T12:10:52.833Z"
+  },
+  "bogusweb.project-brain@0.1.12": {
+    "commit": "fcb1a1c53635084ae37048e4f430046451b56be1",
+    "contentHash": "75526054678e625d4802dc23ac1646bc89cfd6ae3d056d3b880515a9c1eb4f2a",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-09T14:20:56.301Z"
   },
   "bogusweb.project-brain@0.1.2": {
     "commit": "54050957e1816703d4c793a2633361b8de14ebe9",
@@ -8860,6 +8890,12 @@
     "contentHash": "3edfe934c11dee9b9eae96d82f0fc24151e34b2ae1228494bc8c50c3af303292",
     "repoId": 1487229865,
     "firstSeen": "2026-12-08T17:43:15.539Z"
+  },
+  "matteoeusebi.project-notes@0.8.1": {
+    "commit": "6ec1a1040799ede75584ef938907a1f763965d9d",
+    "contentHash": "20937166821ce03095f01315c105d751bd35c9463183695921ce5c97d70a4366",
+    "repoId": 1487229865,
+    "firstSeen": "2026-12-09T14:20:56.301Z"
   },
   "matteoeusebi.pulse@0.1.1": {
     "commit": "a9e1001b3a2ef985b928212ca4c5c491965130da",
