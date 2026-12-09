@@ -6821,6 +6821,12 @@
     "repoId": 1449216058,
     "firstSeen": "2026-12-08T15:10:36.505Z"
   },
+  "jecyxyf.tps-plugin@1.6.11": {
+    "commit": "5a2c1f49cf54e0bdfd68f0423b25d97f44f0c554",
+    "contentHash": "2e7303d0d586f25b83ab8499c6295582d6ff28de6688a6bf41cf3ad140204488",
+    "repoId": 1449216058,
+    "firstSeen": "2026-12-09T06:55:16.237Z"
+  },
   "jecyxyf.tps-stats@1.3.0": {
     "commit": "ce71acef1553cb7975b44d6a20d6d9a58aaa329e",
     "contentHash": "227e0a305430eb8b955f5f3a2744b75ce628b2e9e8701c9d703e7a52a2df419a",
@@ -10571,6 +10577,12 @@
     "repoId": 1484127774,
     "firstSeen": "2026-12-08T21:09:36.040Z"
   },
+  "omarshahine.goals@1.2.14": {
+    "commit": "1150ea2d7f6bb3ae26f97e8103b90d460257294f",
+    "contentHash": "f0c811d73bc94fa1266f32dcb6890866927811f7cf30c5dd51376de54b4ec62a",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-09T06:55:16.237Z"
+  },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
     "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
@@ -11530,6 +11542,12 @@
     "contentHash": "0d58df94fd379812f9eca829f15e246ce48a1c7a4e95ea6768620784f98de600",
     "repoId": 1461027191,
     "firstSeen": "2026-11-17T08:43:09.961Z"
+  },
+  "rafadamasceno.planner@0.1.0": {
+    "commit": "f068b38dbc4a3e519d115f59d9dcb0d64fc295f3",
+    "contentHash": "0ad49a48147d170ddc3db1dba3771bfdee22beeb102c893cdbf1dcaeffe7c822",
+    "repoId": 1484705677,
+    "firstSeen": "2026-12-09T06:55:16.237Z"
   },
   "realcat1st.rojo-studio@0.1.0": {
     "commit": "1603fdbdd8379825e0775cf71e46febe167d0ca9",
@@ -15352,6 +15370,12 @@
     "contentHash": "8d4a2c6e923c1e31077a8d7c867b77b4fa44f71f54b9c9fbf6dfe2d685c640d3",
     "repoId": 1488134976,
     "firstSeen": "2026-12-09T04:46:30.401Z"
+  },
+  "yakwu.feishu-bots@0.2.3": {
+    "commit": "bc2a15e3c34da798f0eb105d1be79dccf869db46",
+    "contentHash": "d516c1721bf6543b4c05f2b735b268cba5cf4f45387a71ab122b0cb533806268",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-09T06:55:16.237Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
