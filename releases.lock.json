@@ -9005,6 +9005,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-08T10:16:44.115Z"
   },
+  "matteoeusebi.italiano@1.4.302": {
+    "commit": "22ae950f87ffc2ecad7b0c9988bb0e599d605cf5",
+    "contentHash": "b77e5d26b033ef13ca286eb7b2cb594d8c1ad6bc2458cca434262f79487c1337",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-09T23:09:01.980Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
@@ -11722,6 +11728,12 @@
     "contentHash": "5110f8af5ef56d9b6159c5eb2dc0068661142fde912bb425349bb07f2f7825c1",
     "repoId": 1445112428,
     "firstSeen": "2026-11-04T04:16:52.211Z"
+  },
+  "prakashmaheshwaran.dispatcher@0.11.2": {
+    "commit": "ebc26130e79b804564c4722072f1d9f0c8c66ef1",
+    "contentHash": "70c9bda807ac32ad466b96ec6449c95f74e5f632491c91ede36145835c16ad79",
+    "repoId": 1489450687,
+    "firstSeen": "2026-12-09T23:09:01.980Z"
   },
   "prakashmaheshwaran.dispatcher@0.8.0": {
     "commit": "369ae4ccda2b63a5a25458e12b77f96a76bfc7ad",
@@ -15832,6 +15844,12 @@
     "contentHash": "816fdf9dfda834fe3f2d948904f615f9de4da3c2eda79a9ac2333fb78b2f10da",
     "repoId": 1475175914,
     "firstSeen": "2026-12-08T14:23:56.900Z"
+  },
+  "x-taqu.japanese@0.2.8": {
+    "commit": "db2a0baf3f4a73d8accc1c46b7d0b72235403092",
+    "contentHash": "04b9c0445f7f9658b5efe8b9f97e0311913638fc751f34ca195a932420876fa6",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-09T23:09:01.980Z"
   },
   "xclas721.brewhale@0.1.7": {
     "commit": "d26fc47736dfb796ba4f3c19d98bd87fdf84bb2f",
