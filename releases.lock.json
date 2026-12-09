@@ -12755,6 +12755,12 @@
     "repoId": 1440225977,
     "firstSeen": "2026-11-23T11:43:26.961Z"
   },
+  "seodongok.legacy-encoding-csv@0.1.0": {
+    "commit": "b8602611907a49a81196d1cbdcdce4cc3bef986c",
+    "contentHash": "9a4271ecd4e766d7debf2a6926d068cc47d2078802baddb0ffb70839999da1d5",
+    "repoId": 1489735184,
+    "firstSeen": "2026-12-09T10:37:00.897Z"
+  },
   "sergei-popov.api-spec-viewer@0.1.0": {
     "commit": "ed8eed1f1b9434eb56d35d96aa6530c511c9360b",
     "contentHash": "200dd366f65b9d5cea153cd7a316c10452bcab5d7697e0cbdda0eba109e84a72",
@@ -15304,6 +15310,12 @@
     "contentHash": "7793ab71317f9d04e62304f69c261e06f787bef9298c4650f8db814f70901efd",
     "repoId": 1466197482,
     "firstSeen": "2026-11-26T13:17:32.817Z"
+  },
+  "woyun520.disk-cleaner@0.2.0": {
+    "commit": "c07f682007ea41e307076b0726928a3955ce69c5",
+    "contentHash": "4151f65721d1c959a1f1cd0c36ce8afe57bbcc0b4eb6088b22ef16b92bbd6b49",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-09T10:37:00.897Z"
   },
   "wqliang.wecom-bridge@1.0.0": {
     "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",
