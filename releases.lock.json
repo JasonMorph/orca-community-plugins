@@ -2033,6 +2033,12 @@
     "repoId": 1489309943,
     "firstSeen": "2026-12-09T03:23:25.346Z"
   },
+  "buildcontext.run-clipboard@0.2.3": {
+    "commit": "d117b6fbebaa2d7a2cbed453a28fa1d92e88be50",
+    "contentHash": "6c81ef9b3fe21fe847a0c327d2a261d1c00717f02280ebadbd82279bd18cf665",
+    "repoId": 1489309943,
+    "firstSeen": "2026-12-09T03:47:39.200Z"
+  },
   "bwrong.codepulse@1.1.6": {
     "commit": "e9950cb0e822bf0b00c3cc61e532bf54a6296450",
     "contentHash": "882700d2b8ca803d354d3ca1453ae55e0ca7eb914530d8267788c45a19cc73d1",
@@ -2314,6 +2320,12 @@
     "contentHash": "848c0e78099f0e42b6819c3e073e871aa99103da94c20ab57ad6dd232ba3993f",
     "repoId": 1488651752,
     "firstSeen": "2026-12-09T02:21:44.862Z"
+  },
+  "ccyet.token-monitor@0.2.1": {
+    "commit": "ca42487944f50b6f766657594d88a442670b1b75",
+    "contentHash": "d4aa6554fc44a88a114c1fe21bd2c450bf26136bfb4f6dbb68153a52e88eb02b",
+    "repoId": 1488651752,
+    "firstSeen": "2026-12-09T03:47:39.200Z"
   },
   "cd3vane.jetbrains-themes@1.0.0": {
     "commit": "dbc699d0af71121dbe6a0b0ad7713204897f16e7",
@@ -2920,6 +2932,12 @@
     "contentHash": "e3d18e07a41f62dedbb34c1563deb04df78005fa44b59dbb92e5473c7a15730a",
     "repoId": 1487867670,
     "firstSeen": "2026-12-09T03:23:25.346Z"
+  },
+  "conlabx1.snow-miku@0.4.4": {
+    "commit": "ee38156f5471e88f9cffda8a6237a6804f960f97",
+    "contentHash": "e943253e10d3f46393c78651ba9d5a27e06feea5d4d4529f44f9b2e8de6a0ea6",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-09T03:47:39.200Z"
   },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
