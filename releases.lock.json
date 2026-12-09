@@ -1409,6 +1409,12 @@
     "repoId": 1488258286,
     "firstSeen": "2026-12-09T02:21:44.862Z"
   },
+  "arifirdaus3.session-insights@0.3.0": {
+    "commit": "338a28516b5165ba7e27da7cfdada0ab6f9e879a",
+    "contentHash": "0d351538ecdd0fea2f498ea9b1fb4394888ccca3773e4b4f172ff917bcc24710",
+    "repoId": 1488258286,
+    "firstSeen": "2026-12-09T03:23:25.346Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -2020,6 +2026,12 @@
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
     "repoId": 1489309943,
     "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
+  "buildcontext.run-clipboard@0.2.2": {
+    "commit": "96d5766327a7ad18cfe61b6f15197c6419ef63c9",
+    "contentHash": "5de3a5337b76422ec7f2b7d16d458a80dc1da25076b644c8aacf4ad47833f039",
+    "repoId": 1489309943,
+    "firstSeen": "2026-12-09T03:23:25.346Z"
   },
   "bwrong.codepulse@1.1.6": {
     "commit": "e9950cb0e822bf0b00c3cc61e532bf54a6296450",
@@ -2902,6 +2914,12 @@
     "contentHash": "400b1245a9f18354b42b3839f2d846a30d9068eae8d32dc0d306b0eb6433556f",
     "repoId": 1487867670,
     "firstSeen": "2026-12-08T12:24:47.720Z"
+  },
+  "conlabx1.snow-miku@0.4.2": {
+    "commit": "aa83f1ef75c2441e8d172d0c35207de792b06970",
+    "contentHash": "e3d18e07a41f62dedbb34c1563deb04df78005fa44b59dbb92e5473c7a15730a",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-09T03:23:25.346Z"
   },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
