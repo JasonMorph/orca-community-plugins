@@ -1577,6 +1577,12 @@
     "repoId": 1490280102,
     "firstSeen": "2026-12-09T21:09:37.062Z"
   },
+  "askripe.run-and-notify-block@0.6.2": {
+    "commit": "38f91d63edc45ce8fcda9d8d4b9ba09921e84fab",
+    "contentHash": "dfadca5be6d97788ba928aa8ae8b72fd8456afed88c643eaa4f94a86baf25f67",
+    "repoId": 1490280102,
+    "firstSeen": "2026-12-09T22:17:33.575Z"
+  },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
     "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
@@ -11723,6 +11729,12 @@
     "repoId": 1489450687,
     "firstSeen": "2026-12-09T20:09:54.328Z"
   },
+  "prakashmaheshwaran.dispatcher@0.9.1": {
+    "commit": "e2c0f0f4e1cddc762af6e2b0fe534c14cf58e02e",
+    "contentHash": "a435e507c69a1f1aaafdd198a87e25b1896a4e7421582c674eb443735e1d21a4",
+    "repoId": 1489450687,
+    "firstSeen": "2026-12-09T22:17:33.575Z"
+  },
   "prakashmaheshwaran.scheduled-scripts@0.7.3": {
     "commit": "faa9b7bf6c053503bd0e9b3f16a4d58338b3ee77",
     "contentHash": "c9834d8e452d6db4e57cabd67b9ef0b5155467f0e5cfdcf41be1bc852c5cf5cd",
@@ -12334,6 +12346,12 @@
     "contentHash": "fb963b98d0232e95607f06da2b7aabfc9c3c979cd1fbd33ebe8bee886bbe62b2",
     "repoId": 1487172221,
     "firstSeen": "2026-12-09T12:10:52.833Z"
+  },
+  "robithyusuf.agent-board@0.2.3": {
+    "commit": "b1368f8cbd28c536744b5e4c33d147b927fb3d57",
+    "contentHash": "b3a0a86314396cfcf1b95a728cf0acbc7b856590b133e347b1f8f5fb596097ed",
+    "repoId": 1487172221,
+    "firstSeen": "2026-12-09T22:17:33.575Z"
   },
   "robmarcopolo.moonlight-theme@1.0.0": {
     "commit": "8f2bd1cf7a1054f016615fd3ec299b4b9b9043d9",
