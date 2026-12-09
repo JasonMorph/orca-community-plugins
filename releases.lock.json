@@ -13181,6 +13181,12 @@
     "repoId": 1483149209,
     "firstSeen": "2026-12-09T06:09:20.775Z"
   },
+  "slg1119.rabbitmq-visualizer@2.0.1": {
+    "commit": "91179e793c671d952102d8bd3ceba326ca7ee41c",
+    "contentHash": "9e1cad35bef94f263fba8b853b68d6c010ff66a6e3c2a14592273f237aa41df2",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-09T06:30:24.742Z"
+  },
   "sloweyyy.codex-import-cleanup@0.1.0": {
     "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
     "contentHash": "df32f8948466ee07840104150322a70a01b948da67a19e548441d4e037a84872",
@@ -13648,6 +13654,12 @@
     "contentHash": "69dbcd970eca0cd514e15102a04658c09e9144beb50f1a4ffe6dfc4804619a66",
     "repoId": 1456312212,
     "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
+  "th-yong.agent-run-inspector-team@0.7.6": {
+    "commit": "d2204cfc190c0ba35e6bd8d8b14640f227e617ec",
+    "contentHash": "e856e8b1209884275197af5ccc40c6ab83999276cc19f71312aaebc98a7c1137",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-09T06:30:24.742Z"
   },
   "thailoc-dev.dev-toolbox@0.1.0": {
     "commit": "a890386f8215ae75445651a7075bcf0dd946c7ad",
