@@ -1421,6 +1421,12 @@
     "repoId": 1488258286,
     "firstSeen": "2026-12-09T03:23:25.346Z"
   },
+  "arifirdaus3.session-insights@0.3.1": {
+    "commit": "13c36aed5535345f75f240d071641a75e1598f17",
+    "contentHash": "96429beb85f88aef3294fa72765f356633fe0f137b62227d9641a13b9089b97c",
+    "repoId": 1488258286,
+    "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
     "contentHash": "280d9ff355b6f7b5aca01ed1e99a52c8af00c06619ae1c0ee9b4b3f74a39f1d8",
@@ -3178,6 +3184,12 @@
     "contentHash": "101edfbacb2be848e2aa86ef22a7d7c2af29070aa05e58b0fed1c50867ddf839",
     "repoId": 1481537197,
     "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
+  "csic21.finpulse@0.6.2": {
+    "commit": "c36771eb120165cbf592a3ed3148455f23004725",
+    "contentHash": "b6c66561508d75948dcceaea340f7ee204164ab4d619faeab77bfefb44901d11",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-09T06:09:20.775Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -7769,6 +7781,12 @@
     "repoId": 1488463235,
     "firstSeen": "2026-12-09T05:45:31.844Z"
   },
+  "liberalchang.work-modes@0.1.5": {
+    "commit": "ea54b6d8ef22afd6318536474fabac99372e2aa2",
+    "contentHash": "34c16865d26324f076987ed3d8ae020cf743a6511879681ba9123cda8b50bb5b",
+    "repoId": 1488463235,
+    "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
   "lielinah.pixel-office@0.1.1": {
     "commit": "fcb5328fe00681f3adb219423966e822e7fb966e",
     "contentHash": "da1c06d81b89571d51383ebf57dc8ea0812affb3b3e330d2bfb45fbecabaef14",
@@ -11021,6 +11039,12 @@
     "repoId": 1474078540,
     "firstSeen": "2026-12-09T04:46:30.401Z"
   },
+  "peterhiroshi-hub.cyber-hq-radar@0.6.8": {
+    "commit": "0ad7d52bec06daa689cf917381f715f1af150729",
+    "contentHash": "26bba3d17f8c77661e4b295c31bb6537ea0cbddcae27a3efdee692676474abec",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
     "contentHash": "d944306de98147ceaecfc5a1bb52eda8efc8ff28a1ffb4fc06c8ea658f323ea4",
@@ -13151,6 +13175,12 @@
     "repoId": 1483149209,
     "firstSeen": "2026-12-08T12:24:47.720Z"
   },
+  "slg1119.rabbitmq-visualizer@2.0.0": {
+    "commit": "fe2e12a67bbc7e10c183d7ccb4960057db41b19c",
+    "contentHash": "915225e1c8b63c4a5a096fc1ae351655db103428202268a1ea7b8fbd0c8cc04f",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
   "sloweyyy.codex-import-cleanup@0.1.0": {
     "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
     "contentHash": "df32f8948466ee07840104150322a70a01b948da67a19e548441d4e037a84872",
@@ -13612,6 +13642,12 @@
     "contentHash": "558b6b4aefbde8c45ab4d80d914020ec691171139bc09446333d9e94dfe787c6",
     "repoId": 1456312212,
     "firstSeen": "2026-12-09T01:42:47.098Z"
+  },
+  "th-yong.agent-run-inspector-team@0.7.5": {
+    "commit": "95e5d2b66ebd3e0949ac3e343ed5d339355a731a",
+    "contentHash": "69dbcd970eca0cd514e15102a04658c09e9144beb50f1a4ffe6dfc4804619a66",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-09T06:09:20.775Z"
   },
   "thailoc-dev.dev-toolbox@0.1.0": {
     "commit": "a890386f8215ae75445651a7075bcf0dd946c7ad",
