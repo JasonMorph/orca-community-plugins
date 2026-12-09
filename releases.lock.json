@@ -2003,6 +2003,12 @@
     "repoId": 1488385746,
     "firstSeen": "2026-12-09T14:20:56.301Z"
   },
+  "bogusweb.project-brain@0.1.13": {
+    "commit": "6286097e1e7da870fb3de28b5e54f891dc353ed4",
+    "contentHash": "3a234e2a0dfa4e5ac4530b8de6aca41cf4f46d074c5af7f386922961e81e09b6",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-09T17:19:18.773Z"
+  },
   "bogusweb.project-brain@0.1.2": {
     "commit": "54050957e1816703d4c793a2633361b8de14ebe9",
     "contentHash": "34b5d056ff816971cb1597f8ab36b5d275aa85c8862d24113f2b4c147e08279f",
