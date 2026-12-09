@@ -1571,6 +1571,12 @@
     "repoId": 1477986734,
     "firstSeen": "2026-12-01T01:30:49.918Z"
   },
+  "askripe.run-and-notify-block@0.6.1": {
+    "commit": "6d1c30f716594fac7cd81ec6a1934fb5bd34ffad",
+    "contentHash": "e280e357db086a89f7a54e859d2e7495ecaad551142be260dcf1fe592deceb69",
+    "repoId": 1490280102,
+    "firstSeen": "2026-12-09T21:09:37.062Z"
+  },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
     "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
