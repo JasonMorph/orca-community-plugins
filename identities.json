@@ -4628,6 +4628,12 @@
     "repository": "tesser-sh/orca-plugin",
     "firstSeen": "2026-11-21T02:43:02.991Z"
   },
+  "th-yong.agent-run-inspector-team": {
+    "repoId": 1456312212,
+    "ownerId": 19185185,
+    "repository": "th-yong/agent-run-inspector",
+    "firstSeen": "2026-12-09T01:09:40.351Z"
+  },
   "thailoc-dev.dev-toolbox": {
     "repoId": 1440796189,
     "ownerId": 113083148,
