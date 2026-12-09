@@ -6977,6 +6977,12 @@
     "repoId": 1490048320,
     "firstSeen": "2026-12-09T15:20:03.049Z"
   },
+  "javiersanzg.worktree-review@0.3.0": {
+    "commit": "741d2e9a7a7e866a729cc377743ea507271a5023",
+    "contentHash": "e3a33434a38bdaa5da61c860eeecf33bb6c72189aaaf618ba88bdc8749adc118",
+    "repoId": 1490048320,
+    "firstSeen": "2026-12-09T16:45:35.345Z"
+  },
   "javiervinus.vinus-arcade@0.2.0": {
     "commit": "898c7b3bf32103a92dae28f1f9cd83adc5152431",
     "contentHash": "b463cfae0ce5b0335414bb30643db3d08859a7daba9643a222836530ae6faa68",
@@ -8548,6 +8554,12 @@
     "contentHash": "f155f60ac4f75c651c79147a6d60af8aef414e8d559ba397cb3726ed7494369f",
     "repoId": 1487462867,
     "firstSeen": "2026-12-09T07:45:11.334Z"
+  },
+  "maartennieuwelink.bitlings@0.1.5": {
+    "commit": "e2232846193af431073ea83f6c93477ac3e353a1",
+    "contentHash": "ac7610d679d62ee02370410216adeda2157ec0bb3c7f60f76955a193bf624a48",
+    "repoId": 1487462867,
+    "firstSeen": "2026-12-09T16:45:35.345Z"
   },
   "maartennieuwelink.botplaza@0.1.0": {
     "commit": "073ab4dca836b7459413ebef6094602a85629ff9",
@@ -14020,6 +14032,12 @@
     "contentHash": "3352ef485133220edeaa0f739cfdc3b70dd55d3a465d6faf5a8bc645ffc8c9d1",
     "repoId": 1467818076,
     "firstSeen": "2026-12-05T21:42:16.049Z"
+  },
+  "tauri-epo.pstack-orca@0.3.1": {
+    "commit": "db1b064eb9712b30543fcbaf69d47c7642434ea4",
+    "contentHash": "e357694c45776effa1b94d3e5a99978a9472c159c98157b82f881c21e12056a0",
+    "repoId": 1467818076,
+    "firstSeen": "2026-12-09T16:45:35.345Z"
   },
   "tazaq.jb-containers@0.7.6": {
     "commit": "381bd2b5253c26a59131c13a87691acc16c74f62",
