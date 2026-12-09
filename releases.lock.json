@@ -1421,11 +1421,23 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-09T12:49:00.927Z"
   },
+  "aprilvkuo.kaggle-results-board@0.7.2": {
+    "commit": "00b4d840eccd8e6cf2e7a2422034e6fab523c8ea",
+    "contentHash": "6a9767462a5349fff4b834cf5e2dd2251b8bd3e8723fbe4ca5fe3f293ca30c11",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-09T13:10:42.716Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
     "repoId": 1489849911,
     "firstSeen": "2026-12-09T12:49:00.927Z"
+  },
+  "aprilvkuo.rsi-experiments-board@0.2.0": {
+    "commit": "5ee0c377edc2037f1ba056f0af45eff2fe6d33f2",
+    "contentHash": "8e4e2d94e932d2c563a1a517f20bcfc96471b849723d40473a10b8927c51dd5c",
+    "repoId": 1489849911,
+    "firstSeen": "2026-12-09T13:10:42.716Z"
   },
   "arieladasme.git-sync@0.1.1": {
     "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
@@ -3796,6 +3808,12 @@
     "contentHash": "44b67adedad8c8cf7ad89324dbe8bd5a1b8dc9aac2982b14e2c7484dc51a20d3",
     "repoId": 1453378312,
     "firstSeen": "2026-11-21T09:42:18.865Z"
+  },
+  "diwakersurya.board-status@0.1.0": {
+    "commit": "46dedaf074d4424721838459efc320114f168f8d",
+    "contentHash": "ff849ee52569abfa546b852e7bee79280043289099ab6f52dac96bdde369d197",
+    "repoId": 1489900878,
+    "firstSeen": "2026-12-09T13:10:42.716Z"
   },
   "diwakersurya.cards-board@0.2.1": {
     "commit": "3b9d3be00b65b25fd1f3512f1a635718a790234d",
