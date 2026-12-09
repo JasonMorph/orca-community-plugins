@@ -731,6 +731,12 @@
     "repository": "brodesigns/orca-woodpecker-status",
     "firstSeen": "2026-11-08T17:11:16.481Z"
   },
+  "buildcontext.run-clipboard": {
+    "repoId": 1489309943,
+    "ownerId": 50466992,
+    "repository": "BuildContext/orca-run-clipboard",
+    "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
   "bwrong.codepulse": {
     "repoId": 1313422592,
     "ownerId": 20485299,
@@ -2545,6 +2551,12 @@
     "ownerId": 9165729,
     "repository": "jinjin9876/orca-agent-load",
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "jjgouveia.agent-context-bridge": {
+    "repoId": 1488586433,
+    "ownerId": 98658308,
+    "repository": "jjgouveia/agent-context-bridge",
+    "firstSeen": "2026-12-09T03:11:27.565Z"
   },
   "jkaae93.session-issue-dashboard": {
     "repoId": 1484363860,

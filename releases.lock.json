@@ -1499,6 +1499,12 @@
     "repoId": 1486840766,
     "firstSeen": "2026-12-07T10:18:02.481Z"
   },
+  "atimhome.work-checklist@0.2.1": {
+    "commit": "e311a6e800702cd1f1a7bac711059d7064bb2855",
+    "contentHash": "555717d0bf486080b23c23971f9ecf25b613c4e282c42fa1f3b703c0465717fb",
+    "repoId": 1486840766,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
   "atme0627.md-spotlight@0.2.0": {
     "commit": "4f250f4eabbfd07fc6fc6e81b12c3cbd4f88ec52",
     "contentHash": "c2aa23deb2e046595183851e0a68c9cb3998ed4867961177cc583809939d788a",
@@ -2008,6 +2014,12 @@
     "contentHash": "823c7e7be9f03b677aa3603e4ee6fea3de11cc14ada266204a7db9297b306bcd",
     "repoId": 1450467772,
     "firstSeen": "2026-11-18T15:14:57.661Z"
+  },
+  "buildcontext.run-clipboard@0.2.1": {
+    "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
+    "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
+    "repoId": 1489309943,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
   },
   "bwrong.codepulse@1.1.6": {
     "commit": "e9950cb0e822bf0b00c3cc61e532bf54a6296450",
@@ -3095,6 +3107,12 @@
     "repoId": 1481537197,
     "firstSeen": "2026-12-09T02:21:44.862Z"
   },
+  "csic21.finpulse@0.6.1": {
+    "commit": "5f35e49498f46aee27a615d52ca7b08a81e14b43",
+    "contentHash": "101edfbacb2be848e2aa86ef22a7d7c2af29070aa05e58b0fed1c50867ddf839",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
     "contentHash": "4c18e78204d8603e79704c9c03cb6deb11c753397159184f51232ab39b370873",
@@ -3196,6 +3214,12 @@
     "contentHash": "209378b867e3cdd06c60d6d16256506599449e9cdfebd743b274fdcae70c6ba9",
     "repoId": 1464938043,
     "firstSeen": "2026-12-01T18:52:44.883Z"
+  },
+  "davidseptimus.armada-theme@1.4.0": {
+    "commit": "f22b297d564fd81a2408dc29e5d41de7f4a40b21",
+    "contentHash": "05a422431cc1e311dc193682c198cfea493e414ed2ff542e3da8cb180a903de2",
+    "repoId": 1464938043,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
   },
   "davidseptimus.cookbook@1.1.1": {
     "commit": "0d15b2a187bec675e5d0894793e35e71b2ff3e50",
@@ -6821,6 +6845,12 @@
     "repoId": 1486731274,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "jjgouveia.agent-context-bridge@0.3.2": {
+    "commit": "95f5335f816b410bdb0e8c92301645f0663a925e",
+    "contentHash": "75b28343dfdc8f48918a2c05e7cf3f6a69499a2edcde5e49b479437c7cfb1f03",
+    "repoId": 1488586433,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
   "jkaae93.session-issue-dashboard@0.3.0": {
     "commit": "99ee4de6dfff28c43ebf9f503a1d2b4fa0254114",
     "contentHash": "ff04b55c357570f2a00fb4af7ac402ddc0663d3fb243b62223ff9dcb065d41d6",
@@ -7601,6 +7631,12 @@
     "repoId": 1488463235,
     "firstSeen": "2026-12-08T13:12:12.324Z"
   },
+  "liberalchang.work-modes@0.1.1": {
+    "commit": "1e8d37a0fb263120b7c6879dfb68bbb62fa14e46",
+    "contentHash": "1671f657a9322f9008517822f2a22c1caff30a5b3f47e8f67decf7f50988e8e9",
+    "repoId": 1488463235,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
   "lielinah.pixel-office@0.1.1": {
     "commit": "fcb5328fe00681f3adb219423966e822e7fb966e",
     "contentHash": "da1c06d81b89571d51383ebf57dc8ea0812affb3b3e330d2bfb45fbecabaef14",
@@ -7900,6 +7936,12 @@
     "contentHash": "e7d06ab5cf9aa2f818c41968bad7492eff1c517037e4e7f6dd53741d66e241ff",
     "repoId": 1488279032,
     "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
+  "lornezhang66.read-aloud@0.1.1": {
+    "commit": "8f4dae2ab70c9d4d4f4ea69cb4ba486f0b5066a7",
+    "contentHash": "d62c412e1b0413ed0d475dccf45a69317bf079abd2359444c3722f79739eecfb",
+    "repoId": 1488279032,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
   },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
@@ -9526,6 +9568,12 @@
     "contentHash": "6f06333b5e2596977d5f8bf62d8c7e77f81c61bc34ca6ef41d1fb3aa05ae41db",
     "repoId": 1488454725,
     "firstSeen": "2026-12-09T01:42:47.098Z"
+  },
+  "moyf.session-deck@0.1.5": {
+    "commit": "7c1fe9f0d9dc76f65c47b2ea015b36eb3af1d9e6",
+    "contentHash": "825607fc7f47edd19696eb1e64026bf3b095cd1b217ed9794f7cc72a8e7df2ce",
+    "repoId": 1488454725,
+    "firstSeen": "2026-12-09T03:11:27.565Z"
   },
   "mqnoy.antigravity-flow@1.0.1": {
     "commit": "d0659dc6f0f12e1a0eda57c123fd4b0b154c7fe0",
