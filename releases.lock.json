@@ -1019,6 +1019,12 @@
     "repoId": 1489655985,
     "firstSeen": "2026-12-09T10:10:08.555Z"
   },
+  "anhvangiang.neovim@0.4.0": {
+    "commit": "b68b7c8a6cd0efc1d916b3bb47c1c99d542fe865",
+    "contentHash": "ed4244e1798fb5010ccdc90471d5e46e56442d4e2a29c5f035139adc24d2fcfa",
+    "repoId": 1489655985,
+    "firstSeen": "2026-12-09T11:18:59.544Z"
+  },
   "aniket-508.monid@0.1.1": {
     "commit": "0256150329b363d4a3f7cbebc190b7da50f64626",
     "contentHash": "6018fab264b4ddc8ce64fe06be173a8716f364c8571aaad69363a1319e41f622",
@@ -15334,6 +15340,12 @@
     "contentHash": "7793ab71317f9d04e62304f69c261e06f787bef9298c4650f8db814f70901efd",
     "repoId": 1466197482,
     "firstSeen": "2026-11-26T13:17:32.817Z"
+  },
+  "woyun520.artifact-stage@0.3.0": {
+    "commit": "ae76b537bb0f13d942e037eaaf426217afc1c8e3",
+    "contentHash": "aec2dbe9b4f3353d6eb069b12535c61d9ee31ee50d459c8a7e7334b47224f42d",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-09T11:18:59.544Z"
   },
   "woyun520.disk-cleaner@0.2.0": {
     "commit": "c07f682007ea41e307076b0726928a3955ce69c5",
