@@ -1871,6 +1871,12 @@
     "repoId": 1488385746,
     "firstSeen": "2026-12-08T22:42:18.161Z"
   },
+  "bogusweb.project-brain@0.1.6": {
+    "commit": "6c022526947082067171b400f69575439ede612e",
+    "contentHash": "e694f5ea1d3ce9a9cd04a8c45c74d9b1e49ee3f3fa83c5444f8fddbf17f9da72",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-09T00:08:51.241Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -2506,6 +2512,12 @@
     "contentHash": "c979a565f3efdd7e715f50457501c6bea65c5880a0b8baab84b5b09b966830aa",
     "repoId": 1489072583,
     "firstSeen": "2026-12-08T23:42:46.519Z"
+  },
+  "chrisg32.plaintasks@1.1.0": {
+    "commit": "a0027abcaff10dd2cbb7ccf20565932d06838604",
+    "contentHash": "1c9460a180a5cf87e201b22fa433bb8c14f1859d53d1f0d34452457da248348d",
+    "repoId": 1489072583,
+    "firstSeen": "2026-12-09T00:08:51.241Z"
   },
   "chrisluo5311.claude-trajectory@1.0.0": {
     "commit": "c59eb0b69833e07ec0293db81afd5da5019b3507",
@@ -5320,6 +5332,12 @@
     "contentHash": "5ccfba6dfc80af29b76252ed277338d65c4e8c5588fc485a81504234fdaa8607",
     "repoId": 1460739421,
     "firstSeen": "2026-12-08T23:42:46.519Z"
+  },
+  "gook-lab.agent-scheduler@0.16.0": {
+    "commit": "a844b4d7e795acb92804d120785cf10624e91595",
+    "contentHash": "3504030e8d8a615557653dd922a57db0e8c90908e1fc0d0cd6854aa7b16977c0",
+    "repoId": 1460739421,
+    "firstSeen": "2026-12-09T00:08:51.241Z"
   },
   "gook-lab.agent-scheduler@0.9.11": {
     "commit": "a197a8d0315bbd65b674b6454759994f93e76bb8",
@@ -8165,6 +8183,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-08T15:43:16.859Z"
   },
+  "matrix7095.owlgate@1.9.2": {
+    "commit": "eb1563fdffc92054350316d32c02e4bc7d3b3042",
+    "contentHash": "e40749c7dba50ae0d5d7b82318d9a569824eb54d8e30ee753a2517bd21331fa2",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-09T00:08:51.241Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -8980,6 +9004,12 @@
     "contentHash": "41e6d74ed192cfeedc5f73f89a2a6dd9f955005f9ee56edcfb4300f938c5944f",
     "repoId": 1477222857,
     "firstSeen": "2026-12-08T11:43:42.185Z"
+  },
+  "minjae9010.weekly-project-budget@0.9.3": {
+    "commit": "44a4a4c81e620ef19e75e6a055a44ff2625f8eef",
+    "contentHash": "3d630543a40428a7b520fe160310923d7747dbf4ef2c37399c37263659bf1be5",
+    "repoId": 1477222857,
+    "firstSeen": "2026-12-09T00:08:51.241Z"
   },
   "minyun-code.wei-orca-title@0.1.0": {
     "commit": "47239fbe36d0bdf2ed1a128303017a96b809ec2a",
