@@ -2513,6 +2513,12 @@
     "repoId": 1454682463,
     "firstSeen": "2026-11-12T01:42:39.301Z"
   },
+  "cfqlilei.git-graph-panel@0.7.0": {
+    "commit": "f8b1fffc21af5ff11b170660a3e6687e765a2407",
+    "contentHash": "0e4a36bc09e1485d138e4b9dc149e6a3d099ba9e6907c0a154d7b1a64459d2c2",
+    "repoId": 1475822987,
+    "firstSeen": "2026-12-09T15:44:37.366Z"
+  },
   "ch0rch.seodraft@0.1.1": {
     "commit": "620c36f3fb9c25623e75afad5afea040442c0a0c",
     "contentHash": "1e84f90b24d76be7f0f970cc6ecc81106a539b8e367ef9c50b1de76a380ff570",
@@ -6400,6 +6406,12 @@
     "contentHash": "f47caf99fbb2b61cda50758cb9cca9fef2f969dfad4c9223b4088c6106b370be",
     "repoId": 1488670890,
     "firstSeen": "2026-12-09T05:20:48.289Z"
+  },
+  "hygeia1992.prompt-clipboard@0.5.0": {
+    "commit": "9e4ea1b6f8f3f01c34195ad8a2e6e3eb365aec0f",
+    "contentHash": "c3e15c69b67e669b1ed12c1def17e6dbb0bf2204cfc889b9e832b6efa4d4aef5",
+    "repoId": 1488670890,
+    "firstSeen": "2026-12-09T15:44:37.366Z"
   },
   "hygorfragas.sftp-bridge@0.3.2": {
     "commit": "915cc15219c6b01d819abffeb5cb37333319ca0e",

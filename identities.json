@@ -851,6 +851,12 @@
     "repository": "cfmleditor/orca-cfml",
     "firstSeen": "2026-11-12T01:42:39.301Z"
   },
+  "cfqlilei.git-graph-panel": {
+    "repoId": 1475822987,
+    "ownerId": 4500437,
+    "repository": "cfqlilei/orca-git-graph-plugin",
+    "firstSeen": "2026-12-09T15:44:37.366Z"
+  },
   "ch0rch.seodraft": {
     "repoId": 1467053483,
     "ownerId": 81523172,
