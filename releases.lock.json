@@ -11687,6 +11687,12 @@
     "repoId": 1445112428,
     "firstSeen": "2026-11-04T04:16:52.211Z"
   },
+  "prakashmaheshwaran.dispatcher@0.8.0": {
+    "commit": "369ae4ccda2b63a5a25458e12b77f96a76bfc7ad",
+    "contentHash": "4a13d472be91e3695050baafb514c610cdb146748c6495305cb35f50ee0b903f",
+    "repoId": 1489450687,
+    "firstSeen": "2026-12-09T20:09:54.328Z"
+  },
   "prakashmaheshwaran.scheduled-scripts@0.7.3": {
     "commit": "faa9b7bf6c053503bd0e9b3f16a4d58338b3ee77",
     "contentHash": "c9834d8e452d6db4e57cabd67b9ef0b5155467f0e5cfdcf41be1bc852c5cf5cd",
