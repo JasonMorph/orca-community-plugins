@@ -1901,6 +1901,12 @@
     "repoId": 1441966972,
     "firstSeen": "2026-11-12T09:11:14.306Z"
   },
+  "bautistapessagno.now-playing@1.2.0": {
+    "commit": "adfe77523d937e2ab5e7ed2849d20e308cbbe54e",
+    "contentHash": "aa87a77b4769115cde7373309a2cc643df48d524c6411a716c5f9b05c9c53cd9",
+    "repoId": 1441966972,
+    "firstSeen": "2026-12-09T19:15:40.002Z"
+  },
   "bawakul.go-quota@0.1.0": {
     "commit": "790b41b4a9dcff29bf92c00783d3671aed5e4f28",
     "contentHash": "76157b3a14709ba7ba0de4b93a257ece55d08257a57f70229fa1a49a81717a35",
@@ -6694,6 +6700,12 @@
     "contentHash": "6bc35df9ff3bf7718c305e24b26baaeee17d5172ddcc0111bd78f3acd2172ac2",
     "repoId": 1487391334,
     "firstSeen": "2026-12-08T13:42:46.369Z"
+  },
+  "igorgsduarte.image-canvas@0.3.0": {
+    "commit": "5e75d5460d9fef59f0c11651bb084b8516476acc",
+    "contentHash": "a1efa442e715a76bea6d5e4e548d23864ccca374f5e5026d3e5274702baedb19",
+    "repoId": 1490300956,
+    "firstSeen": "2026-12-09T19:15:40.002Z"
   },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
