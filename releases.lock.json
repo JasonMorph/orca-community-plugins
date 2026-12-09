@@ -1625,6 +1625,12 @@
     "repoId": 1488689611,
     "firstSeen": "2026-12-08T17:43:15.539Z"
   },
+  "atoy0m0.worker-explorer@0.1.0": {
+    "commit": "5ed65c1aa957fd00432ecb951917f4ae545f690e",
+    "contentHash": "98fe99479d214ad5d7ee069ede409027c2401350132808a0a202c3c074f1d217",
+    "repoId": 1489997111,
+    "firstSeen": "2026-12-09T14:45:11.414Z"
+  },
   "augustovicente.pipeline@0.1.0": {
     "commit": "9383c5af62b059e42a3d76730fdbc67a571a8b17",
     "contentHash": "c5317a7fa0ab1584032972ee372f5a1e51c1875931f2622534ea83f62eed36a0",
@@ -3616,6 +3622,12 @@
     "contentHash": "a38ac7f0d245dec7450ea56708e874116c62671f6c64ab4722f7a03443e7b30c",
     "repoId": 1446064030,
     "firstSeen": "2026-12-04T09:19:11.142Z"
+  },
+  "dennib.finline@0.7.0": {
+    "commit": "d122b97a0961b02b540192055a4d7373aa58e549",
+    "contentHash": "995c79b0f5082940319fbe9226cbe1fe60a9f97cbbada247b62052df1cdd33ce",
+    "repoId": 1446064030,
+    "firstSeen": "2026-12-09T14:45:11.414Z"
   },
   "desk36hq.quotamax@0.1.0": {
     "commit": "e31ce8952092bc8ea356cda1973366c87032000c",
@@ -7486,6 +7498,12 @@
     "contentHash": "7646b25af9ffe6ce8c2cd57f01f42386ac7c38f92bf42fdad4a9ca3a35629eb3",
     "repoId": 1489631740,
     "firstSeen": "2026-12-09T12:10:52.833Z"
+  },
+  "kimnt93.ccusage-watch@1.2.0": {
+    "commit": "59a0af03d07e0d493e0ab18654bbfb62f61ad9ae",
+    "contentHash": "06b9e2143baeb2e9e38eefac9a7cdb216ad9fd9ed9934cdf8fe24ea3545ae62a",
+    "repoId": 1489631740,
+    "firstSeen": "2026-12-09T14:45:11.414Z"
   },
   "kimnt93.pod-watch@1.0.0": {
     "commit": "fd0cee297c5dbbd3fea177d4d0d38ce7c103f450",
@@ -15418,6 +15436,12 @@
     "contentHash": "38d68806548b7c939babb54998efe64415029c908bed04992422a4dc7a0bf3f3",
     "repoId": 1472358248,
     "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
+  "wizhelp.proxmox-visualizer@0.8.0": {
+    "commit": "0ad1f501c745d7133482356d48dcbcda05fb3167",
+    "contentHash": "a6b1ca2a8c6a54554ba95beae4e76a242e9eb398cf824466b236b53dca48117b",
+    "repoId": 1472358248,
+    "firstSeen": "2026-12-09T14:45:11.414Z"
   },
   "woodfishhhh.better-project-tree@0.1.0": {
     "commit": "c49207bb17f0c9fc3f4b8aa825dcc9947f3ccaf2",
