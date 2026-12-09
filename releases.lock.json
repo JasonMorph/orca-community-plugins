@@ -11885,6 +11885,12 @@
     "repoId": 1484705677,
     "firstSeen": "2026-12-09T06:55:16.237Z"
   },
+  "rafadamasceno.planner@0.1.1": {
+    "commit": "91953c104a427eaa6c170d12e145dc94077d07a7",
+    "contentHash": "a19cbbead3bea95820241e9fef8564e61016cd636b5b43ddce137f9b4e1bf112",
+    "repoId": 1484705677,
+    "firstSeen": "2026-12-09T16:09:53.692Z"
+  },
   "realcat1st.rojo-studio@0.1.0": {
     "commit": "1603fdbdd8379825e0775cf71e46febe167d0ca9",
     "contentHash": "a2ee5e0e35beda0b290803ff09ed8cc5325527f1f658caf949ae6c57b9e8e5b1",
@@ -16204,6 +16210,12 @@
     "contentHash": "9e6911c22ebdf6a294add8bad19f4b73cdd1d889948067e5e23e16c705fa3983",
     "repoId": 1452608039,
     "firstSeen": "2026-12-08T15:10:36.505Z"
+  },
+  "ziptie-soft.local-decider@1.2.2": {
+    "commit": "0f5a5eeed9ac2783d47a1143f6458752c0f46a39",
+    "contentHash": "f6ead2b0c26e3891c2b24b6fdbbbf51295bdd4b0b18fa93b628e069f994f6c55",
+    "repoId": 1452608039,
+    "firstSeen": "2026-12-09T16:09:53.692Z"
   },
   "zjarlin.agent-wrap-up@0.1.0": {
     "commit": "2e0dd79e58dc83909e6031d5d77c2c9e28e6e364",
