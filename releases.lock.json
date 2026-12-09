@@ -5735,6 +5735,12 @@
     "repoId": 1460739421,
     "firstSeen": "2026-12-09T00:08:51.241Z"
   },
+  "gook-lab.agent-scheduler@0.17.0": {
+    "commit": "ecfd96d88b3815b4a831cb1c3f7e7f0c90bac68a",
+    "contentHash": "f0e2a2738f61c16bc6c497a1896621709cc0779459aaefd9e19f527f37badfe7",
+    "repoId": 1460739421,
+    "firstSeen": "2026-12-09T23:17:59.785Z"
+  },
   "gook-lab.agent-scheduler@0.9.11": {
     "commit": "a197a8d0315bbd65b674b6454759994f93e76bb8",
     "contentHash": "fbdbde5831fcce7fa72091975580cf3a251471d942d86ad8a4df8d1ec9937f21",
@@ -7048,6 +7054,12 @@
     "contentHash": "f8f1e0b14e7677ba0a453c241a77da4bfff7c97ce8103ab9ca3532e908859b5d",
     "repoId": 1490048320,
     "firstSeen": "2026-12-09T18:21:33.936Z"
+  },
+  "javiersanzg.worktree-review@0.6.1": {
+    "commit": "84a704688fc1302cca8df06d7b2987c9b9443279",
+    "contentHash": "2a68e49de7e2bc0c75e54b953b5e8140da5d3630c041438af08c7e7213ac5eff",
+    "repoId": 1490048320,
+    "firstSeen": "2026-12-09T23:17:59.785Z"
   },
   "javiervinus.vinus-arcade@0.2.0": {
     "commit": "898c7b3bf32103a92dae28f1f9cd83adc5152431",
@@ -9268,6 +9280,12 @@
     "contentHash": "90d23ad4a47fd251e4c64d55ddffe7b6159cbaa95d07dec2ea24fc5ae9464c8e",
     "repoId": 1483065336,
     "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
+  "meteorpark.looknmedam@0.11.1": {
+    "commit": "e46df660d9f5db0657cb578d387785c0feaa5ce9",
+    "contentHash": "348d90c64a488b31ff283857ae6ded7a42b9bc0ed52873dc973eb805152405a8",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-09T23:17:59.785Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
