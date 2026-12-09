@@ -3359,6 +3359,12 @@
     "repoId": 1489905854,
     "firstSeen": "2026-12-09T15:20:03.049Z"
   },
+  "cynosure159.tab-auto-rename@0.2.0": {
+    "commit": "0db2bf1a79e8c848f75050c0e2acac9034ca1065",
+    "contentHash": "3a8003c2dad5a1d34a2fdeefc44d2b8399f94a79cbc16cb3eee19b3a2e13f64f",
+    "repoId": 1489905854,
+    "firstSeen": "2026-12-09T17:09:39.135Z"
+  },
   "danielcech.jira-branch-link@1.2.0": {
     "commit": "019e421b92e55e097b8c6a6858f396fd08e31fc0",
     "contentHash": "47692561719d361223df1fca8af2da8bb8e3c4e7a4c4e7a2c97e91e9b3a5e56b",
@@ -6856,6 +6862,12 @@
     "contentHash": "92cc501588022ae14ab1638dcebb7e72638ba384ce94e941af3e2bfb73b69bb3",
     "repoId": 1473705077,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "jaeyeopme.context-weather@0.7.0": {
+    "commit": "c749a929d210a08fe00edc020c29b088e9293f3b",
+    "contentHash": "de9ed527a714bd23cf19c5f32b937249e6779aee8100797911abba0c357cd62c",
+    "repoId": 1490075727,
+    "firstSeen": "2026-12-09T17:09:39.135Z"
   },
   "jajaspider.usage-statusbar@0.3.0": {
     "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
@@ -15281,6 +15293,12 @@
     "repoId": 1480328558,
     "firstSeen": "2026-12-09T07:45:11.334Z"
   },
+  "williamscohen.feishu-bridge@0.4.0": {
+    "commit": "40ae59695d3d47695f169c776443615647911927",
+    "contentHash": "35b094b4ebe1a7974ba9cf768b5ee94016deb7007d0769503fc36417b8b5b452",
+    "repoId": 1480328558,
+    "firstSeen": "2026-12-09T17:09:39.135Z"
+  },
   "williamwxz.bot-for-orca@0.1.4": {
     "commit": "3a9eda639bad9273e12d47d325b41d819c32fb35",
     "contentHash": "6e0299ba3b501f57aa360a67dfbe0a70396aece58c4be3525c75d14ce61f493f",
@@ -15646,6 +15664,12 @@
     "contentHash": "388ccd7d95024ec7436bc64482201985567b4ad3de55644139b3beaa180f4266",
     "repoId": 1475565954,
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "wuuu-uu.file-explorer@1.0.0": {
+    "commit": "884ccd9ca1221b4cc9cdbe48bf15e62db6f52d07",
+    "contentHash": "77385ad6ee36bacb1318720ffb09f9735ae9531ceff60b6459718e1dd45f8ab8",
+    "repoId": 1490111311,
+    "firstSeen": "2026-12-09T17:09:39.135Z"
   },
   "wy3388.ollama-usage@0.1.0": {
     "commit": "df16e63774cb8e09fa67a0b8277d0532248da843",

@@ -2456,6 +2456,12 @@
     "repository": "jacob-huang/orca-voice-alerts",
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "jaeyeopme.context-weather": {
+    "repoId": 1490075727,
+    "ownerId": 67671991,
+    "repository": "jaeyeopme/orca-context-weather",
+    "firstSeen": "2026-12-09T17:09:39.135Z"
+  },
   "jajaspider.usage-statusbar": {
     "repoId": 1479428950,
     "ownerId": 16714415,
@@ -5323,6 +5329,12 @@
     "ownerId": 78588705,
     "repository": "wurenrumian/lightowl",
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "wuuu-uu.file-explorer": {
+    "repoId": 1490111311,
+    "ownerId": 131836892,
+    "repository": "Wuuu-uu/orca-file-explorer",
+    "firstSeen": "2026-12-09T17:09:39.135Z"
   },
   "wy3388.ollama-usage": {
     "repoId": 1489681320,
