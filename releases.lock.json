@@ -1415,6 +1415,18 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-09T11:42:52.559Z"
   },
+  "aprilvkuo.kaggle-results-board@0.7.0": {
+    "commit": "43e85f707fd08cda090635388a28d58b974eedd7",
+    "contentHash": "5364b90517a545c23e2a48c39088d53f061b770a299b3e841a0d54e898affcbb",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-09T12:49:00.927Z"
+  },
+  "aprilvkuo.rsi-experiments-board@0.1.1": {
+    "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
+    "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
+    "repoId": 1489849911,
+    "firstSeen": "2026-12-09T12:49:00.927Z"
+  },
   "arieladasme.git-sync@0.1.1": {
     "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
     "contentHash": "815bab589d1ea7add585770fb27a74e7a53df2a47f397e4abe450424acaa91a8",
@@ -9917,6 +9929,12 @@
     "repoId": 1488454725,
     "firstSeen": "2026-12-09T09:21:16.993Z"
   },
+  "moyf.session-deck@0.1.8": {
+    "commit": "358b44ac4bd6de7480de59133ef15a9c7ea7f446",
+    "contentHash": "425dc1211cb604ac9e9b4b34d59f631a4a776c84bcc1ddc2a1f9c52bc478324a",
+    "repoId": 1488454725,
+    "firstSeen": "2026-12-09T12:49:00.927Z"
+  },
   "mqnoy.antigravity-flow@1.0.1": {
     "commit": "d0659dc6f0f12e1a0eda57c123fd4b0b154c7fe0",
     "contentHash": "c04f1c165a1d8afd141d17ff90bb4819632bb5b8bad56aaa29edf30ab9e6af23",
@@ -15664,6 +15682,12 @@
     "contentHash": "ce29deb283cf2c0a0ddc61b11336af26fdd03bf9e1713d5035671ba90694f0e6",
     "repoId": 1488134976,
     "firstSeen": "2026-12-09T10:10:08.555Z"
+  },
+  "yakwu.feishu-bots@0.4.0": {
+    "commit": "99e68a109d53b87cc2a6dce88f5de1cc921f4ffe",
+    "contentHash": "3b327cc55f8658955ddc51e65459fda52a2f476fcecaf9cb1e3162ed350b4384",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-09T12:49:00.927Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
