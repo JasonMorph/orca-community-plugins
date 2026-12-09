@@ -10919,6 +10919,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-08T19:43:01.583Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.301": {
+    "commit": "86a55a9e822d8c0def85c6d76eed8c7279a57f2f",
+    "contentHash": "835e41621887ec3c26e986d7d341896860c2d671d241b6d332d347ae3bf6cc94",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-09T19:43:30.360Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
@@ -11308,6 +11314,12 @@
     "contentHash": "8893c04922faebe41a47281e2b2e5d655fb9b87d68210bb20a9e61756bef7deb",
     "repoId": 1442213979,
     "firstSeen": "2026-11-14T22:11:58.202Z"
+  },
+  "petercr.entire@0.2.0": {
+    "commit": "7492650c2ef992499abc5f9160ece6aaac771db7",
+    "contentHash": "883283914c88165e4efdadb3e462886dd041f1e89b3993651c3e1bd4e20b4d46",
+    "repoId": 1442213979,
+    "firstSeen": "2026-12-09T19:43:30.360Z"
   },
   "peterhiroshi-hub.cyber-hq-radar@0.1.3": {
     "commit": "a87fc88e9dff23db9401ae618321adfb8cfd13f4",
