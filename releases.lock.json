@@ -1127,6 +1127,12 @@
     "repoId": 1482440721,
     "firstSeen": "2026-12-08T16:18:58.904Z"
   },
+  "aorz.bot-market@1.0.6": {
+    "commit": "317d25ec7ac9718d1a194f0c3b32df7c54883002",
+    "contentHash": "8d4ea9371914f73911066c8f4be7e316bf8b53cc55828cee98151c4355124668",
+    "repoId": 1482440721,
+    "firstSeen": "2026-12-09T17:43:05.526Z"
+  },
   "aorz.prism-ricochet@1.0.0": {
     "commit": "63fb9539783ce1e7b1353ca80e600e7a675c768f",
     "contentHash": "93f8e60009bd03a498fae868881a4a919d8bbb7687cc688e16ca5c5637cbd29f",
@@ -15676,6 +15682,12 @@
     "contentHash": "77385ad6ee36bacb1318720ffb09f9735ae9531ceff60b6459718e1dd45f8ab8",
     "repoId": 1490111311,
     "firstSeen": "2026-12-09T17:09:39.135Z"
+  },
+  "wuuu-uu.file-explorer@1.0.1": {
+    "commit": "29b740bef64d487a45f60b5ab63950201fe54abb",
+    "contentHash": "bb04cf45939f2de07984c48f00e113100d182951071fba2a033d447eb7c66ba5",
+    "repoId": 1490111311,
+    "firstSeen": "2026-12-09T17:43:05.526Z"
   },
   "wy3388.ollama-usage@0.1.0": {
     "commit": "df16e63774cb8e09fa67a0b8277d0532248da843",
