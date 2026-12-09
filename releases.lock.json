@@ -1409,6 +1409,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-09T09:45:34.052Z"
   },
+  "aprilvkuo.kaggle-results-board@0.6.1": {
+    "commit": "f8e3ded29ce5ec4a38d2663ab4d551b5a441b44a",
+    "contentHash": "25140c6781b0d08198ca02676ad0eb8fa323427a45ec4a3727c46fc85408eef4",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-09T11:42:52.559Z"
+  },
   "arieladasme.git-sync@0.1.1": {
     "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
     "contentHash": "815bab589d1ea7add585770fb27a74e7a53df2a47f397e4abe450424acaa91a8",
@@ -8585,6 +8591,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-09T07:10:30.403Z"
   },
+  "matrix7095.owlgate@1.11.0": {
+    "commit": "fe23f8369f098266a45816c2865866e710165034",
+    "contentHash": "b6b4847c7d08fd666679c66f2ed996a5e1655e91eb90d29ab734827b4750ecad",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-09T11:42:52.559Z"
+  },
   "matrix7095.owlgate@1.7.1": {
     "commit": "73c055be611fcd8b8a304c1d85e2968f30b37225",
     "contentHash": "9668ab50d3002b15f09edc45869038a54cc1cf894d79392eb9d8381061997331",
@@ -11002,6 +11014,12 @@
     "contentHash": "c1f866cf937a0a5fede974373a3e00a702e2a29d1d43d60724629e8059029f8c",
     "repoId": 1446103121,
     "firstSeen": "2026-11-17T16:18:00.553Z"
+  },
+  "patrickschababerle.peer-bridge@0.1.0": {
+    "commit": "df2153e93ca7d667f7d1c5241995bdb00f00da28",
+    "contentHash": "47f1da34d715a0f1fb03b5fd85b75247163024869738c0d13c69ab70984abce3",
+    "repoId": 1489776146,
+    "firstSeen": "2026-12-09T11:42:52.559Z"
   },
   "patrickschababerle.workflow-progress@0.1.0": {
     "commit": "1e322339f0f7471b13cf407aabe5afcd0633e3cd",

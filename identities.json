@@ -3740,6 +3740,12 @@
     "repository": "palulabs/orca-tycoon",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "patrickschababerle.peer-bridge": {
+    "repoId": 1489776146,
+    "ownerId": 60884971,
+    "repository": "patrickschababerle/peer-bridge",
+    "firstSeen": "2026-12-09T11:42:52.559Z"
+  },
   "patrickschababerle.workflow-progress": {
     "repoId": 1481081156,
     "ownerId": 60884971,
