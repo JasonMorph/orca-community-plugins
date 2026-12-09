@@ -2039,6 +2039,12 @@
     "repoId": 1489309943,
     "firstSeen": "2026-12-09T03:47:39.200Z"
   },
+  "buildcontext.run-clipboard@0.3.0": {
+    "commit": "e806ee8237f61d7fbb1968c5b0afc6a56e6a2433",
+    "contentHash": "040170cdc7a59a114de11edea82a56ddb6355d750aac2b29d12ff49ce2809887",
+    "repoId": 1489309943,
+    "firstSeen": "2026-12-09T04:31:12.556Z"
+  },
   "bwrong.codepulse@1.1.6": {
     "commit": "e9950cb0e822bf0b00c3cc61e532bf54a6296450",
     "contentHash": "882700d2b8ca803d354d3ca1453ae55e0ca7eb914530d8267788c45a19cc73d1",
@@ -15196,6 +15202,12 @@
     "contentHash": "50a89e755bc8a9fe25a5dcbdc1b598257fe084bba73d270ec4948890ac506098",
     "repoId": 1488134976,
     "firstSeen": "2026-12-09T02:45:15.428Z"
+  },
+  "yakwu.feishu-bots@0.2.1": {
+    "commit": "4554603322b05820e566edf474bde7c067800604",
+    "contentHash": "3eebcc33c36de82b505674ba376f7cc02f1c08f7b637f3bc3df08eaa360cab6d",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-09T04:31:12.556Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
