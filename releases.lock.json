@@ -8087,6 +8087,12 @@
     "repoId": 1453417604,
     "firstSeen": "2026-12-03T18:50:21.180Z"
   },
+  "lilykos.openrouter-usage@1.6.0": {
+    "commit": "6b77e9f09c77f20d7df0d8036edad392122198dd",
+    "contentHash": "458a9a732a86e284d25aa328e2bf116017b4127c102de017a9963f737e1d9b66",
+    "repoId": 1453417604,
+    "firstSeen": "2026-12-09T13:44:35.703Z"
+  },
   "lilykos.the-lobby@1.0.0": {
     "commit": "2c9d5a4f42ae06849af245ebce3f12b00fe97492",
     "contentHash": "6a1a5ae735e429b11a9d35e64e34181715138d8807f820a2aa6a37f7df1b04a4",
