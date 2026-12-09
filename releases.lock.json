@@ -3719,6 +3719,12 @@
     "repoId": 1482186376,
     "firstSeen": "2026-12-08T14:12:05.404Z"
   },
+  "dong4j.magpie-router@0.1.3": {
+    "commit": "bc29369ec13451cd958db6d5b752cb285d23e211",
+    "contentHash": "d8d27de9cb117fc611ae1acbc678bf5712b7056b71232ae6a816cf41551adb06",
+    "repoId": 1482186376,
+    "firstSeen": "2026-12-09T01:42:47.098Z"
+  },
   "dong4j.makefile@0.1.0": {
     "commit": "51ebe46c878cdbdb96b0ad2c2bbd3a0efee3848e",
     "contentHash": "4bfd1be8c854f975bcdc82486cef2ef28f0115fb5ab136996e536f1a2ee1af1c",
@@ -9467,6 +9473,12 @@
     "repoId": 1445571671,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "moyf.session-deck@0.1.4": {
+    "commit": "18648ee4782b4edf2fdd9754aaab9b04dc73a2f1",
+    "contentHash": "6f06333b5e2596977d5f8bf62d8c7e77f81c61bc34ca6ef41d1fb3aa05ae41db",
+    "repoId": 1488454725,
+    "firstSeen": "2026-12-09T01:42:47.098Z"
+  },
   "mqnoy.antigravity-flow@1.0.1": {
     "commit": "d0659dc6f0f12e1a0eda57c123fd4b0b154c7fe0",
     "contentHash": "c04f1c165a1d8afd141d17ff90bb4819632bb5b8bad56aaa29edf30ab9e6af23",
@@ -13324,6 +13336,12 @@
     "contentHash": "d2ee6660be4ca8ea2d2a542d3894df5aec21d57ba86a0bcfe481364b1a2006dd",
     "repoId": 1456312212,
     "firstSeen": "2026-12-09T01:09:40.351Z"
+  },
+  "th-yong.agent-run-inspector-team@0.7.4": {
+    "commit": "c650b8940189468eed803a49c89863ea9d8657d0",
+    "contentHash": "558b6b4aefbde8c45ab4d80d914020ec691171139bc09446333d9e94dfe787c6",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-09T01:42:47.098Z"
   },
   "thailoc-dev.dev-toolbox@0.1.0": {
     "commit": "a890386f8215ae75445651a7075bcf0dd946c7ad",
