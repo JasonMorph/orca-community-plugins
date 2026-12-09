@@ -1385,6 +1385,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-08T16:42:20.379Z"
   },
+  "aprilvkuo.kaggle-results-board@0.4.0": {
+    "commit": "2e04519bb276d4425304f6f943e2b34a5054640b",
+    "contentHash": "0b9c640e67188a6c18a6118db2d8091bd82087157589f7d298f070aa3b241f93",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-09T07:45:11.334Z"
+  },
   "arieladasme.git-sync@0.1.1": {
     "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
     "contentHash": "815bab589d1ea7add585770fb27a74e7a53df2a47f397e4abe450424acaa91a8",
@@ -1426,6 +1432,12 @@
     "contentHash": "96429beb85f88aef3294fa72765f356633fe0f137b62227d9641a13b9089b97c",
     "repoId": 1488258286,
     "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
+  "arifirdaus3.session-insights@0.4.0": {
+    "commit": "da75e5a4a23e0a32982359aeb7d7a64575732881",
+    "contentHash": "b55bd517b67f3e068b409f30e7edbf9bae19ce1fac5e0d468b89795add963279",
+    "repoId": 1488258286,
+    "firstSeen": "2026-12-09T07:45:11.334Z"
   },
   "arnaudrinquin.pomodoro@1.0.0": {
     "commit": "98171e08b698cbf0a957c48e33a4c61960a44e95",
@@ -2980,6 +2992,12 @@
     "contentHash": "1ec5228657b00ac2017b49d78517c94bf013b1f605c1e81adcf9fc1d2a990c1c",
     "repoId": 1487867670,
     "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
+  "conlabx1.snow-miku@0.4.7": {
+    "commit": "1ca674ddc831b26f0e3d8a0603ff8ccc7c56a053",
+    "contentHash": "870b1115c2f5ee387385ecd9df941236f8ddc02766e03add7b0fe1dbf3ed69f9",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-09T07:45:11.334Z"
   },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
@@ -8308,6 +8326,12 @@
     "contentHash": "c0f99ee85feb11a5a0d0db2eb53abcfd712d3e4c7bc29b0096c51bdd296e43b9",
     "repoId": 1487462867,
     "firstSeen": "2026-12-08T14:12:05.404Z"
+  },
+  "maartennieuwelink.bitlings@0.1.4": {
+    "commit": "d622b61446f4d5258a618ebbbc95edc85fe885e5",
+    "contentHash": "f155f60ac4f75c651c79147a6d60af8aef414e8d559ba397cb3726ed7494369f",
+    "repoId": 1487462867,
+    "firstSeen": "2026-12-09T07:45:11.334Z"
   },
   "maartennieuwelink.botplaza@0.1.0": {
     "commit": "073ab4dca836b7459413ebef6094602a85629ff9",
@@ -14890,6 +14914,12 @@
     "contentHash": "f07c825414b00ad88f9798360cdaf9844c308cfc09be6bb32e59b7832f9a8f1f",
     "repoId": 1480328558,
     "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
+  "williamscohen.feishu-bridge@0.3.2": {
+    "commit": "70f8fbbc9edd1e079bedb1a694b9fa33691fc79c",
+    "contentHash": "3efa4eeaf1fbee2be13054f47b9b9ffa0e671be0992ac4a31f1bd17a3b7b4e93",
+    "repoId": 1480328558,
+    "firstSeen": "2026-12-09T07:45:11.334Z"
   },
   "williamwxz.bot-for-orca@0.1.4": {
     "commit": "3a9eda639bad9273e12d47d325b41d819c32fb35",
