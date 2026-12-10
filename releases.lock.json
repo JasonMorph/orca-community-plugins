@@ -7037,6 +7037,12 @@
     "repoId": 1471545967,
     "firstSeen": "2026-12-04T10:17:10.931Z"
   },
+  "ivanmunozruiz.claude-autoswitch@0.5.0": {
+    "commit": "155db8f8e343cd76ec6848cd9bbf24c3c242f75f",
+    "contentHash": "c875191932ec00b24838a87208a552a26964f90cd60b44ccc7fc44023a96d100",
+    "repoId": 1471545967,
+    "firstSeen": "2026-12-10T09:45:49.173Z"
+  },
   "ivanscm.bmad-tickets-viewer@0.3.1": {
     "commit": "cef9e24ca5100a7aa0a92af0fcf728b5094becad",
     "contentHash": "2a1dfca5e0eafa40a317538f4f69752e85d046720d3710361c36bfacee068b5e",
@@ -10733,6 +10739,12 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-10T09:21:36.494Z"
   },
+  "n9896027.doctor@1.4.0": {
+    "commit": "31cc1ac2fc102acaa7881e1230e6314d688a5e81",
+    "contentHash": "7bf0bc96946c890f2f077aec07baa000cf4395a662c7de8e47c6707d287fecaa",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-10T09:45:49.173Z"
+  },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
     "contentHash": "cdf916472c38c992505ec74e9dd8e9d6f5684baea69e4d794b1064b2493228f8",
@@ -11668,6 +11680,12 @@
     "contentHash": "63e6c7f0cdaeb23bc9c71c7004a8fe2b3f9d087bba91ae454aeea5cd4761893e",
     "repoId": 1488264217,
     "firstSeen": "2026-12-10T09:10:50.310Z"
+  },
+  "pcccccc.angel-mobilebridge@1.1.5": {
+    "commit": "d3f1c5615cdb26e8233c3857a4d8fae86e15840f",
+    "contentHash": "bb5030d1f1b472ed425563eeb4e96c1ea228283b6b4cf1abb0c36f52961ab760",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-10T09:45:49.173Z"
   },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
