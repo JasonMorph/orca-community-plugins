@@ -2567,6 +2567,12 @@
     "repoId": 1490846381,
     "firstSeen": "2026-12-10T09:10:50.310Z"
   },
+  "ccyet.muse-browser@0.7.2": {
+    "commit": "a26cfc8a8c8b33b85db21e08c692b52fe2152b98",
+    "contentHash": "b2d09acd9ae69d7fce7dc925935cf5c70a17436b35005748a733b23e3d783b9b",
+    "repoId": 1490846381,
+    "firstSeen": "2026-12-10T11:13:20.554Z"
+  },
   "ccyet.token-monitor@0.2.0": {
     "commit": "fa8ba39cc3ab388bd9fbe7e633f7853ae0ed1f1b",
     "contentHash": "848c0e78099f0e42b6819c3e073e871aa99103da94c20ab57ad6dd232ba3993f",
@@ -7007,6 +7013,12 @@
     "repoId": 1485597548,
     "firstSeen": "2026-12-06T10:15:28.600Z"
   },
+  "itakosu55.auto-compact@0.1.0": {
+    "commit": "f614709aeb9ffb020663662b9b4dc6b41a4482ef",
+    "contentHash": "bc8dcc888a46b4b07fc28acb76f46fd0ec151ca0cf86d87151cf036a2afc2917",
+    "repoId": 1491102287,
+    "firstSeen": "2026-12-10T11:13:20.554Z"
+  },
   "ivanha-dev.openproject@0.1.0": {
     "commit": "7c917eb0e0d7e207b8801d8e67b85eb23b02b9cf",
     "contentHash": "3555fd7b961fb401e3c866564ba5c41cca574a59f8c6d51d2e664837ac81f9cd",
@@ -7552,6 +7564,12 @@
     "contentHash": "d4a9dfbfbdecf7a9faffb4cb68167c105c05638526f51b7c0b13a3dbf3c66cda",
     "repoId": 1490296072,
     "firstSeen": "2026-12-09T18:42:49.338Z"
+  },
+  "josehenriqueventura.svn-panel@0.2.0": {
+    "commit": "a6efd9c2033c4c4916c76cf2da9a5eefee8a6ec0",
+    "contentHash": "12f2c3cadea61691a4c1577099c877bfab1ff5c21c94fb0b6270af1d5ad60a16",
+    "repoId": 1490296072,
+    "firstSeen": "2026-12-10T11:13:20.554Z"
   },
   "jozoko.agy-swarm@0.1.0": {
     "commit": "80b4515066e2f9982474c1f1fdfc5c6db7919ca5",
@@ -12437,6 +12455,12 @@
     "repoId": 1484705677,
     "firstSeen": "2026-12-10T06:31:12.771Z"
   },
+  "rafadamasceno.planner@0.3.0": {
+    "commit": "f10c1bde6c7275293ed689235fb79b92655edd1f",
+    "contentHash": "296dad66d0f1822f045c590e935da17df2c6e66cddacdbd83c2e21372d77d2c7",
+    "repoId": 1484705677,
+    "firstSeen": "2026-12-10T11:13:20.554Z"
+  },
   "realcat1st.rojo-studio@0.1.0": {
     "commit": "1603fdbdd8379825e0775cf71e46febe167d0ca9",
     "contentHash": "a2ee5e0e35beda0b290803ff09ed8cc5325527f1f658caf949ae6c57b9e8e5b1",
@@ -16618,6 +16642,12 @@
     "contentHash": "6a3a259def4bbcd83dcb7529a98c850670990f55f1813d1cb69bc6cbe71cd6bb",
     "repoId": 1490958748,
     "firstSeen": "2026-12-10T07:45:38.055Z"
+  },
+  "yohangwak.quick-prompts@1.0.1": {
+    "commit": "90af5dca895e9974cf76a9f70390d50983dede2a",
+    "contentHash": "254a073a5f7e9b62a5f9816cd68ae6aa149a0c84c6b9e56ed1aa884845745749",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-10T11:13:20.554Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",

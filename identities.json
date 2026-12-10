@@ -2462,6 +2462,12 @@
     "repository": "IsQuyet/orca-quota-forecast",
     "firstSeen": "2026-12-06T10:15:28.600Z"
   },
+  "itakosu55.auto-compact": {
+    "repoId": 1491102287,
+    "ownerId": 109420050,
+    "repository": "itakosu55/orca-plugin-auto-compact",
+    "firstSeen": "2026-12-10T11:13:20.554Z"
+  },
   "ivanha-dev.openproject": {
     "repoId": 1446347493,
     "ownerId": 114482426,
