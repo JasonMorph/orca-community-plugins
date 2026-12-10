@@ -11027,6 +11027,12 @@
     "repoId": 1484127774,
     "firstSeen": "2026-12-09T06:55:16.237Z"
   },
+  "omarshahine.goals@1.2.15": {
+    "commit": "8c2d9cb3a2d47829d299aad43dbc4c5c54be6250",
+    "contentHash": "57b937bf82d8454603d0af6f65d82f1f72d659ef1148fd5accd8a2dee2a9435d",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-10T01:25:06.569Z"
+  },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
     "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
@@ -14254,6 +14260,12 @@
     "contentHash": "e856e8b1209884275197af5ccc40c6ab83999276cc19f71312aaebc98a7c1137",
     "repoId": 1456312212,
     "firstSeen": "2026-12-09T06:30:24.742Z"
+  },
+  "th-yong.agent-run-inspector-team@0.7.7": {
+    "commit": "de270bb6cbf80310bcf6c1fd48ac3528acf11e6a",
+    "contentHash": "09321da41fbb4281bad18f74bd7fa213f4b81a1e6305f90f037019fea116e252",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-10T01:25:06.569Z"
   },
   "thailoc-dev.dev-toolbox@0.1.0": {
     "commit": "a890386f8215ae75445651a7075bcf0dd946c7ad",
