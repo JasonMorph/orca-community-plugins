@@ -1943,6 +1943,12 @@
     "repoId": 1408195948,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "batprem.video-annotator@0.1.0": {
+    "commit": "21c1cee2f8f433b74c2223074db0cb35f718f9fd",
+    "contentHash": "04ab392d99a58326e2db13918f09aaaa28ca5b01ef1f1047b7cd054677b53728",
+    "repoId": 1491592400,
+    "firstSeen": "2026-12-10T17:19:58.181Z"
+  },
   "bautistapessagno.calendar@0.2.0": {
     "commit": "cdf2dbd047036e44f3319dea7f4dc42f1706a1a0",
     "contentHash": "6c716fd062d2db00b98e694e477c861eb34cc8338334e614d656c68cf5aae179",
@@ -3658,6 +3664,12 @@
     "contentHash": "865a3788768bc8a03480a708fde7e1e7784a1235cce86baa3720e1b4fd020e7b",
     "repoId": 1450427308,
     "firstSeen": "2026-11-08T16:13:54.257Z"
+  },
+  "davidtobonm.glass-plus@0.1.0": {
+    "commit": "deacb0f42b27afa5b7886a40f4709db73fb12e28",
+    "contentHash": "1d4716174c03a930494248690cbd7fee26fc2823e015452b74c46723b3e158c3",
+    "repoId": 1491588186,
+    "firstSeen": "2026-12-10T17:19:58.181Z"
   },
   "dawidsok.dim-sum-theme@0.1.0": {
     "commit": "637384fc7fc1bd75519cbc5dba9d32cbc4dff3e8",
@@ -12130,6 +12142,12 @@
     "contentHash": "17c6f310d49936d930346452d65eb996e2fbff23bc1e9c987296c578300e4fae",
     "repoId": 1486646999,
     "firstSeen": "2026-12-08T07:42:57.028Z"
+  },
+  "pghoya2956.decision-queue@0.5.0": {
+    "commit": "870013b8f51704c245f7725b13c284262bbb3b0f",
+    "contentHash": "d8eeaa773ef1c7ee2b48351ddd5b6509178e05c95c01ff88afb6306de8e28c3e",
+    "repoId": 1486646999,
+    "firstSeen": "2026-12-10T17:19:58.181Z"
   },
   "pharosdigital.file-browser@1.7.2": {
     "commit": "7d2cfdceab67f6b0a1277e766c6202be996a6dde",

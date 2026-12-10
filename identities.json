@@ -647,6 +647,12 @@
     "repository": "baroned1707/orca-claude-accounts",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "batprem.video-annotator": {
+    "repoId": 1491592400,
+    "ownerId": 36702248,
+    "repository": "batprem/orca-video-annotator",
+    "firstSeen": "2026-12-10T17:19:58.181Z"
+  },
   "bautistapessagno.calendar": {
     "repoId": 1454195013,
     "ownerId": 174156446,
@@ -1198,6 +1204,12 @@
     "ownerId": 725182,
     "repository": "davidtaboas/orca-fountain-plugin",
     "firstSeen": "2026-11-08T16:13:54.257Z"
+  },
+  "davidtobonm.glass-plus": {
+    "repoId": 1491588186,
+    "ownerId": 89756339,
+    "repository": "davidtobonm/orca-glass-plus",
+    "firstSeen": "2026-12-10T17:19:58.181Z"
   },
   "dawidsok.dim-sum-theme": {
     "repoId": 1465136671,
