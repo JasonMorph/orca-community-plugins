@@ -4901,6 +4901,12 @@
     "repoId": 1477762965,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "etheranl.reviewdock@1.4.3": {
+    "commit": "90ce60c9818eca550074ca21ff79a6f32072d682",
+    "contentHash": "930f084bb5fee8848bdb5935279fd7fb540b4dbcf4b08c8785c593f81b3d5745",
+    "repoId": 1477762965,
+    "firstSeen": "2026-12-10T12:10:06.830Z"
+  },
   "etherll.usage-insights@1.0.1": {
     "commit": "1a340cb675befc069c9293f5432887a679be6c0c",
     "contentHash": "b736bff8ff404ca0a9711fe022b08bd3a1ffd75a57a61eb26b8139d71bed26f1",
@@ -8195,6 +8201,12 @@
     "repoId": 1460948798,
     "firstSeen": "2026-12-10T05:46:12.227Z"
   },
+  "lei0320.workspace-diff@0.19.1": {
+    "commit": "e018bf6e3a94e06c352c6a21c7a831cb91e93389",
+    "contentHash": "1852a437bae0590f1a69f1bd8ca04f4204b5f69f14c92c92db2b1f33039ff573",
+    "repoId": 1489751132,
+    "firstSeen": "2026-12-10T12:10:06.830Z"
+  },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
     "contentHash": "c4ec885006334bf77bbbf609ac2de206bdf806ed1c7a2bab2d0a702c7915c19e",
@@ -8338,6 +8350,12 @@
     "contentHash": "34c16865d26324f076987ed3d8ae020cf743a6511879681ba9123cda8b50bb5b",
     "repoId": 1488463235,
     "firstSeen": "2026-12-09T06:09:20.775Z"
+  },
+  "liberalchang.work-modes@0.1.6": {
+    "commit": "bec429888d34f6be8d8403d5a511115fda52daef",
+    "contentHash": "975eaa8c3a3ff141087a3f782c558115a1c345a600506e0a65a157f389fa71e2",
+    "repoId": 1488463235,
+    "firstSeen": "2026-12-10T12:10:06.830Z"
   },
   "lielinah.pixel-office@0.1.1": {
     "commit": "fcb5328fe00681f3adb219423966e822e7fb966e",
@@ -16258,6 +16276,12 @@
     "contentHash": "aa54d02bba002c140b9cb44f247aa13d90bf4dcd3ad6584e344f999e1c826cb6",
     "repoId": 1486643175,
     "firstSeen": "2026-12-10T11:43:54.007Z"
+  },
+  "woyun520.muse-browser@0.7.0": {
+    "commit": "aeff8fbe595cbd6a4c6ab0f6ec633521028a6beb",
+    "contentHash": "51ab4d1626d560ff9ec4308896cda7bc7fa08c4843af67b9a1011eb19a8ca3f7",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-10T12:10:06.830Z"
   },
   "wqliang.wecom-bridge@1.0.0": {
     "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",

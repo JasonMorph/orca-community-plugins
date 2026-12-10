@@ -2978,6 +2978,12 @@
     "repository": "leeleelee3264/spyhop-orca",
     "firstSeen": "2026-11-17T05:39:16.536Z"
   },
+  "lei0320.workspace-diff": {
+    "repoId": 1489751132,
+    "ownerId": 192857950,
+    "repository": "lei0320/orca_workspace_diff",
+    "firstSeen": "2026-12-10T12:10:06.830Z"
+  },
   "leo-ni88.agent-island": {
     "repoId": 1471961907,
     "ownerId": 65437462,
@@ -5395,6 +5401,12 @@
     "ownerId": 329836734,
     "repository": "WoYun520/orca-mira-plugins",
     "firstSeen": "2026-12-10T11:43:54.007Z"
+  },
+  "woyun520.muse-browser": {
+    "repoId": 1486643175,
+    "ownerId": 329836734,
+    "repository": "WoYun520/orca-mira-plugins",
+    "firstSeen": "2026-12-10T12:10:06.830Z"
   },
   "wqliang.wecom-bridge": {
     "repoId": 1474603832,
