@@ -77,6 +77,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-08T16:18:58.904Z"
   },
+  "0xskars.todo-kanso@0.5.0": {
+    "commit": "87d2b2227e4aeb3816864d8d96b03ae276342da2",
+    "contentHash": "7a9aecd8bea194184176170628c7d268bdf24284986fc0eb6a904e1ceb6b765c",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-10T20:43:26.221Z"
+  },
   "0xskars.umlando@0.1.1": {
     "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
     "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
@@ -10570,6 +10576,12 @@
     "contentHash": "8b1788c0e1e2b85eb8ef669b6ae5113b0d8fb5b63f5437ccc412dcd0309bfc65",
     "repoId": 1472009063,
     "firstSeen": "2026-12-10T19:10:24.068Z"
+  },
+  "moilolon.notes@0.13.0": {
+    "commit": "fad4265628106a3f88285d2df42d46f12214eb46",
+    "contentHash": "50bbde0807ebc52249b3ba99f8cdced7749a7ab1206c9d7acfc601d160c20f12",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-10T20:43:26.221Z"
   },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
