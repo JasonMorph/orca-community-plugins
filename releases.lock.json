@@ -4739,6 +4739,12 @@
     "repoId": 1444427278,
     "firstSeen": "2026-11-16T14:50:35.550Z"
   },
+  "emraher.academic-reader@0.1.6": {
+    "commit": "451985e0fe3a3bcc5be40935a221f30c8d2a9052",
+    "contentHash": "b566a218fd38fc3fd2d92fd5967328eea1bc109b1381516ce7ded5ac3c2020f7",
+    "repoId": 1490823320,
+    "firstSeen": "2026-12-10T17:41:39.483Z"
+  },
   "emraher.stata-syntax@0.1.0": {
     "commit": "7d5286b80ab3e4cb5e7bb3ed0ca5d1ded9ea4d12",
     "contentHash": "f4498765e01b5a6777d4f76724ede158e4756081a84f06b3f0b894acce0619d6",
@@ -10541,6 +10547,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-12-10T16:04:19.119Z"
   },
+  "moilolon.notes@0.9.0": {
+    "commit": "1e87e562621eeb7dbb105f4121c6086394718751",
+    "contentHash": "cf0a6b47d7a6116f4e9f2c7006c96d843cc6346e6779a1fb53c38241f80d57f2",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-10T17:41:39.483Z"
+  },
   "moilolon.sfcc-tools@0.4.3": {
     "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
     "contentHash": "3c36636dab7bbdac7e06e94d5197b03aef7314f886a95c47458e8c851de97eae",
@@ -14824,6 +14836,12 @@
     "contentHash": "3e930acd13330ec62324a1b32015fbb68ea388dbf41ce63cb9f3474eef23db2f",
     "repoId": 1487023875,
     "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
+  "talas9.anti-hall@0.1.0": {
+    "commit": "3d833e189ff1ada05d04eb9740659a5ae111263d",
+    "contentHash": "569ba9079185b8d935feb1b4786356971ba5cfd3dcc5839e69fff75f4a4f381a",
+    "repoId": 1491608456,
+    "firstSeen": "2026-12-10T17:41:39.483Z"
   },
   "taoxiaonj.api-usage-panel@0.1.1": {
     "commit": "688146aa2d3ce148b7a285200e5a02d6ea523c50",

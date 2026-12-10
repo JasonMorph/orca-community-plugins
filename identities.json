@@ -1544,6 +1544,12 @@
     "repository": "emamalet/orca-git-log-panel",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "emraher.academic-reader": {
+    "repoId": 1490823320,
+    "ownerId": 1182257,
+    "repository": "emraher/orca-academic-reader",
+    "firstSeen": "2026-12-10T17:41:39.483Z"
+  },
   "emraher.stata-syntax": {
     "repoId": 1491210291,
     "ownerId": 1182257,
@@ -4909,6 +4915,12 @@
     "ownerId": 7644218,
     "repository": "takboo/orca-theme",
     "firstSeen": "2026-12-07T13:18:42.293Z"
+  },
+  "talas9.anti-hall": {
+    "repoId": 1491608456,
+    "ownerId": 1697899,
+    "repository": "talas9/orca-anti-hall",
+    "firstSeen": "2026-12-10T17:41:39.483Z"
   },
   "taoxiaonj.api-usage-panel": {
     "repoId": 1489548322,
