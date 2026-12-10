@@ -245,6 +245,12 @@
     "repoId": 1473773585,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "ablause.bot-inbox@0.2.1": {
+    "commit": "b2f60ad83173f920d97672405a8311ab4034bee0",
+    "contentHash": "ac515f9f5f327b2f8ee8e14f8b2dce8c18ef6fd17f7c3beb22d3534f36ac7270",
+    "repoId": 1473773585,
+    "firstSeen": "2026-12-10T16:45:13.418Z"
+  },
   "ablause.github-pull-requests@0.1.0": {
     "commit": "7937ed74269dcb09f053a31c91118ca9eda5cb0a",
     "contentHash": "7e6c1313cbefed1a9b133c44cb106dd83caab2b7c5de9dfbc591573333b1a257",
@@ -7204,6 +7210,12 @@
     "contentHash": "de9ed527a714bd23cf19c5f32b937249e6779aee8100797911abba0c357cd62c",
     "repoId": 1490075727,
     "firstSeen": "2026-12-09T17:09:39.135Z"
+  },
+  "jaeyeopme.context-weather@0.8.0": {
+    "commit": "403cae252cad65faa4855b49b8fdfb4ab6de8fd9",
+    "contentHash": "5c3866ab6b9b19fd4e0e42dd1f7685c0707872bfd37d793195f6a2a59f25dea2",
+    "repoId": 1490075727,
+    "firstSeen": "2026-12-10T16:45:13.418Z"
   },
   "jajaspider.usage-statusbar@0.3.0": {
     "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
