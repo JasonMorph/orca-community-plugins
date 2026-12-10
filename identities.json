@@ -845,6 +845,12 @@
     "repository": "ccyet/orca-grok-muse-plugins",
     "firstSeen": "2026-12-10T08:09:59.829Z"
   },
+  "ccyet.muse-browser": {
+    "repoId": 1490846381,
+    "ownerId": 20716994,
+    "repository": "ccyet/orca-grok-muse-plugins",
+    "firstSeen": "2026-12-10T09:10:50.310Z"
+  },
   "ccyet.token-monitor": {
     "repoId": 1488651752,
     "ownerId": 20716994,

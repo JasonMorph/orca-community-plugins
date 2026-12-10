@@ -2561,6 +2561,12 @@
     "repoId": 1490846381,
     "firstSeen": "2026-12-10T08:09:59.829Z"
   },
+  "ccyet.muse-browser@0.7.1": {
+    "commit": "e143da5b011a1bcc71222501cb33257d3faf6916",
+    "contentHash": "589c3e55716bdd7af92ef29c6d73887bab0be82279d203bf9d0227540bcc65dd",
+    "repoId": 1490846381,
+    "firstSeen": "2026-12-10T09:10:50.310Z"
+  },
   "ccyet.token-monitor@0.2.0": {
     "commit": "fa8ba39cc3ab388bd9fbe7e633f7853ae0ed1f1b",
     "contentHash": "848c0e78099f0e42b6819c3e073e871aa99103da94c20ab57ad6dd232ba3993f",
@@ -9107,6 +9113,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-10T08:09:59.829Z"
   },
+  "matrix7095.owlgate@3.2.0": {
+    "commit": "beab0c4cf50a06c54d2b1aea94ddf21e1ac17d63",
+    "contentHash": "94419830fdbc2cf43c80ca6e33018bd56181194281d10c24b65ebacda3e9d449",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-10T09:10:50.310Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -10336,6 +10348,12 @@
     "contentHash": "62eed8806e8ef44aeb674b1437ad7fd12aa84a36b46fac70c8a3bed2c8c4e903",
     "repoId": 1473108793,
     "firstSeen": "2026-12-09T15:20:03.049Z"
+  },
+  "moilolon.sfcc-tools@0.5.0": {
+    "commit": "94ca4b1e63f271c0c97ea0e72d1047cb30410b9d",
+    "contentHash": "3c2a73f75e0b838b409fe4740500810f6931a96060504062508a9e5dab2339b2",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-10T09:10:50.310Z"
   },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",
@@ -11638,6 +11656,12 @@
     "contentHash": "a366f8fa1925ae2b911a0b71a63ce074684fc3d5a5579ab90bf12e9d2b3fa27b",
     "repoId": 1488264217,
     "firstSeen": "2026-12-10T07:23:12.107Z"
+  },
+  "pcccccc.angel-mobilebridge@1.1.4": {
+    "commit": "258869a68652b89e6c0f10626b18a5078d4111fc",
+    "contentHash": "63e6c7f0cdaeb23bc9c71c7004a8fe2b3f9d087bba91ae454aeea5cd4761893e",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-10T09:10:50.310Z"
   },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
