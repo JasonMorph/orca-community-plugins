@@ -7235,6 +7235,12 @@
     "repoId": 1490075727,
     "firstSeen": "2026-12-10T16:45:13.418Z"
   },
+  "jaeyeopme.context-weather@0.8.1": {
+    "commit": "fa95c030d94d121487561e9d5aebd674e52606d0",
+    "contentHash": "b726f620194c3bf2d59b81c88f0bd2c7ab8795ab1a48ecb1aeb86a5f14872504",
+    "repoId": 1490075727,
+    "firstSeen": "2026-12-10T18:23:03.144Z"
+  },
   "jajaspider.usage-statusbar@0.3.0": {
     "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
     "contentHash": "845e05bc16216bb2a634ca6f9cd929099d705acd19c092d22728e8fc68195ca2",
@@ -10510,6 +10516,12 @@
     "contentHash": "7d9f84d064aa707cc29c91581f71c8f5217ffe79b55b6b31235d025b858d5ad6",
     "repoId": 1472009063,
     "firstSeen": "2026-12-10T17:50:48.323Z"
+  },
+  "moilolon.notes@0.12.0": {
+    "commit": "924b8fd55dd24cf568c80e461ccd5e61d637a897",
+    "contentHash": "b04f040ca205b4dad6bf9dc7e47fd55af9d4f89ecf901839898e9611057e785c",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-10T18:23:03.144Z"
   },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
