@@ -7865,6 +7865,12 @@
     "repoId": 1473252385,
     "firstSeen": "2026-12-10T16:04:19.119Z"
   },
+  "jvm-builds.runner@0.3.0": {
+    "commit": "c59cd82487ab42352d7eb35f6a6789268172116f",
+    "contentHash": "ae0a442aa0f1cdba6e3f8dea4ffbd0ddc052691e8cda0b4078ae50850d0adcaa",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-10T23:19:02.355Z"
+  },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
     "contentHash": "d1e3fa339ca9ec1da235b54dc6ceace2f5ddc938d2c3e436a179e5aa698289b1",
@@ -16594,6 +16600,12 @@
     "contentHash": "7793ab71317f9d04e62304f69c261e06f787bef9298c4650f8db814f70901efd",
     "repoId": 1466197482,
     "firstSeen": "2026-11-26T13:17:32.817Z"
+  },
+  "woshiniudun6084-jpg.token-lens@0.1.0": {
+    "commit": "282871789c9a1a46a0ef3770548f368093b5c5ae",
+    "contentHash": "5be2984598d85287e1a990d7a560c25d2e6279a3972c9f111f1acffe75ba06b1",
+    "repoId": 1491946518,
+    "firstSeen": "2026-12-10T23:19:02.355Z"
   },
   "woyun520.artifact-stage@0.3.0": {
     "commit": "ae76b537bb0f13d942e037eaaf426217afc1c8e3",

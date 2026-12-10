@@ -2858,6 +2858,12 @@
     "repository": "juansarnaude/OrcaJ",
     "firstSeen": "2026-11-30T21:18:06.569Z"
   },
+  "jvm-builds.runner": {
+    "repoId": 1491805490,
+    "ownerId": 367586739,
+    "repository": "jvm-builds/orca-jvm-build-runner",
+    "firstSeen": "2026-12-10T23:19:02.355Z"
+  },
   "jxd-ltd.hcl": {
     "repoId": 1487540263,
     "ownerId": 366179971,
@@ -5473,6 +5479,12 @@
     "ownerId": 97976494,
     "repository": "wooseungw/rich-tex-editor",
     "firstSeen": "2026-11-21T09:42:18.865Z"
+  },
+  "woshiniudun6084-jpg.token-lens": {
+    "repoId": 1491946518,
+    "ownerId": 357107563,
+    "repository": "woshiniudun6084-jpg/token-lens",
+    "firstSeen": "2026-12-10T23:19:02.355Z"
   },
   "woyun520.artifact-stage": {
     "repoId": 1486643175,
