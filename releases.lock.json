@@ -2105,6 +2105,12 @@
     "repoId": 1488385746,
     "firstSeen": "2026-12-09T17:19:18.773Z"
   },
+  "bogusweb.project-brain@0.1.14": {
+    "commit": "49c0b07c26e9c19869a01494e8f6e8a1410c162a",
+    "contentHash": "913b46c90a66b772483631a24411c8b9a40e57655f924af14bedcf1528afa505",
+    "repoId": 1488385746,
+    "firstSeen": "2026-12-10T08:48:03.225Z"
+  },
   "bogusweb.project-brain@0.1.2": {
     "commit": "54050957e1816703d4c793a2633361b8de14ebe9",
     "contentHash": "34b5d056ff816971cb1597f8ab36b5d275aa85c8862d24113f2b4c147e08279f",
