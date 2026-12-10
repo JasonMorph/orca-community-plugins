@@ -10727,6 +10727,12 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-10T05:21:20.641Z"
   },
+  "n9896027.doctor@1.3.0": {
+    "commit": "101d47480628bbb554a66d5a73d24b09fb675671",
+    "contentHash": "bcf64c5eebb3125cebe917b2e7d190f5abf64295f14a5626c74e8c16da25f947",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-10T09:21:36.494Z"
+  },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
     "contentHash": "cdf916472c38c992505ec74e9dd8e9d6f5684baea69e4d794b1064b2493228f8",
@@ -13954,6 +13960,12 @@
     "contentHash": "a4decedaada50b8ad7df029b8e14168633f2b112c084aa8c7db33f4da5d76f82",
     "repoId": 1490869871,
     "firstSeen": "2026-12-10T06:55:51.686Z"
+  },
+  "silaswei-io.bot-radar@2.1.0": {
+    "commit": "89df44fdcf3c48389f95f2759342cad3f4c8ff3e",
+    "contentHash": "d7089ee94f08d925b18f90a62e8098ad358ec0cd3ac24e222d755f8413f1f8e3",
+    "repoId": 1490869871,
+    "firstSeen": "2026-12-10T09:21:36.494Z"
   },
   "sim0nj.gemini-quota@0.1.0": {
     "commit": "362a14b44da84621a0e0a52d8754b5e5b7b40048",
