@@ -11261,6 +11261,12 @@
     "repoId": 1484127774,
     "firstSeen": "2026-12-10T06:31:12.771Z"
   },
+  "omarshahine.goals@1.2.20": {
+    "commit": "adeb41203385a4081e4f6fc1047937ae4e42a16f",
+    "contentHash": "e148a26af1e6a22cf4172a6f449eedbea47184f245af3bc8b43c0443e798b2a8",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-10T07:45:38.055Z"
+  },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
     "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
@@ -12082,6 +12088,12 @@
     "contentHash": "dcc3648e0cd27f3d2d831c744db2a5637bee8f0a2e17fa8194feadb6269302cf",
     "repoId": 1488164624,
     "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
+  "purp1le.swarm-graph@0.3.5": {
+    "commit": "3261d4899ccc1560f0af14c57e5af783df092047",
+    "contentHash": "d58662ec3562337359845d7740561f2e48d2f09a0ba497030ecf88ed770a449e",
+    "repoId": 1488164624,
+    "firstSeen": "2026-12-10T07:45:38.055Z"
   },
   "qobyn.s-git@0.0.7": {
     "commit": "e7e00ae69c9b93a7b17d5fcaefdf71d7dfc1866b",
@@ -16480,6 +16492,12 @@
     "contentHash": "4899ccea5647b12adf65a69ddf62f3ca3314c74fa15352301fb72be30f7b315e",
     "repoId": 1490934769,
     "firstSeen": "2026-12-10T07:08:03.021Z"
+  },
+  "yohangwak.quick-prompts@1.0.0": {
+    "commit": "ba567e502110b58d61c232be7bd55c1777a97d49",
+    "contentHash": "6a3a259def4bbcd83dcb7529a98c850670990f55f1813d1cb69bc6cbe71cd6bb",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-10T07:45:38.055Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
