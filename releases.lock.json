@@ -9197,6 +9197,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-10T10:20:54.764Z"
   },
+  "matrix7095.owlgate@3.2.2": {
+    "commit": "30e3c4946c6bf0ad897118bcc74f04591ec076f3",
+    "contentHash": "63adb77cb6d49cc78c48c425c891629a5f9bbdb60105bf5352e988c86a8426b2",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-10T12:51:10.311Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -9628,6 +9634,12 @@
     "contentHash": "1a979ace74d244d69a524d65db6c765bece7ff329b76c404fd23e76cf5dc6d8b",
     "repoId": 1483065336,
     "firstSeen": "2026-12-10T08:09:59.829Z"
+  },
+  "meteorpark.looknmedam@0.13.0": {
+    "commit": "e7d16194e8dd43a189795c1cff2f2934ed9cf092",
+    "contentHash": "1e97351a27eff3fa4ec5b3befa8139a46be024b17e01146c0640a36e35aeda43",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-10T12:51:10.311Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
@@ -13474,6 +13486,12 @@
     "contentHash": "690e05585348301e818b8961a974325cc0b2f32ac912f4ab00b12d0c4c23ae67",
     "repoId": 1464141910,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "sbalyakin.project-explorer@0.1.12": {
+    "commit": "7c96a0a9798de3dbf12daa9e586d56e6d1beb954",
+    "contentHash": "6ab11dad02e07c5fc984769b3dd4624fc4c785d0ef199bd1fe46284e87adecf3",
+    "repoId": 1464141910,
+    "firstSeen": "2026-12-10T12:51:10.311Z"
   },
   "schowave.asciidoc-diagrams@1.1.3": {
     "commit": "a103367dbdf79382a40aa2b6b343e0c56fb46b59",
