@@ -7631,6 +7631,12 @@
     "repoId": 1490296072,
     "firstSeen": "2026-12-10T11:43:54.007Z"
   },
+  "josehenriqueventura.svn-panel@0.2.2": {
+    "commit": "890c793218f7cd11c490ba50d71f37e68a90d8eb",
+    "contentHash": "5206fdaa6a273b58930cae379e366601a66a2cb4d2991eefe96f32869f4b0fdc",
+    "repoId": 1490296072,
+    "firstSeen": "2026-12-10T14:24:42.013Z"
+  },
   "jozoko.agy-swarm@0.1.0": {
     "commit": "80b4515066e2f9982474c1f1fdfc5c6db7919ca5",
     "contentHash": "843d261294857957a178a925663f364e01ba2ad327e9ad7d4f9e9ce70408f405",
@@ -10990,6 +10996,12 @@
     "contentHash": "33e4d53fd47238861b0a1ddec1e31fc2780e9648e4dbda71f788e7286f369964",
     "repoId": 1469690553,
     "firstSeen": "2026-11-24T05:43:14.370Z"
+  },
+  "neuraltrust.trustguard@0.1.0": {
+    "commit": "77097e6629f48f835900db04f2b7f908b36c1113",
+    "contentHash": "f16a2d6a361a275d3182be275891eeb9a72dbf027159bfc5b4913cc8f9a215b4",
+    "repoId": 1491079380,
+    "firstSeen": "2026-12-10T14:24:42.013Z"
   },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",

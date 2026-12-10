@@ -3692,6 +3692,12 @@
     "repository": "net-runners-com/tube",
     "firstSeen": "2026-11-24T05:43:14.370Z"
   },
+  "neuraltrust.trustguard": {
+    "repoId": 1491079380,
+    "ownerId": 176712233,
+    "repository": "NeuralTrust/trustguard-orca-plugin",
+    "firstSeen": "2026-12-10T14:24:42.013Z"
+  },
   "ngoclinh93qt.bot-metrics": {
     "repoId": 1477653813,
     "ownerId": 55199882,
