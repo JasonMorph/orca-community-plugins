@@ -4685,6 +4685,12 @@
     "repoId": 1444427278,
     "firstSeen": "2026-11-16T14:50:35.550Z"
   },
+  "emraher.stata-syntax@0.1.0": {
+    "commit": "7d5286b80ab3e4cb5e7bb3ed0ca5d1ded9ea4d12",
+    "contentHash": "f4498765e01b5a6777d4f76724ede158e4756081a84f06b3f0b894acce0619d6",
+    "repoId": 1491210291,
+    "firstSeen": "2026-12-10T11:43:54.007Z"
+  },
   "enostech-inc.worklog@0.1.0": {
     "commit": "9e41df8d3a5c597133b953f8d1e25d0abd7ef0ad",
     "contentHash": "333a9d41bdbb19592bece215bafc84c4f3546047148ae69b24a34485ee8706f6",
@@ -7570,6 +7576,12 @@
     "contentHash": "12f2c3cadea61691a4c1577099c877bfab1ff5c21c94fb0b6270af1d5ad60a16",
     "repoId": 1490296072,
     "firstSeen": "2026-12-10T11:13:20.554Z"
+  },
+  "josehenriqueventura.svn-panel@0.2.1": {
+    "commit": "04afd27ec02ce059a934169f1a9cc12ff3b84b8d",
+    "contentHash": "bb7b823a9d7ae13daae880c09e253fceb83b7e4684128e5e5e3497a89d9759b7",
+    "repoId": 1490296072,
+    "firstSeen": "2026-12-10T11:43:54.007Z"
   },
   "jozoko.agy-swarm@0.1.0": {
     "commit": "80b4515066e2f9982474c1f1fdfc5c6db7919ca5",
@@ -16240,6 +16252,12 @@
     "contentHash": "4151f65721d1c959a1f1cd0c36ce8afe57bbcc0b4eb6088b22ef16b92bbd6b49",
     "repoId": 1486643175,
     "firstSeen": "2026-12-09T10:37:00.897Z"
+  },
+  "woyun520.grok-bot-direct@0.6.0": {
+    "commit": "aeff8fbe595cbd6a4c6ab0f6ec633521028a6beb",
+    "contentHash": "aa54d02bba002c140b9cb44f247aa13d90bf4dcd3ad6584e344f999e1c826cb6",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-10T11:43:54.007Z"
   },
   "wqliang.wecom-bridge@1.0.0": {
     "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",

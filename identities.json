@@ -1526,6 +1526,12 @@
     "repository": "emamalet/orca-git-log-panel",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "emraher.stata-syntax": {
+    "repoId": 1491210291,
+    "ownerId": 1182257,
+    "repository": "emraher/orca-stata-syntax",
+    "firstSeen": "2026-12-10T11:43:54.007Z"
+  },
   "enostech-inc.worklog": {
     "repoId": 1468201472,
     "ownerId": 164618298,
@@ -5383,6 +5389,12 @@
     "ownerId": 329836734,
     "repository": "WoYun520/orca-mira-plugins",
     "firstSeen": "2026-12-09T10:37:00.897Z"
+  },
+  "woyun520.grok-bot-direct": {
+    "repoId": 1486643175,
+    "ownerId": 329836734,
+    "repository": "WoYun520/orca-mira-plugins",
+    "firstSeen": "2026-12-10T11:43:54.007Z"
   },
   "wqliang.wecom-bridge": {
     "repoId": 1474603832,
