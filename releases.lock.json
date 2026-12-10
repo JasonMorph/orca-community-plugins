@@ -6599,6 +6599,12 @@
     "repoId": 1488670890,
     "firstSeen": "2026-12-10T04:46:30.516Z"
   },
+  "hygeia1992.prompt-clipboard@0.5.3": {
+    "commit": "12d603442987700e6f63798ed01c8fde82c5de3f",
+    "contentHash": "1aad5d53393793e74634ca39cc095ca21c3b34d2cf93dbe0a1ffd5966a407caa",
+    "repoId": 1488670890,
+    "firstSeen": "2026-12-10T07:23:12.107Z"
+  },
   "hygorfragas.sftp-bridge@0.3.2": {
     "commit": "915cc15219c6b01d819abffeb5cb37333319ca0e",
     "contentHash": "57f3d6cbe78419354995be3c33210ae523638f24b3602465cab4d27ff2dc058a",
@@ -11584,6 +11590,12 @@
     "contentHash": "2f7e6d6ec504979758f2c76156b1531503333716d1960dddab5d5d6a1ac9e43e",
     "repoId": 1488264217,
     "firstSeen": "2026-12-10T01:50:46.108Z"
+  },
+  "pcccccc.angel-mobilebridge@1.1.3": {
+    "commit": "f3d3f8ab17b425994f984ccee88501aa7c8f8363",
+    "contentHash": "a366f8fa1925ae2b911a0b71a63ce074684fc3d5a5579ab90bf12e9d2b3fa27b",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-10T07:23:12.107Z"
   },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
