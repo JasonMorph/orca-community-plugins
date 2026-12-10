@@ -683,6 +683,12 @@
     "repoId": 1485914768,
     "firstSeen": "2026-12-06T15:43:00.762Z"
   },
+  "aiurartanis.texzi-origami-orca@1.2.0": {
+    "commit": "99f3e1ec60b3999dcca7665b13eea60482eeb77a",
+    "contentHash": "1e2e775a12dc0c1f331d6a86f0199f8a0bc7df039c1b074d017cd1be84fab03b",
+    "repoId": 1485914768,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
+  },
   "akitokunnn.crew-board@0.1.7": {
     "commit": "86af7ce9f1d72c78636860e73e6645a2d0f1e790",
     "contentHash": "b986ac05213c9cf2a17160480f22736af70ad517c19d3fb5bb13670258ca37bf",
@@ -3682,6 +3688,12 @@
     "contentHash": "9ab2e3969051079de28bf1ff82d35ff05873dabb6d041418e33431454ef514af",
     "repoId": 1481592679,
     "firstSeen": "2026-12-09T10:57:29.219Z"
+  },
+  "dayinji.claude-balancer@1.3.29": {
+    "commit": "4b2255a4324e90191f1ccd2355975c7b35945402",
+    "contentHash": "d8ddbf180d1a85572f1bc3779f489093342816c789c355889e63a76c9ba05336",
+    "repoId": 1481592679,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
   },
   "dbraum.tapd-sidebar@0.2.0": {
     "commit": "9da5f47e48098205594d382d6d0e4d21d7a93c75",
@@ -7769,6 +7781,12 @@
     "repoId": 1473252385,
     "firstSeen": "2026-11-30T21:18:06.569Z"
   },
+  "juansarnaude.orcaj@0.5.1": {
+    "commit": "077c4c2e844ad7e5de3529905849ad0b705cb173",
+    "contentHash": "47167c75b01dde58d6f754cb00ca1fed36701296e1ec50a7ec46dc8377d263ac",
+    "repoId": 1473252385,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
+  },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
     "contentHash": "d1e3fa339ca9ec1da235b54dc6ceace2f5ddc938d2c3e436a179e5aa698289b1",
@@ -10493,6 +10511,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-12-04T09:19:11.142Z"
   },
+  "moilolon.notes@0.7.0": {
+    "commit": "a41b28d247fd54c188014978586040aad3cb9f5a",
+    "contentHash": "498ae292a104b264a5d746237a66688bcd36ad809dd1d97ad30e62c762835a4c",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
+  },
   "moilolon.sfcc-tools@0.4.3": {
     "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
     "contentHash": "3c36636dab7bbdac7e06e94d5197b03aef7314f886a95c47458e8c851de97eae",
@@ -10522,6 +10546,12 @@
     "contentHash": "cfc73609cc71f0e2d84f62fab77493082544fbf755684452737158021506eacb",
     "repoId": 1473108793,
     "firstSeen": "2026-12-10T11:23:10.700Z"
+  },
+  "moilolon.sfcc-tools@0.6.1": {
+    "commit": "e3ab1fe7c905a779032c6103e8c85d551fe13663",
+    "contentHash": "5bde881039faa615fb1832e5262ed65d85ca3c2076c7c93c79641e9e14044c00",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
   },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",
@@ -13144,6 +13174,12 @@
     "contentHash": "441251f6bd135fa8b38763bb9be9296602369595b78242f4d8697b45a3921d5e",
     "repoId": 1449838805,
     "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
+  "rr235.task-launcher@0.3.1": {
+    "commit": "c13d1a2cf3670b81a5209c545a789ca7c9e8b3f0",
+    "contentHash": "55128ce05013de25bd0ccad84aef536223393bdc89940df88823629a44ce9fae",
+    "repoId": 1449838805,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
   },
   "rs-zlk.reader@0.1.2": {
     "commit": "146036ca4d76c2633c3f069a67820f6f0dbca488",
@@ -16408,6 +16444,12 @@
     "contentHash": "bf535eaf8fd0bfd3755d950cf17df2310b2a0a119684642fc6d36c95ced0cc5a",
     "repoId": 1474603832,
     "firstSeen": "2026-11-29T15:42:16.842Z"
+  },
+  "wqliang.wecom-bridge@1.1.1": {
+    "commit": "d5719d11a631392f64d75e322e5aaff79fec0763",
+    "contentHash": "1881dcc5b8d851d5a8d97dbd1b4f354e3a5ad03ac5a592a5e2f896739ce9a050",
+    "repoId": 1474603832,
+    "firstSeen": "2026-12-10T16:04:19.119Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",
