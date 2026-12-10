@@ -10673,6 +10673,12 @@
     "repoId": 1473108793,
     "firstSeen": "2026-12-10T21:18:17.508Z"
   },
+  "moilolon.sfcc-tools@0.7.1": {
+    "commit": "129a22ce1093399274d61c8e644fb8e21b5f5a01",
+    "contentHash": "ad57a79b28ef7d8e54aaaae9f0418579032afa71d716324ea07037c660f45802",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-10T22:18:47.748Z"
+  },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",
     "contentHash": "b176aeeb20d1347d9ab7e1d45fc0aa4705caf41995ee63e8edb0bd4be3261e2e",
