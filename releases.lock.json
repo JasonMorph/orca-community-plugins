@@ -12743,6 +12743,12 @@
     "repoId": 1457501116,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "rizanw.steno@0.2.0": {
+    "commit": "34c342188c3cefe246fc52e85ab2e59969ecd0fa",
+    "contentHash": "ff73ea9266ca8f47e8ed9688b29da98e951aaee54658ff8d3fa42827b0666636",
+    "repoId": 1457501116,
+    "firstSeen": "2026-12-10T10:44:41.820Z"
+  },
   "rmrfmybrain.session-tree@1.0.1": {
     "commit": "59e2bfcacae0237fadbf6ca6740c4e9d5dafc235",
     "contentHash": "ef29f42c44ce64f73ca427c4ad769947f3abe06f3fb6b8380c658ce80606b806",
