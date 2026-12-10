@@ -3413,6 +3413,12 @@
     "repoId": 1466873134,
     "firstSeen": "2026-12-08T14:43:12.780Z"
   },
+  "cryptosecco.regia@0.9.4": {
+    "commit": "e458ff6ad8e58f75218ab97753501f1f16f30a95",
+    "contentHash": "bc515c63e08da604d4f394387feaeac0fbcdc55b1b6b5ebd5ecfaefd8bd3fd8c",
+    "repoId": 1466873134,
+    "firstSeen": "2026-12-10T14:45:20.409Z"
+  },
   "csavur.simple-todo@0.1.0": {
     "commit": "67c24295b2d458a5ce92ff8b4b24f4f2e63dd850",
     "contentHash": "9fbd348446f6d21b304fde02350c991003f43c238211299e3314d9b48836bec5",
@@ -17014,6 +17020,12 @@
     "contentHash": "77e5154e0be0de06947313ba507feb5b1ab5bf2ff73fbf3aee177899960c8496",
     "repoId": 1472951471,
     "firstSeen": "2026-12-08T02:43:04.660Z"
+  },
+  "zhaoyikaiii.leaf@0.1.0": {
+    "commit": "3545090eb1871f8a2eaa9e2f4130fe18191d1a29",
+    "contentHash": "d57115ff802507d48f2b6095ec863144abcaa3ac24113e90da6d312e5679b8c9",
+    "repoId": 1491415115,
+    "firstSeen": "2026-12-10T14:45:20.409Z"
   },
   "zhucl1006.needs-you-inbox@0.1.1": {
     "commit": "d64a70b02c45ba73c6cbe2dcf303b1536ba73e1c",
