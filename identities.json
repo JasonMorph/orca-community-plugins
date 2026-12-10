@@ -839,6 +839,12 @@
     "repository": "ccmax-ai/quota-monitor",
     "firstSeen": "2026-12-01T15:48:05.182Z"
   },
+  "ccyet.grok-bot-direct": {
+    "repoId": 1490846381,
+    "ownerId": 20716994,
+    "repository": "ccyet/orca-grok-muse-plugins",
+    "firstSeen": "2026-12-10T08:09:59.829Z"
+  },
   "ccyet.token-monitor": {
     "repoId": 1488651752,
     "ownerId": 20716994,
@@ -1000,6 +1006,12 @@
     "ownerId": 280850037,
     "repository": "christinaxvg/orca-plugin-workshop",
     "firstSeen": "2026-11-13T03:16:28.833Z"
+  },
+  "cjqza.gitee-workbench": {
+    "repoId": 1482992912,
+    "ownerId": 270970939,
+    "repository": "cjqza/orca-gitee",
+    "firstSeen": "2026-12-10T08:09:59.829Z"
   },
   "cmdaltctr.openspec": {
     "repoId": 1444201316,
