@@ -4283,6 +4283,12 @@
     "repoId": 1471712448,
     "firstSeen": "2026-12-05T14:15:15.233Z"
   },
+  "drecchia.telegram-bridge@0.19.0": {
+    "commit": "a8787b249d1210a3485c08795719719b07e29f5b",
+    "contentHash": "333a91ec529c61f06aaeeb3a34904983e732f7b1e66561c3bbe133881ddc3be4",
+    "repoId": 1471712448,
+    "firstSeen": "2026-12-10T10:20:54.764Z"
+  },
   "dsbugaev.slicemap@0.1.0": {
     "commit": "0f41b1cd6c4510cf74dba02249622c4951e94ad3",
     "contentHash": "24650cd713c5557473666a523d232a6c64667c5e6f757e04441522fa203cb756",
@@ -9124,6 +9130,12 @@
     "contentHash": "94419830fdbc2cf43c80ca6e33018bd56181194281d10c24b65ebacda3e9d449",
     "repoId": 1486323744,
     "firstSeen": "2026-12-10T09:10:50.310Z"
+  },
+  "matrix7095.owlgate@3.2.1": {
+    "commit": "1cf17a8576f5c37d5ff4ea7a8204c649348b4865",
+    "contentHash": "5cd04628f7252fefebeaaee82ae45d151d799aa5b348e1378d17d7d7b6d8ba66",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-10T10:20:54.764Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -14561,6 +14573,12 @@
     "repoId": 1489548322,
     "firstSeen": "2026-12-09T08:25:29.922Z"
   },
+  "taoxiaonj.api-usage-panel@0.1.2": {
+    "commit": "bb84749128b0d55472115ecf311b31250ad82f98",
+    "contentHash": "e3e5030849bf8c084e545c7f9df5ad7b1007ffbcc648f90f523a108a1ca0cb2b",
+    "repoId": 1489548322,
+    "firstSeen": "2026-12-10T10:20:54.764Z"
+  },
   "taplioofficial.taplio-for-linkedin@1.0.0": {
     "commit": "6dd29d4ade98c798b71717b857cff9dedf8fa716",
     "contentHash": "e319c76990fa596ee79c89e6c9c99d7f0e718c92d4035b7f8ad303e3112c4eb4",
@@ -16918,6 +16936,12 @@
     "contentHash": "aebde16f0559d60feb603cc402f288dbfb0133b095644bc23745ef17efef5dab",
     "repoId": 1486631399,
     "firstSeen": "2026-12-08T07:17:47.565Z"
+  },
+  "zjarlin.agent-wrap-up@0.4.9": {
+    "commit": "8b0c04330cb1291aac4c2d19ce3e54028cb9792f",
+    "contentHash": "7c0f3e6dcd75aa5c4340f0021f4c150496e662ce894d1800d6d5abf119ae0b0c",
+    "repoId": 1486631399,
+    "firstSeen": "2026-12-10T10:20:54.764Z"
   },
   "zl-liu713.terminal-session-title@1.0.0": {
     "commit": "bc2d91ca35f9d6b69f1860785252503db46508a6",
