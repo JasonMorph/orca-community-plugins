@@ -6065,6 +6065,12 @@
     "repoId": 1466550558,
     "firstSeen": "2026-11-21T13:14:14.264Z"
   },
+  "gouz.tiny-crew@0.1.5": {
+    "commit": "8ed4e1c35cd0de9db4de347ed056d4e8b72366d2",
+    "contentHash": "a49c3ae639835ec74fb2a5e7eb33e343db29478fc0be60f40e8d9b9addd56eb5",
+    "repoId": 1491729147,
+    "firstSeen": "2026-12-10T22:43:42.580Z"
+  },
   "grblank.tds@0.1.0": {
     "commit": "c368716fb34231fa6a2b769348946b72b55b8159",
     "contentHash": "13e7e6059312037667bcadf909960c0a3bd0714cd709722b3df08cad714a65d5",
@@ -16192,6 +16198,12 @@
     "contentHash": "0014dbc57986e667206576c250885aa89918e57d7c16e56a8c36928867cf78ac",
     "repoId": 1490513897,
     "firstSeen": "2026-12-10T00:08:22.709Z"
+  },
+  "web-monster.stream-deck-control@1.1.1": {
+    "commit": "9a484180ae6db94552097e303ce73ce8b936a218",
+    "contentHash": "d19971198198019d962edaebb20a6772d210e6b22ef383d677befc0a4011d8c1",
+    "repoId": 1490513897,
+    "firstSeen": "2026-12-10T22:43:42.580Z"
   },
   "web-tree.runspore@0.2.0": {
     "commit": "c8656a7a98df681a1f1123a7b43a2220904d87d6",
