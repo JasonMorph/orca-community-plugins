@@ -1589,6 +1589,12 @@
     "repoId": 1487206342,
     "firstSeen": "2026-12-10T19:19:02.987Z"
   },
+  "arieladasme.git-sync@0.3.0": {
+    "commit": "a3a013e48413718e1ac2d637b878c06ae441585f",
+    "contentHash": "42beaab0819b5b74afccac0351762e348dc3cf723b4a360b129fda7b2a74d993",
+    "repoId": 1487206342,
+    "firstSeen": "2026-12-10T23:42:34.910Z"
+  },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
     "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
