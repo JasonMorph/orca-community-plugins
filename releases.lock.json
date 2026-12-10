@@ -803,6 +803,12 @@
     "repoId": 1490457410,
     "firstSeen": "2026-12-10T03:09:14.041Z"
   },
+  "alienriquebm.pr-author@0.1.4": {
+    "commit": "075e195a638803189401c38d1c073279314a8797",
+    "contentHash": "4c6c4b573d092df9ae587eaf0aa654ba5a35e2df04131c410e4e123832e31c48",
+    "repoId": 1490457410,
+    "firstSeen": "2026-12-10T03:47:40.447Z"
+  },
   "aliuda.bot-items-board@0.1.0": {
     "commit": "c7e0e42ca7a296739b5ae4f3af2bb9a5a134370c",
     "contentHash": "3041d1bb3cb462712d0145abbcefb63b02a902c4427c52d5369003c6c46b3dd1",
@@ -3412,6 +3418,12 @@
     "contentHash": "247acd7949e41e5b20ef1ac627ed9b9ad0df7a6f8d12004eb2e1e9981e2787e2",
     "repoId": 1481537197,
     "firstSeen": "2026-12-10T03:09:14.041Z"
+  },
+  "csic21.finpulse@0.6.5": {
+    "commit": "8907ccb0e6afc74ea430d596518289ec034f29cc",
+    "contentHash": "c275cbf9f2389216ec2080d5638e311362f92c57409a8b7bf8f4e0f916338a97",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-10T03:47:40.447Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -12995,6 +13007,12 @@
     "repoId": 1446721393,
     "firstSeen": "2026-12-09T08:45:29.405Z"
   },
+  "satangbudsai.git-control@0.15.0": {
+    "commit": "62a3167adf3557349a94aac255ab2620a94c7b38",
+    "contentHash": "56458ccfbae62c5d8a95030722e053ec668e1dfff60f106517852806fa794d9e",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-10T03:47:40.447Z"
+  },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
     "contentHash": "60a2104bc4ef2e338672cb61aa392cb41ca076893044d13bfbdc8e6fa817d713",
@@ -16654,6 +16672,12 @@
     "contentHash": "8a4124f3f59322963dc493d610da9f527166733685238d057ae24a6a21c5c491",
     "repoId": 1484470964,
     "firstSeen": "2026-12-09T09:45:34.052Z"
+  },
+  "zl-liu713.terminal-session-title@1.0.3": {
+    "commit": "72afe57f2945e92fe5c83ac69144d1c93c7356b9",
+    "contentHash": "6f02b9911c37cb2043c8896c3e8c23ad0f8ff6133b877e3c4c03f87474bebc07",
+    "repoId": 1484470964,
+    "firstSeen": "2026-12-10T03:47:40.447Z"
   },
   "zosea231.ai-token-monitor@1.8.0": {
     "commit": "a537c288ab8e7e9c05b000d52f8aef3e9bdfae03",
