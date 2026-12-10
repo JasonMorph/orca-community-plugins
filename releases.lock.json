@@ -797,6 +797,12 @@
     "repoId": 1490457410,
     "firstSeen": "2026-12-10T02:47:06.368Z"
   },
+  "alienriquebm.pr-author@0.1.3": {
+    "commit": "162fa66a3d9e3c8490b8ad2e7a9fcfefa514f288",
+    "contentHash": "7025a87c90a1a55b687132858eb1f5958b04519cc167e664f599ae2f86030d34",
+    "repoId": 1490457410,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
+  },
   "aliuda.bot-items-board@0.1.0": {
     "commit": "c7e0e42ca7a296739b5ae4f3af2bb9a5a134370c",
     "contentHash": "3041d1bb3cb462712d0145abbcefb63b02a902c4427c52d5369003c6c46b3dd1",
@@ -3173,6 +3179,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-09T07:45:11.334Z"
   },
+  "conlabx1.snow-miku@0.4.8": {
+    "commit": "af18d815207c66b9e624fb6418a5d64b281312f8",
+    "contentHash": "fc8a31d34550c483e9e90981a71678235826faf61f7e17c33df26cd0dc217f49",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
+  },
   "contextum-ai.board-panel@0.4.6": {
     "commit": "b8fc21289f2094e8cce3c3ef8b3910322ea307f0",
     "contentHash": "7fca7f144cea615c2be9ee32594903e8e6d60cc29c7e101e709fe74b0f54b0e8",
@@ -3394,6 +3406,12 @@
     "contentHash": "5120ca6f5abc5b2f868af5f8f2b74195e13977f9ad48c8810af26c78e2cdd98c",
     "repoId": 1481537197,
     "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
+  "csic21.finpulse@0.6.4": {
+    "commit": "951f4430f214ceef81624751a6f939486ae9c755",
+    "contentHash": "247acd7949e41e5b20ef1ac627ed9b9ad0df7a6f8d12004eb2e1e9981e2787e2",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -7661,6 +7679,12 @@
     "repoId": 1489631740,
     "firstSeen": "2026-12-09T14:45:11.414Z"
   },
+  "kimnt93.ccusage-watch@1.3.0": {
+    "commit": "156ece29559c8e3278151f7b33bd6cb7f42d12fd",
+    "contentHash": "be3ffeb28f8865a162915c587a1953ced9477370609526ba214ef1f72e20e4b7",
+    "repoId": 1489631740,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
+  },
   "kimnt93.pod-watch@1.0.0": {
     "commit": "fd0cee297c5dbbd3fea177d4d0d38ce7c103f450",
     "contentHash": "cb21694f85bbf08e1efa248710357485b3b2201dabe2098787307e724a07e7a0",
@@ -8171,6 +8195,12 @@
     "repoId": 1469140011,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "lifegood-acc.3d-modeler@0.14.0": {
+    "commit": "ad09a622a4878ddc50e95664f03203648f3e8846",
+    "contentHash": "18bd9127d04d01601f80b861a97ecac70cf98c64c7bb8f4469aede0d9e4f4086",
+    "repoId": 1469140011,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
+  },
   "lifegood-acc.model-viewer-3d@0.37.0": {
     "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
     "contentHash": "5f3cf549d99535af1e405d42d6a1c220e25ba005cf6e44f9d15d7c221900e0d0",
@@ -8183,6 +8213,12 @@
     "repoId": 1467266502,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "lifegood-acc.model-viewer-3d@0.38.0": {
+    "commit": "6a58233f793101b2824fd7ae799528762f1500cc",
+    "contentHash": "8451c8d9c9f79ec8ea3be5ad2054027b622341b521f8029a2e6ad2b92f05c68e",
+    "repoId": 1467266502,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
+  },
   "lifegood-acc.step-viewer-3d@0.35.0": {
     "commit": "049d8a35b02ab89a56c226536f06f3127ea6e156",
     "contentHash": "1c7678cc6f893e82e4821302a1c3b988ad8f5540df7aa183f24b7bb643a86620",
@@ -8194,6 +8230,12 @@
     "contentHash": "d50a1d00658be62d91896b0a956977df7df7cd1256923e97433251f82aec0dc8",
     "repoId": 1467266834,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "lifegood-acc.step-viewer-3d@0.36.0": {
+    "commit": "6f50bdb2f3ccfd2afa45c2fd5fb37530d8a97e47",
+    "contentHash": "31e52f338dc8b7ddeccfe3d003ace1edb36aef1d71012d7d6cfa5f54aa48c4f9",
+    "repoId": 1467266834,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
   },
   "lilykos.design-canvas@0.1.0": {
     "commit": "80f7f24fb08141c8cc5612ec27eb7a8ea304fc99",
@@ -8458,6 +8500,12 @@
     "contentHash": "308fa0e9e108e23e9f0e8b74a310486e628e7ba961ca9fab791ba8ba20548e70",
     "repoId": 1486764824,
     "firstSeen": "2026-12-09T04:46:30.401Z"
+  },
+  "longnm2704.vietnamese@1.3.0": {
+    "commit": "0abb4f88420223cdf47027265935afc2b53e3969",
+    "contentHash": "9c22ab0599f95a7e170df8fb97b0b35fe3f6205048e96cc221f93d34ba78f742",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-10T03:09:14.041Z"
   },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
