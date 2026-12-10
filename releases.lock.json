@@ -6731,6 +6731,12 @@
     "repoId": 1490255841,
     "firstSeen": "2026-12-09T21:42:44.799Z"
   },
+  "huynhhuy1401.agent-inspector@0.1.1": {
+    "commit": "c777d8504ab617a37ba4950a19b27bb57acf52cf",
+    "contentHash": "594495acf60d3f24b281f94dea466a3915203280c8b2d7ea4a654c70198c8708",
+    "repoId": 1490255841,
+    "firstSeen": "2026-12-10T20:18:24.992Z"
+  },
   "hyein-cbio.openrig-for-orca@0.1.2": {
     "commit": "9f1be20e8c518eca9316f6f66cc83e62e07970b4",
     "contentHash": "171d7e56974068115d5a95b9d0e45a0f7da4ca2a190b7c7fe8381d22993590ef",
