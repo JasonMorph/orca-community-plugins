@@ -4397,6 +4397,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-09T04:11:01.861Z"
   },
+  "ebbop.italiano@1.4.302": {
+    "commit": "252fb3cf486d03ffdcad8a73f520d3d2d9013a05",
+    "contentHash": "012ee4b22857d0ec50dc055fcbe807ee7cd94b9ffd47f16794fe3b8d7bf2fbd1",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-10T00:08:22.709Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -15364,6 +15370,12 @@
     "contentHash": "b37473225a0a29a31040ef27ff02213f4fd2eb95cf293284372882d05aa9f384",
     "repoId": 1457921937,
     "firstSeen": "2026-11-28T05:16:04.915Z"
+  },
+  "web-monster.stream-deck-control@1.0.1": {
+    "commit": "26c6adf202d77254fc273ec50c8b9773c1acf4c3",
+    "contentHash": "0014dbc57986e667206576c250885aa89918e57d7c16e56a8c36928867cf78ac",
+    "repoId": 1490513897,
+    "firstSeen": "2026-12-10T00:08:22.709Z"
   },
   "web-tree.runspore@0.2.0": {
     "commit": "c8656a7a98df681a1f1123a7b43a2220904d87d6",
