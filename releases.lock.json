@@ -8603,6 +8603,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-09T21:42:44.799Z"
   },
+  "lukkaz.autopilot@0.1.38": {
+    "commit": "88d77730b3e9bd131eb2bb4d2ea8b3fe371c690f",
+    "contentHash": "86dc8014f82280aa692856e048f9e337f8f07078955926ab904f0eefe599cfc9",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-10T01:50:46.108Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -9298,6 +9304,12 @@
     "contentHash": "348d90c64a488b31ff283857ae6ded7a42b9bc0ed52873dc973eb805152405a8",
     "repoId": 1483065336,
     "firstSeen": "2026-12-09T23:17:59.785Z"
+  },
+  "meteorpark.looknmedam@0.12.0": {
+    "commit": "e32d6cbbb5b9f2c3530ce561fbabf8fb0266cb0b",
+    "contentHash": "f4f49066bd622b0650ae0a0fb5527a35d54765b56810a65a474bf32e092e912e",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-10T01:50:46.108Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
@@ -11356,6 +11368,12 @@
     "contentHash": "c21fa27e878fbec423d1f5d7a1429c08a2f81311206d03800cf6bca86000eb8f",
     "repoId": 1488264217,
     "firstSeen": "2026-12-09T15:20:03.049Z"
+  },
+  "pcccccc.angel-mobilebridge@1.1.1": {
+    "commit": "f249c8df92daaca66b6a86b21640904910e99a7c",
+    "contentHash": "2f7e6d6ec504979758f2c76156b1531503333716d1960dddab5d5d6a1ac9e43e",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-10T01:50:46.108Z"
   },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
