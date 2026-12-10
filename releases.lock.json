@@ -2177,6 +2177,12 @@
     "repoId": 1488385746,
     "firstSeen": "2026-12-09T02:45:15.428Z"
   },
+  "bohdanchuprynka.folder-tree@0.7.1": {
+    "commit": "c3aedca5a3c5255c63b13911fec254866314b999",
+    "contentHash": "3165bffa62678afcd64350ce5d212bd5d4d202c54cb92d09e5c61b5b56ba5a2c",
+    "repoId": 1491688092,
+    "firstSeen": "2026-12-10T19:10:24.068Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -8531,6 +8537,12 @@
     "repoId": 1469140011,
     "firstSeen": "2026-12-10T03:09:14.041Z"
   },
+  "lifegood-acc.3d-modeler@0.14.1": {
+    "commit": "acdb5cdb2b063ef838ceda1812e00b42777d5199",
+    "contentHash": "944f527b9196af11f478d16bfbca8e6cb98cd5880131188af2baccbcf80cedaa",
+    "repoId": 1469140011,
+    "firstSeen": "2026-12-10T19:10:24.068Z"
+  },
   "lifegood-acc.model-viewer-3d@0.37.0": {
     "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
     "contentHash": "5f3cf549d99535af1e405d42d6a1c220e25ba005cf6e44f9d15d7c221900e0d0",
@@ -10534,6 +10546,12 @@
     "contentHash": "b04f040ca205b4dad6bf9dc7e47fd55af9d4f89ecf901839898e9611057e785c",
     "repoId": 1472009063,
     "firstSeen": "2026-12-10T18:23:03.144Z"
+  },
+  "moilolon.notes@0.12.1": {
+    "commit": "d0540a1ba11a51d557d3864dd33e9b2cad6faa65",
+    "contentHash": "8b1788c0e1e2b85eb8ef669b6ae5113b0d8fb5b63f5437ccc412dcd0309bfc65",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-10T19:10:24.068Z"
   },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
@@ -13876,6 +13894,12 @@
     "contentHash": "454edc6e037d81fa4283efee477f7efb039397f104a02307e0e3087cea42ec19",
     "repoId": 1458826849,
     "firstSeen": "2026-12-09T09:45:34.052Z"
+  },
+  "sergei-popov.api-spec-viewer@0.2.1": {
+    "commit": "3bfcc3a83eb2271173c7a643bc4a6bfd5fd79f1c",
+    "contentHash": "7225951137e796e5f6df9c3b556b74d4a81f9a28c71dba924ab88e24b1c462a2",
+    "repoId": 1458826849,
+    "firstSeen": "2026-12-10T19:10:24.068Z"
   },
   "sergei-popov.archive-viewer@0.1.0": {
     "commit": "2934a3146315772abf89cdb72e88260ff62e55b2",
