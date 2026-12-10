@@ -1832,6 +1832,12 @@
     "repository": "flpcovre/horizon-theme",
     "firstSeen": "2026-11-25T13:42:41.954Z"
   },
+  "flumpiey.log-viewer": {
+    "repoId": 1491352972,
+    "ownerId": 15123171,
+    "repository": "flumpiey/log-viewer-for-orca",
+    "firstSeen": "2026-12-10T13:44:36.659Z"
+  },
   "flux-ai-agent.fluxcut": {
     "repoId": 1442396415,
     "ownerId": 252822752,

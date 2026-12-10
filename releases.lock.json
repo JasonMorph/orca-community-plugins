@@ -5417,6 +5417,12 @@
     "repoId": 1471131910,
     "firstSeen": "2026-11-25T13:42:41.954Z"
   },
+  "flumpiey.log-viewer@0.2.0": {
+    "commit": "9234b2edd67ed4d90af00209fce124d98962d83f",
+    "contentHash": "39874a2163eb64e643f60b5c74397512edeb15fba9725ef723baa8679ede338f",
+    "repoId": 1491352972,
+    "firstSeen": "2026-12-10T13:44:36.659Z"
+  },
   "flux-ai-agent.fluxcut@1.46.2": {
     "commit": "a3f7a2a011b1d81e85c3f80591dd50a08012b43e",
     "contentHash": "da7d88a0e0a921458409edd13891b24090656868c50515ddc00ac1bd82cb5f43",
