@@ -12011,6 +12011,12 @@
     "repoId": 1489450687,
     "firstSeen": "2026-12-09T23:42:20.476Z"
   },
+  "prakashmaheshwaran.dispatcher@0.12.0": {
+    "commit": "06a74d416c07e7f5892b04d8ea2a3ffe02bd4efa",
+    "contentHash": "b20171dbafda7812efaf94e62dd55378da311639dcfef34d0dff59d74559e021",
+    "repoId": 1489450687,
+    "firstSeen": "2026-12-10T07:08:03.021Z"
+  },
   "prakashmaheshwaran.dispatcher@0.8.0": {
     "commit": "369ae4ccda2b63a5a25458e12b77f96a76bfc7ad",
     "contentHash": "4a13d472be91e3695050baafb514c610cdb146748c6495305cb35f50ee0b903f",
@@ -16456,6 +16462,12 @@
     "contentHash": "f15eb105bf61b9dd2b53a929fb21b9251f877d79e1cf75542680b63c26ee9765",
     "repoId": 1475313283,
     "firstSeen": "2026-11-29T05:43:00.213Z"
+  },
+  "yohangwak.favorite-text@1.0.0": {
+    "commit": "3ffab8a9b01577bb6beebc5827301dc806eaef79",
+    "contentHash": "4899ccea5647b12adf65a69ddf62f3ca3314c74fa15352301fb72be30f7b315e",
+    "repoId": 1490934769,
+    "firstSeen": "2026-12-10T07:08:03.021Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
