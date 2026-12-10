@@ -6575,6 +6575,12 @@
     "repoId": 1488670890,
     "firstSeen": "2026-12-09T15:44:37.366Z"
   },
+  "hygeia1992.prompt-clipboard@0.5.1": {
+    "commit": "a368c775c45c32281cf86d78c4458b3e5022aa77",
+    "contentHash": "abeef1a6facf7743eaf5107a910307838ddd0580f34e3b83cdfe1774441c7a14",
+    "repoId": 1488670890,
+    "firstSeen": "2026-12-10T04:46:30.516Z"
+  },
   "hygorfragas.sftp-bridge@0.3.2": {
     "commit": "915cc15219c6b01d819abffeb5cb37333319ca0e",
     "contentHash": "57f3d6cbe78419354995be3c33210ae523638f24b3602465cab4d27ff2dc058a",
@@ -8752,6 +8758,12 @@
     "contentHash": "86dc8014f82280aa692856e048f9e337f8f07078955926ab904f0eefe599cfc9",
     "repoId": 1482667120,
     "firstSeen": "2026-12-10T01:50:46.108Z"
+  },
+  "lukkaz.autopilot@0.1.39": {
+    "commit": "282c343ce7c96434eed7b6b6e1890c894b92e26f",
+    "contentHash": "cee18bce581fb8b375ae6339cd6136060cbb5989996216c83b05b79b2d4bc620",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-10T04:46:30.516Z"
   },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
