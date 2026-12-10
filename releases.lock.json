@@ -9059,6 +9059,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-10T04:46:30.516Z"
   },
+  "lukkaz.autopilot@0.1.40": {
+    "commit": "ef603db6f678aefce50bfad93185f5eec6f53d32",
+    "contentHash": "1b7d3c19f091463d61d1541690c3788e89efa99ae79fa72d52a32a5ff9287952",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-10T19:43:38.956Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -11578,6 +11584,12 @@
     "contentHash": "835e41621887ec3c26e986d7d341896860c2d671d241b6d332d347ae3bf6cc94",
     "repoId": 1473995815,
     "firstSeen": "2026-12-09T19:43:30.360Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.304": {
+    "commit": "2a40cbdc7f85b773d6c234862f89b349bf36a479",
+    "contentHash": "fe9ae4e18e0b42fbe0c220bf42f14ed07e47ee5b24a5e4b06dc5d42c20f44220",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-10T19:43:38.956Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
