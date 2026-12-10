@@ -1205,6 +1205,12 @@
     "repository": "davidtaboas/orca-fountain-plugin",
     "firstSeen": "2026-11-08T16:13:54.257Z"
   },
+  "davidtobonm.forest-plus": {
+    "repoId": 1491696185,
+    "ownerId": 89756339,
+    "repository": "davidtobonm/orca-forest-plus",
+    "firstSeen": "2026-12-10T18:47:03.867Z"
+  },
   "davidtobonm.glass-plus": {
     "repoId": 1491588186,
     "ownerId": 89756339,
@@ -4561,6 +4567,12 @@
     "ownerId": 131901981,
     "repository": "Sergei-Popov/orca-media-viewer",
     "firstSeen": "2026-11-14T08:39:05.935Z"
+  },
+  "sergei-popov.terminal-backend": {
+    "repoId": 1491674512,
+    "ownerId": 131901981,
+    "repository": "Sergei-Popov/orca-terminal-backend",
+    "firstSeen": "2026-12-10T18:47:03.867Z"
   },
   "sergekruf.cache-timer": {
     "repoId": 1488280387,

@@ -3665,6 +3665,12 @@
     "repoId": 1450427308,
     "firstSeen": "2026-11-08T16:13:54.257Z"
   },
+  "davidtobonm.forest-plus@0.1.0": {
+    "commit": "893fe6a0e7711b18203a9f4111881a8a6a656a33",
+    "contentHash": "894fb0a4fe41b7f9e163a9fc7ca46afc38c0ad5de346dd43fdd96aff8f74828a",
+    "repoId": 1491696185,
+    "firstSeen": "2026-12-10T18:47:03.867Z"
+  },
   "davidtobonm.glass-plus@0.1.0": {
     "commit": "deacb0f42b27afa5b7886a40f4709db73fb12e28",
     "contentHash": "1d4716174c03a930494248690cbd7fee26fc2823e015452b74c46723b3e158c3",
@@ -7240,6 +7246,12 @@
     "contentHash": "b726f620194c3bf2d59b81c88f0bd2c7ab8795ab1a48ecb1aeb86a5f14872504",
     "repoId": 1490075727,
     "firstSeen": "2026-12-10T18:23:03.144Z"
+  },
+  "jaeyeopme.context-weather@0.8.2": {
+    "commit": "c31284d0f00f1b7762acb4fe068d78ba0f42ca32",
+    "contentHash": "aead4f19fb8bb55fede3d0d63b88bc3b99c676da995e41e4a98bed053a8e7524",
+    "repoId": 1490075727,
+    "firstSeen": "2026-12-10T18:47:03.867Z"
   },
   "jajaspider.usage-statusbar@0.3.0": {
     "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
@@ -13930,6 +13942,12 @@
     "contentHash": "1dda57d84748374d148cefb29540487888d95140b6ea05b3916c3b931c2f2f46",
     "repoId": 1457245484,
     "firstSeen": "2026-11-16T19:39:54.769Z"
+  },
+  "sergei-popov.terminal-backend@0.1.0": {
+    "commit": "b2b9be613ad6c84ca7f3901421b6b1128a5be787",
+    "contentHash": "c899d6fa59c600237a3c3c51672a8c1f9a2a9c4d57c141bed47a725a61f6ac5c",
+    "repoId": 1491674512,
+    "firstSeen": "2026-12-10T18:47:03.867Z"
   },
   "sergekruf.cache-timer@0.2.0": {
     "commit": "e4fad1fd43ce706f15eec119ab38f6c06e34ac5d",
