@@ -4580,6 +4580,12 @@
     "repository": "shun-shobon/orca-cloudflare-access",
     "firstSeen": "2026-11-23T17:16:03.273Z"
   },
+  "silaswei-io.bot-radar": {
+    "repoId": 1490869871,
+    "ownerId": 270281808,
+    "repository": "silaswei-io/orca-bot-radar",
+    "firstSeen": "2026-12-10T06:55:51.686Z"
+  },
   "sim0nj.gemini-quota": {
     "repoId": 1483141319,
     "ownerId": 25130004,

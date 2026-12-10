@@ -707,6 +707,12 @@
     "repoId": 1485561609,
     "firstSeen": "2026-12-08T08:13:40.372Z"
   },
+  "akitokunnn.crew-board@0.2.4": {
+    "commit": "52798700d7c6944d24ba665a4025582e034fc3cd",
+    "contentHash": "445e4ba69315f1975a2b02a8f7c31a77ee38d4c8a966231521bbdeeec7cb142e",
+    "repoId": 1485561609,
+    "firstSeen": "2026-12-10T06:55:51.686Z"
+  },
   "albuquerquesz.github-dark-theme@1.0.1": {
     "commit": "06c813c2c879d91338247c4fbac144037bb9f5da",
     "contentHash": "4b8b245fafbd23bfcf24165dda64899a75576259db33e6cb3187f7ce76f3a096",
@@ -13846,6 +13852,12 @@
     "contentHash": "c7b610ff06cb06b17a676c4ed7d5054c056778f69f3bbdad15118fa2b13cfa98",
     "repoId": 1469044230,
     "firstSeen": "2026-11-24T17:43:55.387Z"
+  },
+  "silaswei-io.bot-radar@2.0.9": {
+    "commit": "cb334d7694643e5327c2bde5958a238cf2a6f1de",
+    "contentHash": "a4decedaada50b8ad7df029b8e14168633f2b112c084aa8c7db33f4da5d76f82",
+    "repoId": 1490869871,
+    "firstSeen": "2026-12-10T06:55:51.686Z"
   },
   "sim0nj.gemini-quota@0.1.0": {
     "commit": "362a14b44da84621a0e0a52d8754b5e5b7b40048",
