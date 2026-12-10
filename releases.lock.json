@@ -10391,6 +10391,12 @@
     "repoId": 1473108793,
     "firstSeen": "2026-12-10T09:10:50.310Z"
   },
+  "moilolon.sfcc-tools@0.6.0": {
+    "commit": "7e1ca7e7b405fdcdcaf2bafe3396cd2b058828bc",
+    "contentHash": "cfc73609cc71f0e2d84f62fab77493082544fbf755684452737158021506eacb",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-10T11:23:10.700Z"
+  },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",
     "contentHash": "b176aeeb20d1347d9ab7e1d45fc0aa4705caf41995ee63e8edb0bd4be3261e2e",
@@ -10774,6 +10780,12 @@
     "contentHash": "7bf0bc96946c890f2f077aec07baa000cf4395a662c7de8e47c6707d287fecaa",
     "repoId": 1487428674,
     "firstSeen": "2026-12-10T09:45:49.173Z"
+  },
+  "n9896027.doctor@1.4.2": {
+    "commit": "50f2a172c4b34d37d750d4f340bb77dd22f3cb1b",
+    "contentHash": "c20f18d3e74a7d81f67083bef6aa69b7c8da22507317483f1f40d29f8a806399",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-10T11:23:10.700Z"
   },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
@@ -11464,6 +11476,12 @@
     "contentHash": "7023c567ce3f41f03c834a0061a86e6fa0b2fccaf426b56fa84967b5eda0ae7f",
     "repoId": 1458765176,
     "firstSeen": "2026-11-16T13:33:33.917Z"
+  },
+  "orvillelim.code-explainer@1.0.4": {
+    "commit": "3ee33b5467778ed85ad6ae5469d91484382a0d05",
+    "contentHash": "23ecb0c49749494dacb71a9cf9a5f2508e9081ef20e8f670f74a065c23b1b6b9",
+    "repoId": 1458765176,
+    "firstSeen": "2026-12-10T11:23:10.700Z"
   },
   "oscarbotteri.db-studio@0.1.0": {
     "commit": "6ef0be15ad679202fb55d86393cf222194d12150",
