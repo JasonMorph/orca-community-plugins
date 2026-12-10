@@ -4121,6 +4121,12 @@
     "repoId": 1482186376,
     "firstSeen": "2026-12-09T01:42:47.098Z"
   },
+  "dong4j.magpie-router@0.1.4": {
+    "commit": "21225793fc04915a744a930846f30865cccc06c7",
+    "contentHash": "3910e74b1291219e77645c0092365a11bab8aee7b2fd8838be08112841251671",
+    "repoId": 1482186376,
+    "firstSeen": "2026-12-10T03:23:53.239Z"
+  },
   "dong4j.makefile@0.1.0": {
     "commit": "51ebe46c878cdbdb96b0ad2c2bbd3a0efee3848e",
     "contentHash": "4bfd1be8c854f975bcdc82486cef2ef28f0115fb5ab136996e536f1a2ee1af1c",
