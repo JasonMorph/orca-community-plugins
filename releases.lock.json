@@ -4985,6 +4985,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-10T04:23:37.398Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.6.0": {
+    "commit": "35a448f4452b3cfe29a8076bddb725f310eeca47",
+    "contentHash": "a2dccdbac54e082325559bdf76655b1b1c681969552557c10534e5bf7c0126de",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-10T12:27:30.088Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -7468,6 +7474,12 @@
     "contentHash": "75b28343dfdc8f48918a2c05e7cf3f6a69499a2edcde5e49b479437c7cfb1f03",
     "repoId": 1488586433,
     "firstSeen": "2026-12-09T03:11:27.565Z"
+  },
+  "jkaae93.flutter@0.1.1": {
+    "commit": "f6cd20f10f0994090bc5b88b5be0d4310ba7fdc0",
+    "contentHash": "650e9ea382d80e77174e0af2180020ae11d963b9f36627a6bf8e5df9cba7e7b7",
+    "repoId": 1491255771,
+    "firstSeen": "2026-12-10T12:27:30.088Z"
   },
   "jkaae93.session-issue-dashboard@0.3.0": {
     "commit": "99ee4de6dfff28c43ebf9f503a1d2b4fa0254114",

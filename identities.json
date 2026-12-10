@@ -2690,6 +2690,12 @@
     "repository": "jjgouveia/agent-context-bridge",
     "firstSeen": "2026-12-09T03:11:27.565Z"
   },
+  "jkaae93.flutter": {
+    "repoId": 1491255771,
+    "ownerId": 54344482,
+    "repository": "jkaae93/orca-flutter-devkit",
+    "firstSeen": "2026-12-10T12:27:30.088Z"
+  },
   "jkaae93.session-issue-dashboard": {
     "repoId": 1484363860,
     "ownerId": 54344482,
