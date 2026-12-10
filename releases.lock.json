@@ -10505,6 +10505,12 @@
     "repoId": 1480025533,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "moilolon.notes@0.10.0": {
+    "commit": "0be4efcab741735176f2b3402016020f773fc05b",
+    "contentHash": "7d9f84d064aa707cc29c91581f71c8f5217ffe79b55b6b31235d025b858d5ad6",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-10T17:50:48.323Z"
+  },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
     "contentHash": "e42cf368f40fc982732d9bb2729b9530947d26a4a5e3d05587ee299d81640fc2",
