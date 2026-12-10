@@ -1841,6 +1841,12 @@
     "repoId": 1456188770,
     "firstSeen": "2026-11-13T06:22:59.600Z"
   },
+  "bandersnatch0x.taskharbor@0.0.3": {
+    "commit": "0a4dfa43ddbcad3a75fe5707ffdb93b7e7b8d94f",
+    "contentHash": "cb5b12d5d2eee6b4befe98aa4e15fff2f28c6ba4c856b1d27fdae7224fd6431d",
+    "repoId": 1487733521,
+    "firstSeen": "2026-12-10T01:08:23.811Z"
+  },
   "baroned1707.claude-accounts@0.13.0": {
     "commit": "de49b04d1bbeeb9bb60355e76594b3af20b818af",
     "contentHash": "8add27194c4c6438f3ccca7b828d435382db36d222c21697b0f16087b98c062a",
@@ -10288,6 +10294,12 @@
     "contentHash": "fa22f952da2904e5a660d8b60714040711175290db00586171c35235a5a0c276",
     "repoId": 1454660025,
     "firstSeen": "2026-12-08T22:14:39.238Z"
+  },
+  "mswdev.fleet-monitor@1.6.1": {
+    "commit": "eff8516be9966ece9137d490ba31e1e1da66e6da",
+    "contentHash": "14965568baf35c9ec19fb7d1eca0cae45fb61c75ff9aba6105fae0199043476e",
+    "repoId": 1454660025,
+    "firstSeen": "2026-12-10T01:08:23.811Z"
   },
   "mtsakharov.piu@0.3.0": {
     "commit": "782fee4d0973c20f449c6fcffac9a78ea0c460e3",
