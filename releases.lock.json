@@ -791,6 +791,12 @@
     "repoId": 1490457410,
     "firstSeen": "2026-12-10T02:27:38.731Z"
   },
+  "alienriquebm.pr-author@0.1.2": {
+    "commit": "3b569f41f619904295f7e248f099ae59ce001eac",
+    "contentHash": "9e0dd0e4c675c512b08d929bef254f5fd8382602f0b32cb4f10083ffe924afaa",
+    "repoId": 1490457410,
+    "firstSeen": "2026-12-10T02:47:06.368Z"
+  },
   "aliuda.bot-items-board@0.1.0": {
     "commit": "c7e0e42ca7a296739b5ae4f3af2bb9a5a134370c",
     "contentHash": "3041d1bb3cb462712d0145abbcefb63b02a902c4427c52d5369003c6c46b3dd1",
@@ -14194,6 +14200,12 @@
     "contentHash": "aa5fb1bd5bf18eabe8917e2ff6bb82f34e7562921ac1b7a1fcaf11ecec4f3c60",
     "repoId": 1458871008,
     "firstSeen": "2026-11-15T16:13:56.116Z"
+  },
+  "syharipf.provider-quota@0.8.3": {
+    "commit": "209d6858b08710874936fb660dd2da2e92cc53e2",
+    "contentHash": "1eef4f88d7d2b3e4e2c807fdf64643c1ebfe488a5f11cb25cce0a28797baf1ef",
+    "repoId": 1490653063,
+    "firstSeen": "2026-12-10T02:47:06.368Z"
   },
   "tagliatti.openapi-preview@0.1.0": {
     "commit": "ef949604d1513e1c49a9406d5a843d04dbbb278c",
