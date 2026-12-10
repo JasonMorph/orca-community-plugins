@@ -1,4 +1,10 @@
 {
+  "0xnicholasy.agent-board@0.1.0": {
+    "commit": "c153beb08a097139dd9b57266631c9aa243ec6d5",
+    "contentHash": "88fe373ae3acb0a3d84cfcf0ee90f37be89346244314270277b5964d30812f1b",
+    "repoId": 1491446038,
+    "firstSeen": "2026-12-10T15:08:43.138Z"
+  },
   "0xskars.agent-monitor-mimamori@0.1.0": {
     "commit": "e34bd19fb1a061df2237a581e24002947355f1e7",
     "contentHash": "2a88286fab01703a9917422dc5795c25d47d2aac7ecc4d7d94b157acb7294f24",
@@ -4331,6 +4337,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-06T13:42:39.500Z"
   },
+  "duegin.ensemble@0.5.16": {
+    "commit": "22521c79bc64771a4e0c34f0617244da72d198ea",
+    "contentHash": "c6b9065c2d5dadc0f786e37e32b152069175c332e0fdd23a945a1440a5f190a7",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-10T15:08:43.138Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -5440,6 +5452,12 @@
     "contentHash": "39874a2163eb64e643f60b5c74397512edeb15fba9725ef723baa8679ede338f",
     "repoId": 1491352972,
     "firstSeen": "2026-12-10T13:44:36.659Z"
+  },
+  "flumpiey.log-viewer@0.2.1": {
+    "commit": "424bce21d2ca579548cf3c9d1f085ebd031d2bec",
+    "contentHash": "9f4ea6b9d309f208a4267771f4b6b426fa418ccf3c00aa5ca22d45e084f8afc0",
+    "repoId": 1491352972,
+    "firstSeen": "2026-12-10T15:08:43.138Z"
   },
   "flux-ai-agent.fluxcut@1.46.2": {
     "commit": "a3f7a2a011b1d81e85c3f80591dd50a08012b43e",
@@ -7690,6 +7708,12 @@
     "contentHash": "970015d11ddf387b296e4bcad2545bd667caa45405269556065276f4537dd97d",
     "repoId": 1471711161,
     "firstSeen": "2026-11-26T00:37:12.114Z"
+  },
+  "juanpe.mobile-launchpad@0.9.0": {
+    "commit": "8cabdc2a63edb9e62ec698adc2361f94af93ea31",
+    "contentHash": "fd6f9a4f1fec0492af1ed4867cf6a892e48327d222c6b96031011b7810fb26f6",
+    "repoId": 1471711161,
+    "firstSeen": "2026-12-10T15:08:43.138Z"
   },
   "juanpe.pit-wall@0.1.1": {
     "commit": "5e197ac0470cea0c7c2bb0c8e78b4b3a689b5a97",
@@ -11788,6 +11812,12 @@
     "contentHash": "b82668e04fc7465d0b55df675b4f0fbbdfa7c01e21cf6d7ae9489ae5cb19ab82",
     "repoId": 1482047413,
     "firstSeen": "2026-12-03T12:31:20.816Z"
+  },
+  "pawelkiszczak.harness-switchboard@0.3.1": {
+    "commit": "48007b78a2cc7925879b06671f3ab31f24b4730d",
+    "contentHash": "e334bcdd25034bf1caa1c9bc9026f07e8a1a9c67454522870cdd98a7e34090e0",
+    "repoId": 1482047413,
+    "firstSeen": "2026-12-10T15:08:43.138Z"
   },
   "pblobp.os-vitals@1.0.0": {
     "commit": "3c95a4aae0df3a44de0040231f185271c1c9e64d",
