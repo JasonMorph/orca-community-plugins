@@ -5471,6 +5471,12 @@
     "repoId": 1483058046,
     "firstSeen": "2026-12-04T05:42:48.894Z"
   },
+  "gabisonia.csharp@0.18.1": {
+    "commit": "423953f0907d2d7b29b419eff304e77bb49791a0",
+    "contentHash": "679a6550e1251395b102697cc4318e6d22371afba419d072fed7f4512ed70c46",
+    "repoId": 1480950390,
+    "firstSeen": "2026-12-10T13:21:27.726Z"
+  },
   "gabolaev.amber-crt-screen@0.1.6": {
     "commit": "5ac785edb21ce0eb61127fd1e57d1e83ccfecc1e",
     "contentHash": "d6d04605928b6baf09d4fadb1d575a34d61cdce093b9ae561755fb20f22ad345",
