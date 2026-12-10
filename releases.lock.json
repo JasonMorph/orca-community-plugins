@@ -1511,6 +1511,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-10T04:23:37.398Z"
   },
+  "aprilvkuo.kaggle-results-board@0.8.2": {
+    "commit": "91c0fb5fa3cbf5b409e2cb766952e9f5fe452e0d",
+    "contentHash": "e12681b5062413512341f045a2c09d340d4a831d5f144e88ea4abf594dae3df7",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-10T14:10:31.119Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
@@ -5399,6 +5405,12 @@
     "repoId": 1485806407,
     "firstSeen": "2026-12-06T14:15:22.630Z"
   },
+  "fisfzy.typwriter@1.8.0": {
+    "commit": "1857e7c28f5658647706f1ac8d19d38921d342fb",
+    "contentHash": "4284e6c89326ac44722d0dc95fa685dec6f859316190c12773d02f0c2740b61a",
+    "repoId": 1491202792,
+    "firstSeen": "2026-12-10T14:10:31.119Z"
+  },
   "fladioarmandika.project-prs@0.2.0": {
     "commit": "3a0ca9c726b9c79cb09d9b1261f612c4ff2a21a1",
     "contentHash": "2421c542ffe0c966e3ead9c2d6a8abd98218a44247b3b8dad52b4b7e9ffaba85",
@@ -6424,6 +6436,12 @@
     "contentHash": "79c7930c37b134ba3447e9c68c36428a20fe99a258b474d3addb721e9f5b76f2",
     "repoId": 1473197490,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "henriquefps.agent-board@0.1.7": {
+    "commit": "efec676fb9670961c903c1fbf0fd4f14087ac1b7",
+    "contentHash": "a698751ac84f6de096cefb91d898a2669d120a520b1de16e90de15970cc1b115",
+    "repoId": 1473197490,
+    "firstSeen": "2026-12-10T14:10:31.119Z"
   },
   "henryma96.telegram-bridge@0.1.1": {
     "commit": "d093e248d2b00947546cc8ff6af7b10b334bd470",
