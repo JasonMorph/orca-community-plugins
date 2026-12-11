@@ -8153,6 +8153,12 @@
     "repoId": 1491805490,
     "firstSeen": "2026-12-10T23:19:02.355Z"
   },
+  "jvm-builds.runner@0.4.0": {
+    "commit": "c6e87298b6198a10da071e60af89cdb2752943a8",
+    "contentHash": "c57e8d7964cfe566a7b197834d1f947b04f9571df5b57a7791132297a8f99cfd",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-11T16:45:36.390Z"
+  },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
     "contentHash": "d1e3fa339ca9ec1da235b54dc6ceace2f5ddc938d2c3e436a179e5aa698289b1",
@@ -12257,6 +12263,12 @@
     "repoId": 1484127774,
     "firstSeen": "2026-12-10T07:45:38.055Z"
   },
+  "omarshahine.goals@1.2.21": {
+    "commit": "6fd2dbaf4acf58816c62b765dde4d6c5f2fb0a78",
+    "contentHash": "3a6800fce54c8c6fd0a930cad30e11ce9dada605608891a76e8ab8cac2b52be8",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-11T16:45:36.390Z"
+  },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
     "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
@@ -15454,6 +15466,12 @@
     "contentHash": "3f6b5c6db5b124ed178f3f30421313d103792316ce275f28bffa509f83a7c194",
     "repoId": 1466277162,
     "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "stuccw.ai-billing@0.1.0": {
+    "commit": "09ee466f125beed7d20369dfd51ec5bf7ea0a3f4",
+    "contentHash": "62208c70f6f8e52796bef8516cb7d847a75b263a96ad6b391e8a2d4d027777d7",
+    "repoId": 1492915780,
+    "firstSeen": "2026-12-11T16:45:36.390Z"
   },
   "stuccw.glm-balance@0.1.1": {
     "commit": "5c9d3b30e43e92d4bb93d27a7517f75506c2fdb3",

@@ -4964,6 +4964,12 @@
     "repository": "StructWorks/richdown-orca",
     "firstSeen": "2026-11-21T07:43:03.629Z"
   },
+  "stuccw.ai-billing": {
+    "repoId": 1492915780,
+    "ownerId": 53553483,
+    "repository": "stuccw/orca-ai-billing",
+    "firstSeen": "2026-12-11T16:45:36.390Z"
+  },
   "stuccw.glm-balance": {
     "repoId": 1489828517,
     "ownerId": 53553483,
