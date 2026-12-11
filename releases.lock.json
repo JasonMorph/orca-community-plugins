@@ -3413,6 +3413,12 @@
     "repoId": 1492264421,
     "firstSeen": "2026-12-11T06:30:42.091Z"
   },
+  "crimama.pptx-studio@0.3.0": {
+    "commit": "580ee44dc9f973319b3f1fdeb1929395034dfd79",
+    "contentHash": "0e047146f1e46cf7ffb7ff637384c888592307197a98b3f99f843f16cf7e9fcf",
+    "repoId": 1492264421,
+    "firstSeen": "2026-12-11T06:55:55.225Z"
+  },
   "crow-rojas.spyhop@0.1.1": {
     "commit": "374511420576c74d2b2b8aa0216fa0b10d589e1b",
     "contentHash": "7e6e9597da34f15f317c4227b23747506b079b65e1243470a175dab0ae4c2e05",
@@ -9575,6 +9581,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-11T05:20:59.371Z"
   },
+  "matrix7095.owlgate@3.4.2": {
+    "commit": "4843b0f6ea757e555e5e09e2bad53d1959f29b36",
+    "contentHash": "54c076f4187d29940f98666ccc8d966a4e9da5afb1b0d48920580f26307ae456",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-11T06:55:55.225Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -12448,6 +12460,12 @@
     "contentHash": "16fb42885cf434d45a7f7b5ff59f479ddd9d06dd12325d7c786de2a952373d31",
     "repoId": 1474078540,
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar@0.7.0": {
+    "commit": "40105370eb590f7478e5f591165996f56a134b06",
+    "contentHash": "9e58125c0250f620436f9f429a7869307ea12746667a7b29bf62a5fb6d0dbeef",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-11T06:55:55.225Z"
   },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
