@@ -2564,6 +2564,12 @@
     "repository": "IvanHa-dev/mcp-openproject",
     "firstSeen": "2026-11-05T00:35:49.772Z"
   },
+  "ivanmunozruiz.agent-town": {
+    "repoId": 1492318858,
+    "ownerId": 11923105,
+    "repository": "ivanmunozruiz/orca-agent-town",
+    "firstSeen": "2026-12-11T07:21:52.072Z"
+  },
   "ivanmunozruiz.claude-autoswitch": {
     "repoId": 1471545967,
     "ownerId": 11923105,
@@ -2905,6 +2911,12 @@
     "ownerId": 156231319,
     "repository": "KaichenQu/orca-multica",
     "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
+  "kakashisenpai-hi.macbook-antigravity-meter": {
+    "repoId": 1492311337,
+    "ownerId": 272589840,
+    "repository": "kakashisenpai-hi/orca-antigravity-quota",
+    "firstSeen": "2026-12-11T07:21:52.072Z"
   },
   "karazum.fizz-syntax": {
     "repoId": 1455895675,
