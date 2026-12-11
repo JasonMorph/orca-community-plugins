@@ -1133,6 +1133,12 @@
     "repoId": 1493078922,
     "firstSeen": "2026-12-11T19:17:27.739Z"
   },
+  "anindosarker.tint@1.0.0": {
+    "commit": "555f9a52ecc6445f8a1458851bb65a5d18da91b1",
+    "contentHash": "ad89f9824427f71126535bdba1212785550333c8c6e361e3cde3444a1f07c830",
+    "repoId": 1493078922,
+    "firstSeen": "2026-12-11T20:19:13.069Z"
+  },
   "anndii.cliproxyapi-usage@0.1.0": {
     "commit": "5aa23229fb02d9ec0b21d3045870f4b88837edf0",
     "contentHash": "1100b0f7c88e8a7af5aacc48b1ecbc1f3eeab101c85d264c7139d98dde4d3aa1",
@@ -3184,6 +3190,12 @@
     "contentHash": "0e7212c81410a44c93f8ab0bb1d057134836a19f8a6e09336e3c350b1be33cf4",
     "repoId": 1444201248,
     "firstSeen": "2026-12-11T18:23:13.402Z"
+  },
+  "cmdaltctr.release-status@0.1.5": {
+    "commit": "c37253f1261ac47e0098285be1730f81510921a8",
+    "contentHash": "0c57ac19586e5d89d1ff9ad97a6606a601b498a2a3ceb0a9761184e877c9c7f1",
+    "repoId": 1444201248,
+    "firstSeen": "2026-12-11T20:19:13.069Z"
   },
   "cmoussalli.dotnetorca@0.7.0": {
     "commit": "6d55ee54d01a62b3ac7669e7d605c1ce35afb584",
@@ -7565,6 +7577,12 @@
     "repoId": 1443441615,
     "firstSeen": "2026-11-15T07:39:00.603Z"
   },
+  "j-hernandezinzunza.stacked-prs@0.1.0": {
+    "commit": "19d2f9be406ff2c40e20f0db9cc9ff5f8c78d8e4",
+    "contentHash": "ab47ecc1b0f3bb6360ba70c4c9312febf7dc5c29a158972f536ddddd049edf46",
+    "repoId": 1492716355,
+    "firstSeen": "2026-12-11T20:19:13.069Z"
+  },
   "j-nack.needs-review@0.1.0": {
     "commit": "e68ada955b52df20ab2ac561e5afef0dd4901313",
     "contentHash": "f76903fc507eea8e97a4afb9cd085a95f8ca0615708ff623a6a54e573b655d51",
@@ -11734,6 +11752,12 @@
     "contentHash": "c20f18d3e74a7d81f67083bef6aa69b7c8da22507317483f1f40d29f8a806399",
     "repoId": 1487428674,
     "firstSeen": "2026-12-10T11:23:10.700Z"
+  },
+  "n9896027.doctor@1.4.3": {
+    "commit": "6f950f08e771f30aa645761a95aa8fdcd2b8f7a0",
+    "contentHash": "3d87710eb847f68ab497eb753535626d5e8d1d40e931292bcd5cdc73352f2680",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-11T20:19:13.069Z"
   },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
