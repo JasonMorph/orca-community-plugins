@@ -2423,6 +2423,12 @@
     "repoId": 1466937290,
     "firstSeen": "2026-11-21T22:43:00.770Z"
   },
+  "callumjmac.talkback@0.4.1": {
+    "commit": "dd356e495b31f9f8f4878f4d7de19e78790bda31",
+    "contentHash": "39ec3b840932134f455178ee1a5b2952be4dda1243d1e858d7815fd9657d6ed2",
+    "repoId": 1466937290,
+    "firstSeen": "2026-12-11T12:49:30.680Z"
+  },
   "canhta.orcaffein@0.1.0": {
     "commit": "62a1d46a77cd8194401e5903b450fdd19bada8e2",
     "contentHash": "4566906be9c778c0881cc88af0bc16eb62daaeca94de5f7902d6b63636501952",
@@ -7018,6 +7024,12 @@
     "contentHash": "c16603680294e8be240ecbef65d68d127234084c28bab7cec136b88fb7cc7660",
     "repoId": 1474503423,
     "firstSeen": "2026-11-27T19:43:17.324Z"
+  },
+  "ianluo.orange-robot@0.2.0": {
+    "commit": "9d56ca2615763a15e22ff55c52f7987c7fa8d1fb",
+    "contentHash": "32af7f33442781e9be8071848707add12bd93a0cd2205f83992e1bba50bd0e79",
+    "repoId": 1492633659,
+    "firstSeen": "2026-12-11T12:49:30.680Z"
   },
   "ianwelerson.strukt-dashboards@0.1.4": {
     "commit": "ef032198c9312531d5632eb9d09d33f5ebbac52a",
