@@ -1127,6 +1127,12 @@
     "repoId": 1484803086,
     "firstSeen": "2026-12-07T08:22:58.851Z"
   },
+  "anindosarker.tint@0.1.0": {
+    "commit": "2de180ca4489557e8b2cdca3528537a7e59730c5",
+    "contentHash": "5ce27088b0a2258149294e668931363bbee3903a440b410363b2f9a5758a3e1d",
+    "repoId": 1493078922,
+    "firstSeen": "2026-12-11T19:17:27.739Z"
+  },
   "anndii.cliproxyapi-usage@0.1.0": {
     "commit": "5aa23229fb02d9ec0b21d3045870f4b88837edf0",
     "contentHash": "1100b0f7c88e8a7af5aacc48b1ecbc1f3eeab101c85d264c7139d98dde4d3aa1",
@@ -2746,6 +2752,12 @@
     "contentHash": "972d316433bc2e47450fd820267be7155e6899ac287cfb8a9ea0452509754208",
     "repoId": 1477892346,
     "firstSeen": "2026-12-09T10:57:29.219Z"
+  },
+  "cedarloom.cswap@0.4.0": {
+    "commit": "8efcc952bf49b99bde6ba665174c49b4e397e98a",
+    "contentHash": "31018330955a59bf291e2d6f3609f56f42da6ba3b63bf1d6a69b7f356c08f8bc",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-11T19:17:27.739Z"
   },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
