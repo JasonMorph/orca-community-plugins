@@ -8441,6 +8441,12 @@
     "repoId": 1489751132,
     "firstSeen": "2026-12-10T12:10:06.830Z"
   },
+  "lei0320.workspace-diff@0.20.1": {
+    "commit": "a7626d310da87069d58b9fd13f1c92bad5569864",
+    "contentHash": "4c6c7dd30c57b48262f66972d7cfbb42de81498e1d424fa96d8f989fb0348eb7",
+    "repoId": 1489751132,
+    "firstSeen": "2026-12-11T03:47:16.142Z"
+  },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
     "contentHash": "c4ec885006334bf77bbbf609ac2de206bdf806ed1c7a2bab2d0a702c7915c19e",
@@ -8968,6 +8974,12 @@
     "contentHash": "e83e836b78c612d198e98fc0727a1cd2033fc0c79d944cf0f0d9a9b0ee2596fa",
     "repoId": 1488279032,
     "firstSeen": "2026-12-09T09:45:34.052Z"
+  },
+  "lornezhang66.read-aloud@0.1.3": {
+    "commit": "debe4f64f72d8ca2c86d8b0bd69f4fe6e5e8070f",
+    "contentHash": "ca25967f08b6f5125ca2212b540207d37c4ea71cd34d4a0977040fecdc227ae8",
+    "repoId": 1488279032,
+    "firstSeen": "2026-12-11T03:47:16.142Z"
   },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
@@ -16924,6 +16936,12 @@
     "contentHash": "64312d994dbd6eff3cbdf445e7eda0d8abdf8f0c14af82a1c61d2d16cd199a42",
     "repoId": 1492062016,
     "firstSeen": "2026-12-11T02:26:18.639Z"
+  },
+  "xiaoan19.workspace-commit-graph@1.1.1": {
+    "commit": "c59b12811572be7ac892b645a1bef6ca9ebe3bc1",
+    "contentHash": "2d2478df8159213ec498e9740b94b063919f95dcee86abf42aa217d91367c274",
+    "repoId": 1492062016,
+    "firstSeen": "2026-12-11T03:47:16.142Z"
   },
   "xiaoclovemoney.idea-new-ui-themes@1.1.5": {
     "commit": "cdf816393fc588f262ef4829c922571f477c92c3",
