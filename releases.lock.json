@@ -2291,6 +2291,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-11T09:45:05.799Z"
   },
+  "brentbin.thingweave@0.5.0": {
+    "commit": "fe69bd1ccf330cb94d2cdf2d735ddcf445895263",
+    "contentHash": "e9b071cae736f2d8e8ba2bc4b7e8a7df393f54803094044b3cfbb0a3659da091",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-11T19:29:22.060Z"
+  },
   "brezzashen.account-keys@0.1.4": {
     "commit": "d699b0b5b755c9093859981d83144888a2578383",
     "contentHash": "9f9280cda644d141d6e012eb49c89340e2f5af0bc2fd4c790ba360d9cb92f998",
@@ -3154,6 +3160,12 @@
     "contentHash": "83ba7b361b96859daf972b8472675d6417697d97d44c70e8b1358463110b6a52",
     "repoId": 1444201316,
     "firstSeen": "2026-12-11T18:23:13.402Z"
+  },
+  "cmdaltctr.openspec@0.4.3": {
+    "commit": "1ef6719c22b2d2b513deea04347c66bc3a0a5cb6",
+    "contentHash": "11272d63d2b779cc1fa747c98972739d1502cecc73b3be8d67e0f25570dbfd89",
+    "repoId": 1444201316,
+    "firstSeen": "2026-12-11T19:29:22.060Z"
   },
   "cmdaltctr.release-status@0.1.2": {
     "commit": "acd8eef9a612cde66a25a49f833898886b4342bb",
