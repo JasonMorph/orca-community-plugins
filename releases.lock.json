@@ -221,6 +221,12 @@
     "repoId": 1486433746,
     "firstSeen": "2026-12-08T10:28:40.685Z"
   },
+  "a-runshine.github-board@0.3.0": {
+    "commit": "4789d483ff95aee81369b3b8b69f876358b6b712",
+    "contentHash": "4a8ff18aab866186b8ffbb7609d698c2f608662be03a1409b21311d7647e0ec6",
+    "repoId": 1486433746,
+    "firstSeen": "2026-12-11T06:30:42.091Z"
+  },
   "aamonnaig4.activity-monitor@1.0.0": {
     "commit": "0aa7174d882d23a29c0b45b7f9cb1bcacefb94f9",
     "contentHash": "376839067d6b90578025765378b5ad6ce1c93493452836a0fd37737af4d81821",
@@ -3400,6 +3406,12 @@
     "contentHash": "ac5d3fcbe3722fc72e614ffc5979b7f12e4c1efd7e34b9cac19915f332417fc9",
     "repoId": 1492264421,
     "firstSeen": "2026-12-11T06:10:05.961Z"
+  },
+  "crimama.pptx-studio@0.2.0": {
+    "commit": "fd6b2c4d7f044f8ca05cf80ebb42ee970b9cc51a",
+    "contentHash": "ad187558ac45d937a20f4e970d6f058f3154f2e52b3f922d2b6dae1dd0182130",
+    "repoId": 1492264421,
+    "firstSeen": "2026-12-11T06:30:42.091Z"
   },
   "crow-rojas.spyhop@0.1.1": {
     "commit": "374511420576c74d2b2b8aa0216fa0b10d589e1b",
