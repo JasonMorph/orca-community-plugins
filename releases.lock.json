@@ -197,6 +197,12 @@
     "repoId": 1452144698,
     "firstSeen": "2026-11-10T03:39:00.491Z"
   },
+  "394481125.news-feeds@0.3.0": {
+    "commit": "1540d989e8c38f6536689ba96aa9cc222f53dc50",
+    "contentHash": "c5252af672d511f59293cb5653f39c8f38da2e439b08c9ccdf183dd459e48635",
+    "repoId": 1492439386,
+    "firstSeen": "2026-12-11T09:21:25.066Z"
+  },
   "437204933.agy-swarm-panel@0.1.0": {
     "commit": "dfdfa2d0debda60de2ab6e33cdf690b046eaf53c",
     "contentHash": "01009330980c4d407ca13aa09f51fd7d49dce9831c6846f70bb662b8d1ea950f",
@@ -7660,6 +7666,12 @@
     "contentHash": "806986298828ef09fdfea404ab198b6b9ddce7fa590834611fe3894098308eeb",
     "repoId": 1472998788,
     "firstSeen": "2026-12-08T14:12:05.404Z"
+  },
+  "jiang-xiaoxing.quiet-usage@1.0.3": {
+    "commit": "2d9a6b4fe4f5841432fe5fdb7422faee41ff9d6a",
+    "contentHash": "11ca6f30a64bb166331930c1be5f3899b6fbceba4786755eec942c80e4bcbdcf",
+    "repoId": 1472998788,
+    "firstSeen": "2026-12-11T09:21:25.066Z"
   },
   "jiangwanyutao.claude-theme@1.2.0": {
     "commit": "cd8fa8de07c47c358b5ea74b3cf8446cb7b3499a",
