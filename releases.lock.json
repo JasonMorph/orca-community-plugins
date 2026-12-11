@@ -8447,6 +8447,12 @@
     "repoId": 1489751132,
     "firstSeen": "2026-12-11T03:47:16.142Z"
   },
+  "lei0320.workspace-diff@0.21.0": {
+    "commit": "cc468a0df9b221536b748feab96ca3b117ce05ee",
+    "contentHash": "59f6023dc98aba23c3480d72bb7f25b292b122b4611d906c15bd3c51e1baf597",
+    "repoId": 1489751132,
+    "firstSeen": "2026-12-11T04:22:21.143Z"
+  },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
     "contentHash": "c4ec885006334bf77bbbf609ac2de206bdf806ed1c7a2bab2d0a702c7915c19e",
@@ -14495,6 +14501,12 @@
     "repoId": 1490869871,
     "firstSeen": "2026-12-10T09:21:36.494Z"
   },
+  "silaswei-io.bot-radar@2.1.1": {
+    "commit": "7ab64e4e531e2a1c0a441e44f123323e9bdb5f8a",
+    "contentHash": "827e595828a600e933f959ba8ecda09a33bd2c3ead984d44baf23d3475afab12",
+    "repoId": 1490869871,
+    "firstSeen": "2026-12-11T04:22:21.143Z"
+  },
   "sim0nj.gemini-quota@0.1.0": {
     "commit": "362a14b44da84621a0e0a52d8754b5e5b7b40048",
     "contentHash": "b77109518922c37aa3ba5b3fc662ed6e59d2bc0496791cc28b7fb2c1620def4d",
@@ -15160,6 +15172,12 @@
     "contentHash": "e357694c45776effa1b94d3e5a99978a9472c159c98157b82f881c21e12056a0",
     "repoId": 1467818076,
     "firstSeen": "2026-12-09T16:45:35.345Z"
+  },
+  "tayduynguyen.legacy-encoding-viewer@1.0.0": {
+    "commit": "57e7a7e9492102bd9be415affd1835b9efa3f08b",
+    "contentHash": "61a0bdd33efa2a806cfab3aa4fa2ba79470c9d4dd94dc5f0d64d95b83eabb7f6",
+    "repoId": 1492177479,
+    "firstSeen": "2026-12-11T04:22:21.143Z"
   },
   "tazaq.jb-containers@0.7.6": {
     "commit": "381bd2b5253c26a59131c13a87691acc16c74f62",
