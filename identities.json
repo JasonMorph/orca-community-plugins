@@ -4796,6 +4796,12 @@
     "repository": "sofiacnm/inside-the-blackbox",
     "firstSeen": "2026-11-17T23:12:53.941Z"
   },
+  "soloaga.cupertino": {
+    "repoId": 1492035065,
+    "ownerId": 254800127,
+    "repository": "soloaga/orca-cupertino",
+    "firstSeen": "2026-12-11T01:24:37.718Z"
+  },
   "sonthh.pitwall": {
     "repoId": 1464991129,
     "ownerId": 30369609,
@@ -4855,6 +4861,12 @@
     "ownerId": 116317,
     "repository": "spscream/orca-fairway",
     "firstSeen": "2026-11-22T00:39:20.366Z"
+  },
+  "staixbwlb.agent-hub-companion": {
+    "repoId": 1453174498,
+    "ownerId": 181679803,
+    "repository": "STAIxBWLB/ahub-orca",
+    "firstSeen": "2026-12-11T01:24:37.718Z"
   },
   "steinlabz.octopus": {
     "repoId": 1469152173,

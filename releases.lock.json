@@ -8951,6 +8951,12 @@
     "repoId": 1478705407,
     "firstSeen": "2026-12-10T02:27:38.731Z"
   },
+  "lukechu88.weixin-clawbot@1.0.2": {
+    "commit": "38f9806879cc2e7a52b2270e3751694ee91b817f",
+    "contentHash": "43ec3714fa698e381b10e52b3dd5dcbb3a7a86081e4e585318162cf5fa839534",
+    "repoId": 1478705407,
+    "firstSeen": "2026-12-11T01:24:37.718Z"
+  },
   "lukkaz.autopilot@0.1.11": {
     "commit": "31259be3e789febcee61526838d40033783e0b5a",
     "contentHash": "196960d2076a61e0c3e4298528a05e26b36aa75adf0a902b6b9d8d39d1be4ce8",
@@ -14597,6 +14603,12 @@
     "repoId": 1452855004,
     "firstSeen": "2026-12-07T20:05:20.776Z"
   },
+  "soloaga.cupertino@1.0.0": {
+    "commit": "923f3ba4af9930d90d2fa169e5afd9f7fdbd96fc",
+    "contentHash": "28f587887f27324a9a1cdaa606953c2803b84e2020f17ceab63e0ede17bf2025",
+    "repoId": 1492035065,
+    "firstSeen": "2026-12-11T01:24:37.718Z"
+  },
   "sonthh.pitwall@0.1.0": {
     "commit": "4ac49d134aa12a882096b5a3a37a52c2709f0c21",
     "contentHash": "5704ec17a88d9e510a9759f8dbd94d84d0616f5e8199f6123295c5b07887c95b",
@@ -14818,6 +14830,12 @@
     "contentHash": "323799b36abb50b67188ad15a84c35a6e600f735741c382ab9f6e714fb1176e0",
     "repoId": 1467078314,
     "firstSeen": "2026-11-30T02:24:19.310Z"
+  },
+  "staixbwlb.agent-hub-companion@0.2.1": {
+    "commit": "3f397e66090df6c84a68a2b0bf0b7a290a874fb7",
+    "contentHash": "70e4255e540f128d73f597c2123ec654ea49e42f19045d9850f5e0489f0a3dd7",
+    "repoId": 1453174498,
+    "firstSeen": "2026-12-11T01:24:37.718Z"
   },
   "steinlabz.octopus@1.3.0": {
     "commit": "40873a73823c3ab7a48bbd8de0da2a6799acb167",
