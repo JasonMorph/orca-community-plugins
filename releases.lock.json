@@ -731,6 +731,12 @@
     "repoId": 1485914768,
     "firstSeen": "2026-12-10T16:04:19.119Z"
   },
+  "akdr.slack-start@0.1.0": {
+    "commit": "fb96a3c3333992e759cbb498435c19a10b15951f",
+    "contentHash": "20caec73702453ccce0a3d9c9ca2c68a223ff72d7dcfe43a0d643e5aee26f813",
+    "repoId": 1492444580,
+    "firstSeen": "2026-12-11T09:45:05.799Z"
+  },
   "akitokunnn.crew-board@0.1.7": {
     "commit": "86af7ce9f1d72c78636860e73e6645a2d0f1e790",
     "contentHash": "b986ac05213c9cf2a17160480f22736af70ad517c19d3fb5bb13670258ca37bf",
@@ -2260,6 +2266,12 @@
     "contentHash": "35ee31de3727d9b773846254eb440ca55c2f6669c4997968791102f84c8c55e1",
     "repoId": 1488083623,
     "firstSeen": "2026-12-08T07:17:47.565Z"
+  },
+  "brentbin.thingweave@0.4.0": {
+    "commit": "9a49b19051bfd0b6a52fe69c7129b9bf0071f092",
+    "contentHash": "8e85e0a5140f3bed6ba5a881fc849e2aa50fadb61fc21294423c37cd16112556",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-11T09:45:05.799Z"
   },
   "brezzashen.account-keys@0.1.4": {
     "commit": "d699b0b5b755c9093859981d83144888a2578383",
@@ -7672,6 +7684,12 @@
     "contentHash": "11ca6f30a64bb166331930c1be5f3899b6fbceba4786755eec942c80e4bcbdcf",
     "repoId": 1472998788,
     "firstSeen": "2026-12-11T09:21:25.066Z"
+  },
+  "jiang-xiaoxing.quiet-usage@1.0.4": {
+    "commit": "383c4f8c7ba7d7143bd47643dd3796bb48650c7b",
+    "contentHash": "8292bc7db71115eefefe23197c926e213f0eb53fe9182bc881fcf8c204e8cc2e",
+    "repoId": 1472998788,
+    "firstSeen": "2026-12-11T09:45:05.799Z"
   },
   "jiangwanyutao.claude-theme@1.2.0": {
     "commit": "cd8fa8de07c47c358b5ea74b3cf8446cb7b3499a",

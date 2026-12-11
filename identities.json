@@ -227,6 +227,12 @@
     "repository": "AiurArtanis/texzi-origami-orca",
     "firstSeen": "2026-12-06T15:43:00.762Z"
   },
+  "akdr.slack-start": {
+    "repoId": 1492444580,
+    "ownerId": 606573,
+    "repository": "Akdr/Orca-Slack-integration-plugin",
+    "firstSeen": "2026-12-11T09:45:05.799Z"
+  },
   "akitokunnn.crew-board": {
     "repoId": 1485561609,
     "ownerId": 120565272,
