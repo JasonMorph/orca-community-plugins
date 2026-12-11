@@ -6701,6 +6701,12 @@
     "repoId": 1484633859,
     "firstSeen": "2026-12-10T02:27:38.731Z"
   },
+  "hoon25.pixel-office@1.3.0": {
+    "commit": "ece87c5c92b1be051efb19ca6282921cdea90240",
+    "contentHash": "bdfc87cd98bca9cb18b414fd9282b1ba4bd1566f8e74b9cf83986f4b53af7794",
+    "repoId": 1484633859,
+    "firstSeen": "2026-12-11T03:10:50.260Z"
+  },
   "houdunwang.droid-usage@0.2.0": {
     "commit": "8191f3f18acb50a7a9f1fe611456ad02d41fbcb7",
     "contentHash": "fa355cf7011314cc4cea99787649acfe95f417037c5cff2028f90789c40d7467",
@@ -8927,6 +8933,12 @@
     "repoId": 1486764824,
     "firstSeen": "2026-12-10T04:23:37.398Z"
   },
+  "longnm2704.vietnamese@1.4.0": {
+    "commit": "02696d3c7637e88a6658c387fc282b6f2d44b463",
+    "contentHash": "745009dee0ee9274488f4f8842a687f4486daa1aa4561c9a63169c4d7c57c29c",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-11T03:10:50.260Z"
+  },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
     "contentHash": "e28a427cf9e1fc0d6471a37faeefd5fb08eb3866f4fb673218815cbf8d9bfb67",
@@ -9436,6 +9448,12 @@
     "contentHash": "63adb77cb6d49cc78c48c425c891629a5f9bbdb60105bf5352e988c86a8426b2",
     "repoId": 1486323744,
     "firstSeen": "2026-12-10T12:51:10.311Z"
+  },
+  "matrix7095.owlgate@3.3.0": {
+    "commit": "2b7deea87d74f4d0081d0e33ef0bca71d450d49d",
+    "contentHash": "89e65533aa1df75843426d21481a86126b24abc2215cb8a6d943091708378280",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-11T03:10:50.260Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -17506,6 +17524,12 @@
     "contentHash": "6f02b9911c37cb2043c8896c3e8c23ad0f8ff6133b877e3c4c03f87474bebc07",
     "repoId": 1484470964,
     "firstSeen": "2026-12-10T03:47:40.447Z"
+  },
+  "zl-liu713.terminal-session-title@1.0.4": {
+    "commit": "210f31b6c7f3ba75865f728b341c5c94efd6e8e3",
+    "contentHash": "de0e901f7760e72ac6f48a5f3befe6f5ddebfb8608aaf109a20abb01e68dda35",
+    "repoId": 1484470964,
+    "firstSeen": "2026-12-11T03:10:50.260Z"
   },
   "zosea231.ai-token-monitor@1.8.0": {
     "commit": "a537c288ab8e7e9c05b000d52f8aef3e9bdfae03",
