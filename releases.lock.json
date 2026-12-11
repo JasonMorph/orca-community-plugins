@@ -6503,6 +6503,12 @@
     "repoId": 1489406402,
     "firstSeen": "2026-12-09T10:10:08.555Z"
   },
+  "haxudev.foundry-hosted-agents@0.2.0": {
+    "commit": "9ff9f1be71b2613e9687478f59eb760864f23d33",
+    "contentHash": "9cfda2cec65457091030f792694edce6b845d0f665f7c44aef13f37c1a62aa59",
+    "repoId": 1489406402,
+    "firstSeen": "2026-12-11T03:23:16.874Z"
+  },
   "hds-vdomingos.github-explorer@0.7.10": {
     "commit": "65393d888ead5afb0f5ca9944ef7bd279f825fc6",
     "contentHash": "b55063517f491e31dbce6dff9e66da1776a35995aad0861b25cb1eb5c508532a",
@@ -9454,6 +9460,12 @@
     "contentHash": "89e65533aa1df75843426d21481a86126b24abc2215cb8a6d943091708378280",
     "repoId": 1486323744,
     "firstSeen": "2026-12-11T03:10:50.260Z"
+  },
+  "matrix7095.owlgate@3.4.0": {
+    "commit": "2441463acda51e0a68ff9f9e3defc46dead5ba1b",
+    "contentHash": "7e0e10b45b9639c93d49a4ebbe6b2cc66d30cc141b7ca90b37014a729bb150e6",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-11T03:23:16.874Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -15088,6 +15100,12 @@
     "contentHash": "bbfe97305a6e780d1588893c7f181e30e107a1d80a402ba987af662ccb93717c",
     "repoId": 1489548322,
     "firstSeen": "2026-12-11T02:47:53.509Z"
+  },
+  "taoxiaonj.api-usage-panel@0.1.4": {
+    "commit": "245e6bd8eb6980b2a29c2670b7fc65e14a880d31",
+    "contentHash": "a25ccf17409537e2000a49505539c0527b5e48b4095a9bc085d2b4d7f3736332",
+    "repoId": 1489548322,
+    "firstSeen": "2026-12-11T03:23:16.874Z"
   },
   "taplioofficial.taplio-for-linkedin@1.0.0": {
     "commit": "6dd29d4ade98c798b71717b857cff9dedf8fa716",
