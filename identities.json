@@ -1898,6 +1898,12 @@
     "repository": "Fisfzy/ORCA-TypstWriter",
     "firstSeen": "2026-12-10T14:10:31.119Z"
   },
+  "fjdaj0419.prompt-enhance": {
+    "repoId": 1492819241,
+    "ownerId": 315866431,
+    "repository": "fjdaj0419/orca-prompt-enhance",
+    "firstSeen": "2026-12-11T15:20:10.248Z"
+  },
   "fladioarmandika.project-prs": {
     "repoId": 1460268720,
     "ownerId": 12187126,
@@ -5737,6 +5743,12 @@
     "ownerId": 85864510,
     "repository": "yeonjin1357/orca-line-blame",
     "firstSeen": "2026-11-12T02:18:53.360Z"
+  },
+  "yohaneowo.grill-me-orca-sync": {
+    "repoId": 1492585629,
+    "ownerId": 74855079,
+    "repository": "yohaneowo/grill-me-orca-sync",
+    "firstSeen": "2026-12-11T15:20:10.248Z"
   },
   "yohaneowo.pstack-orca-sync": {
     "repoId": 1470983035,

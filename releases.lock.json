@@ -2759,6 +2759,12 @@
     "repoId": 1475822987,
     "firstSeen": "2026-12-11T11:24:06.382Z"
   },
+  "cfqlilei.git-graph-panel@0.7.2": {
+    "commit": "87a4420faf72f0b1fd795e470e3b7075b911658e",
+    "contentHash": "87efd3ad38fa97cba3ab0c7c5f0b08bfafcd088f664a1b8c4e9043601a2d6612",
+    "repoId": 1475822987,
+    "firstSeen": "2026-12-11T15:20:10.248Z"
+  },
   "ch0rch.seodraft@0.1.1": {
     "commit": "620c36f3fb9c25623e75afad5afea040442c0a0c",
     "contentHash": "1e84f90b24d76be7f0f970cc6ecc81106a539b8e367ef9c50b1de76a380ff570",
@@ -5674,6 +5680,12 @@
     "contentHash": "6703211fd821b1e89ae5bfc4765783858b85dc253338b3d2c9fbffface4c345a",
     "repoId": 1491202792,
     "firstSeen": "2026-12-11T13:44:24.685Z"
+  },
+  "fjdaj0419.prompt-enhance@0.3.0": {
+    "commit": "cc1a4976121a90479fdb6760eae83f1da2ec1289",
+    "contentHash": "547754032079789ddd2e7da40d8a9f5fcee581506cb8bf600259b83e269d1ff6",
+    "repoId": 1492819241,
+    "firstSeen": "2026-12-11T15:20:10.248Z"
   },
   "fladioarmandika.project-prs@0.2.0": {
     "commit": "3a0ca9c726b9c79cb09d9b1261f612c4ff2a21a1",
@@ -8674,6 +8686,12 @@
     "contentHash": "2f7d7617daa30023f0433497aa1a7de9937b869a33c449a01e90eb8def4491a2",
     "repoId": 1488772597,
     "firstSeen": "2026-12-11T14:44:46.533Z"
+  },
+  "lciop123.turn-metrics@1.5.0": {
+    "commit": "d9c0d446da4dce30759d47d88a5af02b2673cd22",
+    "contentHash": "fb4228034f625bc848eec999c7077a6c3d20f15d270c0ad72e35f74ca7e68274",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-11T15:20:10.248Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
@@ -17657,6 +17675,12 @@
     "repoId": 1454717156,
     "firstSeen": "2026-11-13T00:35:20.128Z"
   },
+  "yohaneowo.grill-me-orca-sync@0.1.0": {
+    "commit": "74a1ef9f4a1152a68ecad2b2bb15c112690f6581",
+    "contentHash": "43f685b5a0583804d5224195215a4063b5c5ec3760ceefab89db6cd4835815cd",
+    "repoId": 1492585629,
+    "firstSeen": "2026-12-11T15:20:10.248Z"
+  },
   "yohaneowo.pstack-orca-sync@0.1.0": {
     "commit": "c80a8f8d095c10b2f46782f37a70687b1567aed9",
     "contentHash": "fde5d5f766783b46459ba8e2fc7f44c99a3aa5b908317f1f2dbb1f4d29673fe7",
@@ -17692,6 +17716,12 @@
     "contentHash": "0eaaa360b1c16921194d37e2084fd4eeb166f54dd83765b8f7982060ea41dc0f",
     "repoId": 1470983035,
     "firstSeen": "2026-12-04T06:26:04.359Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.6": {
+    "commit": "919bd9bc8a3a29b59dd2143e54c7e3a1ffb94175",
+    "contentHash": "859404fff09df3fffc72d120bfc748dfb7831176d6c90a037626c7610b8ac638",
+    "repoId": 1470983035,
+    "firstSeen": "2026-12-11T15:20:10.248Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",
