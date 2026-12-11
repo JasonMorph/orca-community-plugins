@@ -1631,6 +1631,12 @@
     "repoId": 1487206342,
     "firstSeen": "2026-12-10T23:42:34.910Z"
   },
+  "arieladasme.git-sync@0.3.2": {
+    "commit": "3717f7cfd4197906d189d05d1eefcf18f9487678",
+    "contentHash": "0a30e733e8f1badc2a655185037119454cc059da900c5eff54ccc5b4d9faa627",
+    "repoId": 1487206342,
+    "firstSeen": "2026-12-11T14:21:10.662Z"
+  },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
     "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
@@ -4337,6 +4343,12 @@
     "repoId": 1445009325,
     "firstSeen": "2026-12-04T01:36:28.222Z"
   },
+  "dohaidang.living-ascii-themes@2.0.1": {
+    "commit": "d2be4859add6b37b5bce0a38299e7523ffe839c6",
+    "contentHash": "d8821b1f0ccf92c5ba25e2c3024ca3524fa38fbb959d478b0376a6a1c599fa35",
+    "repoId": 1445009325,
+    "firstSeen": "2026-12-11T14:21:10.662Z"
+  },
   "dohaidang.vietnamese@1.1.0": {
     "commit": "a919eed2d3efdbf8f295bb567a298eab65af8b4d",
     "contentHash": "445f783b1d77bbf7d222296f69fe194708bbec2826c8a18bd9fc21d67612b0af",
@@ -6527,6 +6539,12 @@
     "repoId": 1450798059,
     "firstSeen": "2026-12-07T23:43:04.493Z"
   },
+  "hadisd.markdown-colorize@1.4.3": {
+    "commit": "38edb57db6089e91a6c5a4f2a71adef1c5423697",
+    "contentHash": "928d1446bfd684bc140f85be51c75489f79539ce352594161d33a375ed7d2fa3",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-11T14:21:10.662Z"
+  },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
     "contentHash": "0d5788a8b5a69889373e0234385e8d0f18d19ade776b1a72d4edf7a0b75adf56",
@@ -8644,6 +8662,12 @@
     "contentHash": "7e304bfca8b8e03323b1d609b1d2e6b30fd3354df2861dea8db24b64edd73741",
     "repoId": 1488772597,
     "firstSeen": "2026-12-11T11:24:06.382Z"
+  },
+  "lciop123.turn-metrics@1.4.0": {
+    "commit": "59302086ebf9e20c4b95932ee8f15f85c22dfe19",
+    "contentHash": "9527de86726f8a3288b58baa616e203a093c77e844d381f169d7c487084b799d",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-11T14:21:10.662Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
@@ -11039,6 +11063,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-12-11T13:44:24.685Z"
   },
+  "moilolon.notes@0.17.0": {
+    "commit": "afa0dbcc276d52fa073928cd5ec96b8f6a97dc4b",
+    "contentHash": "9e1e54ae6f6ede8664c6700fb7dc85bf851695a704e4b054bb4cc5f274886840",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-11T14:21:10.662Z"
+  },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
     "contentHash": "e42cf368f40fc982732d9bb2729b9530947d26a4a5e3d05587ee299d81640fc2",
@@ -12766,6 +12796,12 @@
     "contentHash": "d8eeaa773ef1c7ee2b48351ddd5b6509178e05c95c01ff88afb6306de8e28c3e",
     "repoId": 1486646999,
     "firstSeen": "2026-12-10T17:19:58.181Z"
+  },
+  "pghoya2956.decision-queue@0.5.1": {
+    "commit": "4dce55d05fd51097df0884dc25165b17a7ff0170",
+    "contentHash": "8092bca56f88e96b65ae847952d75935ac4ed96c62d5132faa621f55201a8655",
+    "repoId": 1486646999,
+    "firstSeen": "2026-12-11T14:21:10.662Z"
   },
   "pharosdigital.file-browser@1.7.2": {
     "commit": "7d2cfdceab67f6b0a1277e766c6202be996a6dde",
