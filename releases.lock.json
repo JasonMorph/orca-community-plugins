@@ -12293,6 +12293,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-10T19:43:38.956Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.305": {
+    "commit": "634fbb3a5f9217b04cb63cb4239eb39b3b3c5794",
+    "contentHash": "2ee86d9482162360e294c8917f32b010ea95a4f84343aacb3668fafdc38d10c7",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-11T19:43:11.106Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
