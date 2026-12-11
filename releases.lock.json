@@ -16799,11 +16799,23 @@
     "repoId": 1486643175,
     "firstSeen": "2026-12-10T11:43:54.007Z"
   },
+  "woyun520.grok-bot-direct@0.7.0": {
+    "commit": "980266995a2e72a6932cc18f308b86a1e0c57683",
+    "contentHash": "157856f51d163598b08584d5548b77dea6b2d31bb6529da009c03a0725e3b1cf",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-11T05:45:18.720Z"
+  },
   "woyun520.muse-browser@0.7.0": {
     "commit": "aeff8fbe595cbd6a4c6ab0f6ec633521028a6beb",
     "contentHash": "51ab4d1626d560ff9ec4308896cda7bc7fa08c4843af67b9a1011eb19a8ca3f7",
     "repoId": 1486643175,
     "firstSeen": "2026-12-10T12:10:06.830Z"
+  },
+  "woyun520.weixin-bot@0.1.0": {
+    "commit": "980266995a2e72a6932cc18f308b86a1e0c57683",
+    "contentHash": "dcea1494ff4996caabed74aac7dc18a74baaccdd8f24463e312f72c5c60713c4",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-11T05:45:18.720Z"
   },
   "wqliang.wecom-bridge@1.0.0": {
     "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",
