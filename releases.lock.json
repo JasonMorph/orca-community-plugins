@@ -5837,6 +5837,12 @@
     "repoId": 1490713657,
     "firstSeen": "2026-12-11T02:47:53.509Z"
   },
+  "git-trace.git-trace@0.1.2": {
+    "commit": "054aeb78c2e251e602cc5816bae50680edd490d8",
+    "contentHash": "9e9e83501cda139b8ec7764257ad14d6defe702f2c613abb2073714bc95eb129",
+    "repoId": 1490713657,
+    "firstSeen": "2026-12-11T05:20:59.371Z"
+  },
   "glaicer.sidebar-player@1.0.0": {
     "commit": "eff2e2cf4099a6ba6a3c64ca31854b86dba640ca",
     "contentHash": "df1ccd4517bdfb963eed0f9e3359993f0b7616fdcad46b9c7ed26187c941b861",
@@ -9502,6 +9508,12 @@
     "contentHash": "7e0e10b45b9639c93d49a4ebbe6b2cc66d30cc141b7ca90b37014a729bb150e6",
     "repoId": 1486323744,
     "firstSeen": "2026-12-11T03:23:16.874Z"
+  },
+  "matrix7095.owlgate@3.4.1": {
+    "commit": "01ab149721e4a622abf36865a437a4485f65501c",
+    "contentHash": "78398f96cec98aabb1a4851f03430163e07c4484a2d18676d0690eb14c5f1435",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-11T05:20:59.371Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -17098,6 +17110,12 @@
     "contentHash": "3b327cc55f8658955ddc51e65459fda52a2f476fcecaf9cb1e3162ed350b4384",
     "repoId": 1488134976,
     "firstSeen": "2026-12-09T12:49:00.927Z"
+  },
+  "yakwu.feishu-bots@0.4.1": {
+    "commit": "5598787f9d4af004e63e34ae2935a3415e616ef3",
+    "contentHash": "b95339bdc0c36dc2bb5d1d276779160cd4f226a5fc817fd66a8e4ae8cc04ce44",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-11T05:20:59.371Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
