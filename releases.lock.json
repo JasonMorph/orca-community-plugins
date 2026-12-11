@@ -2243,6 +2243,12 @@
     "repoId": 1491688092,
     "firstSeen": "2026-12-10T19:10:24.068Z"
   },
+  "bohdanchuprynka.folder-tree@0.7.2": {
+    "commit": "bf3dee6cb04f4d2531618c10f7425c082dbc06f8",
+    "contentHash": "fb0e278964fab64db314ea177aa564574f6f326039fbc0d9d632332601602f18",
+    "repoId": 1491688092,
+    "firstSeen": "2026-12-11T18:23:13.402Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -2506,6 +2512,12 @@
     "contentHash": "e2d038bceeaa5e15be384707c7d7d96ce1363a864931dce07663d2e649d4f10f",
     "repoId": 1451186004,
     "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
+  "catalinatcore.bot-tabs@0.3.0": {
+    "commit": "07905d48f5e0d26f31c692180c5c4089f8d1bd05",
+    "contentHash": "9e9615fff7028724567ca016bef7a15885739c9b2519b326d509861764c89b8a",
+    "repoId": 1493009418,
+    "firstSeen": "2026-12-11T18:23:13.402Z"
   },
   "cattfan.enhance-prompt@1.2.0": {
     "commit": "c2327f02bcd5a259552b0396496c3214ff509afe",
@@ -3119,6 +3131,12 @@
     "repoId": 1444201316,
     "firstSeen": "2026-12-11T17:10:50.538Z"
   },
+  "cmdaltctr.openspec@0.4.2": {
+    "commit": "7fba7f81b749bd6d14972d4da57d5ee5f9eb734b",
+    "contentHash": "83ba7b361b96859daf972b8472675d6417697d97d44c70e8b1358463110b6a52",
+    "repoId": 1444201316,
+    "firstSeen": "2026-12-11T18:23:13.402Z"
+  },
   "cmdaltctr.release-status@0.1.2": {
     "commit": "acd8eef9a612cde66a25a49f833898886b4342bb",
     "contentHash": "86e89f073abf58892fe6eb619d4868fc5f5178749f6086d433815febf7d7fd2e",
@@ -3130,6 +3148,12 @@
     "contentHash": "805870b535e8e2a262e018907b344e88abc48116a4f98e7bc40b3d5047e1e12b",
     "repoId": 1444201248,
     "firstSeen": "2026-11-07T21:39:11.650Z"
+  },
+  "cmdaltctr.release-status@0.1.4": {
+    "commit": "f45efabdc53174b087ae90c3fc2e14a6a78d1aeb",
+    "contentHash": "0e7212c81410a44c93f8ab0bb1d057134836a19f8a6e09336e3c350b1be33cf4",
+    "repoId": 1444201248,
+    "firstSeen": "2026-12-11T18:23:13.402Z"
   },
   "cmoussalli.dotnetorca@0.7.0": {
     "commit": "6d55ee54d01a62b3ac7669e7d605c1ce35afb584",
@@ -11164,6 +11188,12 @@
     "contentHash": "2d66fbd5e2232093bc47ec62dfd322250261ac899c9eef0aa8ca2a4f2b7aba1f",
     "repoId": 1472009063,
     "firstSeen": "2026-12-11T14:44:46.533Z"
+  },
+  "moilolon.notes@0.18.0": {
+    "commit": "66ce58f97a087116c46ed423b98bf64b9fce0459",
+    "contentHash": "9dd9725e70925da89d9e24ea0ff5631b0239533c496c4ed9ede21f3912ab4198",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-11T18:23:13.402Z"
   },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",

@@ -863,6 +863,12 @@
     "repository": "CartoDB/orca-shortcut",
     "firstSeen": "2026-12-01T15:48:05.182Z"
   },
+  "catalinatcore.bot-tabs": {
+    "repoId": 1493009418,
+    "ownerId": 1733426,
+    "repository": "catalinatCore/orca-bot-tabs",
+    "firstSeen": "2026-12-11T18:23:13.402Z"
+  },
   "cattfan.enhance-prompt": {
     "repoId": 1450002101,
     "ownerId": 128306749,
