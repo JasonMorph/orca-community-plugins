@@ -3035,6 +3035,12 @@
     "repoId": 1482992912,
     "firstSeen": "2026-12-11T07:21:52.072Z"
   },
+  "cjqza.gitee-workbench@0.3.1": {
+    "commit": "b4f34c5e25811bbab35cc87062d7edbe322db268",
+    "contentHash": "75d00a99b069be4049c872c10e4a57a3ceb9de5cda566e8ff357a19b7ff84db6",
+    "repoId": 1482992912,
+    "firstSeen": "2026-12-11T10:10:22.887Z"
+  },
   "cmdaltctr.openspec@0.2.0": {
     "commit": "f3b786daa9982def80bfde7ef4436001cea29112",
     "contentHash": "1225ff41f883e9d0c481889af09c50cc85bc679a201fc251c3156d7fd31cb61f",
@@ -8093,6 +8099,12 @@
     "repoId": 1492311337,
     "firstSeen": "2026-12-11T07:21:52.072Z"
   },
+  "kamiyusense.rpgame-menu@0.1.0": {
+    "commit": "fb8b91c19a87b066554e6356cfd71d2ea5c4b24a",
+    "contentHash": "c5bcd45578dd3dd1df7bcef5f66ce778882705ca195a0a9d4aa3e49ebd805587",
+    "repoId": 1492455274,
+    "firstSeen": "2026-12-11T10:10:22.887Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -8638,6 +8650,12 @@
     "contentHash": "68b9f87d2a12d4713380608f9e72c3b50fd15ecd2a4700235d50d0e92efc3222",
     "repoId": 1460156950,
     "firstSeen": "2026-11-20T12:43:27.252Z"
+  },
+  "leobessin.mongo-studio@1.4.0": {
+    "commit": "67348bd51a4aa7dfdc2688e3cf5dd50319672eb7",
+    "contentHash": "6a7656a7c3af2a91f02e8216f6fdc4e57d0cc864a5f49c4c3d05e791a4e27d92",
+    "repoId": 1460156950,
+    "firstSeen": "2026-12-11T10:10:22.887Z"
   },
   "li363920783.office-panel@0.1.1": {
     "commit": "78cc3a4dfa9fd4fd8849a19ac24cf5a5ffc3f2d9",
