@@ -3113,6 +3113,12 @@
     "repoId": 1444201316,
     "firstSeen": "2026-12-07T06:33:39.138Z"
   },
+  "cmdaltctr.openspec@0.4.1": {
+    "commit": "3331aaaeae1e869ffc0587db6fd014b5094e3f8e",
+    "contentHash": "5c09db86d61b4c6448864044af51b87e9a917e12a9ba44b9bbb9b92c0cfabc56",
+    "repoId": 1444201316,
+    "firstSeen": "2026-12-11T17:10:50.538Z"
+  },
   "cmdaltctr.release-status@0.1.2": {
     "commit": "acd8eef9a612cde66a25a49f833898886b4342bb",
     "contentHash": "86e89f073abf58892fe6eb619d4868fc5f5178749f6086d433815febf7d7fd2e",
@@ -7349,6 +7355,12 @@
     "repoId": 1445257937,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "impinethanku.speak-to-me@1.2.0": {
+    "commit": "0c140d3ac56db58f01907e14c73a7157c5e9dcf4",
+    "contentHash": "b3b8920a12b3cec448c53ae836b26f9782aedce4df208aaaa936026ce877274d",
+    "repoId": 1492885877,
+    "firstSeen": "2026-12-11T17:10:50.538Z"
+  },
   "incompletebiped.localdock@0.1.0": {
     "commit": "ad2d82a22e76368d18495adfb7c0581ddf8ef0d9",
     "contentHash": "10a07c571fb07ae537764f4f7e7e06db862b0e53f9b2b1421f1d6f8503172a2a",
@@ -8578,6 +8590,12 @@
     "contentHash": "4942947cf7a1133108ce70ea69c6d718958ad7fec008ebb8290df07668ad20c0",
     "repoId": 1462856636,
     "firstSeen": "2026-12-09T09:21:16.993Z"
+  },
+  "lazy9sascha.p-999k@0.3.16": {
+    "commit": "0a0513aa84b1a02b6dab51a46d367f977fab5fb8",
+    "contentHash": "8cc8b7d61524fb65a43c662edc89b18b901d51f3a8421688ac0b8aa8486c8c5a",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-11T17:10:50.538Z"
   },
   "lazy9sascha.p-999k@0.3.2": {
     "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
@@ -9850,6 +9868,12 @@
     "contentHash": "8b9dc616cc6c60f69dcdfb82d69c27abdad731a936cf7ac28261b6d30aa98662",
     "repoId": 1486323744,
     "firstSeen": "2026-12-11T08:23:59.610Z"
+  },
+  "matrix7095.owlgate@4.0.1": {
+    "commit": "67c3232ab84afc8b97e80aecf4e3bd045ed0ea51",
+    "contentHash": "27dd1d9d9007f21ab44a916f4e7a49d52e9ddab38bf5d074e59ffbb8aa6fbdce",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-11T17:10:50.538Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -15472,6 +15496,12 @@
     "contentHash": "62208c70f6f8e52796bef8516cb7d847a75b263a96ad6b391e8a2d4d027777d7",
     "repoId": 1492915780,
     "firstSeen": "2026-12-11T16:45:36.390Z"
+  },
+  "stuccw.ai-billing@0.1.1": {
+    "commit": "e95e96dc1621890f57bd9a51a103c7a5ae5115fa",
+    "contentHash": "109445df611458773f3797347672eca74ab16740c6f15f3ae8c2d9ca93e59345",
+    "repoId": 1492915780,
+    "firstSeen": "2026-12-11T17:10:50.538Z"
   },
   "stuccw.glm-balance@0.1.1": {
     "commit": "5c9d3b30e43e92d4bb93d27a7517f75506c2fdb3",
