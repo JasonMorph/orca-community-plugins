@@ -3557,6 +3557,12 @@
     "repoId": 1466873134,
     "firstSeen": "2026-12-10T14:45:20.409Z"
   },
+  "cryptosecco.regia@0.9.5": {
+    "commit": "a4fe06c20f10ffc69406451852a6e4b408430b05",
+    "contentHash": "deee23424ba49a9f45221cef753396abc242e9fa61117fa54f679445f101729d",
+    "repoId": 1466873134,
+    "firstSeen": "2026-12-11T11:12:24.716Z"
+  },
   "csavur.simple-todo@0.1.0": {
     "commit": "67c24295b2d458a5ce92ff8b4b24f4f2e63dd850",
     "contentHash": "9fbd348446f6d21b304fde02350c991003f43c238211299e3314d9b48836bec5",
@@ -8651,6 +8657,12 @@
     "repoId": 1489751132,
     "firstSeen": "2026-12-11T06:10:05.961Z"
   },
+  "lei0320.workspace-diff@0.24.2": {
+    "commit": "21a463e44e166205b5065ce33b97053cb06cacdb",
+    "contentHash": "67d5eb3ca716c2b256f95edc1043e4322119337b7301fd991f82a4b00ac64d38",
+    "repoId": 1489751132,
+    "firstSeen": "2026-12-11T11:12:24.716Z"
+  },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
     "contentHash": "c4ec885006334bf77bbbf609ac2de206bdf806ed1c7a2bab2d0a702c7915c19e",
@@ -10967,6 +10979,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-12-10T23:09:34.319Z"
   },
+  "moilolon.notes@0.15.0": {
+    "commit": "17e9f911ec3746732ad7fa0f9866339f84a902b7",
+    "contentHash": "5684a49251f2ec7af4f8197691904618351a85074b416bd21b61f8c297572593",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-11T11:12:24.716Z"
+  },
   "moilolon.notes@0.2.5": {
     "commit": "9e517e12e31491eda2397ad0d810e2f6b816ae17",
     "contentHash": "e42cf368f40fc982732d9bb2729b9530947d26a4a5e3d05587ee299d81640fc2",
@@ -12496,6 +12514,12 @@
     "contentHash": "ea3262bf4ca378213b6fe4e1b787cec66bfca67ad3f48f588108b4406dd1d00e",
     "repoId": 1474078540,
     "firstSeen": "2026-11-27T07:42:51.937Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar@0.10.0": {
+    "commit": "c4dfc554719017f0b342d855423d2ff1f3febbf5",
+    "contentHash": "e97a8ec0370395b6aa81ac8dbb4062d23800793faa95741eac70d5bc12ab7ae7",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-11T11:12:24.716Z"
   },
   "peterhiroshi-hub.cyber-hq-radar@0.2.0": {
     "commit": "1ed56439779bf9f824e59f55a251fa1bcc60c26f",
@@ -15682,6 +15706,12 @@
     "contentHash": "b8ecd9d44002f75aeac265af3de9952c3cabf9327b8cd6ff010c440f52a70e75",
     "repoId": 1471790793,
     "firstSeen": "2026-11-25T13:42:41.954Z"
+  },
+  "thes1ngularity.thread-card@0.3.0": {
+    "commit": "d5b62c793162f115d01f76bbc1148b626f6d32ef",
+    "contentHash": "920a4e1dadfcaf09e4d95d86daab7209c04e020d37246ab7919d9985f14f638f",
+    "repoId": 1492517021,
+    "firstSeen": "2026-12-11T11:12:24.716Z"
   },
   "thinkjson.worktree-dashboard@0.1.0": {
     "commit": "858137b0b4d603b1f061fa752f2ee3d5f64ff17e",
