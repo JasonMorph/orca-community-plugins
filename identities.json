@@ -2048,6 +2048,12 @@
     "repository": "gino8080/orca-git-overview",
     "firstSeen": "2026-11-09T08:55:33.576Z"
   },
+  "git-trace.git-trace": {
+    "repoId": 1490713657,
+    "ownerId": 367210089,
+    "repository": "git-trace/git-trace",
+    "firstSeen": "2026-12-11T02:47:53.509Z"
+  },
   "glaicer.sidebar-player": {
     "repoId": 1458476798,
     "ownerId": 23294266,
