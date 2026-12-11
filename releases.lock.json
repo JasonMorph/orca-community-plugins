@@ -12335,6 +12335,12 @@
     "repoId": 1488264217,
     "firstSeen": "2026-12-10T09:45:49.173Z"
   },
+  "pcccccc.angel-mobilebridge@1.1.6": {
+    "commit": "8c646002f144e48a47943254c8a987d8a2bb7cce",
+    "contentHash": "5c735b37285a3c4ee6d6ddf0f4c8cd86e5db5bddbe6da1a10a18c647b655feb1",
+    "repoId": 1488264217,
+    "firstSeen": "2026-12-11T08:45:43.507Z"
+  },
   "penguinwokrs.items-board@0.1.0": {
     "commit": "ee3d9955dff90c5aba4681cab631155fcc3a765f",
     "contentHash": "a21ad2ecf3be387c5159d39be2e40c9826caa88550759d5bc3db93fefc78b864",
@@ -12538,6 +12544,12 @@
     "contentHash": "6f6039f68464cebbdef7a9a0fb384ed5e41d6d3e0a9e4435e1e76de02560fb1a",
     "repoId": 1474078540,
     "firstSeen": "2026-12-11T07:21:52.072Z"
+  },
+  "peterhiroshi-hub.cyber-hq-radar@0.9.0": {
+    "commit": "36dfb5066c7aea1207c7b89570394238a3fa5db1",
+    "contentHash": "d9fad83c6ee0080be28d73254ca63dc2b4c3d7a95eef1faf6e4c87ea5a83e863",
+    "repoId": 1474078540,
+    "firstSeen": "2026-12-11T08:45:43.507Z"
   },
   "peterurban.graphite@0.2.0": {
     "commit": "60061aa9c83c226c48890c2725edbacba32a5bd1",
@@ -13804,6 +13816,12 @@
     "contentHash": "26955839f1e32cde473dc7d71bf7c3a5f6642d9ec0fbd9ff8f4c747783dd7f01",
     "repoId": 1453962022,
     "firstSeen": "2026-11-28T00:35:31.586Z"
+  },
+  "samfaina.kickoff@0.8.0": {
+    "commit": "a23d425215510e03516c96d82a7c7da5b69627fa",
+    "contentHash": "7a76e64c288697397a34fa875bf266dc2c9a9f0503d39cbac00b50b911a9e56d",
+    "repoId": 1453962022,
+    "firstSeen": "2026-12-11T08:45:43.507Z"
   },
   "samwei12.laurel-theme@0.1.0": {
     "commit": "c90644e9fa2a67ef3dbcca66f69e35d699e223f7",
