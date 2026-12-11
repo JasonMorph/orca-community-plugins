@@ -5645,6 +5645,12 @@
     "repoId": 1491202792,
     "firstSeen": "2026-12-11T08:23:59.610Z"
   },
+  "fisfzy.typwriter@1.8.4": {
+    "commit": "ea95311d1ff0f3d94d0dfbfe8b93bd4a9361c42c",
+    "contentHash": "f8b5007aaf4c6a9dad31bf7000642bdb310cb906bda32c29c78aca0aa6ad9f72",
+    "repoId": 1491202792,
+    "firstSeen": "2026-12-11T12:25:55.931Z"
+  },
   "fladioarmandika.project-prs@0.2.0": {
     "commit": "3a0ca9c726b9c79cb09d9b1261f612c4ff2a21a1",
     "contentHash": "2421c542ffe0c966e3ead9c2d6a8abd98218a44247b3b8dad52b4b7e9ffaba85",
@@ -7654,6 +7660,12 @@
     "contentHash": "2e5e46cc83607663e904878de55a99b02e6ee22ef4e4ce550eb40c6abfa595ac",
     "repoId": 1452892838,
     "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "jealousgx.company-hq@0.4.0": {
+    "commit": "5e86ec0224f630cc1315424754bc2b1ebfec94ba",
+    "contentHash": "254fe9d7c81002c291513ff3724663122ba489e295d3f5a68360d16c4e350154",
+    "repoId": 1492614693,
+    "firstSeen": "2026-12-11T12:25:55.931Z"
   },
   "jecyxyf.tps-plugin@1.6.10": {
     "commit": "05b99071cd99306da63fdd1f0f41ee8cfb461624",
