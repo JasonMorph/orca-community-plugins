@@ -2519,6 +2519,12 @@
     "repoId": 1493009418,
     "firstSeen": "2026-12-11T18:23:13.402Z"
   },
+  "catalinatcore.bot-tabs@0.3.1": {
+    "commit": "40ff04d25d8bca489716687f0fda69a2f6a6105f",
+    "contentHash": "d49c48e1e0f9dc0761ca60215c78409b8401475f29f0833e93d2f07afaa7fb4f",
+    "repoId": 1493009418,
+    "firstSeen": "2026-12-11T18:44:49.389Z"
+  },
   "cattfan.enhance-prompt@1.2.0": {
     "commit": "c2327f02bcd5a259552b0396496c3214ff509afe",
     "contentHash": "e5b85ce966456c4802a5a553cc43d2565e26d4a26abcaf0c4c12f4d100fffa0c",
