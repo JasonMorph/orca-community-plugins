@@ -3023,6 +3023,12 @@
     "repoId": 1455955403,
     "firstSeen": "2026-11-13T03:16:28.833Z"
   },
+  "chulan-824.genui@0.1.0": {
+    "commit": "9c0d615f78c208d2ee99181d68ba9b649e083ed1",
+    "contentHash": "fe7e6995417e462117018983886ddc3c017ab3a1174703d044b66e4c89637752",
+    "repoId": 1492509873,
+    "firstSeen": "2026-12-11T10:32:38.997Z"
+  },
   "cjqza.gitee-workbench@0.2.1": {
     "commit": "f10db3ec65c03a0d26e83686c10ca2ef435b7f0c",
     "contentHash": "40317b91531f6f464223f29249631d408456119c6778cee510ea06439e72b74d",
@@ -3688,6 +3694,12 @@
     "contentHash": "267ac564ee648183711853898f23f9fae452a5558e29c8103b4de099adc9ac02",
     "repoId": 1481963591,
     "firstSeen": "2026-12-07T10:18:02.481Z"
+  },
+  "dashing9527.pet-state-bridge@1.0.2": {
+    "commit": "7987c203b21bf1c6e12866a4217fd83de53f462e",
+    "contentHash": "ec87a13184ed5b1337421008e8fd15105864e4e8f58d70ba652226612577a689",
+    "repoId": 1492456128,
+    "firstSeen": "2026-12-11T10:32:38.997Z"
   },
   "dastyx-t.antigravity-quotas@1.0.0": {
     "commit": "4cc33028e29dfe77afab816f4aba8259a76bddcb",
@@ -7697,6 +7709,12 @@
     "repoId": 1472998788,
     "firstSeen": "2026-12-11T09:45:05.799Z"
   },
+  "jiang-xiaoxing.quiet-usage@1.0.5": {
+    "commit": "0722f8dc1d94c9f2d03996e30cf0ce88e27af113",
+    "contentHash": "a44e4068e4197c67e5f2883d7b78aea221bb99bfa6b117b4ebbca6fae7940d32",
+    "repoId": 1472998788,
+    "firstSeen": "2026-12-11T10:32:38.997Z"
+  },
   "jiangwanyutao.claude-theme@1.2.0": {
     "commit": "cd8fa8de07c47c358b5ea74b3cf8446cb7b3499a",
     "contentHash": "01b658e0e57245bc850c1500ff0836f59cef31370229c9c1541bd55d95e9986e",
@@ -8104,6 +8122,12 @@
     "contentHash": "c5bcd45578dd3dd1df7bcef5f66ce778882705ca195a0a9d4aa3e49ebd805587",
     "repoId": 1492455274,
     "firstSeen": "2026-12-11T10:10:22.887Z"
+  },
+  "kamiyusense.rpgame-menu@0.1.1": {
+    "commit": "5ad1c355d527bb47c6208c79ec793244e9a85bb1",
+    "contentHash": "3c6e4872e4af7fe7e22f8f667e172f121efeb6413380400173bbaf8f3c100604",
+    "repoId": 1492455274,
+    "firstSeen": "2026-12-11T10:32:38.997Z"
   },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
@@ -11020,6 +11044,12 @@
     "contentHash": "ad57a79b28ef7d8e54aaaae9f0418579032afa71d716324ea07037c660f45802",
     "repoId": 1473108793,
     "firstSeen": "2026-12-10T22:18:47.748Z"
+  },
+  "moilolon.sfcc-tools@0.7.2": {
+    "commit": "92e881ca5348d8a367b7bea9afeb6200d4033e2d",
+    "contentHash": "af2b4f149da2fc1bf207d85cc17a75f2aef3d3144040219e61d9980a72c5f122",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-11T10:32:38.997Z"
   },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",

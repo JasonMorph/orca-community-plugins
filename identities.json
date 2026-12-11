@@ -1049,6 +1049,12 @@
     "repository": "christinaxvg/orca-plugin-workshop",
     "firstSeen": "2026-11-13T03:16:28.833Z"
   },
+  "chulan-824.genui": {
+    "repoId": 1492509873,
+    "ownerId": 68859202,
+    "repository": "Chulan-824/orca-plugin-genui",
+    "firstSeen": "2026-12-11T10:32:38.997Z"
+  },
   "cjqza.gitee-workbench": {
     "repoId": 1482992912,
     "ownerId": 270970939,
@@ -1204,6 +1210,12 @@
     "ownerId": 93079410,
     "repository": "danisoronellas/orca-dbt-syntax-highlighting",
     "firstSeen": "2026-12-03T12:55:09.590Z"
+  },
+  "dashing9527.pet-state-bridge": {
+    "repoId": 1492456128,
+    "ownerId": 49518549,
+    "repository": "dashing9527/orca-pet",
+    "firstSeen": "2026-12-11T10:32:38.997Z"
   },
   "dastyx-t.antigravity-quotas": {
     "repoId": 1483314733,
