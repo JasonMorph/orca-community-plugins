@@ -11099,6 +11099,12 @@
     "repoId": 1473108793,
     "firstSeen": "2026-12-11T10:32:38.997Z"
   },
+  "moilolon.sfcc-tools@0.8.0": {
+    "commit": "5998e5bfd21d06649246b2d049133430cb8604a3",
+    "contentHash": "9facd187059b8501cc87d78c2cd18ffc77bf90f3e28c1a9e291b9e29d7c98a52",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-11T11:42:49.665Z"
+  },
   "moiz-imran.paced-usage@0.1.0": {
     "commit": "e3a996c98a20f92916e973f1b167f28b1b57ad17",
     "contentHash": "b176aeeb20d1347d9ab7e1d45fc0aa4705caf41995ee63e8edb0bd4be3261e2e",
@@ -13792,6 +13798,12 @@
     "contentHash": "55dead640cedf5bfa05a85a8a645ca1cc3f6010ab6a481ccdd107c8adc534a39",
     "repoId": 1488037331,
     "firstSeen": "2026-12-08T14:12:05.404Z"
+  },
+  "rs-zlk.reader@0.2.2": {
+    "commit": "528fa01d0273a5c06d4dea9f88f1328d51d66496",
+    "contentHash": "d4dd69cd01582f62f6f9e416558356f25ce3b0fa5d56ac3e0ec83c2def3b419e",
+    "repoId": 1488037331,
+    "firstSeen": "2026-12-11T11:42:49.665Z"
   },
   "rsedano.spotify-cd@1.0.0": {
     "commit": "8017d9f4531acb38ae89a0cf0d157c44641da493",
