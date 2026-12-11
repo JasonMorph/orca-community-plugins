@@ -203,6 +203,12 @@
     "repoId": 1455003537,
     "firstSeen": "2026-11-12T08:19:19.885Z"
   },
+  "520kurumi.agy-usage-monitor@1.0.2": {
+    "commit": "c11ec7939cce1e68f020e616e5ba24921b1780ce",
+    "contentHash": "ac84568f4d89cb835b15b8ba3d3a3a70fcc0d340f27e0aaf2bd9eb65bd28a4ac",
+    "repoId": 1492075106,
+    "firstSeen": "2026-12-11T02:26:18.639Z"
+  },
   "a-runshine.github-board@0.2.5": {
     "commit": "e8be374b1f7278562c0000f92a02b300cfbcc0de",
     "contentHash": "e13a93d98cb29d8190c11f5a67bb581da9870551d09c50bfc7cdf8a1f7cf082f",
@@ -682,6 +688,12 @@
     "contentHash": "d3bcd87424e913bb846a4279a0bcc191f858817c052049cc2e4d43cb27f02be1",
     "repoId": 1467246771,
     "firstSeen": "2026-12-10T02:27:38.731Z"
+  },
+  "ainlee.zh-hant-full-patch@1.4.304": {
+    "commit": "2929c899c54e754a576194b382b3ce69615011fb",
+    "contentHash": "4ad969863173db1124ad24827e494c1ad453d1502dbbeb39e2f29f1915695238",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-11T02:26:18.639Z"
   },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
@@ -4403,6 +4415,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-10T15:08:43.138Z"
   },
+  "duegin.ensemble@0.5.17": {
+    "commit": "ab46515bc3f7294a4e1cb609761d0b11bf46cb5f",
+    "contentHash": "c122e9edf5a05440b737b242cd2a94e475731234065577fe2d270a576aa0efca",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-11T02:26:18.639Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -4642,6 +4660,12 @@
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
     "repoId": 1459010071,
     "firstSeen": "2026-11-15T19:39:25.607Z"
+  },
+  "echodongyu.android-runner@0.1.0": {
+    "commit": "790c11932d5c40e06a7752004c6f1d7328a8ae50",
+    "contentHash": "2e3dd87c2a438223d1bd6808d02ca6374e6afe26525bf293b99872e9158e1e68",
+    "repoId": 1492063211,
+    "firstSeen": "2026-12-11T02:26:18.639Z"
   },
   "eddiejaoude.oss-health@0.1.0": {
     "commit": "d53174e2b9a2d611ac86d1a130d8129c53707dc4",
@@ -14609,6 +14633,12 @@
     "repoId": 1492035065,
     "firstSeen": "2026-12-11T01:24:37.718Z"
   },
+  "soloaga.cupertino@1.1.0": {
+    "commit": "3dcfcfce3a05412caa233dc4c38d8461827ff40f",
+    "contentHash": "0998a2399032b38df110b015ff52ad172392eb6a2baeaba9cc6526343c7cd6a3",
+    "repoId": 1492035065,
+    "firstSeen": "2026-12-11T02:26:18.639Z"
+  },
   "sonthh.pitwall@0.1.0": {
     "commit": "4ac49d134aa12a882096b5a3a37a52c2709f0c21",
     "contentHash": "5704ec17a88d9e510a9759f8dbd94d84d0616f5e8199f6123295c5b07887c95b",
@@ -16840,6 +16870,12 @@
     "contentHash": "9c1fdbe267a989411e7387e31779cbc47005ae375632045f9049f701b8dfb228",
     "repoId": 1489278558,
     "firstSeen": "2026-12-10T02:27:38.731Z"
+  },
+  "xiaoan19.workspace-commit-graph@1.1.0": {
+    "commit": "fb926103c65f6198b29ac1238014ad41e479dcbb",
+    "contentHash": "64312d994dbd6eff3cbdf445e7eda0d8abdf8f0c14af82a1c61d2d16cd199a42",
+    "repoId": 1492062016,
+    "firstSeen": "2026-12-11T02:26:18.639Z"
   },
   "xiaoclovemoney.idea-new-ui-themes@1.1.5": {
     "commit": "cdf816393fc588f262ef4829c922571f477c92c3",

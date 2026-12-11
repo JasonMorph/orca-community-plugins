@@ -65,6 +65,12 @@
     "repository": "4bdullatif/orca-php-syntax",
     "firstSeen": "2026-11-12T08:19:19.885Z"
   },
+  "520kurumi.agy-usage-monitor": {
+    "repoId": 1492075106,
+    "ownerId": 132676598,
+    "repository": "520Kurumi/orca-agy-usage-monitor",
+    "firstSeen": "2026-12-11T02:26:18.639Z"
+  },
   "a-runshine.github-board": {
     "repoId": 1486433746,
     "ownerId": 44741016,
@@ -1498,6 +1504,12 @@
     "ownerId": 28059587,
     "repository": "ebrgr/backlog-md-orca",
     "firstSeen": "2026-11-15T19:39:25.607Z"
+  },
+  "echodongyu.android-runner": {
+    "repoId": 1492063211,
+    "ownerId": 59862330,
+    "repository": "EchoDongYu/orca-android-runner",
+    "firstSeen": "2026-12-11T02:26:18.639Z"
   },
   "eddiejaoude.oss-health": {
     "repoId": 1481224343,
@@ -5593,6 +5605,12 @@
     "ownerId": 25860736,
     "repository": "xianyusPadding/orca-dolly-stock",
     "firstSeen": "2026-12-09T02:45:15.428Z"
+  },
+  "xiaoan19.workspace-commit-graph": {
+    "repoId": 1492062016,
+    "ownerId": 95157505,
+    "repository": "xiaoAn19/git-history",
+    "firstSeen": "2026-12-11T02:26:18.639Z"
   },
   "xiaoclovemoney.idea-new-ui-themes": {
     "repoId": 1464012806,
