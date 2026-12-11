@@ -9845,6 +9845,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-10T12:51:10.311Z"
   },
+  "meteorpark.looknmedam@0.13.1": {
+    "commit": "f90ed39364bf533fa0721c57e41ac5608da091ad",
+    "contentHash": "4e12212af3ad8a7e4ef6cd49c29d79a01568e272e58ff2cf3bfcaae4837d2d4f",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-11T00:41:19.454Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
