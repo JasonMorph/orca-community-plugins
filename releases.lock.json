@@ -3029,6 +3029,12 @@
     "repoId": 1492509873,
     "firstSeen": "2026-12-11T10:32:38.997Z"
   },
+  "chulan-824.genui@0.1.1": {
+    "commit": "abbb8e400a4a210dd43e2b050b42638eebd960ae",
+    "contentHash": "1f7c3aee214d915a4fca37865a9aeaeac5c0b536a165bf6b71184926dd3ea2c4",
+    "repoId": 1492509873,
+    "firstSeen": "2026-12-11T10:49:02.396Z"
+  },
   "cjqza.gitee-workbench@0.2.1": {
     "commit": "f10db3ec65c03a0d26e83686c10ca2ef435b7f0c",
     "contentHash": "40317b91531f6f464223f29249631d408456119c6778cee510ea06439e72b74d",
@@ -6731,6 +6737,12 @@
     "repoId": 1480934563,
     "firstSeen": "2026-12-03T10:47:38.581Z"
   },
+  "hijiri-sec.microsandbox-workspaces@0.1.4": {
+    "commit": "7a25b9bbeecedf482311db0bf2e02693bb060468",
+    "contentHash": "ce30b50b5d472709d82f3b69496359893e3a511b4c099c8538141644d95a49cf",
+    "repoId": 1480934563,
+    "firstSeen": "2026-12-11T10:49:02.396Z"
+  },
   "hilbana.hilbana@0.5.0": {
     "commit": "3071384634e0c7aa99d96f79cbaadfd04543c9f4",
     "contentHash": "037226727c8cf9d20402025bc2c42dc75fdebba4d4158cc8740f6d64411f240d",
@@ -8572,6 +8584,12 @@
     "contentHash": "ba7c52f6b6a536415566b3810b0376b6798eb5e5938b83e9795cecea162e35e2",
     "repoId": 1488772597,
     "firstSeen": "2026-12-09T05:20:48.289Z"
+  },
+  "lciop123.turn-metrics@1.2.0": {
+    "commit": "a0849a96bf492754177fd33f65030387660e6285",
+    "contentHash": "866de13c9c2140e191a83f572eacdff9598a7d66fe3a0939a8e1e78d480bd8cc",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-11T10:49:02.396Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
@@ -14788,6 +14806,12 @@
     "contentHash": "827e595828a600e933f959ba8ecda09a33bd2c3ead984d44baf23d3475afab12",
     "repoId": 1490869871,
     "firstSeen": "2026-12-11T04:22:21.143Z"
+  },
+  "silaswei-io.bot-radar@2.2.0": {
+    "commit": "8de5a33db2ee23cac083c51f94379f112602097a",
+    "contentHash": "63d8bee13446bddfef39e8da1da135b0b3246322e515bda1eb986f19fbad74bf",
+    "repoId": 1490869871,
+    "firstSeen": "2026-12-11T10:49:02.396Z"
   },
   "sim0nj.gemini-quota@0.1.0": {
     "commit": "362a14b44da84621a0e0a52d8754b5e5b7b40048",
