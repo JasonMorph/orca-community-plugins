@@ -13895,6 +13895,12 @@
     "repoId": 1488164624,
     "firstSeen": "2026-12-10T07:45:38.055Z"
   },
+  "purp1le.swarm-graph@0.4.0": {
+    "commit": "797087bb0a4614f002a6ba025d205182a6ce842a",
+    "contentHash": "2f8a85a8bc3496cf876163f2c628b04c094dda2ee8f4217ae72a4c04a22c8ed4",
+    "repoId": 1488164624,
+    "firstSeen": "2026-12-12T21:42:39.852Z"
+  },
   "qobyn.s-git@0.0.7": {
     "commit": "e7e00ae69c9b93a7b17d5fcaefdf71d7dfc1866b",
     "contentHash": "9cdfc22a113608c27d922568375be59766e231531bcb1ced3afc48760b3ea82a",
