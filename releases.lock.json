@@ -10565,6 +10565,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-11T23:18:32.613Z"
   },
+  "matteoeusebi.italiano@1.4.308": {
+    "commit": "a2c6876dfc3f04ce382cdd773e29f017ccdf9500",
+    "contentHash": "04ab993bd821e2be1677b0778270ea9bfe2aa1edfb23315137840ec46185c470",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-12T23:16:45.520Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
@@ -18598,6 +18604,12 @@
     "contentHash": "254a073a5f7e9b62a5f9816cd68ae6aa149a0c84c6b9e56ed1aa884845745749",
     "repoId": 1490958748,
     "firstSeen": "2026-12-10T11:13:20.554Z"
+  },
+  "yohangwak.quick-prompts@1.0.2": {
+    "commit": "8787e2a2157291d5ab62dd270ab8a0ba214a2a11",
+    "contentHash": "25dcdeb12ff97a06efc568b8b3d63c5a548e860d75ea21e61c6b0fa201aab0d1",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-12T23:16:45.520Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
