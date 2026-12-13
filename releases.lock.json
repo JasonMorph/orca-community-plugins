@@ -1877,6 +1877,12 @@
     "repoId": 1490280102,
     "firstSeen": "2026-12-09T22:17:33.575Z"
   },
+  "asobi-kobo.zundamon-voice@0.3.5": {
+    "commit": "a414c01127742cff66f521f6186b7574b438af38",
+    "contentHash": "e12f86b15da4ddad5984a19e30ceb4d7797722b18c2f1a275862b1d52e4a0dc1",
+    "repoId": 1495293800,
+    "firstSeen": "2026-12-13T17:43:19.891Z"
+  },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
     "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
@@ -5620,6 +5626,12 @@
     "contentHash": "533133bbcdc26c75ee34fab03b92f8fb8e3daa1ee74db50f20d5b3871c790795",
     "repoId": 1477762965,
     "firstSeen": "2026-12-12T17:07:54.862Z"
+  },
+  "etheranl.reviewdock@1.6.0": {
+    "commit": "d7813731e9cb2c6573a6e416a959df1271ef9a24",
+    "contentHash": "dd1ee7cc06d3b37a1cdc30e329a558a45de249436781fa5fa76781aeb088a5f1",
+    "repoId": 1477762965,
+    "firstSeen": "2026-12-13T17:43:19.891Z"
   },
   "etherll.usage-insights@1.0.1": {
     "commit": "1a340cb675befc069c9293f5432887a679be6c0c",
@@ -16642,6 +16654,12 @@
     "contentHash": "109445df611458773f3797347672eca74ab16740c6f15f3ae8c2d9ca93e59345",
     "repoId": 1492915780,
     "firstSeen": "2026-12-11T17:10:50.538Z"
+  },
+  "stuccw.ai-billing@0.1.2": {
+    "commit": "3fa6d684a296ea35288f15807eaba1f0c47bf9c2",
+    "contentHash": "ca0c0d9718fe3d2f9bd7722e244636792b25141cefa0a4d5486d730d09c7a777",
+    "repoId": 1492915780,
+    "firstSeen": "2026-12-13T17:43:19.891Z"
   },
   "stuccw.glm-balance@0.1.1": {
     "commit": "5c9d3b30e43e92d4bb93d27a7517f75506c2fdb3",

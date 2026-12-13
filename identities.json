@@ -587,6 +587,12 @@
     "repository": "askripe/run-and-notify-block",
     "firstSeen": "2026-12-09T21:09:37.062Z"
   },
+  "asobi-kobo.zundamon-voice": {
+    "repoId": 1495293800,
+    "ownerId": 348691854,
+    "repository": "Asobi-Kobo/zundamon-orca-plugin",
+    "firstSeen": "2026-12-13T17:43:19.891Z"
+  },
   "asterysk.flightdeck": {
     "repoId": 1469797885,
     "ownerId": 18931813,
