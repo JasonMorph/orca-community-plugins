@@ -16007,6 +16007,12 @@
     "repoId": 1483149209,
     "firstSeen": "2026-12-09T06:30:24.742Z"
   },
+  "slg1119.rabbitmq-visualizer@2.1.0": {
+    "commit": "9cb5ae79cace94c5e4b043320c0fedec8ca8b48e",
+    "contentHash": "279802cdfca21de5fbd9275fb8b531014852e403c73aa76de0696dda83d6bd64",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-13T03:47:47.137Z"
+  },
   "sloweyyy.codex-import-cleanup@0.1.0": {
     "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
     "contentHash": "df32f8948466ee07840104150322a70a01b948da67a19e548441d4e037a84872",
