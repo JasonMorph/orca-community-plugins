@@ -16715,6 +16715,12 @@
     "repoId": 1471790793,
     "firstSeen": "2026-11-25T13:42:41.954Z"
   },
+  "themountaintree.agy-codex-powertools@0.1.0": {
+    "commit": "0772e9c04c9ea1402c84e88bf78cf1d56967898c",
+    "contentHash": "f0367c504cde09e57e64aef9d108eec242e76186d2d376c42825449f479982b7",
+    "repoId": 1494545800,
+    "firstSeen": "2026-12-13T02:26:21.818Z"
+  },
   "thephani.sf-deploy@0.1.0": {
     "commit": "fb888ed7ef70f9e114c2b220b6de4ce29125ef33",
     "contentHash": "6732f09d2f20a0f8a8680e53ee3b5fb091a386645374609b093dd4da148a8a6b",
@@ -18772,6 +18778,12 @@
     "contentHash": "8583f62946586d3046be939292c053404dddec1ab5e2532cc8fe71d484e4f957",
     "repoId": 1487485407,
     "firstSeen": "2026-12-12T17:07:54.862Z"
+  },
+  "yuipan0611.pawprint-gitgraph@0.1.0": {
+    "commit": "d641b268be547120a19e446fcebdc631fbfe4f66",
+    "contentHash": "525314ad90727c375f29217c806d8dee725b7f683cc274b0e5feb159876fb335",
+    "repoId": 1494548071,
+    "firstSeen": "2026-12-13T02:26:21.818Z"
   },
   "yuribodo.neon-horizon@0.1.1": {
     "commit": "0d9d4af1650acd220cf11ea43bc4319002ce2392",

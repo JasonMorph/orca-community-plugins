@@ -5282,6 +5282,12 @@
     "repository": "thanut-suw-work/orca-dnb-plugin",
     "firstSeen": "2026-11-25T13:18:00.813Z"
   },
+  "themountaintree.agy-codex-powertools": {
+    "repoId": 1494545800,
+    "ownerId": 113744909,
+    "repository": "TheMountainTree/tokenlens-for-orca",
+    "firstSeen": "2026-12-13T02:26:21.818Z"
+  },
   "thephani.sf-deploy": {
     "repoId": 1493232323,
     "ownerId": 5254085,
@@ -5953,6 +5959,12 @@
     "ownerId": 239425700,
     "repository": "yuipan0611/pawprint-board",
     "firstSeen": "2026-12-12T16:17:38.356Z"
+  },
+  "yuipan0611.pawprint-gitgraph": {
+    "repoId": 1494548071,
+    "ownerId": 239425700,
+    "repository": "yuipan0611/pawprint-gitgraph",
+    "firstSeen": "2026-12-13T02:26:21.818Z"
   },
   "yuribodo.neon-horizon": {
     "repoId": 1454613664,
