@@ -5984,6 +5984,12 @@
     "repository": "yakwu/orca-feishu-bots",
     "firstSeen": "2026-12-08T08:42:47.993Z"
   },
+  "yeleup.agent-queue": {
+    "repoId": 1432367082,
+    "ownerId": 10289602,
+    "repository": "Yeleup/agent-queue-kit",
+    "firstSeen": "2026-12-13T15:17:52.108Z"
+  },
   "yeleup.agent-queue-kit-probe": {
     "repoId": 1470360939,
     "ownerId": 10289602,

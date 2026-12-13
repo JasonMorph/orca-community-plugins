@@ -18887,6 +18887,12 @@
     "repoId": 1470360939,
     "firstSeen": "2026-11-25T07:43:18.023Z"
   },
+  "yeleup.agent-queue@0.2.0": {
+    "commit": "1859ffed2a660754032c4563d285774164fca058",
+    "contentHash": "c93fe58e634e9954dd71cd95ce3633e40443b933809c4714b313a18e1b772049",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-13T15:17:52.108Z"
+  },
   "yeonjin1357.line-blame@0.1.0": {
     "commit": "45165ad5e5f9ea0b2978c7b0a8ea1f72c171a996",
     "contentHash": "cf6786b039a29a998472c4df08b51b2d494bff0ad867fc4d27f399fc95aa43ce",
