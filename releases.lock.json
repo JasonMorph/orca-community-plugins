@@ -2519,6 +2519,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-12T19:16:41.310Z"
   },
+  "brentbin.thingweave@0.8.3": {
+    "commit": "41f6b6c9215a9d9fe75d7dfbe4def79fd3c036b6",
+    "contentHash": "03cca8b028361b05932e515a3583560c0c3562c18dd82c4b3300ee8c6e85e554",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-13T18:44:55.177Z"
+  },
   "brezinben.noctis@1.0.0": {
     "commit": "cc62c015f6c4c48929d225290f3de73615e839dc",
     "contentHash": "f4fff2516b13716482813453a8367148cd4b4c7095ee212e98466196a9c9d7f5",
@@ -7541,6 +7547,12 @@
     "repoId": 1490255841,
     "firstSeen": "2026-12-13T05:10:30.904Z"
   },
+  "huynhhuy1401.agent-inspector@0.2.4": {
+    "commit": "42189c9f1fdcd55cd8eecb203a37985fcddbd538",
+    "contentHash": "6e9be68a6e081acb8a4a689e6ae5c10d60b6c0adea198f0101495b720687e073",
+    "repoId": 1490255841,
+    "firstSeen": "2026-12-13T18:44:55.177Z"
+  },
   "hyein-cbio.openrig-for-orca@0.1.2": {
     "commit": "9f1be20e8c518eca9316f6f66cc83e62e07970b4",
     "contentHash": "171d7e56974068115d5a95b9d0e45a0f7da4ca2a190b7c7fe8381d22993590ef",
@@ -10096,6 +10108,12 @@
     "contentHash": "0db92eeb3f3bed5e8597e5847942a4f4b1e832d41916d08b503638384e9fbbd2",
     "repoId": 1492985306,
     "firstSeen": "2026-12-13T05:10:30.904Z"
+  },
+  "lucas-caribe.agent-kanban@0.5.0": {
+    "commit": "57e4da7fb759c24c98b0914573fead75a6124bac",
+    "contentHash": "cc5a07b255b41d9f43c9b70e54439e275bad6cf3f47a3aef710debebf7646f7f",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-13T18:44:55.177Z"
   },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
