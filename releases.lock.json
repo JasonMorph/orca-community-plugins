@@ -15257,6 +15257,12 @@
     "repoId": 1462365548,
     "firstSeen": "2026-11-19T02:19:43.575Z"
   },
+  "sartorijr92.mission-control@0.2.0": {
+    "commit": "7c70fae67fd49cbe80c8449506b93bb3bf38acfb",
+    "contentHash": "9abba695266e8aaef940f9e5094a84ee81dd6b64fd147fffa9a08fb8cec35191",
+    "repoId": 1495110951,
+    "firstSeen": "2026-12-13T14:43:24.865Z"
+  },
   "sasagar.ktrz-monokai@1.1.0": {
     "commit": "b8fcdc4fca90f775b46ed5b9e2713301076123a0",
     "contentHash": "182d3d2e475a5c0d69e8895db246983861eb819008ee5b15a2c95f52668c1859",
