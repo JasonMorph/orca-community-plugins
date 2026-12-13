@@ -3011,6 +3011,12 @@
     "repoId": 1475822987,
     "firstSeen": "2026-12-11T15:20:10.248Z"
   },
+  "cfqlilei.git-graph-panel@0.8.0": {
+    "commit": "0cc5ad4599d7d2ef9b06ae36a4076ee7d994df28",
+    "contentHash": "5ed48f432d503436754fdf188a9692f05e8b6dc9b4e6a602ef4ced81aa499f3c",
+    "repoId": 1475822987,
+    "firstSeen": "2026-12-13T14:08:28.918Z"
+  },
   "ch0rch.seodraft@0.1.1": {
     "commit": "620c36f3fb9c25623e75afad5afea040442c0a0c",
     "contentHash": "1e84f90b24d76be7f0f970cc6ecc81106a539b8e367ef9c50b1de76a380ff570",
@@ -8825,6 +8831,12 @@
     "repoId": 1460044809,
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "kbjcx.turn-diff-review@0.1.0": {
+    "commit": "c851594a2700644a88f8e3d6b5bc2699c4a743f1",
+    "contentHash": "ce23a0a4ae4d60d524d951b9e4bd618d9b9d44effaf5c328eb10f8aeb4e94499",
+    "repoId": 1495072801,
+    "firstSeen": "2026-12-13T14:08:28.918Z"
+  },
   "kdb-wind.strange-life@0.4.1": {
     "commit": "2ff3cef98c8d598683bba502f0ec76dbaa718fb0",
     "contentHash": "9beb22c539eadb807affbe333cfbdd57eb366c2c97ae57a730d9469923073baa",
@@ -9178,6 +9190,12 @@
     "contentHash": "b39de5fb4b2ccc3039135b64caad6dcc7526170a1bd688b2e12333b3f7da4658",
     "repoId": 1462856636,
     "firstSeen": "2026-12-12T05:19:48.261Z"
+  },
+  "lazy9sascha.p-999k@0.3.18": {
+    "commit": "1533d602eedb62c190a49cad0ea1db9276b5179e",
+    "contentHash": "af414896cf7074de2b36e82e18e0ece6a10811e3cf8c07abb08d082b5e9f448a",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-13T14:08:28.918Z"
   },
   "lazy9sascha.p-999k@0.3.2": {
     "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
@@ -9682,6 +9700,12 @@
     "contentHash": "9d5f394b8e88a3a4d3ec83fb2a83ef74d89f165e2051d6e4f4eed7b2669622ce",
     "repoId": 1483624256,
     "firstSeen": "2026-12-04T17:16:25.620Z"
+  },
+  "lilykos.fishbone-api-usage@1.2.0": {
+    "commit": "a590210063aa3622298c16c078977d574d7ed0a4",
+    "contentHash": "43783ed42fba1a210fbe2a06798ce4c63a7b01ff7b8571522655ec33af4e9856",
+    "repoId": 1483624256,
+    "firstSeen": "2026-12-13T14:08:28.918Z"
   },
   "lilykos.fishbone-progress@1.0.7": {
     "commit": "f11a6e013a3c5207afbbfb5750b506ba4851650a",
@@ -12910,6 +12934,12 @@
     "contentHash": "a904a3afced2abf017b7d90a1b93f5d331e28a9fc0c82bbb16d94629b13329f6",
     "repoId": 1494217865,
     "firstSeen": "2026-12-13T13:43:10.586Z"
+  },
+  "nivaldomcj.plastic-theme@0.2.0": {
+    "commit": "3f928086e915c30150c053138854ed8ea5c467b8",
+    "contentHash": "67808390a374e520f401c4fdd1a73608aebdd437a0b3247240efbcd8a18fd1d3",
+    "repoId": 1494217865,
+    "firstSeen": "2026-12-13T14:08:28.918Z"
   },
   "nknwns.wakatime@0.2.0": {
     "commit": "3913f84dc24a61b1f42f14686c9ab4372dccc14b",
