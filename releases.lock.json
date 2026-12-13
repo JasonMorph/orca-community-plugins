@@ -3113,6 +3113,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-13T11:42:57.800Z"
   },
+  "chaoc2624.board-pro@0.8.0": {
+    "commit": "29c242a7970a3bb6067827c357f5107046661ae4",
+    "contentHash": "119927f4fd3a5000d944abf6514e6f7500f9421428a6ddbb4c749bc623223713",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-13T12:08:08.592Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -8668,6 +8674,12 @@
     "contentHash": "a4b9e950f826552cf1c469d951a4d0640f25143ac2e4e8df19706c2d4aed60ae",
     "repoId": 1468725454,
     "firstSeen": "2026-12-11T23:18:32.613Z"
+  },
+  "juanpe.pit-wall@0.4.4": {
+    "commit": "8609658bdecce832b95316d4756bf8a60584dd14",
+    "contentHash": "1958e8b0dd913420ddce7a82c688d859b5dc02ce9374f4753cc6d67d703aa581",
+    "repoId": 1468725454,
+    "firstSeen": "2026-12-13T12:08:08.592Z"
   },
   "juansarnaude.orcaj@0.5.0": {
     "commit": "daa25a4685b47cf9114ba6e7e1dc5467b45091be",
@@ -14693,6 +14705,12 @@
     "repoId": 1457501116,
     "firstSeen": "2026-12-10T10:44:41.820Z"
   },
+  "rizanw.steno@0.2.1": {
+    "commit": "ef82b49653e0e7c4d329254bbbf45bda57ce613b",
+    "contentHash": "b5a6d887866b6048ccf3e38cd2a5e31a9d7c9bfe699912ccaeb9e6bed220aacb",
+    "repoId": 1457501116,
+    "firstSeen": "2026-12-13T12:08:08.592Z"
+  },
   "rmrfmybrain.session-tree@1.0.1": {
     "commit": "59e2bfcacae0237fadbf6ca6740c4e9d5dafc235",
     "contentHash": "ef29f42c44ce64f73ca427c4ad769947f3abe06f3fb6b8380c658ce80606b806",
@@ -18604,6 +18622,12 @@
     "contentHash": "8f4ab8a013c6465391ff0f3a56bc1c100b9a207e842495785c5df41e0bea4d0d",
     "repoId": 1475175914,
     "firstSeen": "2026-12-13T06:28:02.840Z"
+  },
+  "xbsheng.agentvault@0.1.1": {
+    "commit": "bff24237e719f77be08ae613876b2c058a69f0ee",
+    "contentHash": "bdf0d1b866964fa0857c010cc9feb389c9d8f9f588320a4a9420d0d3587b896f",
+    "repoId": 1494955323,
+    "firstSeen": "2026-12-13T12:08:08.592Z"
   },
   "xclas721.brewhale@0.1.7": {
     "commit": "d26fc47736dfb796ba4f3c19d98bd87fdf84bb2f",
