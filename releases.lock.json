@@ -2075,6 +2075,12 @@
     "repoId": 1493554660,
     "firstSeen": "2026-12-12T09:10:04.386Z"
   },
+  "backtthefuture.bot-command-center@1.0.1": {
+    "commit": "fcac00c96ab1bcd0e6a54b304d0828b13fe3fcc0",
+    "contentHash": "09e6f0309cd10455ba72ce9227c8a1e98f72d8226540506b7df4d6d0d697965b",
+    "repoId": 1493554660,
+    "firstSeen": "2026-12-13T03:23:09.034Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
@@ -13036,6 +13042,12 @@
     "contentHash": "82c7139ddd1710aa35d90333480cc682d15ef8493eb9a99c486e7a1289716b1e",
     "repoId": 1484127774,
     "firstSeen": "2026-12-12T17:43:13.396Z"
+  },
+  "omarshahine.goals@1.2.23": {
+    "commit": "e04fe693ca8fd2899d54b5b47089a2a878770296",
+    "contentHash": "460209c19461220c83e05bc552630dd2a528ceb3f9d32536cce12ee2a008904e",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-13T03:23:09.034Z"
   },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
