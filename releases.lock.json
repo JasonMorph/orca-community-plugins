@@ -18497,6 +18497,12 @@
     "repoId": 1475175914,
     "firstSeen": "2026-12-09T23:09:01.980Z"
   },
+  "x-taqu.japanese@0.2.9": {
+    "commit": "0797297b1e7378bb9a43650a229150677f92dddb",
+    "contentHash": "8f4ab8a013c6465391ff0f3a56bc1c100b9a207e842495785c5df41e0bea4d0d",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-13T06:28:02.840Z"
+  },
   "xclas721.brewhale@0.1.7": {
     "commit": "d26fc47736dfb796ba4f3c19d98bd87fdf84bb2f",
     "contentHash": "ee77eb5ef26759e51c80aededf4eaf780ef5aea3dfb60926a771b50ab778474f",
