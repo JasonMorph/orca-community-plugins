@@ -4979,6 +4979,12 @@
     "repoId": 1486287837,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "dsbugaev.slicemap@0.2.0": {
+    "commit": "29cdaa0994b9e3eec93aa16fddb6f32b8a46ae0a",
+    "contentHash": "be644b965ebca3c6757355cf1f8c435d2942055b1781631fcfdf79bbdcb96c55",
+    "repoId": 1486287837,
+    "firstSeen": "2026-12-13T21:43:02.984Z"
+  },
   "duck1eee.void-glow@1.0.0": {
     "commit": "95133d5b72b4eb6e0b2271c96540cffe18b1dce6",
     "contentHash": "dde91ccb721368fa4de3fdb39187b790f9de468108369f0e39faf3f096f5ff49",
@@ -18262,6 +18268,12 @@
     "contentHash": "b0b27ef2dc5cc56b93e7caed4eb1911a556e380dd6573e6bfef9f52cb4163cc9",
     "repoId": 1495433179,
     "firstSeen": "2026-12-13T20:08:27.889Z"
+  },
+  "whitepage.dungeon-guild@0.1.1": {
+    "commit": "9b9ee6fe10adf174ccd3cb2b6cc37795cf3a56db",
+    "contentHash": "76565c609e84de8b911bb48da23a4c0812ba76379afbf160fad899e452ecc417",
+    "repoId": 1495433179,
+    "firstSeen": "2026-12-13T21:43:02.984Z"
   },
   "wilkywayre.orcarchy@0.3.0": {
     "commit": "b10655b96e5e4c0605e9dccfd85aa5d4d0705495",
