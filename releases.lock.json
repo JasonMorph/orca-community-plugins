@@ -785,6 +785,12 @@
     "repoId": 1485914768,
     "firstSeen": "2026-12-10T16:04:19.119Z"
   },
+  "aiurartanis.texzi-origami-orca@1.2.1": {
+    "commit": "e528f2e83807b330d3ce1d9837d4dc2df2b64c04",
+    "contentHash": "56d4f774aadc100dc1a5fd61a31dfa5db11dd521f402988eddc8b2b746d80b2c",
+    "repoId": 1485914768,
+    "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
   "akdr.slack-start@0.1.0": {
     "commit": "fb96a3c3333992e759cbb498435c19a10b15951f",
     "contentHash": "20caec73702453ccce0a3d9c9ca2c68a223ff72d7dcfe43a0d643e5aee26f813",
@@ -18449,6 +18455,12 @@
     "repoId": 1490111311,
     "firstSeen": "2026-12-10T06:31:12.771Z"
   },
+  "wwzz0314.python-editor@0.1.0": {
+    "commit": "2f2e5347fec3b860e37c7cd4ca41b3a3e3242d6a",
+    "contentHash": "a79f4db76144eda4b3fa9985ed435f1415ffd3188f296c4b7967c5a4581619f8",
+    "repoId": 1494733502,
+    "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
   "wy3388.ollama-usage@0.1.0": {
     "commit": "df16e63774cb8e09fa67a0b8277d0532248da843",
     "contentHash": "ee53e5cbc5258974ab77d5bf65b050375ccec5051ef09b8bdfa604bb2f49f2ec",
@@ -18724,6 +18736,12 @@
     "contentHash": "1891cc66e58bd5bb1ce1db64166c155c8151c1f787e199ab2d77398a0c704b9f",
     "repoId": 1454717156,
     "firstSeen": "2026-11-13T00:35:20.128Z"
+  },
+  "ymriri.intranet-share@0.5.0": {
+    "commit": "33754ebf2237c879037eb494a3bdd006ec752c6a",
+    "contentHash": "48c31d73942d154ee0df0b1c2ac5d5937d8b8ea1879270e8189a6633b2e5226f",
+    "repoId": 1494747069,
+    "firstSeen": "2026-12-13T07:19:31.735Z"
   },
   "yohaneowo.grill-me-orca-sync@0.1.0": {
     "commit": "74a1ef9f4a1152a68ecad2b2bb15c112690f6581",
