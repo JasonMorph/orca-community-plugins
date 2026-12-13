@@ -4817,6 +4817,12 @@
     "repoId": 1494443029,
     "firstSeen": "2026-12-13T01:48:44.037Z"
   },
+  "domehahn.shell-compass@0.8.0": {
+    "commit": "ec6e36da89a020882ec6cedebf0eab337239c6fd",
+    "contentHash": "cc804b3d294fd86ed455501dbe704651ff7982409fff0d58762bbd5493820bb1",
+    "repoId": 1494443029,
+    "firstSeen": "2026-12-13T15:43:22.426Z"
+  },
   "dong4j.magpie-router@0.1.2": {
     "commit": "4e0cb9a1dd83b4975cc6f3b7b3ec3e60514fdf5f",
     "contentHash": "38b0963141acd79a1fcb38f94410baf1d3605b2fa159d10cf0bdff0254564938",
@@ -8105,6 +8111,12 @@
     "repoId": 1479428950,
     "firstSeen": "2026-12-02T12:30:50.702Z"
   },
+  "jajaspider.usage-statusbar@0.3.1": {
+    "commit": "f05c07935b05d55cfa6f63b3aa1f5eb45a66d4ac",
+    "contentHash": "62d7758d38cf09611dc94f607f30e9c4666d9f8a79be01cdcde59f8526a74a13",
+    "repoId": 1479428950,
+    "firstSeen": "2026-12-13T15:43:22.426Z"
+  },
   "jakarta1024.metal-gray-theme@0.1.0": {
     "commit": "023a328f9e6c47b46143ff5f179857dfa2674d41",
     "contentHash": "f0791aba8e6f5a66ec9e2192ed2f66591663ce5e4f16a4e74901ace75abddab5",
@@ -8290,6 +8302,12 @@
     "contentHash": "2e7303d0d586f25b83ab8499c6295582d6ff28de6688a6bf41cf3ad140204488",
     "repoId": 1449216058,
     "firstSeen": "2026-12-09T06:55:16.237Z"
+  },
+  "jecyxyf.tps-plugin@1.7.0": {
+    "commit": "45245271fa543c5866ee4a1e79fb541e947aa3b7",
+    "contentHash": "a8390fefb2bb8448a1b1bcdad6d52ead6efb6b3b79c769089a720f2947887335",
+    "repoId": 1449216058,
+    "firstSeen": "2026-12-13T15:43:22.426Z"
   },
   "jecyxyf.tps-stats@1.3.0": {
     "commit": "ce71acef1553cb7975b44d6a20d6d9a58aaa329e",
