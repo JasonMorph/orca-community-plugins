@@ -3665,6 +3665,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-12T18:21:33.785Z"
   },
+  "conlabx1.snow-miku@0.4.12": {
+    "commit": "c0495c2a6ecd262e756fa6d7e09522b98b73d9cb",
+    "contentHash": "148d51484fcfacf2a2d755bdc2ad1d8e375269e953df1437a405f41d240fb8ad",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-13T07:43:53.900Z"
+  },
   "conlabx1.snow-miku@0.4.2": {
     "commit": "aa83f1ef75c2441e8d172d0c35207de792b06970",
     "contentHash": "e3d18e07a41f62dedbb34c1563deb04df78005fa44b59dbb92e5473c7a15730a",
@@ -15892,6 +15898,12 @@
     "contentHash": "1688d26ac4f781e54f54e499fd38ea8e705334e9533b430a71f0ffabd0603a11",
     "repoId": 1494599257,
     "firstSeen": "2026-12-13T04:45:54.900Z"
+  },
+  "shimabox.orukai@0.7.0": {
+    "commit": "d8b8bc1b1470dd4b9f89e8f13a0aa99c5aa73343",
+    "contentHash": "5736039ce4ba30b5ab9819b1c166a3da38c01b168a7961e9ec13fb831fe3cd47",
+    "repoId": 1494599257,
+    "firstSeen": "2026-12-13T07:43:53.900Z"
   },
   "shu-vro.read-aloud@0.1.0": {
     "commit": "7e0b47b37dd029940197d116f090a67b07642579",
