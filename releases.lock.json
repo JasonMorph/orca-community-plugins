@@ -19199,6 +19199,12 @@
     "repoId": 1490958748,
     "firstSeen": "2026-12-12T23:16:45.520Z"
   },
+  "yohangwak.quick-prompts@1.0.4": {
+    "commit": "0e0f4c912ce514e24ec4da94f5e3fb6cdbf2b2be",
+    "contentHash": "8f641825c6e4e0507ab41b3623cb6724b7709b5956d555ae16d8b6384425ac05",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-13T22:42:35.607Z"
+  },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
     "contentHash": "9251c46cf58586389b2fcce06e77139cb5068cd1a8b2fda164fb887c9e2587de",
