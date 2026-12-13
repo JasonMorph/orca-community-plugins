@@ -2099,6 +2099,12 @@
     "repoId": 1493554660,
     "firstSeen": "2026-12-13T05:10:30.904Z"
   },
+  "backtthefuture.bot-command-center@1.0.3": {
+    "commit": "a1aacb66d4d268ebf7e797901ce5174f43052d87",
+    "contentHash": "a1e547ef9763bc24dd1087a0d5a3fa00b2a024f375772e919efef467d643e067",
+    "repoId": 1493554660,
+    "firstSeen": "2026-12-13T06:52:16.749Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
