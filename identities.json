@@ -4910,6 +4910,12 @@
     "repository": "shenkegs/orca-agent-token-monitor",
     "firstSeen": "2026-12-01T07:28:51.812Z"
   },
+  "shimabox.orukai": {
+    "repoId": 1494599257,
+    "ownerId": 2285196,
+    "repository": "shimabox/orukai",
+    "firstSeen": "2026-12-13T04:45:54.900Z"
+  },
   "shu-vro.read-aloud": {
     "repoId": 1455716056,
     "ownerId": 72239897,
@@ -5641,6 +5647,12 @@
     "ownerId": 36544567,
     "repository": "Vladislav009/orca-sentry-issues",
     "firstSeen": "2026-12-01T11:22:18.178Z"
+  },
+  "vprichar.claude-account-relay": {
+    "repoId": 1494637354,
+    "ownerId": 4967441,
+    "repository": "vprichar/claude-account-relay",
+    "firstSeen": "2026-12-13T04:45:54.900Z"
   },
   "vribeirocmp.session-radar": {
     "repoId": 1464492689,
