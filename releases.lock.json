@@ -2087,6 +2087,12 @@
     "repoId": 1493554660,
     "firstSeen": "2026-12-13T03:23:09.034Z"
   },
+  "backtthefuture.bot-command-center@1.0.2": {
+    "commit": "7abc75e235792518bf179250c9aef8af04894879",
+    "contentHash": "f6eb042e64f86b8cb3d4e13b373f2806574f3818d54ab7fe15a1418efa8ce531",
+    "repoId": 1493554660,
+    "firstSeen": "2026-12-13T05:10:30.904Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
@@ -7379,6 +7385,12 @@
     "repoId": 1490255841,
     "firstSeen": "2026-12-12T20:18:25.366Z"
   },
+  "huynhhuy1401.agent-inspector@0.2.3": {
+    "commit": "f55f8fa499b64444806d591af096acf697154186",
+    "contentHash": "5cb14ebb464ed71f009e057cefe17349bb03852b87f9deea7f8e5fcf1a4a8fe9",
+    "repoId": 1490255841,
+    "firstSeen": "2026-12-13T05:10:30.904Z"
+  },
   "hyein-cbio.openrig-for-orca@0.1.2": {
     "commit": "9f1be20e8c518eca9316f6f66cc83e62e07970b4",
     "contentHash": "171d7e56974068115d5a95b9d0e45a0f7da4ca2a190b7c7fe8381d22993590ef",
@@ -9868,6 +9880,12 @@
     "contentHash": "ca25967f08b6f5125ca2212b540207d37c4ea71cd34d4a0977040fecdc227ae8",
     "repoId": 1488279032,
     "firstSeen": "2026-12-11T03:47:16.142Z"
+  },
+  "lucas-caribe.agent-kanban@0.4.0": {
+    "commit": "bf07edf63f8a94f752905e232a1e57eb67553c65",
+    "contentHash": "0db92eeb3f3bed5e8597e5847942a4f4b1e832d41916d08b503638384e9fbbd2",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-13T05:10:30.904Z"
   },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
@@ -18868,6 +18886,12 @@
     "contentHash": "74cec2cb92b008c4a0c1a40d115ee19a82da50cfab5be1e150365b28d5774f59",
     "repoId": 1487485407,
     "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
+  "yuipan0611.pawprint-git-graph@0.1.1": {
+    "commit": "c3341f50e64c7ea42df5581771958e30c4ed7a8a",
+    "contentHash": "4a517e1b081ce00c7689649dbd1329b2dc504c73c347de464bc1e5a96094539f",
+    "repoId": 1494548071,
+    "firstSeen": "2026-12-13T05:10:30.904Z"
   },
   "yuipan0611.pawprint-gitgraph@0.1.0": {
     "commit": "d641b268be547120a19e446fcebdc631fbfe4f66",
