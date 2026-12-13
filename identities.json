@@ -5366,6 +5366,12 @@
     "repository": "tienne/orcatopia",
     "firstSeen": "2026-11-09T03:27:05.381Z"
   },
+  "timdinh.jupyter-notebook": {
+    "repoId": 1494614528,
+    "ownerId": 919142,
+    "repository": "timdinh/orca-jupyter-notebook-plugin",
+    "firstSeen": "2026-12-13T04:21:43.478Z"
+  },
   "tksuns12.account-token-tracker": {
     "repoId": 1468094794,
     "ownerId": 16596559,
