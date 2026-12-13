@@ -7313,6 +7313,12 @@
     "repoId": 1468652099,
     "firstSeen": "2026-11-23T13:18:57.617Z"
   },
+  "hermes-labs-ai.evidence-review@1.0.0": {
+    "commit": "d6779362462eff4f9b46ef432f1ccc77a212c53c",
+    "contentHash": "9d3ad1668c885f655a72b9ddd88a84deb4473f266c2d6c0b2b930aff94ee2a07",
+    "repoId": 1495574294,
+    "firstSeen": "2026-12-13T23:17:11.229Z"
+  },
   "hexmyn.service-pack-sky@1.0.1": {
     "commit": "92c98bea40bade7b8f2e0cdd2574ba009a4b4646",
     "contentHash": "db40ff9b0683ccd5c9ce4685c75db8d96cb0cc6cf44225c58ea826552168300c",
@@ -8050,6 +8056,12 @@
     "contentHash": "f666ed26fa3f6d58a65c3564ed6b9c9cbed4f2bd44c2951cae5422cccb28eac9",
     "repoId": 1492121279,
     "firstSeen": "2026-12-12T02:46:40.915Z"
+  },
+  "iuihikilio01-ship-it.claudeniubi-quota@1.1.0": {
+    "commit": "9638ed9acb863472b5a9e25695cb76d158814709",
+    "contentHash": "5d89ad0f13dc9ae625d2196569d9884d3edf4c2f43377185db261c35571d09e9",
+    "repoId": 1495581751,
+    "firstSeen": "2026-12-13T23:17:11.229Z"
   },
   "ivanha-dev.openproject@0.1.0": {
     "commit": "7c917eb0e0d7e207b8801d8e67b85eb23b02b9cf",
@@ -10900,6 +10912,12 @@
     "contentHash": "04ab993bd821e2be1677b0778270ea9bfe2aa1edfb23315137840ec46185c470",
     "repoId": 1455231145,
     "firstSeen": "2026-12-12T23:16:45.520Z"
+  },
+  "matteoeusebi.italiano@1.4.309": {
+    "commit": "34f4c266ab4da6b11c212c84ee63b802a383628a",
+    "contentHash": "f851d88923b2457c18f2b9947b333e1e7ca7167bf101cf56150710ef186963fc",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-13T23:17:11.229Z"
   },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
@@ -18274,6 +18292,12 @@
     "contentHash": "76565c609e84de8b911bb48da23a4c0812ba76379afbf160fad899e452ecc417",
     "repoId": 1495433179,
     "firstSeen": "2026-12-13T21:43:02.984Z"
+  },
+  "whitepage.dungeon-guild@0.2.0": {
+    "commit": "0465e1f72943a3820a8fc4548554328e0541ce3e",
+    "contentHash": "f8f2e9ea5c1fff3ddaa80bdb6311f691ed9b2d40315108e42f5b9f0ce0380fc3",
+    "repoId": 1495433179,
+    "firstSeen": "2026-12-13T23:17:11.229Z"
   },
   "wilkywayre.orcarchy@0.3.0": {
     "commit": "b10655b96e5e4c0605e9dccfd85aa5d4d0705495",

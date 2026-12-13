@@ -2426,6 +2426,12 @@
     "repository": "HenryMa96/orca-telegram-bridge",
     "firstSeen": "2026-11-23T13:18:57.617Z"
   },
+  "hermes-labs-ai.evidence-review": {
+    "repoId": 1495574294,
+    "ownerId": 268484395,
+    "repository": "hermes-labs-ai/orca-evidence-review",
+    "firstSeen": "2026-12-13T23:17:11.229Z"
+  },
   "hexmyn.service-pack-sky": {
     "repoId": 1462470919,
     "ownerId": 160804092,
@@ -2725,6 +2731,12 @@
     "ownerId": 109420050,
     "repository": "itakosu55/orca-plugin-web-pwa",
     "firstSeen": "2026-12-12T02:46:40.915Z"
+  },
+  "iuihikilio01-ship-it.claudeniubi-quota": {
+    "repoId": 1495581751,
+    "ownerId": 343145355,
+    "repository": "iuihikilio01-ship-it/claudeniubi-quota",
+    "firstSeen": "2026-12-13T23:17:11.229Z"
   },
   "ivanha-dev.openproject": {
     "repoId": 1446347493,
