@@ -3095,6 +3095,12 @@
     "repoId": 1472122569,
     "firstSeen": "2026-11-30T05:43:07.956Z"
   },
+  "chantawatthanyaphattharin.pixel-base@0.2.3": {
+    "commit": "af4dc5c19cf17470b18356bc7342dd8ea5594cb6",
+    "contentHash": "5f5552e0b0d4ac664326fbc55b6117e606e590f8182ea0cbb3a5eed720ecfd60",
+    "repoId": 1472122569,
+    "firstSeen": "2026-12-13T13:17:10.714Z"
+  },
   "chaoc2624.board-pro@0.7.13": {
     "commit": "26de8b70e2ccd2e69cb4a034fbb129e1cc38dce6",
     "contentHash": "3f11704684dfd66dd4848332a81e42b5d4d8ac315c9af1857ef44d3314f19d51",
@@ -9358,6 +9364,12 @@
     "contentHash": "7cc7a36af72795a4b21ca2e4fa478e088487674f73833852fd02b48859809dbb",
     "repoId": 1489751132,
     "firstSeen": "2026-12-11T06:10:05.961Z"
+  },
+  "lei0320.workspace-diff@0.24.16": {
+    "commit": "2ce5bc688fffd4c308df370aedbb47d70c65f1f4",
+    "contentHash": "2e364475777e9d9e38b297af6027ba641d0384bb61f61b3f01245eed7d10888b",
+    "repoId": 1489751132,
+    "firstSeen": "2026-12-13T13:17:10.714Z"
   },
   "lei0320.workspace-diff@0.24.2": {
     "commit": "21a463e44e166205b5065ce33b97053cb06cacdb",
