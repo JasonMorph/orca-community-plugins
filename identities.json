@@ -3218,6 +3218,12 @@
     "repository": "kolebayev/orca-md-layout",
     "firstSeen": "2026-10-31T00:27:00.334Z"
   },
+  "kslive.claude-limits": {
+    "repoId": 1495363346,
+    "ownerId": 66390885,
+    "repository": "kslive/orca-claude-limits",
+    "firstSeen": "2026-12-13T20:08:27.889Z"
+  },
   "kvdecvlt.russian-language": {
     "repoId": 1367852002,
     "ownerId": 92969018,
@@ -5803,6 +5809,12 @@
     "ownerId": 17016006,
     "repository": "weixijia/orca-remote-activity-monitor",
     "firstSeen": "2026-11-26T12:49:15.741Z"
+  },
+  "whitepage.dungeon-guild": {
+    "repoId": 1495433179,
+    "ownerId": 4995200,
+    "repository": "whitepage/dungeon-guild",
+    "firstSeen": "2026-12-13T20:08:27.889Z"
   },
   "wilkywayre.orcarchy": {
     "repoId": 1446321459,
