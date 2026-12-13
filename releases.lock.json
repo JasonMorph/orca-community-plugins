@@ -12383,6 +12383,18 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-11T23:18:32.613Z"
   },
+  "nagell.dimmed-graphite@1.0.0": {
+    "commit": "63f5c2403c8312f01fc9132641672b9e661ffd12",
+    "contentHash": "14255f1451abe9e9244beded3d1754e01106ef288bf2834e1bb943ea6bafb268",
+    "repoId": 1494570576,
+    "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
+  "nagell.python-rich-syntax@1.0.0": {
+    "commit": "0c289832b44b09957541269b5892a66a25bbce6f",
+    "contentHash": "011f3a35f740f9bf87d5a1a404c20a4f891e7d57e941b2959dc4996d1f798eb6",
+    "repoId": 1494570621,
+    "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
     "contentHash": "cdf916472c38c992505ec74e9dd8e9d6f5684baea69e4d794b1064b2493228f8",
@@ -18778,6 +18790,12 @@
     "contentHash": "8583f62946586d3046be939292c053404dddec1ab5e2532cc8fe71d484e4f957",
     "repoId": 1487485407,
     "firstSeen": "2026-12-12T17:07:54.862Z"
+  },
+  "yuipan0611.pawprint-board@0.2.1": {
+    "commit": "3e753ce7e644713d026100f2e5f52faf585404d5",
+    "contentHash": "74cec2cb92b008c4a0c1a40d115ee19a82da50cfab5be1e150365b28d5774f59",
+    "repoId": 1487485407,
+    "firstSeen": "2026-12-13T02:47:25.816Z"
   },
   "yuipan0611.pawprint-gitgraph@0.1.0": {
     "commit": "d641b268be547120a19e446fcebdc631fbfe4f66",

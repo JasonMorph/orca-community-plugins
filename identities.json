@@ -3896,6 +3896,18 @@
     "repository": "n9896027/orca-doctor",
     "firstSeen": "2026-12-07T18:49:23.710Z"
   },
+  "nagell.dimmed-graphite": {
+    "repoId": 1494570576,
+    "ownerId": 4633237,
+    "repository": "Nagell/dimmed-graphite",
+    "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
+  "nagell.python-rich-syntax": {
+    "repoId": 1494570621,
+    "ownerId": 4633237,
+    "repository": "Nagell/python-rich-syntax",
+    "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
   "naitsric.claude-procesos": {
     "repoId": 1456855616,
     "ownerId": 1311370,
