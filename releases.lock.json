@@ -14321,6 +14321,12 @@
     "repoId": 1467702888,
     "firstSeen": "2026-11-22T15:42:28.664Z"
   },
+  "realfash.calm-board@1.0.0": {
+    "commit": "79932af08eb137e94a25d5fce2274de34d660841",
+    "contentHash": "f96aa2fb8d110f5b1cee22f280d6da4b085509a7a3baf63b0d030f04e736a5e6",
+    "repoId": 1494683355,
+    "firstSeen": "2026-12-13T06:08:37.631Z"
+  },
   "reddiedev.cliproxyapi-usage-bar@0.1.0": {
     "commit": "6cf4a0e1d2c22754f8eae1475ad6924d5feff254",
     "contentHash": "abed6b93b157257ab229fe37b33cc2eeafea244082876e6e6d7a5bbf969edef6",
@@ -19216,6 +19222,12 @@
     "contentHash": "de0e901f7760e72ac6f48a5f3befe6f5ddebfb8608aaf109a20abb01e68dda35",
     "repoId": 1484470964,
     "firstSeen": "2026-12-11T03:10:50.260Z"
+  },
+  "zl-liu713.terminal-session-title@1.1.0": {
+    "commit": "84cf9de63ed80eb130c5689a2999c67ada894d0f",
+    "contentHash": "785324e91cf38647a7f1ab7c9b18f4c811a7daea798514efeab1fb629e738a2e",
+    "repoId": 1484470964,
+    "firstSeen": "2026-12-13T06:08:37.631Z"
   },
   "zosea231.ai-token-monitor@1.8.0": {
     "commit": "a537c288ab8e7e9c05b000d52f8aef3e9bdfae03",
