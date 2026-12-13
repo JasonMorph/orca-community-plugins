@@ -5444,6 +5444,12 @@
     "repository": "Tyrbok/http-deck",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "uiuing.device-monitor": {
+    "repoId": 1494515637,
+    "ownerId": 73827386,
+    "repository": "uiuing/orca-device-monitor",
+    "firstSeen": "2026-12-13T02:11:10.312Z"
+  },
   "undevun.jetbrains-icons": {
     "repoId": 1488457578,
     "ownerId": 366389924,

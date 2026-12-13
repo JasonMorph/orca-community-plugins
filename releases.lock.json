@@ -761,6 +761,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-12T02:25:03.967Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.308": {
+    "commit": "02a12024569a6499d1ce0b17724357d5c6718c58",
+    "contentHash": "cdedf170c63265c62328505ea595556e97709d285663d395115a1af6d9e78679",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-13T02:11:10.312Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -2393,6 +2399,12 @@
     "repoId": 1483496319,
     "firstSeen": "2026-12-04T13:17:52.589Z"
   },
+  "brekit.kanban-for-bot@0.3.0": {
+    "commit": "905a9d6c99410bc15a10542fa49ae244c97b0f12",
+    "contentHash": "3251a5132f70e525c73c85bca66448180b4a6e88867db24b592b59c9631c597f",
+    "repoId": 1483496319,
+    "firstSeen": "2026-12-13T02:11:10.312Z"
+  },
   "brentbin.thingweave@0.1.0": {
     "commit": "df972a9bcbbea8c5fa100a6ca2c7cc5e9141da6d",
     "contentHash": "35ee31de3727d9b773846254eb440ca55c2f6669c4997968791102f84c8c55e1",
@@ -3658,6 +3670,12 @@
     "contentHash": "79265587509b8241dd47a2ad6a41a862d7db83ad5c99390f5293cb5c986cd2c7",
     "repoId": 1476596596,
     "firstSeen": "2026-12-07T22:10:37.384Z"
+  },
+  "contextum-ai.board-panel@0.4.8": {
+    "commit": "3b2bf0b0cb63896ca7f7739fdca86889649cf774",
+    "contentHash": "0cf75e1ff6c2e35d3bc3d5ebf1c7bcea7f3cd026b36588ea48b1c115e3ff1dd6",
+    "repoId": 1476596596,
+    "firstSeen": "2026-12-13T02:11:10.312Z"
   },
   "cplog.github-trending@1.2.0": {
     "commit": "acb413ab058adfe3de20128e13abb21914e4f538",
@@ -11807,6 +11825,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-12-13T00:46:24.889Z"
   },
+  "moilolon.notes@0.22.2": {
+    "commit": "2c5e588a5b61f8d1a2ee90a6f9e0ceb2518c8301",
+    "contentHash": "b7d6f2850b523b27ab8f1af6a1a86b0ca9ba39fd931e965dc1dc4496a40f69be",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-13T02:11:10.312Z"
+  },
   "moilolon.notes@0.3.0": {
     "commit": "627bb330460607cc59acfbc17d822ac36339ce1a",
     "contentHash": "0fab9c633f296168d28a5ebdf48cb9ba688c3270fc7076b769238178b2aa22b9",
@@ -17176,6 +17200,12 @@
     "contentHash": "0c220b6fcde7370b2ddb2d35be56edd0ca01e13f93e2eebb9d8b8816ca2656ab",
     "repoId": 1471680012,
     "firstSeen": "2026-12-08T13:42:46.369Z"
+  },
+  "uiuing.device-monitor@0.1.1": {
+    "commit": "4e51641de3e30c8c1a67640ba6a6fac6591b1bb7",
+    "contentHash": "25686f53c8b3d5eede21065925c6493923cb7967af2caa81d4ef247d1bf9e1ea",
+    "repoId": 1494515637,
+    "firstSeen": "2026-12-13T02:11:10.312Z"
   },
   "undevun.jetbrains-icons@0.1.0": {
     "commit": "1ef416fbf5b771f8e975a816234fae33bbf88608",
