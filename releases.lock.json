@@ -1085,6 +1085,12 @@
     "repoId": 1494840040,
     "firstSeen": "2026-12-13T09:43:17.583Z"
   },
+  "amalhanaja.primordial-theme@1.1.0": {
+    "commit": "3bd6dcb60de8088f168d54dd4214e06ec792fa12",
+    "contentHash": "4442581d3649f9069c4c4e00cc63bba58940d10fb0b4fb71fbbcba60ebaf70d2",
+    "repoId": 1494840040,
+    "firstSeen": "2026-12-13T10:18:39.793Z"
+  },
   "amethystliang.emoji-picker@1.0.0": {
     "commit": "29a68b76aec9030ac9b2a7512b19b2c1917ccb69",
     "contentHash": "bc53b34f1b9ea1c3c391bc806a6b8fbe53ea2ca295f385c18cdfeb998a200db3",
@@ -2446,6 +2452,12 @@
     "contentHash": "3251a5132f70e525c73c85bca66448180b4a6e88867db24b592b59c9631c597f",
     "repoId": 1483496319,
     "firstSeen": "2026-12-13T02:11:10.312Z"
+  },
+  "brekit.kanban-for-bot@0.3.1": {
+    "commit": "e5ae1278ad55b01e041e48b67609e33874aae820",
+    "contentHash": "86bfa786153248c73e80eda5597739148d3cf8e131a495bd580e6a2f90fd2e3e",
+    "repoId": 1483496319,
+    "firstSeen": "2026-12-13T10:18:39.793Z"
   },
   "brentbin.thingweave@0.1.0": {
     "commit": "df972a9bcbbea8c5fa100a6ca2c7cc5e9141da6d",
@@ -14104,6 +14116,12 @@
     "contentHash": "87294d114dbce0525cb6a8e2a9b9b004fa6fc0190396bdbd144708095abe78e3",
     "repoId": 1347202632,
     "firstSeen": "2026-11-23T11:15:16.323Z"
+  },
+  "qtssuisz.bot-timeline@0.1.1": {
+    "commit": "dc1c5942409dc089e52221e5898b2b2b27272ce2",
+    "contentHash": "46da68e73c224f4903aa0da81ffc4e2178260b86f3757593ee49b00f4ea24238",
+    "repoId": 1494858678,
+    "firstSeen": "2026-12-13T10:18:39.793Z"
   },
   "quanghau123.openvpn-auto@0.1.1": {
     "commit": "0a1b149c3f972d1bea9ebfd726c5861481909e7a",
