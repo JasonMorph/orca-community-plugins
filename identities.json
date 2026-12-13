@@ -257,6 +257,12 @@
     "repository": "albuquerquesz/orca-github-dark-theme",
     "firstSeen": "2026-11-06T22:38:18.198Z"
   },
+  "albuquerquesz.github-light-theme": {
+    "repoId": 1467048081,
+    "ownerId": 165061558,
+    "repository": "albuquerquesz/orca-github-light-theme",
+    "firstSeen": "2026-12-13T18:21:19.609Z"
+  },
   "alexander-64.agent-pipeline": {
     "repoId": 1455004184,
     "ownerId": 20501510,
@@ -1582,6 +1588,12 @@
     "ownerId": 33015211,
     "repository": "dungnt95/mermaid-studio-orca",
     "firstSeen": "2026-11-27T03:42:27.601Z"
+  },
+  "dureclaw.dureclaw": {
+    "repoId": 1495165473,
+    "ownerId": 273956298,
+    "repository": "DureClaw/orca-plugin-dureclaw",
+    "firstSeen": "2026-12-13T18:21:19.609Z"
   },
   "durumari-cloud.durumari-context": {
     "repoId": 1474342679,

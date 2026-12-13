@@ -893,6 +893,12 @@
     "repoId": 1448798233,
     "firstSeen": "2026-11-07T02:18:07.362Z"
   },
+  "albuquerquesz.github-light-theme@1.0.1": {
+    "commit": "4e700c709aeaa9f513e7f964d7fd5594074a4d3a",
+    "contentHash": "6182dca48edc98b4264fdab8abc0b3e0c66ce7cd3b4ae669681ab1e3617d6673",
+    "repoId": 1467048081,
+    "firstSeen": "2026-12-13T18:21:19.609Z"
+  },
   "alexander-64.agent-pipeline@0.1.0": {
     "commit": "eb849e5ead780624f58627ea861f7b2fee112745",
     "contentHash": "3e54f49de622abced9f107794e3758b15b9e7723a169f197f364ec6cf7f0aa6f",
@@ -5074,6 +5080,12 @@
     "contentHash": "82000241ad1e043f097f4d2a4a0c829e78c9aa66116e3442a6b84c75e3a674ba",
     "repoId": 1473911070,
     "firstSeen": "2026-11-27T07:42:51.937Z"
+  },
+  "dureclaw.dureclaw@0.1.0": {
+    "commit": "618f38b96b2b663aa102cec659b4e72cd523447c",
+    "contentHash": "ccd38cebfca355a822a33d1c93bf59eca7d7b091015398cebd2bcb31a6cfb579",
+    "repoId": 1495165473,
+    "firstSeen": "2026-12-13T18:21:19.609Z"
   },
   "durumari-cloud.durumari-context@0.2.0": {
     "commit": "81ba47780fbf79dae12012bd0e026f5362d889ea",
