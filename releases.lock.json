@@ -2441,6 +2441,12 @@
     "repoId": 1473014471,
     "firstSeen": "2026-12-12T00:09:45.380Z"
   },
+  "bollekski.oxolotl@0.2.1": {
+    "commit": "02474d29916e649256609a2ad378ce8e2779f1a0",
+    "contentHash": "ef959d0d29e88756f40ac238b529ae9f39844da820092381d5792607ba79a7bd",
+    "repoId": 1473014471,
+    "firstSeen": "2026-12-13T21:17:30.864Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -10708,6 +10714,12 @@
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
     "repoId": 1486323744,
     "firstSeen": "2026-12-13T08:08:11.844Z"
+  },
+  "matrix7095.owlgate@4.2.1": {
+    "commit": "2a36204c285de5fbdee50c6f69ed1eb2a891166e",
+    "contentHash": "f2820ec0505b2560e3653f7dc6b0188e0ca6ea81d1ff0f4dd193d29e4bf5a139",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-13T21:17:30.864Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
