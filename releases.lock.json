@@ -3689,6 +3689,12 @@
     "repoId": 1487867670,
     "firstSeen": "2026-12-13T07:43:53.900Z"
   },
+  "conlabx1.snow-miku@0.4.13": {
+    "commit": "20bc93decc72c9f88bd98842cf09a4be44a2d8a8",
+    "contentHash": "2673ddd3991d7e07555fbc4b7e078a15802297816fbdacc5eb720f7b96ff252f",
+    "repoId": 1487867670,
+    "firstSeen": "2026-12-13T11:17:21.595Z"
+  },
   "conlabx1.snow-miku@0.4.2": {
     "commit": "aa83f1ef75c2441e8d172d0c35207de792b06970",
     "contentHash": "e3d18e07a41f62dedbb34c1563deb04df78005fa44b59dbb92e5473c7a15730a",
@@ -14903,6 +14909,12 @@
     "repoId": 1449838805,
     "firstSeen": "2026-12-10T16:04:19.119Z"
   },
+  "rr235.task-launcher@0.3.2": {
+    "commit": "c8368d655ca689ef0302fd1622f04d8ebd520580",
+    "contentHash": "251bb031f635ad2705bea08b7c4ca809c27c9ce593d1dcac3eed5c5e506e524d",
+    "repoId": 1449838805,
+    "firstSeen": "2026-12-13T11:17:21.595Z"
+  },
   "rs-zlk.reader@0.1.2": {
     "commit": "146036ca4d76c2633c3f069a67820f6f0dbca488",
     "contentHash": "ddb292091d4e2cce4bcda41364033814898f88975d8d92bbdfbc2bc8bf9b8fec",
@@ -15941,6 +15953,12 @@
     "repoId": 1494599257,
     "firstSeen": "2026-12-13T09:07:49.079Z"
   },
+  "shimabox.orukai@0.8.0": {
+    "commit": "d88d6d465f02287c10bc268307bc890e587f497d",
+    "contentHash": "da24a6b4e749e31d7e5f4a4f8223e79ce5eadd9ffa2c92fa3eae65c2b745e472",
+    "repoId": 1494599257,
+    "firstSeen": "2026-12-13T11:17:21.595Z"
+  },
   "shu-vro.read-aloud@0.1.0": {
     "commit": "7e0b47b37dd029940197d116f090a67b07642579",
     "contentHash": "3083fb1ead1d1d257c355a3251aac6a54326780ce975b77572837c78fcc9f850",
@@ -16162,6 +16180,12 @@
     "contentHash": "279802cdfca21de5fbd9275fb8b531014852e403c73aa76de0696dda83d6bd64",
     "repoId": 1483149209,
     "firstSeen": "2026-12-13T03:47:47.137Z"
+  },
+  "slg1119.rabbitmq-visualizer@2.2.0": {
+    "commit": "8c8bbed3c8b7dbc938ccfaa48e80e6bff182e11c",
+    "contentHash": "d86db107dfadd83517ffd9953a7b8d273bedc5d6ffd46f274d1249e19cb751a5",
+    "repoId": 1483149209,
+    "firstSeen": "2026-12-13T11:17:21.595Z"
   },
   "sloweyyy.codex-import-cleanup@0.1.0": {
     "commit": "61053fe7aeb352d8084f66948dc280275fc72312",
