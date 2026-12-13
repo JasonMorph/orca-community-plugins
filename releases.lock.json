@@ -2249,6 +2249,12 @@
     "repoId": 1441966972,
     "firstSeen": "2026-12-09T19:15:40.002Z"
   },
+  "bautistapessagno.now-playing@1.2.1": {
+    "commit": "c6e876e4791fe4a751249faebed5aeb9e8617d36",
+    "contentHash": "99b5ee60fd2df06405cc616c5ae4edf070f634b73ff2ce93e9d2b0193726d0ed",
+    "repoId": 1441966972,
+    "firstSeen": "2026-12-13T17:17:05.474Z"
+  },
   "bawakul.go-quota@0.1.0": {
     "commit": "790b41b4a9dcff29bf92c00783d3671aed5e4f28",
     "contentHash": "76157b3a14709ba7ba0de4b93a257ece55d08257a57f70229fa1a49a81717a35",
@@ -7403,6 +7409,12 @@
     "repoId": 1484633859,
     "firstSeen": "2026-12-11T06:10:05.961Z"
   },
+  "hoon25.pixel-office@1.5.0": {
+    "commit": "8dfd4406ec1f710d9d5b1c77af9e933bb5ffa228",
+    "contentHash": "8835d6302e16dc8f3252e9f934788b66e461b114623cd9619b132a4f00b4f726",
+    "repoId": 1484633859,
+    "firstSeen": "2026-12-13T17:17:05.474Z"
+  },
   "houdunwang.droid-usage@0.2.0": {
     "commit": "8191f3f18acb50a7a9f1fe611456ad02d41fbcb7",
     "contentHash": "fa355cf7011314cc4cea99787649acfe95f417037c5cff2028f90789c40d7467",
@@ -7954,6 +7966,12 @@
     "contentHash": "04fe82af27b604b700cbf1c644a386514a6058de5e387b4ec1d3ad6ccd986a57",
     "repoId": 1493332040,
     "firstSeen": "2026-12-12T18:21:33.785Z"
+  },
+  "iret77.sftp-commander@0.7.0": {
+    "commit": "9f53882f8a0a32e55685675baaa6265d95008b36",
+    "contentHash": "5c84ebfe6aa573051ba5e97af23891d7c48392d63662202735d1a229933d371d",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-13T17:17:05.474Z"
   },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
