@@ -4841,6 +4841,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-12T01:48:19.673Z"
   },
+  "duegin.ensemble@0.5.19": {
+    "commit": "d2203e8f0ff987c44e4af99d2d3e4a71fa7314e7",
+    "contentHash": "e5966f844bb74ab6487d670acdc071cd6de16335e4cbf8c4af20501841328d6b",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-13T01:23:22.932Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
