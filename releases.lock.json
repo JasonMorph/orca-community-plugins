@@ -15911,6 +15911,12 @@
     "repoId": 1494599257,
     "firstSeen": "2026-12-13T07:43:53.900Z"
   },
+  "shimabox.orukai@0.7.1": {
+    "commit": "290ae22549805b3adfccccadf7c4a51f718edd41",
+    "contentHash": "2422427b142f2d0809fe045d45ba2785b1240760d2e224d1306d39748652cfa9",
+    "repoId": 1494599257,
+    "firstSeen": "2026-12-13T09:07:49.079Z"
+  },
   "shu-vro.read-aloud@0.1.0": {
     "commit": "7e0b47b37dd029940197d116f090a67b07642579",
     "contentHash": "3083fb1ead1d1d257c355a3251aac6a54326780ce975b77572837c78fcc9f850",
@@ -17926,6 +17932,12 @@
     "contentHash": "035606d22c8033691a774fe2f55eac9b509221b05a9055063ae19721c692cfdb",
     "repoId": 1459371335,
     "firstSeen": "2026-11-16T01:18:24.084Z"
+  },
+  "weber-pku.agent-orca-hub@0.6.0": {
+    "commit": "48716ef25b8af3bb98688631b904845be85488b4",
+    "contentHash": "37c2a794fb107ded55a2c70cb56b0998da963c346561a20cb536ebd55b4ef4ab",
+    "repoId": 1494773685,
+    "firstSeen": "2026-12-13T09:07:49.079Z"
   },
   "websolutionfalcon.ai-factory@0.1.2": {
     "commit": "12c7db6d72374c9758c998786b15cbc3fd20e41d",

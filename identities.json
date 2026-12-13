@@ -5726,6 +5726,12 @@
     "repository": "Web-tree/orca-runspore",
     "firstSeen": "2026-11-16T00:41:05.759Z"
   },
+  "weber-pku.agent-orca-hub": {
+    "repoId": 1494773685,
+    "ownerId": 75790375,
+    "repository": "Weber-PKU/agent-orca-hub",
+    "firstSeen": "2026-12-13T09:07:49.079Z"
+  },
   "websolutionfalcon.ai-factory": {
     "repoId": 1464427876,
     "ownerId": 17783011,
