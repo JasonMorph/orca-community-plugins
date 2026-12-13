@@ -6269,6 +6269,12 @@
     "repoId": 1476772594,
     "firstSeen": "2026-11-29T15:42:16.842Z"
   },
+  "galician-translators.galician-language-pack@1.0.1": {
+    "commit": "cbc5f8ccb75ec5579964390f04e75506e8252aed",
+    "contentHash": "d35644e99215caaf7498dfceb0c62783e04a55eec7b334f8f55a57f0dde55296",
+    "repoId": 1495102467,
+    "firstSeen": "2026-12-13T14:18:18.780Z"
+  },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
     "contentHash": "c2d540ac060b2569e01505903c4ebcc55bc313af155b5c437c7eef63977ebf10",
@@ -8914,6 +8920,12 @@
     "contentHash": "fd3f76318fb6632e01fa2785ef6a3606e512838acf0e3d4644e05ae88229523f",
     "repoId": 1487970597,
     "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
+  "kihongchoi.tex-preview@0.3.1": {
+    "commit": "abd4ed7b670a4d731bd03e06c65702beb7a83b53",
+    "contentHash": "e7603e51f7e6bb4553161ef39468bf9216439892b812157bc1da358da45e7d71",
+    "repoId": 1487970597,
+    "firstSeen": "2026-12-13T14:18:18.780Z"
   },
   "kimnt93.ccusage-watch@1.1.0": {
     "commit": "4d6d40fd79a8ba55f509c085bf878ba3bce79e0a",
