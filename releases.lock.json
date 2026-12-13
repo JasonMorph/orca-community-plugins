@@ -13577,6 +13577,12 @@
     "repoId": 1475028507,
     "firstSeen": "2026-12-12T17:07:54.862Z"
   },
+  "ozzy-e.agent-headquarters@0.6.0": {
+    "commit": "a1f420f1c4574fd09397654b8c6b736fe0de53f4",
+    "contentHash": "a57792e941e10f08533b95f5a75719c9695e06097a687bce0c3bbad2877c9d31",
+    "repoId": 1475028507,
+    "firstSeen": "2026-12-13T19:16:10.736Z"
+  },
   "palulabs.office-tycoon@0.2.0": {
     "commit": "83f881082b61ff024e58f807e2c433c6543d7a2f",
     "contentHash": "34d7242f010d5d7417f0f1670fbff30dbe3547d3d3aa7b43c78e16d63dc1f6e6",
@@ -14332,6 +14338,12 @@
     "contentHash": "bd0e6afbd95f2a83baa2018ccc7dab16ae0a0079d265d0e21580cf5573a95b8c",
     "repoId": 1482004313,
     "firstSeen": "2026-12-06T10:43:05.469Z"
+  },
+  "quanghau123.openvpn-auto@0.1.5": {
+    "commit": "ea2c1419ba891460a49770b78a491744d27b081e",
+    "contentHash": "da3cba45e7bc16c1ad7aa1c8d387abecbb8a0179bbfe57fa9c5d764853d01382",
+    "repoId": 1482004313,
+    "firstSeen": "2026-12-13T19:16:10.736Z"
   },
   "quanghau123.vps-manager@0.1.4": {
     "commit": "9b4cacefbc8bd2065e81f8c7d316def69973964f",
