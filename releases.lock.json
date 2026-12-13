@@ -4691,6 +4691,12 @@
     "repoId": 1494443029,
     "firstSeen": "2026-12-13T00:46:24.889Z"
   },
+  "domehahn.shell-compass@0.7.0": {
+    "commit": "f86951152a16ddbaf5dcc92e75f5058bb64b37ad",
+    "contentHash": "a2399f6c95189dfcf9256e02fafea994eb5cac3a0956412ee196a4390e8a1adc",
+    "repoId": 1494443029,
+    "firstSeen": "2026-12-13T01:48:44.037Z"
+  },
   "dong4j.magpie-router@0.1.2": {
     "commit": "4e0cb9a1dd83b4975cc6f3b7b3ec3e60514fdf5f",
     "contentHash": "38b0963141acd79a1fcb38f94410baf1d3605b2fa159d10cf0bdff0254564938",
