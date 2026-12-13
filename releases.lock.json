@@ -12905,6 +12905,12 @@
     "repoId": 1494217865,
     "firstSeen": "2026-12-12T19:16:41.310Z"
   },
+  "nivaldomcj.plastic-theme@0.1.1": {
+    "commit": "e6bbb9635d272fdeeeccee04da6c5811fd2fb5af",
+    "contentHash": "a904a3afced2abf017b7d90a1b93f5d331e28a9fc0c82bbb16d94629b13329f6",
+    "repoId": 1494217865,
+    "firstSeen": "2026-12-13T13:43:10.586Z"
+  },
   "nknwns.wakatime@0.2.0": {
     "commit": "3913f84dc24a61b1f42f14686c9ab4372dccc14b",
     "contentHash": "2f4d396c41b577d6186483a1869f941361a86b29fc9d463e962b21c99a25bb96",
