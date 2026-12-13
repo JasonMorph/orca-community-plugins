@@ -1079,6 +1079,12 @@
     "repoId": 1467418895,
     "firstSeen": "2026-11-22T10:42:47.692Z"
   },
+  "amalhanaja.primordial-theme@1.0.0": {
+    "commit": "1b3cfc357a074d3346c0f464e47e1aac3e586959",
+    "contentHash": "833261ee16762adf39cc342be773215d8c90eb0cfd632060ef80a180bc42a9a1",
+    "repoId": 1494840040,
+    "firstSeen": "2026-12-13T09:43:17.583Z"
+  },
   "amethystliang.emoji-picker@1.0.0": {
     "commit": "29a68b76aec9030ac9b2a7512b19b2c1917ccb69",
     "contentHash": "bc53b34f1b9ea1c3c391bc806a6b8fbe53ea2ca295f385c18cdfeb998a200db3",
