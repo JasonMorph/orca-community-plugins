@@ -3107,6 +3107,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-12T18:21:33.785Z"
   },
+  "chaoc2624.board-pro@0.7.15": {
+    "commit": "3f7ba25e98d13069fc300b436f40c3a5dff5e08a",
+    "contentHash": "28c6dc255fa4b9f375b86f4a8b80e54e632c5b4e3c1a418159278096265de9b9",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-13T11:42:57.800Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -19072,6 +19078,12 @@
     "contentHash": "e7f0583060caeed05c2326eac34d713df3399dc466c2b6ff449623e3b67ca402",
     "repoId": 1481113729,
     "firstSeen": "2026-12-03T01:31:29.669Z"
+  },
+  "zaneway.war-room@0.1.1": {
+    "commit": "a64c4443c3dbec6d98a880675929ccfabc9542e2",
+    "contentHash": "45945aaba073ee1a1975c141274a1927ec134699478775d8eae10f4b8a7c2385",
+    "repoId": 1494607739,
+    "firstSeen": "2026-12-13T11:42:57.800Z"
   },
   "zb4608656.session-organizer@0.2.1": {
     "commit": "b7ae39eb0107b9171e9675dc423681ff6deedb51",
