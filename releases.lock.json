@@ -1445,6 +1445,12 @@
     "repoId": 1488179846,
     "firstSeen": "2026-12-14T03:07:31.331Z"
   },
+  "apple-ouyang.git-atlas@1.1.2": {
+    "commit": "871ec6a58c915e07076f602b5af42856f86d0b68",
+    "contentHash": "7aaabfa6de1f893f8c27d1aaef0f2697a62952acd2776ac986646cec17cdc631",
+    "repoId": 1488179846,
+    "firstSeen": "2026-12-14T03:50:18.308Z"
+  },
   "apple-ouyang.live-usage@1.0.0": {
     "commit": "06bed07f49d910ac2a49e7f957231bce42a5cc4f",
     "contentHash": "b78e44a6473b81527b8b4be85b2f47d0fbec87fb6e32c20d6883966a1cea11ad",
@@ -10793,6 +10799,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-13T21:17:30.864Z"
   },
+  "matrix7095.owlgate@4.3.0": {
+    "commit": "e91d9ca5811a2e9537311d3198331b51a22f3524",
+    "contentHash": "724c1ae09a574a9ec1accb9a81f0dc5494a0907ebdaf565ccee161e61e0036b4",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-14T03:50:18.308Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -16924,6 +16936,12 @@
     "contentHash": "51992e4612fc0047e544e4ca902f07278b7115c1bc9c4faada59563ea688efd8",
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T03:25:51.467Z"
+  },
+  "supungbab.webstorm-new-dark-theme@1.0.3": {
+    "commit": "b27741d57e58f2c44aaab62225b9db584f67e6f6",
+    "contentHash": "4d991b98c0a83bfdffd6f76a8a9164703090223d3bf3500dbd9d941b8d44d57c",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-14T03:50:18.308Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
