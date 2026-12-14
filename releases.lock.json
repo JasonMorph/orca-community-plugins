@@ -185,6 +185,12 @@
     "repoId": 1449267228,
     "firstSeen": "2026-12-02T21:47:11.244Z"
   },
+  "1c-syntax.language-1c-bsl@1.0.1": {
+    "commit": "2123dfd3b22e256c4287985ebac7083b60344cc3",
+    "contentHash": "e017d395f231ac82a7fdb3f3b96963460751cecae6b54acf30c373c95be69daf",
+    "repoId": 1496146657,
+    "firstSeen": "2026-12-14T11:21:08.809Z"
+  },
   "2589195970.jumplens@0.3.2": {
     "commit": "4a04bb97038f9a2c433b4a2ca32fcc7950ee7782",
     "contentHash": "11fdf28da7d379b9bc32b5ba8935ca1430cebefe631c30165ec45d74549e4041",
@@ -15095,6 +15101,12 @@
     "repoId": 1496001635,
     "firstSeen": "2026-12-14T11:10:38.053Z"
   },
+  "ricardo121380.botstack@0.4.0": {
+    "commit": "9c2608e1cd0840fe45d7a9dbf10313f63c245dc7",
+    "contentHash": "032f8a37aaad8ef813eedb3ba66e7e42f4c5e104aaaa8de115b4dee8ec85c7eb",
+    "repoId": 1496001635,
+    "firstSeen": "2026-12-14T11:21:08.809Z"
+  },
   "ricardogranar.touch-bar@0.1.2": {
     "commit": "f137ea4f6a7f3235f6e1f7d7f80810503a01fbac",
     "contentHash": "8f3ca1c3707933e55cee474dd3b5b631759305c2be9b1040a59b7311df695ae3",
@@ -19558,6 +19570,12 @@
     "contentHash": "b83959501f4994a33b4d671cf6b3d22a8c4c7f6acd8ab28b24330076e6ebdffa",
     "repoId": 1432367082,
     "firstSeen": "2026-12-14T09:26:09.292Z"
+  },
+  "yeleup.agent-queue@0.2.4": {
+    "commit": "819382ad3453b067c3d5ee047547ae7586cff643",
+    "contentHash": "fe2e82baec0174714feafd91585b3506c99a9c4d7b660751e142b095e99770f2",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-14T11:21:08.809Z"
   },
   "yeonjin1357.line-blame@0.1.0": {
     "commit": "45165ad5e5f9ea0b2978c7b0a8ea1f72c171a996",
