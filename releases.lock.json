@@ -6281,6 +6281,12 @@
     "repoId": 1491202792,
     "firstSeen": "2026-12-12T09:10:04.386Z"
   },
+  "fisfzy.typwriter@1.9.0": {
+    "commit": "34e7c2ccab244a13355055c34c5ebb254619b40a",
+    "contentHash": "05173d3c3a112c63d834d5adc99ce1c76254e995c0954925b90307e7b5720d56",
+    "repoId": 1491202792,
+    "firstSeen": "2026-12-14T06:08:30.869Z"
+  },
   "fjdaj0419.prompt-enhance@0.3.0": {
     "commit": "cc1a4976121a90479fdb6760eae83f1da2ec1289",
     "contentHash": "547754032079789ddd2e7da40d8a9f5fcee581506cb8bf600259b83e269d1ff6",
@@ -6334,6 +6340,12 @@
     "contentHash": "4f077143cd57f631e95de48d2e94781a72e09bf344d52816467801fda96e28f4",
     "repoId": 1471124893,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "flylink-code.chat-gauge@0.4.0": {
+    "commit": "7979fa72ff8444594fc688dc395543fff411866e",
+    "contentHash": "3cf4e798a16a7e0634944db82e05655f83ec2b770acdba435e5edd9d5366b442",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-14T06:08:30.869Z"
   },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
@@ -10222,6 +10234,12 @@
     "contentHash": "48e5431e1eba6a36967909b71ee534ba71b3b7bfb3bb47dde07b2302ab066664",
     "repoId": 1486764824,
     "firstSeen": "2026-12-11T08:23:59.610Z"
+  },
+  "longnm2704.vietnamese@1.6.1": {
+    "commit": "33517fe4aa1500e0cbe005aec0930aa0ced18111",
+    "contentHash": "3c3efa12ed66633db223d7104959c864c7826cec046fe08fea56d5a43f84a981",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-14T06:08:30.869Z"
   },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
@@ -14375,6 +14393,12 @@
     "repoId": 1488081547,
     "firstSeen": "2026-12-12T16:11:34.293Z"
   },
+  "posaune0423.pstack-orca@0.1.5": {
+    "commit": "8ae536c39ba963e8f91fde9bbb05bb7f1e64f5dc",
+    "contentHash": "7ab6b0b50cd04d90c0b81b0a52efd6a5c576b534129f6bebe35bdb0a1439eec8",
+    "repoId": 1488081547,
+    "firstSeen": "2026-12-14T06:08:30.869Z"
+  },
   "pr1p.mermaid-editor@0.3.1": {
     "commit": "d9acc95731c13f04dbe38766d202cfff36db0750",
     "contentHash": "b821774aabbcecccbd7c34df3850da1e0651a6d811c50772efa0ee6c8194e4db",
@@ -17020,6 +17044,12 @@
     "contentHash": "b77b550c018cd197ff986aa620346d06c386cb4fb22d3b3fc2dadf7a2755dcbf",
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T05:47:21.260Z"
+  },
+  "supungbab.webstorm-new-dark-theme@1.0.9": {
+    "commit": "1b2ef05dd77dafbdf14f06a1b1e86bd1effd5123",
+    "contentHash": "149a3727d33c2535447563d6457ede0ab540daca6d611bce67f39ebacf2e0f91",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-14T06:08:30.869Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
