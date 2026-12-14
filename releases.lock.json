@@ -8183,6 +8183,12 @@
     "repoId": 1496173157,
     "firstSeen": "2026-12-14T13:45:15.917Z"
   },
+  "iketomo.briefcard@0.1.4": {
+    "commit": "b207eecaabd3333f3800e9e1cf14562df9e0e88e",
+    "contentHash": "fedb1f5e38cddc305014e77144876a7ce80ce525452f96b18e0a4a899f40ceb3",
+    "repoId": 1496173157,
+    "firstSeen": "2026-12-14T14:45:53.132Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
@@ -9496,6 +9502,12 @@
     "contentHash": "f100c87aeebddde3708c405f9f50db34071e89af5dae9dc2f69c1491536897cf",
     "repoId": 1495363346,
     "firstSeen": "2026-12-13T20:08:27.889Z"
+  },
+  "kslive.myness@2.1.2": {
+    "commit": "a33ada4f7f2c1e2c6dabbfd8940176bdcf55aff2",
+    "contentHash": "be03c8ab177fc623eb2aaa11f21a2e2a472097b164448e5d503907e1b67d8ee0",
+    "repoId": 1496444367,
+    "firstSeen": "2026-12-14T14:45:53.132Z"
   },
   "kvdecvlt.russian-language@1.3.2": {
     "commit": "4d23cdbf877fe43c157e3b381edd7e7e394d1d66",
