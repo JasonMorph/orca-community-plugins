@@ -2177,6 +2177,12 @@
     "repoId": 1493554660,
     "firstSeen": "2026-12-13T06:52:16.749Z"
   },
+  "backtthefuture.bot-command-center@1.3.0": {
+    "commit": "0aaaa003f0703d16e4d862d256bb766f7c656933",
+    "contentHash": "f3d5ee844a6ae8c21c36c444056e77b3ed99625733cf165663c2d5743e332508",
+    "repoId": 1493554660,
+    "firstSeen": "2026-12-14T11:44:28.437Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
@@ -2314,6 +2320,12 @@
     "contentHash": "76157b3a14709ba7ba0de4b93a257ece55d08257a57f70229fa1a49a81717a35",
     "repoId": 1466351480,
     "firstSeen": "2026-11-21T09:16:27.576Z"
+  },
+  "bdjohnson72.orbit-panel@1.0.0": {
+    "commit": "c9a206ec21e878363071bb2793c77a0f15bf99a4",
+    "contentHash": "9ff940d42dfd0a24e01fc59ecc37269f22197750a78ceeb92cf8e7c0c2d511db",
+    "repoId": 1496244741,
+    "firstSeen": "2026-12-14T11:44:28.437Z"
   },
   "be0hhh.cpp-kit@1.0.1": {
     "commit": "ac14acefb6f5e3404706211ac08b2805690bee10",
