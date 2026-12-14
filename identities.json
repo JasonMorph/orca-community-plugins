@@ -1547,6 +1547,12 @@
     "repository": "Donghyun-git/petting-friends",
     "firstSeen": "2026-11-18T12:20:25.794Z"
   },
+  "dongkey777.workspace-grid": {
+    "repoId": 1495337615,
+    "ownerId": 86659102,
+    "repository": "DongKey777/orca-workspace-grid",
+    "firstSeen": "2026-12-14T07:09:56.026Z"
+  },
   "dos2locos.openspec-pulse": {
     "repoId": 1474159820,
     "ownerId": 63706182,
@@ -2810,6 +2816,12 @@
     "repository": "j7-dev/orca-gherkin-syntax",
     "firstSeen": "2026-11-10T07:15:44.809Z"
   },
+  "jackxu3111.omni-annotator": {
+    "repoId": 1495944193,
+    "ownerId": 279482451,
+    "repository": "jackxu3111/orca-omni-annotator",
+    "firstSeen": "2026-12-14T07:09:56.026Z"
+  },
   "jacob-huang.voice-alerts": {
     "repoId": 1473705077,
     "ownerId": 10626516,
@@ -3721,6 +3733,12 @@
     "ownerId": 113261345,
     "repository": "Mbirepinte/Orca-asciidoc-viewer",
     "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "mculp.usage-governor": {
+    "repoId": 1495836999,
+    "ownerId": 129983,
+    "repository": "mculp/orca-usage-governor",
+    "firstSeen": "2026-12-14T07:09:56.026Z"
   },
   "mcxinyu.adb-helper": {
     "repoId": 1468254688,
