@@ -9155,6 +9155,12 @@
     "repoId": 1492455274,
     "firstSeen": "2026-12-12T09:43:21.251Z"
   },
+  "kamiyusense.rpgame-menu@0.1.6": {
+    "commit": "570abbcfb5bf43b45420bbd56d7624c4159db319",
+    "contentHash": "eff12920e25188a1b966b18ad4454aa242a5752b3842c5093339df7e6b74885f",
+    "repoId": 1492455274,
+    "firstSeen": "2026-12-14T10:10:36.707Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -17590,6 +17596,12 @@
     "contentHash": "acafcecf73f55c902068d838fce34e06127529be52618a3422437fa7895f2df9",
     "repoId": 1492517021,
     "firstSeen": "2026-12-12T11:17:07.547Z"
+  },
+  "thingweave.thingweave@0.9.0": {
+    "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
+    "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-14T10:10:36.707Z"
   },
   "thinkjson.worktree-dashboard@0.1.0": {
     "commit": "858137b0b4d603b1f061fa752f2ee3d5f64ff17e",

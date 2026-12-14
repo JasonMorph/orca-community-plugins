@@ -821,12 +821,6 @@
     "repository": "Brekit/kanban-for-bot",
     "firstSeen": "2026-12-04T13:17:52.589Z"
   },
-  "brentbin.thingweave": {
-    "repoId": 1488083623,
-    "ownerId": 13606785,
-    "repository": "Brentbin/orca-plugin-thingweave",
-    "firstSeen": "2026-12-08T07:17:47.565Z"
-  },
   "brezinben.noctis": {
     "repoId": 1494069658,
     "ownerId": 45977531,
@@ -5455,6 +5449,12 @@
     "ownerId": 17269761,
     "repository": "TheS1ngularity/thread-card",
     "firstSeen": "2026-12-11T11:12:24.716Z"
+  },
+  "thingweave.thingweave": {
+    "repoId": 1488083623,
+    "ownerId": 368826190,
+    "repository": "thingweave/orca-plugin-thingweave",
+    "firstSeen": "2026-12-14T10:10:36.707Z"
   },
   "thinkjson.worktree-dashboard": {
     "repoId": 1467721618,
