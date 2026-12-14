@@ -8099,6 +8099,12 @@
     "repoId": 1490300956,
     "firstSeen": "2026-12-09T19:15:40.002Z"
   },
+  "iketomo.briefcard@0.1.0": {
+    "commit": "cff616035d8c219570b1ce57c59d1a773b089bca",
+    "contentHash": "3a016d32208b6dbcf2ac69baee4e2348f64badcc1d84f37dda1e461904df7cba",
+    "repoId": 1496173157,
+    "firstSeen": "2026-12-14T10:50:31.200Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
