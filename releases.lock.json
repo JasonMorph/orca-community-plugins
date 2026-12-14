@@ -1937,6 +1937,12 @@
     "repoId": 1495293800,
     "firstSeen": "2026-12-13T17:43:19.891Z"
   },
+  "asobi-kobo.zundamon-voice@0.3.6": {
+    "commit": "c17f92f605c75eddb0127dca6fdd7b36f888af87",
+    "contentHash": "e1ee4458bab5673278b5919a1bee4bce153e4d098daa6458de2c1b0f11819c8c",
+    "repoId": 1495293800,
+    "firstSeen": "2026-12-14T16:08:22.832Z"
+  },
   "asterysk.flightdeck@0.6.0": {
     "commit": "654c2be6d0e698c4978e379800eea01af2deb1b7",
     "contentHash": "260f3ff661ea53ff119f18132d2ce90645eabb19eff379a6880c358066c2f7c7",
@@ -9527,6 +9533,12 @@
     "repoId": 1496444367,
     "firstSeen": "2026-12-14T15:45:07.677Z"
   },
+  "kslive.myness@2.1.4": {
+    "commit": "fd1513f152b4970a0afa6df960c1cb9e239f9984",
+    "contentHash": "c9aeb6a85f72451d9fecc9ce75c2b9d6959cc9ed4cfb60b0d7b1346f015a4771",
+    "repoId": 1496444367,
+    "firstSeen": "2026-12-14T16:08:22.832Z"
+  },
   "kvdecvlt.russian-language@1.3.2": {
     "commit": "4d23cdbf877fe43c157e3b381edd7e7e394d1d66",
     "contentHash": "8d70b7b386c3b887a6d13266a1bcab68984e6b1bd150ae374bc70a4871a9e894",
@@ -11164,6 +11176,12 @@
     "contentHash": "608900e35b4080bc64667e08525852db3da51cc8e14a7831d6e65e89690aa180",
     "repoId": 1486323744,
     "firstSeen": "2026-12-14T15:08:15.013Z"
+  },
+  "matrix7095.owlgate@4.4.2": {
+    "commit": "0ee7fffe37ae9da802f9f7ec79e37e521a4d91e3",
+    "contentHash": "4267f650f6fd286dcee647e80fadbb52fc981359411c890aa6e385fe5bf03a0c",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-14T16:08:22.832Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -16198,6 +16216,12 @@
     "contentHash": "16b0b5c9d10c2c626bcffd3007d2240a695ce735c289d79a589cdc6b231c256d",
     "repoId": 1462045194,
     "firstSeen": "2026-11-21T23:14:12.253Z"
+  },
+  "sebasdb2111.ia-usage-map@0.2.2": {
+    "commit": "a35f070ca7ac29db75f72a397712513192ecec3a",
+    "contentHash": "094084d92dd4fb40bb540f96bb4cc2dc60ecfb22a4c0270c82ec23bdb26f7dcc",
+    "repoId": 1496440344,
+    "firstSeen": "2026-12-14T16:08:22.832Z"
   },
   "seigann.magpie-usage@0.2.26": {
     "commit": "1ac9318880040b4bc575aea07fd8aebf597a28ee",
