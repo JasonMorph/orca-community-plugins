@@ -3299,6 +3299,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T19:17:14.306Z"
   },
+  "chaoc2624.board-pro@0.8.14": {
+    "commit": "88969b837843b669f692eaf53730239cfd3fd830",
+    "contentHash": "3d4177429e5651acbab23db1cf908323862e24c73230ddbf5123dcb3e2c53472",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T20:19:21.430Z"
+  },
   "chaoc2624.board-pro@0.8.2": {
     "commit": "a689553ed50deae7a08f70b89b645c73af5fc353",
     "contentHash": "9f0d382cf6400230764ebf0eca706ee40d609bec5ed7859338643a457db4fac3",
@@ -11512,6 +11518,12 @@
     "contentHash": "f31181c5734affe904ee92523fb971b92fddd64d1bc2b928dff8fbc293994d23",
     "repoId": 1487230153,
     "firstSeen": "2026-12-07T17:16:13.733Z"
+  },
+  "mattgagliardi.agent37-sandbox@0.1.0": {
+    "commit": "95f4daea19a7a7b8fea103cb6b282b83b405cead",
+    "contentHash": "4829a1674c90d4183d27d6cb0a26d436f5c173e41596d688714ee1ac5d5d9fca",
+    "repoId": 1496824047,
+    "firstSeen": "2026-12-14T20:19:21.430Z"
   },
   "mattguetta.superset-dark-theme@0.1.0": {
     "commit": "5aa444829431392bbc9c540c0ab32df361ebdb42",
