@@ -473,6 +473,12 @@
     "repository": "antsht/phosphor-green-orca",
     "firstSeen": "2026-11-26T09:18:51.967Z"
   },
+  "anyswarm.atlas-companion": {
+    "repoId": 1496433273,
+    "ownerId": 362960222,
+    "repository": "AnySwarm/orca-swarm",
+    "firstSeen": "2026-12-14T14:22:41.956Z"
+  },
   "aorz.bot-market": {
     "repoId": 1482440721,
     "ownerId": 6347990,
@@ -2102,6 +2108,12 @@
     "repository": "funnysomething/IdleOrca",
     "firstSeen": "2026-12-04T05:42:48.894Z"
   },
+  "fvambi.intake-factory": {
+    "repoId": 1496409799,
+    "ownerId": 323033158,
+    "repository": "fvambi/orca-intake-factory",
+    "firstSeen": "2026-12-14T14:22:41.956Z"
+  },
   "gabisonia.csharp": {
     "repoId": 1480950390,
     "ownerId": 29430204,
@@ -3356,6 +3368,12 @@
     "repository": "lciop123/orca-turn-metrics",
     "firstSeen": "2026-12-08T18:07:52.022Z"
   },
+  "leekh4232.hossam-orcaboard": {
+    "repoId": 1496075477,
+    "ownerId": 22161986,
+    "repository": "leekh4232/hossam-orcaboard",
+    "firstSeen": "2026-12-14T14:22:41.956Z"
+  },
   "leeleelee3264.spyhop-orca": {
     "repoId": 1460948798,
     "ownerId": 35620531,
@@ -4213,6 +4231,12 @@
     "ownerId": 8626156,
     "repository": "oddieradhie/orca-kerjan",
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "ohthanasak.thai-language-pack": {
+    "repoId": 1496308183,
+    "ownerId": 52706046,
+    "repository": "ohthanasak/orca-thai-language-pack",
+    "firstSeen": "2026-12-14T14:22:41.956Z"
   },
   "olegoliyar-cmd.oliyar-uk": {
     "repoId": 1473995815,
