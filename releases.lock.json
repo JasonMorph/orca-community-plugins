@@ -3287,6 +3287,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T14:22:41.956Z"
   },
+  "chaoc2624.board-pro@0.8.7": {
+    "commit": "9a64dd384173432d8e00644da1362d16e220b83b",
+    "contentHash": "81301d37ba707d814bc3595d51c8e6a986aefa8e3cfca159d8d5f4c37fe6850f",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T17:18:46.166Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -8170,6 +8176,12 @@
     "contentHash": "299a5b932c1ffc9ad0917955e62bfe3e7e0324e9ace97c84ca56be8db579ca4d",
     "repoId": 1496378581,
     "firstSeen": "2026-12-14T13:45:15.917Z"
+  },
+  "icodelifee.dither-glass@0.6.0": {
+    "commit": "67a10bf0ae62ef864974cce8ffbbb8a0fe81cc57",
+    "contentHash": "0bf031c49624a2213d36e4943574320be43d0f2b56ba3ec86fe7c23da6d8b29e",
+    "repoId": 1496378581,
+    "firstSeen": "2026-12-14T17:18:46.166Z"
   },
   "igorgsduarte.image-canvas@0.3.0": {
     "commit": "5e75d5460d9fef59f0c11651bb084b8516476acc",
