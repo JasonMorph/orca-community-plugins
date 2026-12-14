@@ -3293,6 +3293,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T17:18:46.166Z"
   },
+  "chaoc2624.board-pro@0.8.8": {
+    "commit": "793b9c81d8367ae48fed009008ee9c0b1b7625d9",
+    "contentHash": "d4a62b0046066ad63df509d1cb89868485b5b074d3fd7ba0a2f778808c1b2815",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T17:43:45.867Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -18658,6 +18664,12 @@
     "contentHash": "3dce1f9fbc636e447e00e67b787e007d7a36d5743f73ab66f93277d533425b29",
     "repoId": 1443550013,
     "firstSeen": "2026-12-10T02:27:38.731Z"
+  },
+  "victorstochero.agent-pool@1.0.20": {
+    "commit": "0bbbcdd79dd3a579c34688f71c0699d000145102",
+    "contentHash": "3e55c026d2053e87d8c16e8e7c059e651729bd4c7cd184ad45c955426ebfd275",
+    "repoId": 1443550013,
+    "firstSeen": "2026-12-14T17:43:45.867Z"
   },
   "vidosen.unity-tools@0.1.0": {
     "commit": "84ce35319740336e42c876fd2fe783e71e02ef51",
