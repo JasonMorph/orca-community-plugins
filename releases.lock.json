@@ -11513,6 +11513,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-13T23:17:11.229Z"
   },
+  "matteoeusebi.italiano@1.4.310": {
+    "commit": "d9ce9cde63609053a5e6d103b997842c72abe556",
+    "contentHash": "1425e429db66576e1482e0285ccd3a902f58e27da89f7828e5272dc732193271",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-14T23:18:20.873Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
@@ -12268,6 +12274,12 @@
     "contentHash": "9e436527636391e46b313bfce9452853acadeec3300be2a5461bafcd66f0d641",
     "repoId": 1446885777,
     "firstSeen": "2026-11-08T13:12:03.745Z"
+  },
+  "miragon.bpmn-modeler@0.10.0": {
+    "commit": "a204770eca6658af91a8a3b32e41a9ae61277f3e",
+    "contentHash": "267f5f721f4edbf52f606198407575810a4de9b5d38ebd82ee276f6f09499c45",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-14T23:18:20.873Z"
   },
   "miragon.bpmn-modeler@0.2.0": {
     "commit": "57a62cf5ccf9d59e240b19812639a4a8f2252db8",
