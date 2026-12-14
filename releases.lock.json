@@ -2561,6 +2561,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-13T18:44:55.177Z"
   },
+  "brentbin.thingweave@0.9.0": {
+    "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
+    "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-14T05:23:06.585Z"
+  },
   "brezinben.noctis@1.0.0": {
     "commit": "cc62c015f6c4c48929d225290f3de73615e839dc",
     "contentHash": "f4fff2516b13716482813453a8367148cd4b4c7095ee212e98466196a9c9d7f5",
@@ -6419,6 +6425,12 @@
     "repoId": 1495102467,
     "firstSeen": "2026-12-14T04:24:11.733Z"
   },
+  "galician-translators.galician-language-pack@1.0.3": {
+    "commit": "9047f78aed36d7246ec895a8cb5eb9144ed34fca",
+    "contentHash": "7f8d3949ca9428308893d2d69a9c19902b2777804977b61911b0fd12b56c58e9",
+    "repoId": 1495102467,
+    "firstSeen": "2026-12-14T05:23:06.585Z"
+  },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
     "contentHash": "c2d540ac060b2569e01505903c4ebcc55bc313af155b5c437c7eef63977ebf10",
@@ -6622,6 +6634,12 @@
     "contentHash": "21e26c3fa50894d9f5f8534be0d8dad90ae06a15f20a265b7d1620f5f0aa0020",
     "repoId": 1490713657,
     "firstSeen": "2026-12-14T04:49:23.088Z"
+  },
+  "git-trace.git-trace@0.1.5": {
+    "commit": "5ff740151f6ba9a6908b880302912c5b1fc4676b",
+    "contentHash": "2a28895f1eeea3d86e369d0cbed340b3d78180926ee3be1f281dc30cedaf811d",
+    "repoId": 1490713657,
+    "firstSeen": "2026-12-14T05:23:06.585Z"
   },
   "glaicer.sidebar-player@1.0.0": {
     "commit": "eff2e2cf4099a6ba6a3c64ca31854b86dba640ca",
@@ -16978,6 +16996,12 @@
     "contentHash": "4d991b98c0a83bfdffd6f76a8a9164703090223d3bf3500dbd9d941b8d44d57c",
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T03:50:18.308Z"
+  },
+  "supungbab.webstorm-new-dark-theme@1.0.6": {
+    "commit": "f04822dafc57ead28e16b9aa1323a26ebb40aec0",
+    "contentHash": "1f84d8db61cc1abb8afb3de796c94ba9e8f4a3f0b42c9c38a755c3fcec93d519",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-14T05:23:06.585Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
