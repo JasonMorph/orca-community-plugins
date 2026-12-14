@@ -7199,6 +7199,12 @@
     "repoId": 1467795697,
     "firstSeen": "2026-11-30T16:20:16.972Z"
   },
+  "gustavoserao.van-helsing-orca-theme@1.0.0": {
+    "commit": "c9f1a3bc15120ac4ec73aedbb4fe5dc6551e36ef",
+    "contentHash": "4de45a501dc50b27d9992c93cb651b81ffeabc1726e6c9c94ef981bfeffba7a8",
+    "repoId": 1496619631,
+    "firstSeen": "2026-12-14T16:44:14.009Z"
+  },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
     "contentHash": "991730a90a9c681ed162847c60d8d19cda5c83bd1b748a753e97a69898ced02a",
@@ -8309,6 +8315,12 @@
     "repoId": 1496323082,
     "firstSeen": "2026-12-14T13:22:08.170Z"
   },
+  "iramluism.agentsview-session-health@0.2.5": {
+    "commit": "62e94778beba437a12d2e4af8d8c10f8b33d592a",
+    "contentHash": "0d4e4c78e0df496594299c6a65a2e59d286477ae2607aacfc364705efc4385da",
+    "repoId": 1496323082,
+    "firstSeen": "2026-12-14T16:44:14.009Z"
+  },
   "iret77.sftp-commander@0.5.0": {
     "commit": "34eb7178d8320503626a7d2c7f45e23e9b7bf2c8",
     "contentHash": "3e4fa8f8dd14a4556de0c9e46a73bfab8169757888dec73e8f644978033c44a7",
@@ -9190,6 +9202,12 @@
     "contentHash": "c57e8d7964cfe566a7b197834d1f947b04f9571df5b57a7791132297a8f99cfd",
     "repoId": 1491805490,
     "firstSeen": "2026-12-11T16:45:36.390Z"
+  },
+  "jvm-builds.runner@0.5.0": {
+    "commit": "95638aade2f66da9c8646e828f109543bf6941aa",
+    "contentHash": "e6cd78738b286d19d865dd9034e7cfd3bcfe2cd0d3189fe2b7cf916c60a121f3",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-14T16:44:14.009Z"
   },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
