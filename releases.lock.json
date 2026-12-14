@@ -5015,6 +5015,12 @@
     "repoId": 1495337615,
     "firstSeen": "2026-12-14T07:09:56.026Z"
   },
+  "dongkey777.workspace-grid@0.19.1": {
+    "commit": "06cd20023e33d5c25b95aa85d2f0ac3aac869eea",
+    "contentHash": "3d348684e49a4bc43abbd97329ea8818bb691919d68a9a4df77bae4f88905e75",
+    "repoId": 1495337615,
+    "firstSeen": "2026-12-14T08:48:17.614Z"
+  },
   "dos2locos.openspec-pulse@0.2.1": {
     "commit": "77363f3159f0457075c34534a406016d4f200791",
     "contentHash": "62ef3739e1ce16d9491ca8ad46160958a80900f0237bb4b39f63f0f8447ec613",
@@ -15041,6 +15047,12 @@
     "repoId": 1496001635,
     "firstSeen": "2026-12-14T08:07:37.857Z"
   },
+  "ricardo121380.botstack@0.2.0": {
+    "commit": "c1cd89ac3f9c533ad905039b4cd059a43c822192",
+    "contentHash": "19b278c39c7a731ee3caf71759a713243f8bf67f20ca655c5286a51bfe17d926",
+    "repoId": 1496001635,
+    "firstSeen": "2026-12-14T08:48:17.614Z"
+  },
   "ricardogranar.touch-bar@0.1.2": {
     "commit": "f137ea4f6a7f3235f6e1f7d7f80810503a01fbac",
     "contentHash": "8f3ca1c3707933e55cee474dd3b5b631759305c2be9b1040a59b7311df695ae3",
@@ -19463,6 +19475,12 @@
     "repoId": 1432367082,
     "firstSeen": "2026-12-14T08:07:37.857Z"
   },
+  "yeleup.agent-queue@0.2.2": {
+    "commit": "02df1ace5a97df52fc71a11b82440180aa8f79a2",
+    "contentHash": "b6104e01cd026e769ad6432c58b3d2156d36a6c985fb06601844538ddab08680",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-14T08:48:17.614Z"
+  },
   "yeonjin1357.line-blame@0.1.0": {
     "commit": "45165ad5e5f9ea0b2978c7b0a8ea1f72c171a996",
     "contentHash": "cf6786b039a29a998472c4df08b51b2d494bff0ad867fc4d27f399fc95aa43ce",
@@ -19894,6 +19912,12 @@
     "contentHash": "77e5154e0be0de06947313ba507feb5b1ab5bf2ff73fbf3aee177899960c8496",
     "repoId": 1472951471,
     "firstSeen": "2026-12-08T02:43:04.660Z"
+  },
+  "zhanxiaogao.ai-usage@0.1.8": {
+    "commit": "4379e57814396da1a87c3f8b6ea7e8227a466b04",
+    "contentHash": "f60ca051a39766d2cc0f720d2feb3a75ad48d8314f9a0991d3f22d2aa259324d",
+    "repoId": 1472951471,
+    "firstSeen": "2026-12-14T08:48:17.614Z"
   },
   "zhaoyikaiii.leaf@0.1.0": {
     "commit": "3545090eb1871f8a2eaa9e2f4130fe18191d1a29",
