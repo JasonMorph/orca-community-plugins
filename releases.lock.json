@@ -4139,6 +4139,12 @@
     "repoId": 1492456128,
     "firstSeen": "2026-12-12T11:17:07.547Z"
   },
+  "dashing9527.pet-state-bridge@1.0.7": {
+    "commit": "43faf17ec0cfd8b04af75be668960e9393e8d203",
+    "contentHash": "10eae42c1afbdc6385c902e8a598ffa473ef323fb1ea3ca032aadd66c3129ea5",
+    "repoId": 1492456128,
+    "firstSeen": "2026-12-14T00:46:11.521Z"
+  },
   "dastyx-t.antigravity-quotas@1.0.0": {
     "commit": "4cc33028e29dfe77afab816f4aba8259a76bddcb",
     "contentHash": "e0891b90e8dfbe782635ac230fc6073b2f3b7567a0570a77c53009bf271edf81",
@@ -17602,6 +17608,12 @@
     "contentHash": "35daeece3508aba041a3f1183c618afc17445d0fc48add8a6a7f30f36f1392bd",
     "repoId": 1467387124,
     "firstSeen": "2026-11-23T06:34:23.126Z"
+  },
+  "truongthanhquan.cloudflare-relay@2.8.4": {
+    "commit": "d341478ef13526a0a7e2f4bc68c8255efd541e16",
+    "contentHash": "e23984c9d02d1a927af106663a43c7aff190af4da29819dd395f3ca4c18becf9",
+    "repoId": 1467387124,
+    "firstSeen": "2026-12-14T00:46:11.521Z"
   },
   "tsdsj.decision-gate@0.1.0": {
     "commit": "410255dfb1e0fd0932d8185e54c59d4579b19a1a",
