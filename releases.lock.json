@@ -2207,6 +2207,12 @@
     "repoId": 1452710759,
     "firstSeen": "2026-11-11T16:15:40.513Z"
   },
+  "baize7815.catppuccin-plus@2.1.0": {
+    "commit": "76bdcf11099244e7574ba01c62e8ba952a246a11",
+    "contentHash": "99b864e48fd8bc8b83bb70657a12c8d6acbd62591cad12559d350a43358d9ce2",
+    "repoId": 1496702966,
+    "firstSeen": "2026-12-14T18:07:10.578Z"
+  },
   "balakumardev.agent-roster@0.1.0": {
     "commit": "4056578b59c646149f2cb94e6023a756b04020f1",
     "contentHash": "7bfc2a83e8361d9415cd10b3357887d03ceabbd2b15d2906a32f8002137908d3",
@@ -2344,6 +2350,12 @@
     "contentHash": "9e1c4c5d6931570392174870bd1f483eb811b3352b1ceb3f1926c44cf9c6606a",
     "repoId": 1496244741,
     "firstSeen": "2026-12-14T14:22:41.956Z"
+  },
+  "bdjohnson72.orbit-panel@1.0.2": {
+    "commit": "310b69341cddbada5e5c0a72e7cffbf99272199e",
+    "contentHash": "1425ff858ce9881af9be72d99367343a741d7783709aacd4d630d50b6b6abcc5",
+    "repoId": 1496244741,
+    "firstSeen": "2026-12-14T18:07:10.578Z"
   },
   "be0hhh.cpp-kit@1.0.1": {
     "commit": "ac14acefb6f5e3404706211ac08b2805690bee10",
@@ -3298,6 +3310,12 @@
     "contentHash": "d4a62b0046066ad63df509d1cb89868485b5b074d3fd7ba0a2f778808c1b2815",
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T17:43:45.867Z"
+  },
+  "chaoc2624.board-pro@0.8.9": {
+    "commit": "d0fd1800bcebd4a555ab8ad8eebf025d5ad0c815",
+    "contentHash": "3b1784cb67808b5421768b775d73ae61ef11eaa66c813661f72ee6864505d428",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T18:07:10.578Z"
   },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
@@ -7216,6 +7234,12 @@
     "contentHash": "4de45a501dc50b27d9992c93cb651b81ffeabc1726e6c9c94ef981bfeffba7a8",
     "repoId": 1496619631,
     "firstSeen": "2026-12-14T16:44:14.009Z"
+  },
+  "gustavoserao.van-helsing-orca-theme@1.0.1": {
+    "commit": "7a66530408f5dfb8990c39b284c6a8d736a0d704",
+    "contentHash": "663561c39a44ea22fe43e467b81cdf0ad37cdf51dff20efc52c4c2a6365fa8e2",
+    "repoId": 1496619631,
+    "firstSeen": "2026-12-14T18:07:10.578Z"
   },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
@@ -15323,6 +15347,12 @@
     "repoId": 1496001635,
     "firstSeen": "2026-12-14T11:21:08.809Z"
   },
+  "ricardo121380.botstack@0.5.0": {
+    "commit": "f22d5abf2fbacca479e3946de1986f9e59c8c62e",
+    "contentHash": "3297d255690ffc4e924277776bb718b1d8aa9090dff502a41a3f0084ae106a61",
+    "repoId": 1496001635,
+    "firstSeen": "2026-12-14T18:07:10.578Z"
+  },
   "ricardogranar.touch-bar@0.1.2": {
     "commit": "f137ea4f6a7f3235f6e1f7d7f80810503a01fbac",
     "contentHash": "8f3ca1c3707933e55cee474dd3b5b631759305c2be9b1040a59b7311df695ae3",
@@ -17872,6 +17902,12 @@
     "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
     "repoId": 1488083623,
     "firstSeen": "2026-12-14T10:10:36.707Z"
+  },
+  "thingweave.thingweave@0.9.3": {
+    "commit": "eb9aeee8db4db44f9a9e68c9aa5f2fbafb19ace0",
+    "contentHash": "cd2474f73e079326200dc80e568f5afb785ba97ef8e0f6e5ebdec9917f3195d5",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-14T18:07:10.578Z"
   },
   "thinkjson.worktree-dashboard@0.1.0": {
     "commit": "858137b0b4d603b1f061fa752f2ee3d5f64ff17e",
