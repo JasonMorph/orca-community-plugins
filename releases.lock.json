@@ -1451,6 +1451,12 @@
     "repoId": 1488179846,
     "firstSeen": "2026-12-14T03:50:18.308Z"
   },
+  "apple-ouyang.git-atlas@1.2.0": {
+    "commit": "3238a76e60762c20fa2dc33006871658de7ca0cf",
+    "contentHash": "64425f9c710774e8c5f74e2dc8e21ebb290d805b5874ae83f14e2deea54d7076",
+    "repoId": 1488179846,
+    "firstSeen": "2026-12-14T04:24:11.733Z"
+  },
   "apple-ouyang.live-usage@1.0.0": {
     "commit": "06bed07f49d910ac2a49e7f957231bce42a5cc4f",
     "contentHash": "b78e44a6473b81527b8b4be85b2f47d0fbec87fb6e32c20d6883966a1cea11ad",
@@ -4181,6 +4187,12 @@
     "repoId": 1492456128,
     "firstSeen": "2026-12-14T00:46:11.521Z"
   },
+  "dashing9527.pet-state-bridge@1.0.8": {
+    "commit": "2a89f2401408ea80c43236c579d091a8f590667f",
+    "contentHash": "859d3c5d10695dba4c065865e2f59222b22617035cead15d70db71cd448c3cc5",
+    "repoId": 1492456128,
+    "firstSeen": "2026-12-14T04:24:11.733Z"
+  },
   "dashline.ide-inference@0.1.0": {
     "commit": "1f89e2b6c92ec5f7edb70222fc264972a732fb6e",
     "contentHash": "825a3936f63e456e836c58dcd64026bd7e239937323a2cebb01f1c6d884ce35b",
@@ -6323,6 +6335,12 @@
     "repoId": 1492932396,
     "firstSeen": "2026-12-12T03:21:59.319Z"
   },
+  "flymuxdotdev.moth-theme@1.1.0": {
+    "commit": "a4aabcf67af09cacb2920b59be33948420e7cdba",
+    "contentHash": "6d2303681b2dddeb3af40d317cf3c180f8cbf9d06e1a470b21b5795013d0af26",
+    "repoId": 1492932396,
+    "firstSeen": "2026-12-14T04:24:11.733Z"
+  },
   "fmcardoso.pomodoro@0.3.0": {
     "commit": "a52931d0392ea8b751fc59ddc73cde11e486f123",
     "contentHash": "87593aeb3a6440224e5139e36428dec4333feb86664f5fc990880ce09d19ba1e",
@@ -6394,6 +6412,12 @@
     "contentHash": "d35644e99215caaf7498dfceb0c62783e04a55eec7b334f8f55a57f0dde55296",
     "repoId": 1495102467,
     "firstSeen": "2026-12-13T14:18:18.780Z"
+  },
+  "galician-translators.galician-language-pack@1.0.2": {
+    "commit": "e96e046faf2c4b0849d6c828b8a65b2d5585446b",
+    "contentHash": "9729a42abacdff4867a6d082813f458f222c95332775bf2ac97891936aa960f8",
+    "repoId": 1495102467,
+    "firstSeen": "2026-12-14T04:24:11.733Z"
   },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
@@ -7156,6 +7180,12 @@
     "contentHash": "da7ffcea7b2a9a553f59dca4dfe8576e0ba005746863d078eea54f2dd8831d16",
     "repoId": 1450798059,
     "firstSeen": "2026-12-12T04:46:13.366Z"
+  },
+  "hadisd.markdown-colorize@1.5.1": {
+    "commit": "bc2ddbb35783635f7bfbddfb7f1c5bcfc33ecc06",
+    "contentHash": "d67029825fd53c92d6192df08498a08beaf2276664c54bab1148da807ce4233d",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-14T04:24:11.733Z"
   },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
@@ -18412,6 +18442,12 @@
     "contentHash": "d8a2c3f583d16dc9d046138bf8605ab51c9d57937e60c226eb7a55fd28c5a92a",
     "repoId": 1495433179,
     "firstSeen": "2026-12-14T00:04:22.213Z"
+  },
+  "whitepage.dungeon-guild@0.3.0": {
+    "commit": "90ae609774dbe0ccd0707264cce79f43e7597849",
+    "contentHash": "86f8e5e91ead130f293df495da41a8a51f7325f1f014087dd250f24fbc0509e3",
+    "repoId": 1495433179,
+    "firstSeen": "2026-12-14T04:24:11.733Z"
   },
   "wilkywayre.orcarchy@0.3.0": {
     "commit": "b10655b96e5e4c0605e9dccfd85aa5d4d0705495",
