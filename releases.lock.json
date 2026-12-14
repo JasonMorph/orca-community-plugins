@@ -8633,6 +8633,12 @@
     "repoId": 1449216058,
     "firstSeen": "2026-12-14T07:30:39.311Z"
   },
+  "jecyxyf.tps-plugin@1.7.3": {
+    "commit": "d1d78832f65f8e93286ef68d792dbabd809a4d66",
+    "contentHash": "70cb967f0a9ef21d0a48f21e8ecf0ab127c4eda4bd0dd169d06e64f18bc3c806",
+    "repoId": 1449216058,
+    "firstSeen": "2026-12-14T11:10:38.053Z"
+  },
   "jecyxyf.tps-stats@1.3.0": {
     "commit": "ce71acef1553cb7975b44d6a20d6d9a58aaa329e",
     "contentHash": "227e0a305430eb8b955f5f3a2744b75ce628b2e9e8701c9d703e7a52a2df419a",
@@ -15083,6 +15089,12 @@
     "repoId": 1496001635,
     "firstSeen": "2026-12-14T08:48:17.614Z"
   },
+  "ricardo121380.botstack@0.3.0": {
+    "commit": "89e8c9280ea4a537ab213c5a6bbf79d701cf247d",
+    "contentHash": "6a9babadf5997b91995be22bd64f29b4deb5dd6d81300385d2c8fb0ffe18626f",
+    "repoId": 1496001635,
+    "firstSeen": "2026-12-14T11:10:38.053Z"
+  },
   "ricardogranar.touch-bar@0.1.2": {
     "commit": "f137ea4f6a7f3235f6e1f7d7f80810503a01fbac",
     "contentHash": "8f3ca1c3707933e55cee474dd3b5b631759305c2be9b1040a59b7311df695ae3",
@@ -17273,6 +17285,12 @@
     "repoId": 1490653063,
     "firstSeen": "2026-12-10T02:47:06.368Z"
   },
+  "syharipf.provider-usage@0.1.5": {
+    "commit": "beca29fc570d5b37b18ee7cf91e20fb7f10bf6f9",
+    "contentHash": "7426760bcda238f4569348a177a161b89694d9125d1858c77d06d0c089064066",
+    "repoId": 1496088585,
+    "firstSeen": "2026-12-14T11:10:38.053Z"
+  },
   "tagliatti.openapi-preview@0.1.0": {
     "commit": "ef949604d1513e1c49a9406d5a843d04dbbb278c",
     "contentHash": "6c918d8b13388dc518fd6412572f44b6ff80b89c81814fedb9d069814ef14419",
@@ -18641,6 +18659,12 @@
     "repoId": 1457921937,
     "firstSeen": "2026-11-28T05:16:04.915Z"
   },
+  "wangdf-x.usage-meter@1.0.0": {
+    "commit": "49a5e583bc7e127fc3225a8fc05d7d1180635a45",
+    "contentHash": "77ce5c5e9652d36db492a20f234c3b9c55840f65c86dbf82508e74205a566cf3",
+    "repoId": 1486713524,
+    "firstSeen": "2026-12-14T11:10:38.053Z"
+  },
   "web-monster.stream-deck-control@1.0.1": {
     "commit": "26c6adf202d77254fc273ec50c8b9773c1acf4c3",
     "contentHash": "0014dbc57986e667206576c250885aa89918e57d7c16e56a8c36928867cf78ac",
@@ -20002,6 +20026,12 @@
     "contentHash": "00b8b1153f94bc0530f347c6a5a95ab2735ab44d53f063b9ea8c7e428a60bddc",
     "repoId": 1482954506,
     "firstSeen": "2026-12-07T10:18:02.481Z"
+  },
+  "zhucl1006.needs-you-inbox@0.2.0": {
+    "commit": "680e6cd4bd2c03bb16fd68b3e31c0fb4c0a5b5dc",
+    "contentHash": "e0595179a437dd453416c08cc4c4f3d1ead54a1f0d0f61965e664ac722460ed7",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-14T11:10:38.053Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",
