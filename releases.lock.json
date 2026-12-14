@@ -5687,6 +5687,12 @@
     "repoId": 1496905710,
     "firstSeen": "2026-12-14T21:18:22.637Z"
   },
+  "emblema-ai.bot-trace@0.6.1": {
+    "commit": "deee5ed5c37464445d2b7bf649ca2907cdc13229",
+    "contentHash": "4345d258219e707257f4b38e176b296974b9a5f25c982090a2966f67d66a773d",
+    "repoId": 1496905710,
+    "firstSeen": "2026-12-14T22:18:46.254Z"
+  },
   "emraher.academic-reader@0.1.6": {
     "commit": "451985e0fe3a3bcc5be40935a221f30c8d2a9052",
     "contentHash": "b566a218fd38fc3fd2d92fd5967328eea1bc109b1381516ce7ded5ac3c2020f7",
@@ -14032,6 +14038,12 @@
     "contentHash": "460209c19461220c83e05bc552630dd2a528ceb3f9d32536cce12ee2a008904e",
     "repoId": 1484127774,
     "firstSeen": "2026-12-13T03:23:09.034Z"
+  },
+  "omarshahine.goals@1.2.24": {
+    "commit": "b05ad1fd192e2cbdcb3be3ded339b02aedf2fc14",
+    "contentHash": "b48698d3433e0b8cd197ab459f6f78fc83c8a0ec2c2716e1a74529a2e10dbf58",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-14T22:18:46.254Z"
   },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
