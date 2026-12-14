@@ -19481,6 +19481,12 @@
     "repoId": 1475175914,
     "firstSeen": "2026-11-28T12:20:35.891Z"
   },
+  "x-taqu.japanese@0.2.10": {
+    "commit": "bccc704584abc6c0e969d40778fe2c746a3b56fb",
+    "contentHash": "ee1b4eacca20761cb6542aa7868cc106030deeb573ec0ee1291289c443ccff8f",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-14T15:21:02.190Z"
+  },
   "x-taqu.japanese@0.2.2": {
     "commit": "2c8c438b05f2263fcdd59354c8d7d56f37fb9035",
     "contentHash": "46eb7cc0e68496f5b0b39b508135ce20da75a0a4953eec805d29ac47638d4900",
