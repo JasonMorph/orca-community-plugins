@@ -4199,6 +4199,12 @@
     "repoId": 1492456128,
     "firstSeen": "2026-12-14T04:24:11.733Z"
   },
+  "dashing9527.pet-state-bridge@1.0.9": {
+    "commit": "7e4f1afd9c2d7cdb78832b59ff32ca1b15cbc015",
+    "contentHash": "b0faec339336ed7ad8371d611d60e9c427190c65753d89f52860ba3b878df974",
+    "repoId": 1492456128,
+    "firstSeen": "2026-12-14T06:40:45.954Z"
+  },
   "dashline.ide-inference@0.1.0": {
     "commit": "1f89e2b6c92ec5f7edb70222fc264972a732fb6e",
     "contentHash": "825a3936f63e456e836c58dcd64026bd7e239937323a2cebb01f1c6d884ce35b",
@@ -6046,6 +6052,12 @@
     "contentHash": "faf5e68c0eea3e31e0815fcf1ac1b929c7ff97747e80650a1ba3c3e1741676a4",
     "repoId": 1487809602,
     "firstSeen": "2026-12-08T01:44:01.302Z"
+  },
+  "fantding.wecom-bot-bridge@0.1.1": {
+    "commit": "be66ff7b9de5e2e8f3346d997c1c3a9a28432d46",
+    "contentHash": "24ae5077c7884140566e21b7c0a492e0a88f76b110a9e8b0c444f1f7ab829a73",
+    "repoId": 1487809602,
+    "firstSeen": "2026-12-14T06:40:45.954Z"
   },
   "fatjyc.english-branches@0.2.1": {
     "commit": "5ec7c052874dd3566ad04543c2da05d2b3ea7b60",
@@ -17021,6 +17033,12 @@
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T03:07:31.331Z"
   },
+  "supungbab.webstorm-new-dark-theme@1.0.10": {
+    "commit": "30503f814077789a42a255d038d3c916bf063df1",
+    "contentHash": "c55c41df5ae5acd3ebbf2e593e8e3011e37fff1f6c462743d6c6fd0f242fd2bb",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-14T06:40:45.954Z"
+  },
   "supungbab.webstorm-new-dark-theme@1.0.2": {
     "commit": "61e58a1d12db18748aa4e8ea0d5f0e532e4b2ea4",
     "contentHash": "51992e4612fc0047e544e4ca902f07278b7115c1bc9c4faada59563ea688efd8",
@@ -17608,6 +17626,12 @@
     "contentHash": "6e9b1a47f14feebee9125b5a56ff10d3a182e3f47169f2fd3f4130c6aa549017",
     "repoId": 1468094794,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "tksuns12.account-token-tracker@0.4.4": {
+    "commit": "f2edb6101f2701e1a5b5d6f6a73c25d542fd299e",
+    "contentHash": "e15de9b09c3a2c6534aaa0b414ee76ae05fdfbc20cb34295f0e134e9aaf45795",
+    "repoId": 1468094794,
+    "firstSeen": "2026-12-14T06:40:45.954Z"
   },
   "tmauc.theme-studio@0.1.0": {
     "commit": "a10291c07d36b9605a27c19c435188178fc231c1",
