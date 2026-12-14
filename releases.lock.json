@@ -3461,6 +3461,12 @@
     "repoId": 1492509873,
     "firstSeen": "2026-12-14T07:30:39.311Z"
   },
+  "chulan-824.genui@0.1.3": {
+    "commit": "61a34bcef4b1151af5e340472ed1b91038336b82",
+    "contentHash": "11b41303f6421507faffc7c7a9a2a6fb5f218b92698e9fd91b2fa728ffb94608",
+    "repoId": 1492509873,
+    "firstSeen": "2026-12-14T09:47:41.221Z"
+  },
   "cjqza.gitee-workbench@0.2.1": {
     "commit": "f10db3ec65c03a0d26e83686c10ca2ef435b7f0c",
     "contentHash": "40317b91531f6f464223f29249631d408456119c6778cee510ea06439e72b74d",
