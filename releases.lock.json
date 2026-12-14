@@ -3311,6 +3311,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T20:42:28.504Z"
   },
+  "chaoc2624.board-pro@0.8.17": {
+    "commit": "d28c8b7519552157607db8ae685beb811265c77f",
+    "contentHash": "90e3979d06cae5878a9af092960fa97e115e1645468a05c161fdb28a57c51483",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T21:18:22.637Z"
+  },
   "chaoc2624.board-pro@0.8.2": {
     "commit": "a689553ed50deae7a08f70b89b645c73af5fc353",
     "contentHash": "9f0d382cf6400230764ebf0eca706ee40d609bec5ed7859338643a457db4fac3",
@@ -5668,6 +5674,12 @@
     "contentHash": "7ebca689f802ec767e6f3ce9308476e8b2781af4a471e12bed924906c2ece7ad",
     "repoId": 1444427278,
     "firstSeen": "2026-11-16T14:50:35.550Z"
+  },
+  "emblema-ai.bot-trace@0.6.0": {
+    "commit": "b6838903877a1d20a2326c5c070c796d6a78cd43",
+    "contentHash": "baf07e50e8e9adf08408394f1f054841be17158b077a0e30177e630d29b01c11",
+    "repoId": 1496905710,
+    "firstSeen": "2026-12-14T21:18:22.637Z"
   },
   "emraher.academic-reader@0.1.6": {
     "commit": "451985e0fe3a3bcc5be40935a221f30c8d2a9052",
@@ -8470,6 +8482,12 @@
     "contentHash": "f666ed26fa3f6d58a65c3564ed6b9c9cbed4f2bd44c2951cae5422cccb28eac9",
     "repoId": 1492121279,
     "firstSeen": "2026-12-12T02:46:40.915Z"
+  },
+  "iteradahq.iterada@0.1.0": {
+    "commit": "c5226f39ee1f148435650e8b37c5be8ee22497d0",
+    "contentHash": "3c789a16b579f624d02cb403739f8da038f788226af2eef3cd5d9aee17ae3efc",
+    "repoId": 1490527657,
+    "firstSeen": "2026-12-14T21:18:22.637Z"
   },
   "iuihikilio01-ship-it.claudeniubi-quota@1.1.0": {
     "commit": "9638ed9acb863472b5a9e25695cb76d158814709",

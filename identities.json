@@ -1736,6 +1736,12 @@
     "repository": "emamalet/orca-git-log-panel",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "emblema-ai.bot-trace": {
+    "repoId": 1496905710,
+    "ownerId": 185077506,
+    "repository": "emblema-ai/bot-trace",
+    "firstSeen": "2026-12-14T21:18:22.637Z"
+  },
   "emraher.academic-reader": {
     "repoId": 1490823320,
     "ownerId": 1182257,
@@ -2821,6 +2827,12 @@
     "ownerId": 109420050,
     "repository": "itakosu55/orca-plugin-web-pwa",
     "firstSeen": "2026-12-12T02:46:40.915Z"
+  },
+  "iteradahq.iterada": {
+    "repoId": 1490527657,
+    "ownerId": 367160566,
+    "repository": "IteradaHQ/iterada-plugin",
+    "firstSeen": "2026-12-14T21:18:22.637Z"
   },
   "iuihikilio01-ship-it.claudeniubi-quota": {
     "repoId": 1495581751,
