@@ -767,6 +767,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-13T02:11:10.312Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.309": {
+    "commit": "d164f958a87b093dd7c3d91d7437c898ed58e0f9",
+    "contentHash": "4d2cace0dd99885193c0c8f163fcdbdb3ef9b961df8014ec59d3faa8dd939049",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-14T02:27:34.189Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -7354,6 +7360,12 @@
     "contentHash": "b5236fd437c1219dac9a878c9fa972261f2720d61bdc303fe13c28113ce0be69",
     "repoId": 1459724264,
     "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "hi5on9.tree-finder@0.6.0": {
+    "commit": "acc53bda9c11b5b70591ec0ec941709a8147ecaf",
+    "contentHash": "f12b7a2e6d06d11f6e9d5be14cbf921b058a683f1253bed8034c001e599767e5",
+    "repoId": 1495653941,
+    "firstSeen": "2026-12-14T02:27:34.189Z"
   },
   "hijiri-sec.microsandbox-workspaces@0.1.1": {
     "commit": "efcb086ae4da21ed55c20d897ba88d054e564978",
@@ -14957,6 +14969,12 @@
     "repoId": 1457501116,
     "firstSeen": "2026-12-13T12:08:08.592Z"
   },
+  "rizanw.steno@0.2.2": {
+    "commit": "4dc0169b8ba7f7b9283b7fee775b67c193055e3c",
+    "contentHash": "cb4b43e1176e3e2f955226df3017d55f3564b589b0bd4700d13db257fd3eaf92",
+    "repoId": 1457501116,
+    "firstSeen": "2026-12-14T02:27:34.189Z"
+  },
   "rmrfmybrain.session-tree@1.0.1": {
     "commit": "59e2bfcacae0237fadbf6ca6740c4e9d5dafc235",
     "contentHash": "ef29f42c44ce64f73ca427c4ad769947f3abe06f3fb6b8380c658ce80606b806",
@@ -17111,6 +17129,12 @@
     "repoId": 1440511554,
     "firstSeen": "2026-11-26T03:19:31.944Z"
   },
+  "thailoc-dev.pptx-viewer@0.2.1": {
+    "commit": "d182a16cf74f61581303f79fe2e1b3f8b9497289",
+    "contentHash": "3b35803eaa70d3e83bfc57f388c685ca5da372dbac282b58405a86516032289b",
+    "repoId": 1440511554,
+    "firstSeen": "2026-12-14T02:27:34.189Z"
+  },
   "thailoc-dev.rose-pine@0.1.0": {
     "commit": "31ed15a0901402f78ba969db36937f0af56e1862",
     "contentHash": "212f2a7ce6e90b512a9cafe508933ee5b5f5ded0c8f72d8b236b39931fb6704e",
@@ -18958,6 +18982,12 @@
     "contentHash": "2d2478df8159213ec498e9740b94b063919f95dcee86abf42aa217d91367c274",
     "repoId": 1492062016,
     "firstSeen": "2026-12-11T03:47:16.142Z"
+  },
+  "xiaoan19.workspace-commit-graph@1.1.2": {
+    "commit": "32d0f0c2722fa88057901e76e10c6cee0c725526",
+    "contentHash": "cf6f486951d2fddabdf5075c11b378f15743b4a85c452f3afb3291ea093b7991",
+    "repoId": 1492062016,
+    "firstSeen": "2026-12-14T02:27:34.189Z"
   },
   "xiaoclovemoney.idea-new-ui-themes@1.1.5": {
     "commit": "cdf816393fc588f262ef4829c922571f477c92c3",
