@@ -3305,6 +3305,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T20:19:21.430Z"
   },
+  "chaoc2624.board-pro@0.8.15": {
+    "commit": "cb216b2f99c3eec7270ca0a5ddcf8353f013deb3",
+    "contentHash": "8c1c5a52dd824b90d8fa2f446bbcbe9963d3903741e1e063983d6d867609ebc9",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T20:42:28.504Z"
+  },
   "chaoc2624.board-pro@0.8.2": {
     "commit": "a689553ed50deae7a08f70b89b645c73af5fc353",
     "contentHash": "9f0d382cf6400230764ebf0eca706ee40d609bec5ed7859338643a457db4fac3",
