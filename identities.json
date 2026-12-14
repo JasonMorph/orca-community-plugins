@@ -239,6 +239,12 @@
     "repository": "AiurArtanis/texzi-origami-orca",
     "firstSeen": "2026-12-06T15:43:00.762Z"
   },
+  "akaganeite.pdf-annotator": {
+    "repoId": 1495990362,
+    "ownerId": 59788906,
+    "repository": "akaganeite/pdf-annotator",
+    "firstSeen": "2026-12-14T08:07:37.857Z"
+  },
   "akdr.slack-start": {
     "repoId": 1492444580,
     "ownerId": 606573,
@@ -4609,6 +4615,12 @@
     "ownerId": 65983088,
     "repository": "ricardo-benicio/orca-docker-containers",
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "ricardo121380.botstack": {
+    "repoId": 1496001635,
+    "ownerId": 129812278,
+    "repository": "Ricardo121380/botstack",
+    "firstSeen": "2026-12-14T08:07:37.857Z"
   },
   "ricardogranar.touch-bar": {
     "repoId": 1475588471,
