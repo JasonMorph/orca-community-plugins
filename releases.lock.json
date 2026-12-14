@@ -3233,6 +3233,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T08:07:37.857Z"
   },
+  "chaoc2624.board-pro@0.8.4": {
+    "commit": "233b4cef8071a4c7ecf17c3dbe22220be53b6701",
+    "contentHash": "11dff16d7f3a02f654d3c4804ce5aea701d953fa2ad0efb394517249f835940e",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T08:27:56.931Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -10967,6 +10973,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-14T07:09:56.026Z"
   },
+  "matrix7095.owlgate@4.3.2": {
+    "commit": "53e67de508274540d6406ac7caa3d0107bc24730",
+    "contentHash": "78015f8dc63a1a273d087e912010283370db1f3736efdb5a225e84527c8fb17f",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-14T08:27:56.931Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -16048,6 +16060,12 @@
     "contentHash": "9a4271ecd4e766d7debf2a6926d068cc47d2078802baddb0ffb70839999da1d5",
     "repoId": 1489735184,
     "firstSeen": "2026-12-09T10:37:00.897Z"
+  },
+  "seodongok.legacy-encoding-csv@0.2.0": {
+    "commit": "87d7dd2951c025519c1d1b4c992aaf77c381344b",
+    "contentHash": "3786727806a8ee47abd1f05df682d4360e88585eecd4dbb5564fb140626f25a0",
+    "repoId": 1489735184,
+    "firstSeen": "2026-12-14T08:27:56.931Z"
   },
   "sergei-popov.api-spec-viewer@0.1.0": {
     "commit": "ed8eed1f1b9434eb56d35d96aa6530c511c9360b",
