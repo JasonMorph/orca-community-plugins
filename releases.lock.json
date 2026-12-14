@@ -6617,6 +6617,12 @@
     "repoId": 1490713657,
     "firstSeen": "2026-12-11T07:44:45.334Z"
   },
+  "git-trace.git-trace@0.1.4": {
+    "commit": "71c974aa516780a414710b14bab593d961de6430",
+    "contentHash": "21e26c3fa50894d9f5f8534be0d8dad90ae06a15f20a265b7d1620f5f0aa0020",
+    "repoId": 1490713657,
+    "firstSeen": "2026-12-14T04:49:23.088Z"
+  },
   "glaicer.sidebar-player@1.0.0": {
     "commit": "eff2e2cf4099a6ba6a3c64ca31854b86dba640ca",
     "contentHash": "df1ccd4517bdfb963eed0f9e3359993f0b7616fdcad46b9c7ed26187c941b861",
