@@ -5795,6 +5795,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-11T04:45:54.142Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.7.1": {
+    "commit": "f6995733a1e5cf856d6a268f187d40ea053fbddd",
+    "contentHash": "8691fb0ddc4b53654d0610b2a9fed60255d3154a5cd9cda076fbef8a90815821",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-14T03:25:51.467Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -16912,6 +16918,12 @@
     "contentHash": "b3e780c17b0a7253519bc84631888d9668d392cea5252238b992fff5cc8c8049",
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T03:07:31.331Z"
+  },
+  "supungbab.webstorm-new-dark-theme@1.0.2": {
+    "commit": "61e58a1d12db18748aa4e8ea0d5f0e532e4b2ea4",
+    "contentHash": "51992e4612fc0047e544e4ca902f07278b7115c1bc9c4faada59563ea688efd8",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-14T03:25:51.467Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
