@@ -18299,6 +18299,12 @@
     "repoId": 1495433179,
     "firstSeen": "2026-12-13T23:17:11.229Z"
   },
+  "whitepage.dungeon-guild@0.2.2": {
+    "commit": "6ae8d4fb4bb2551ce40691d666801553e4dad8d2",
+    "contentHash": "d8a2c3f583d16dc9d046138bf8605ab51c9d57937e60c226eb7a55fd28c5a92a",
+    "repoId": 1495433179,
+    "firstSeen": "2026-12-14T00:04:22.213Z"
+  },
   "wilkywayre.orcarchy@0.3.0": {
     "commit": "b10655b96e5e4c0605e9dccfd85aa5d4d0705495",
     "contentHash": "047edb7fef8e508605c29b36f633ffb724bf6ab2419cfa45f0e83cfb59dbd84b",
