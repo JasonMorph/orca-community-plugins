@@ -3275,6 +3275,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-13T16:19:48.729Z"
   },
+  "chaoc2624.board-pro@0.8.10": {
+    "commit": "fce3d921a6955e6b68bbb3a21a0bf378bdc1c276",
+    "contentHash": "e660fbc1f164b0585929e228ed775dc228b999a3e1e2a9a175cb800a4027b06f",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-14T18:21:15.610Z"
+  },
   "chaoc2624.board-pro@0.8.2": {
     "commit": "a689553ed50deae7a08f70b89b645c73af5fc353",
     "contentHash": "9f0d382cf6400230764ebf0eca706ee40d609bec5ed7859338643a457db4fac3",
@@ -6550,6 +6556,12 @@
     "contentHash": "76974336c3cda51df4d97c16d25c1c2d20d2e64baaf2da75292607bd421f7710",
     "repoId": 1496409799,
     "firstSeen": "2026-12-14T14:22:41.956Z"
+  },
+  "fvambi.intake-factory@0.2.0": {
+    "commit": "80689bb0c94404a53744aeec25b7ca339791ba9b",
+    "contentHash": "1e18d769fc8e9b227b8b17059c629cfb8d8f5f9d1411ed9bef75b6aae27387bf",
+    "repoId": 1496409799,
+    "firstSeen": "2026-12-14T18:21:15.610Z"
   },
   "gabisonia.csharp@0.18.1": {
     "commit": "423953f0907d2d7b29b419eff304e77bb49791a0",
