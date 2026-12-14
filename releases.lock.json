@@ -7451,6 +7451,12 @@
     "repoId": 1495653941,
     "firstSeen": "2026-12-14T02:27:34.189Z"
   },
+  "hi5on9.tree-finder@0.6.1": {
+    "commit": "2521c3c811b78a1592a1aa8c1f9ab578c967e8aa",
+    "contentHash": "5be8d42e3600222148061a0d5d002fec38794d96b103e3cbfbbf35a1d61c1333",
+    "repoId": 1495653941,
+    "firstSeen": "2026-12-14T05:47:21.260Z"
+  },
   "hijiri-sec.microsandbox-workspaces@0.1.1": {
     "commit": "efcb086ae4da21ed55c20d897ba88d054e564978",
     "contentHash": "426345a096fde633d60a851b506a068e5e399cf08d535793512bece45378a13e",
@@ -12827,6 +12833,12 @@
     "repoId": 1487428674,
     "firstSeen": "2026-12-13T12:24:50.279Z"
   },
+  "n9896027.doctor@1.7.0": {
+    "commit": "70668417e75bee9631f3dfa73892d180cb78ecb8",
+    "contentHash": "5af40e7410dc6d5a3f9945416153bcdebc573c05a1cba1a58b01f06257470d26",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-14T05:47:21.260Z"
+  },
   "nagell.dimmed-graphite@1.0.0": {
     "commit": "63f5c2403c8312f01fc9132641672b9e661ffd12",
     "contentHash": "14255f1451abe9e9244beded3d1754e01106ef288bf2834e1bb943ea6bafb268",
@@ -17002,6 +17014,12 @@
     "contentHash": "1f84d8db61cc1abb8afb3de796c94ba9e8f4a3f0b42c9c38a755c3fcec93d519",
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T05:23:06.585Z"
+  },
+  "supungbab.webstorm-new-dark-theme@1.0.7": {
+    "commit": "ded93fa4df2d9cd368ddef273a5f92b490518a45",
+    "contentHash": "b77b550c018cd197ff986aa620346d06c386cb4fb22d3b3fc2dadf7a2755dcbf",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-14T05:47:21.260Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
