@@ -1295,6 +1295,12 @@
     "repoId": 1493078922,
     "firstSeen": "2026-12-12T08:22:50.435Z"
   },
+  "anindosarker.tint@1.2.0": {
+    "commit": "b730dbc05e23ad3499c8a0a58f739403e5a9941c",
+    "contentHash": "3bd17f6bea7c9bc6396031702c1e3cbbea478db275e0268f9c11f2370f612e5a",
+    "repoId": 1493078922,
+    "firstSeen": "2026-12-14T22:43:33.938Z"
+  },
   "anndii.cliproxyapi-usage@0.1.0": {
     "commit": "5aa23229fb02d9ec0b21d3045870f4b88837edf0",
     "contentHash": "1100b0f7c88e8a7af5aacc48b1ecbc1f3eeab101c85d264c7139d98dde4d3aa1",
@@ -7180,6 +7186,12 @@
     "contentHash": "e3955f6eec18ef21a305ec83539a442a6a9d479cb5a1dd52e9dbbf4d22c8fbae",
     "repoId": 1485996070,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "ground-box.devboxes@0.1.0": {
+    "commit": "c3b6d0dcf25b03dfca48c9154df5e57985435b41",
+    "contentHash": "9e644742874adbb7df1af14c2f84f3d3aca632e2d4e885af045c486a24f30c29",
+    "repoId": 1496980736,
+    "firstSeen": "2026-12-14T22:43:33.938Z"
   },
   "gthjnk.clickup-tasks@0.1.0": {
     "commit": "ae8b5aba780bcd62d02e2d7798124cbb82ebb331",
@@ -15599,6 +15611,12 @@
     "repoId": 1472069384,
     "firstSeen": "2026-11-27T21:43:10.470Z"
   },
+  "rifat1.pomo-music@1.0.0": {
+    "commit": "b4c2a30638564a36850cd9896cc92d3684baa53a",
+    "contentHash": "35d04e5c4551cf3ef4c515b28e68f52379b9fe0e9d37ac4f337e59a4c251d57e",
+    "repoId": 1496937955,
+    "firstSeen": "2026-12-14T22:43:33.938Z"
+  },
   "rizanw.steno@0.1.6": {
     "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
     "contentHash": "358dbd236c5ff115aafa2598045d1e1f8e437e94a52326694da973164f17fa08",
@@ -20440,6 +20458,12 @@
     "contentHash": "aeb553b48a55646f4d26bf857f6f59e1e131b386c4dad68a906fb4889b2d80c3",
     "repoId": 1482954506,
     "firstSeen": "2026-12-14T14:22:41.956Z"
+  },
+  "zhucl1006.needs-you-inbox@0.5.0": {
+    "commit": "5833d3aced1e68531814d2963088cf01a75e06a3",
+    "contentHash": "c994109fd8743dd61dc3a432dc30b072b7dfd13fcb5b30103c39744df8a85156",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-14T22:43:33.938Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

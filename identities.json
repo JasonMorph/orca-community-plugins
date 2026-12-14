@@ -2312,6 +2312,12 @@
     "repository": "gri-i/orca-obsidian-chat-export",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "ground-box.devboxes": {
+    "repoId": 1496980736,
+    "ownerId": 357409233,
+    "repository": "Ground-box/groundbox-orca",
+    "firstSeen": "2026-12-14T22:43:33.938Z"
+  },
   "gthjnk.clickup-tasks": {
     "repoId": 1466298954,
     "ownerId": 82693410,
@@ -4747,6 +4753,12 @@
     "ownerId": 82555064,
     "repository": "rickyoliva/keep-awake",
     "firstSeen": "2026-11-27T21:43:10.470Z"
+  },
+  "rifat1.pomo-music": {
+    "repoId": 1496937955,
+    "ownerId": 50491150,
+    "repository": "Rifat1/orca-plugin-pomoMusic",
+    "firstSeen": "2026-12-14T22:43:33.938Z"
   },
   "rizanw.steno": {
     "repoId": 1457501116,
