@@ -3047,6 +3047,12 @@
     "repoId": 1475822987,
     "firstSeen": "2026-12-13T14:08:28.918Z"
   },
+  "cfqlilei.git-graph-panel@0.9.0": {
+    "commit": "5684dfce4e77f4341cc41184e43cfb81fdfbe795",
+    "contentHash": "dc2bed6662741824e31f859e9a742ca5ac72b4fa8922ae62c5307d53454d2369",
+    "repoId": 1475822987,
+    "firstSeen": "2026-12-14T01:50:48.290Z"
+  },
   "ch0rch.seodraft@0.1.1": {
     "commit": "620c36f3fb9c25623e75afad5afea040442c0a0c",
     "contentHash": "1e84f90b24d76be7f0f970cc6ecc81106a539b8e367ef9c50b1de76a380ff570",
@@ -4144,6 +4150,12 @@
     "contentHash": "10eae42c1afbdc6385c902e8a598ffa473ef323fb1ea3ca032aadd66c3129ea5",
     "repoId": 1492456128,
     "firstSeen": "2026-12-14T00:46:11.521Z"
+  },
+  "dashline.ide-inference@0.1.0": {
+    "commit": "1f89e2b6c92ec5f7edb70222fc264972a732fb6e",
+    "contentHash": "825a3936f63e456e836c58dcd64026bd7e239937323a2cebb01f1c6d884ce35b",
+    "repoId": 1495677367,
+    "firstSeen": "2026-12-14T01:50:48.290Z"
   },
   "dastyx-t.antigravity-quotas@1.0.0": {
     "commit": "4cc33028e29dfe77afab816f4aba8259a76bddcb",
