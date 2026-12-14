@@ -12419,6 +12419,12 @@
     "repoId": 1472009063,
     "firstSeen": "2026-12-13T02:11:10.312Z"
   },
+  "moilolon.notes@0.22.3": {
+    "commit": "3cb1f893acdac58fc31e19899656c795cd344ecb",
+    "contentHash": "7a18afba9df09ef8ef5d60284443de2547ea3d870a44a878063d200e259b15b2",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-14T10:33:02.915Z"
+  },
   "moilolon.notes@0.3.0": {
     "commit": "627bb330460607cc59acfbc17d822ac36339ce1a",
     "contentHash": "0fab9c633f296168d28a5ebdf48cb9ba688c3270fc7076b769238178b2aa22b9",
@@ -19168,6 +19174,12 @@
     "contentHash": "485128a7d712d425e178db6586ee186b05c579458e3a5e36997270c3220d5c42",
     "repoId": 1494398812,
     "firstSeen": "2026-12-12T22:17:28.248Z"
+  },
+  "wuh15.devloop-monitor@0.1.1": {
+    "commit": "7b42c4364d933f71d4755f0bbb664397b791500e",
+    "contentHash": "1e9ea2dc9c96e6374ad8e920b662efb020af40178415a998488249d0117e9173",
+    "repoId": 1496135031,
+    "firstSeen": "2026-12-14T10:33:02.915Z"
   },
   "wujiahu.antigravity-swarm-hive@0.1.0": {
     "commit": "501b54f38c344ecc4ba2c5a2a801705be1a7c3ab",
