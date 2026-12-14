@@ -2660,6 +2660,12 @@
     "repository": "icaceresc/orca-walkie-talkie",
     "firstSeen": "2026-12-07T18:49:23.710Z"
   },
+  "icodelifee.dither-glass": {
+    "repoId": 1496378581,
+    "ownerId": 18023153,
+    "repository": "icodelifee/dither-glass",
+    "firstSeen": "2026-12-14T13:45:15.917Z"
+  },
   "igorgsduarte.image-canvas": {
     "repoId": 1490300956,
     "ownerId": 119457595,
@@ -4333,6 +4339,12 @@
     "ownerId": 13974510,
     "repository": "pcccccc/orca-angel-mobilebridge",
     "firstSeen": "2026-12-09T07:10:30.403Z"
+  },
+  "pellouin.openidea": {
+    "repoId": 1496379870,
+    "ownerId": 67263308,
+    "repository": "pellouin/orca-openidea",
+    "firstSeen": "2026-12-14T13:45:15.917Z"
   },
   "penguinwokrs.items-board": {
     "repoId": 1469620952,
