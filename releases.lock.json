@@ -8789,6 +8789,12 @@
     "repoId": 1484975528,
     "firstSeen": "2026-12-05T18:17:40.033Z"
   },
+  "io-oi-ai.inplain@0.1.2": {
+    "commit": "ca97da475f5b058313d6a03ee43683b10deb1f75",
+    "contentHash": "0729babdb431cf8df47e67ed5dde808b81bf4d5689dc08e251924dbd04c5fa15",
+    "repoId": 1484975528,
+    "firstSeen": "2026-12-15T16:46:01.878Z"
+  },
   "iosrxwy.chatstamp@1.8.0": {
     "commit": "862604d2fc3774ad7dab65b95872f8e728777b30",
     "contentHash": "22515a20082358b51a78c06dc73cb7ed43657ff4f817f04b3ab24af0d53c7e41",
@@ -15011,6 +15017,12 @@
     "repoId": 1493113379,
     "firstSeen": "2026-12-15T15:11:17.667Z"
   },
+  "parkth1026.parkth1026-pstack-orca@0.7.0": {
+    "commit": "c184ab1d69285ee1ce2d83cc48386ae304087ac2",
+    "contentHash": "e7bc6a1d4ff33b20ecc603abb4b03d83b9c3832d4ed0545ff4e176a179869de1",
+    "repoId": 1493113379,
+    "firstSeen": "2026-12-15T16:46:01.878Z"
+  },
   "patrickschababerle.peer-bridge@0.1.0": {
     "commit": "df2153e93ca7d667f7d1c5241995bdb00f00da28",
     "contentHash": "47f1da34d715a0f1fb03b5fd85b75247163024869738c0d13c69ab70984abce3",
@@ -17680,6 +17692,12 @@
     "contentHash": "dd92d3711494ee3d906d672c3d1a4dc467cacd5a697d65ffe27b46856d804cc9",
     "repoId": 1494599257,
     "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
+  "shoh13.ponytail-board@0.1.0": {
+    "commit": "432102f81847b3399213ddb594f12f322ee8c8a8",
+    "contentHash": "29dc3a7d468e9f85e99e3a340b9e89368033b943059f19b4d00c331f054d3d73",
+    "repoId": 1498052800,
+    "firstSeen": "2026-12-15T16:46:01.878Z"
   },
   "shu-vro.read-aloud@0.1.0": {
     "commit": "7e0b47b37dd029940197d116f090a67b07642579",
