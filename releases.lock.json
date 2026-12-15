@@ -6941,6 +6941,12 @@
     "repoId": 1495102467,
     "firstSeen": "2026-12-15T15:11:17.667Z"
   },
+  "galician-translators.galician-language-pack@1.0.5": {
+    "commit": "3d6e7e430a5e41286afff9d9de2776b0a7ad7dee",
+    "contentHash": "5fb60b7bb946ee5bd528a78d8ecd7675d91b9285fb9de3d016482dec4cf3459a",
+    "repoId": 1495102467,
+    "firstSeen": "2026-12-15T15:20:00.037Z"
+  },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
     "contentHash": "c2d540ac060b2569e01505903c4ebcc55bc313af155b5c437c7eef63977ebf10",
