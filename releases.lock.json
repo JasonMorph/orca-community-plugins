@@ -1355,6 +1355,12 @@
     "repoId": 1493078922,
     "firstSeen": "2026-12-14T22:43:33.938Z"
   },
+  "anindosarker.tint@1.3.0": {
+    "commit": "8961d1f6f9d7285df1864630b5cfb0dcc7949ff2",
+    "contentHash": "ed38ec78db3867564f66637e7b45ab96651e009f16e60979148af112d60e0470",
+    "repoId": 1493078922,
+    "firstSeen": "2026-12-15T13:44:48.173Z"
+  },
   "anndii.cliproxyapi-usage@0.1.0": {
     "commit": "5aa23229fb02d9ec0b21d3045870f4b88837edf0",
     "contentHash": "1100b0f7c88e8a7af5aacc48b1ecbc1f3eeab101c85d264c7139d98dde4d3aa1",
@@ -4678,6 +4684,12 @@
     "contentHash": "83b06ad56096bcf51506b14218319b347d5d2336f2aa677d2c88ba4fc53b3ddd",
     "repoId": 1497716514,
     "firstSeen": "2026-12-15T13:21:20.417Z"
+  },
+  "dbworkx.ticket-to-pr@0.3.0": {
+    "commit": "4c4eef22c32904fe2b00b0227df66c753e6d0edb",
+    "contentHash": "e788a69902fb79b66acd8c46a14cb9d12d455c82fd9576207fc29ffe3486f593",
+    "repoId": 1497716514,
+    "firstSeen": "2026-12-15T13:44:48.173Z"
   },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
@@ -11147,6 +11159,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-15T12:26:57.630Z"
   },
+  "lucas-caribe.agent-kanban@0.7.0": {
+    "commit": "ff0733db3f87a797162d0219934bcfd9e4687763",
+    "contentHash": "0e3799e04f90db5cb944c6d421ff7162202302e22ef47fdcc9b2759a9c633ce0",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-15T13:44:48.173Z"
+  },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
     "contentHash": "7638d58125bd72623e7617edfda929d937799630034a4e6f028f66229b9330af",
@@ -11842,6 +11860,12 @@
     "contentHash": "8689af7b8ba685f1433fda045d0bc61907ff275e0bbec3f7feeb45b754d5003b",
     "repoId": 1486323744,
     "firstSeen": "2026-12-15T12:26:57.630Z"
+  },
+  "matrix7095.owlgate@4.7.0": {
+    "commit": "61aae441d3996c811ef216f6787594f453c503e8",
+    "contentHash": "d0669f8bb860f0e922b7dfe9924463ca95abde023c7bb6ca5cdb291afc0c307f",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-15T13:44:48.173Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -16552,6 +16576,12 @@
     "contentHash": "40a279131507cedaf21d9fc555338a28b6a2cb9c7041f5061f68354495e6a293",
     "repoId": 1475605572,
     "firstSeen": "2026-12-06T14:42:46.371Z"
+  },
+  "rsedano.spotify-cd@2.4.1": {
+    "commit": "ccf780ecddd2647ca64cd9f02ce24f519555f776",
+    "contentHash": "d6d5f84b5789a4e53c5ca52b338c195272779ac16076c163a3beae5d642286dc",
+    "repoId": 1475605572,
+    "firstSeen": "2026-12-15T13:44:48.173Z"
   },
   "ruchkung.textile@0.1.0": {
     "commit": "5e6607beafdb99f6859669276c7c2224ae1d2f71",
