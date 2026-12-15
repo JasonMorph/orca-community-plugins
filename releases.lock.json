@@ -4637,6 +4637,12 @@
     "repoId": 1469611375,
     "firstSeen": "2026-11-26T10:42:53.718Z"
   },
+  "dbworkx.retro-mix@1.0.0": {
+    "commit": "6f877930dfee4e8156979f96d57059b6f10e1366",
+    "contentHash": "3ae5acc42abc10ec241a5824c9fffe194b844232b0ad44cdcf0a0379b890d5fb",
+    "repoId": 1497638437,
+    "firstSeen": "2026-12-15T11:19:27.593Z"
+  },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
     "contentHash": "3aa9dec7d21f05588c3b7483ed858ac62eb170cebe4043f6ce38cead29e05eab",
@@ -4786,6 +4792,12 @@
     "contentHash": "b01164dabb1bac07d019a134732c1f61abbbf40aa042c928815e1a9fd5b1c8ab",
     "repoId": 1497442648,
     "firstSeen": "2026-12-15T09:45:52.604Z"
+  },
+  "dengsixue-stack.mail-trigger@0.3.3": {
+    "commit": "6b46045a1a2efacfdd35878c2a8fcec7f4f8676c",
+    "contentHash": "b44b6de299d770e8c90f4c956418ffc2c3b9a18f41aca8603bdcd75ab4bd5d20",
+    "repoId": 1497442648,
+    "firstSeen": "2026-12-15T11:19:27.593Z"
   },
   "dennib.finline@0.2.0": {
     "commit": "9e6cdce0602ee3df018261bea5bdd2ce2007440e",
@@ -7756,6 +7768,12 @@
     "contentHash": "9a108aa96c31f4c2537c1778b69ad8c5726a965af727839b72e3c7e765bdbec3",
     "repoId": 1497512918,
     "firstSeen": "2026-12-15T09:45:52.604Z"
+  },
+  "haspetltd.mattermost@0.2.0": {
+    "commit": "d321d06c53f273fb2afadb0ae268565afe917c4f",
+    "contentHash": "259f9fbac8e6b4c77b9b4d62d1937c36ccc4536386ae2a6fb32dc25642e33adc",
+    "repoId": 1497512918,
+    "firstSeen": "2026-12-15T11:19:27.593Z"
   },
   "haxudev.foundry-hosted-agents@0.1.0": {
     "commit": "786b0640081f2ae228c277884b1532bb38f726d7",
@@ -10840,6 +10858,12 @@
     "contentHash": "7d0ff5448975ba0d88d42f08f7d914cb60c1d34a70cc8c26aa5c36cfc1f95f20",
     "repoId": 1487206359,
     "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
+  "lincq-cn.package-scripts@1.2.0": {
+    "commit": "a48ec73411a6032efc58d397c42747b7e89fea9f",
+    "contentHash": "17689467cd6dfd87729a22896c7f648f4536cc55c8b0afdfaadbcaf965180f20",
+    "repoId": 1487206359,
+    "firstSeen": "2026-12-15T11:19:27.593Z"
   },
   "lincq-cn.ttft-tps@0.1.0": {
     "commit": "e27630fb2ab55062877b932956f58f3ef65bf278",
