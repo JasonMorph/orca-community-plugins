@@ -8711,11 +8711,23 @@
     "repoId": 1497120322,
     "firstSeen": "2026-12-15T08:47:50.811Z"
   },
+  "impinethanku.ask-popup@1.0.4": {
+    "commit": "7ff6ca4591f7417ce1565276e7b09f7dd8124490",
+    "contentHash": "022c798c6bc8654302785f5435a6a0d1f5033ef2343d512e0883d3c91768d50f",
+    "repoId": 1497120322,
+    "firstSeen": "2026-12-15T17:43:43.204Z"
+  },
   "impinethanku.cot-panel@1.0.1": {
     "commit": "539222f6f6715d63df1c387b624d1ef0ea128f16",
     "contentHash": "937b84cf6f650cdeb868dd459ff65d2633bfb85e32b732aa749ce620f5d3b70c",
     "repoId": 1497120422,
     "firstSeen": "2026-12-15T07:07:03.564Z"
+  },
+  "impinethanku.cot-panel@1.0.2": {
+    "commit": "8e20274342356796bb4331d27bf90c1e40087236",
+    "contentHash": "8c275c112dcc797af2ab93f0fef8397b069ebfba4744ca072d272d8b49ff5eca",
+    "repoId": 1497120422,
+    "firstSeen": "2026-12-15T17:43:43.204Z"
   },
   "impinethanku.speak-to-me@1.2.0": {
     "commit": "0c140d3ac56db58f01907e14c73a7157c5e9dcf4",
@@ -8746,6 +8758,12 @@
     "contentHash": "45e590d4f07480b53f9f645020c1c68670353306026608ce001d51c46c60b19a",
     "repoId": 1492885877,
     "firstSeen": "2026-12-15T08:47:50.811Z"
+  },
+  "impinethanku.speak-to-me@1.3.4": {
+    "commit": "4413d6494082d58b32f044bb59ae6a5ed02d99fd",
+    "contentHash": "93e5f6a985086d8b81d131593ed2be6e98d1749d7ab62a1647fd90c82e8509fc",
+    "repoId": 1492885877,
+    "firstSeen": "2026-12-15T17:43:43.204Z"
   },
   "incompletebiped.localdock@0.1.0": {
     "commit": "ad2d82a22e76368d18495adfb7c0581ddf8ef0d9",
@@ -10468,6 +10486,12 @@
     "contentHash": "c55e48255f7070d102a67aae9c2c245a33cb362659e46d7b9449279b399d8563",
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T17:09:10.664Z"
+  },
+  "leekh4232.hossam-orcaboard@0.8.7": {
+    "commit": "923f16814077f8e1b93a43038525f2eca24fb47d",
+    "contentHash": "f16558a4e6b1ba3c5deecc2e277d7ed8dced1cc6bad650337eb15467870ed89b",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T17:43:43.204Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
