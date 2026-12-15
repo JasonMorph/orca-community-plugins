@@ -1805,6 +1805,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-10T14:10:31.119Z"
   },
+  "aprilvkuo.kaggle-results-board@0.8.3": {
+    "commit": "eca2248ec304961e41d27f4530d86bcfd458fda3",
+    "contentHash": "3950e68167b0c2f43e46c2e9548b1190ca70ad2ee034766d2aa579e1f25074ec",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-15T06:56:37.437Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
@@ -10151,6 +10157,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T06:31:00.204Z"
   },
+  "leekh4232.hossam-orcaboard@0.7.0": {
+    "commit": "c7a55b72028291023c7eb51d3a7197b3a904f6d0",
+    "contentHash": "71c4d1ddf896d0691ce6c2e28087026ff958d0f26c8349300cd8c303d0c7e08b",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T06:56:37.437Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -11548,6 +11560,12 @@
     "contentHash": "5360d84c7cf958fe212ff5e3b0d0780e3b7d93736ad847678ec5d411e1813091",
     "repoId": 1486323744,
     "firstSeen": "2026-12-15T03:23:45.775Z"
+  },
+  "matrix7095.owlgate@4.5.4": {
+    "commit": "df0c1827cc8de77e04ea1a98c6efd827ee1e1d42",
+    "contentHash": "b9c308ae90e652cad3ea1bc7c616fdb99fda9ea8c763064368004a2724ef4147",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-15T06:56:37.437Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -18287,6 +18305,12 @@
     "repoId": 1457539965,
     "firstSeen": "2026-11-17T11:13:58.975Z"
   },
+  "thanhtrung5763.git-graph@0.1.6": {
+    "commit": "b746533223342c57251960cf3a854de964140da0",
+    "contentHash": "cb10c1ce142ebf8614dc555b7eca21e8b9f38aff1f4d041f4ff55db9437f65aa",
+    "repoId": 1457539965,
+    "firstSeen": "2026-12-15T06:56:37.437Z"
+  },
   "thanut-suw-work.dnb-drop-and-boom@1.0.2": {
     "commit": "4f74812cd4e308749e88be33dbf9783b232fff30",
     "contentHash": "80e9fa94072d4598524c7787376a15163dd9909b43cd6375abc0829984ef6984",
@@ -19480,6 +19504,12 @@
     "contentHash": "d80cb3af891111e0e0c35b8e8ae1f53ece6381d4275346b593a10446577df1c2",
     "repoId": 1497313235,
     "firstSeen": "2026-12-15T06:10:48.821Z"
+  },
+  "williaminla.founders-guide@0.4.0": {
+    "commit": "7fd4ce6b88aaf16b195d4691072ba23459b87207",
+    "contentHash": "b6fd4d2ad0e27b6dc838d31cf00d28678ed1e7f7825c3206ea9d61ada492cd45",
+    "repoId": 1497313235,
+    "firstSeen": "2026-12-15T06:56:37.437Z"
   },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
