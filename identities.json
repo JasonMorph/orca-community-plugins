@@ -1433,6 +1433,12 @@
     "repository": "decadance-dance/orca-plane",
     "firstSeen": "2026-11-20T08:49:23.972Z"
   },
+  "dengsixue-stack.mail-trigger": {
+    "repoId": 1497442648,
+    "ownerId": 230369533,
+    "repository": "dengsixue-stack/mail-trigger",
+    "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
   "dennib.finline": {
     "repoId": 1446064030,
     "ownerId": 13068594,
@@ -1582,6 +1588,12 @@
     "ownerId": 86659102,
     "repository": "DongKey777/orca-workspace-grid",
     "firstSeen": "2026-12-14T07:09:56.026Z"
+  },
+  "dongyu-will.chat-shot": {
+    "repoId": 1497432848,
+    "ownerId": 121479194,
+    "repository": "dongyu-will/orca-chat-shot",
+    "firstSeen": "2026-12-15T08:10:38.357Z"
   },
   "dos2locos.openspec-pulse": {
     "repoId": 1474159820,
@@ -2755,6 +2767,12 @@
     "ownerId": 17023091,
     "repository": "iml885203/orca-orbit",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "impinethanku.ask-popup": {
+    "repoId": 1497120322,
+    "ownerId": 153376208,
+    "repository": "impinethanku/ask-me-for-orca",
+    "firstSeen": "2026-12-15T08:10:38.357Z"
   },
   "impinethanku.cot-panel": {
     "repoId": 1497120422,
@@ -5330,6 +5348,12 @@
     "repository": "sloweyyy/orca-codex-import-cleanup",
     "firstSeen": "2026-12-04T22:14:48.372Z"
   },
+  "slowlyo.codebuddy-usage": {
+    "repoId": 1487824144,
+    "ownerId": 94038215,
+    "repository": "slowlyo/orca-plugin-codebuddy-usage",
+    "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
   "sofiacnm.inside-the-black-box": {
     "repoId": 1452855004,
     "ownerId": 180988982,
@@ -6127,6 +6151,12 @@
     "ownerId": 176751902,
     "repository": "woodfishhhh/better-project-tree",
     "firstSeen": "2026-11-09T04:18:32.114Z"
+  },
+  "woodfishhhh.vibe-learning": {
+    "repoId": 1497464140,
+    "ownerId": 176751902,
+    "repository": "woodfishhhh/vibe-learning-orca",
+    "firstSeen": "2026-12-15T08:10:38.357Z"
   },
   "wooseungw.rich-tex-editor": {
     "repoId": 1466197482,
