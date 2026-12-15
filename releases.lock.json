@@ -821,6 +821,12 @@
     "repoId": 1497492183,
     "firstSeen": "2026-12-15T12:26:57.630Z"
   },
+  "aiueokaki0.noctis-plus-orca@1.0.2": {
+    "commit": "1c5c34a66fbf062fc0259c33480366333a12f94a",
+    "contentHash": "3542ac70ea63db9d06bb424257381365ae04f04a52c4c693df8a28968668ecec",
+    "repoId": 1497492183,
+    "firstSeen": "2026-12-15T12:50:23.520Z"
+  },
   "aiurartanis.texzi-origami-orca@1.1.0": {
     "commit": "60a537dbe9378b29a27d4aa1d00bdc2e8fb11a31",
     "contentHash": "50693c7657971fb025045d77b1f7b30b39299b7aaf3e0ab4c14b19fcb453e4ae",
@@ -7516,6 +7522,12 @@
     "contentHash": "84b6257c0fa10172f81473c4179c2a12801c8c91a32a39beb2f3169fe213b726",
     "repoId": 1467795697,
     "firstSeen": "2026-11-30T16:20:16.972Z"
+  },
+  "gusainhimanshu.tandem@0.1.0": {
+    "commit": "afd5dc56982332e3336f7527b5680065056b5ef0",
+    "contentHash": "8227ba9ffd4235cbcf38183345e9b8e8998a0749e82380bed809d19d1ee38729",
+    "repoId": 1496483498,
+    "firstSeen": "2026-12-15T12:50:23.520Z"
   },
   "gustavoserao.van-helsing-orca-theme@1.0.0": {
     "commit": "c9f1a3bc15120ac4ec73aedbb4fe5dc6551e36ef",
