@@ -389,6 +389,12 @@
     "repoId": 1451333060,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "adamrussak.graphify-studio@0.1.0": {
+    "commit": "eeb4aa93e36ed3cd675f5e23d32375c7f369054b",
+    "contentHash": "d7f73efccd6354dda4d51b6453d7c29860867100907a6cb9c0f6a0a2aa3404b7",
+    "repoId": 1498278202,
+    "firstSeen": "2026-12-15T19:43:15.028Z"
+  },
   "adamski93.whalesong@1.0.0": {
     "commit": "c1647f86a3951163113f8c296e28dbf850e9fad5",
     "contentHash": "c26239cc8f1e7cc25a4a5016dfb7af1f8783fafd0dd8817bd8ae0a9d33978ce5",
@@ -6208,6 +6214,12 @@
     "contentHash": "dd1ee7cc06d3b37a1cdc30e329a558a45de249436781fa5fa76781aeb088a5f1",
     "repoId": 1477762965,
     "firstSeen": "2026-12-13T17:43:19.891Z"
+  },
+  "etheranl.reviewdock@1.6.1": {
+    "commit": "cb124189872c75c43c9b3d54beae0b555dad215a",
+    "contentHash": "7794aa6504aa1b7aca5b4ba1497d96177695b20e04fcf315237d3f5d3212b070",
+    "repoId": 1477762965,
+    "firstSeen": "2026-12-15T19:43:15.028Z"
   },
   "etherll.usage-insights@1.0.1": {
     "commit": "1a340cb675befc069c9293f5432887a679be6c0c",
