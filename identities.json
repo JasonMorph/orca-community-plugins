@@ -1724,6 +1724,12 @@
     "repository": "Ellebam/orca-context-meter",
     "firstSeen": "2026-11-09T14:15:49.138Z"
   },
+  "elliot-qxzhang.gpu-fleet-monitor": {
+    "repoId": 1497256719,
+    "ownerId": 55622763,
+    "repository": "Elliot-QxZhang/orca-gpu-fleet-monitor",
+    "firstSeen": "2026-12-15T04:47:05.738Z"
+  },
   "elonzh.fafa": {
     "repoId": 1483714048,
     "ownerId": 8749411,
@@ -4567,6 +4573,12 @@
     "ownerId": 879675,
     "repository": "plozmun/orca-redmine",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "polymath-ai-labs.meadow": {
+    "repoId": 1497021128,
+    "ownerId": 254841996,
+    "repository": "polymath-ai-labs/orca-plugin-meadow",
+    "firstSeen": "2026-12-15T04:47:05.738Z"
   },
   "pomelo2000.multi-repo-cards": {
     "repoId": 1488096372,
