@@ -71,6 +71,12 @@
     "repository": "437204933/orca-agy-swarm-panel",
     "firstSeen": "2026-12-02T13:46:52.752Z"
   },
+  "447662.wallpaper-engine-settings": {
+    "repoId": 1497431873,
+    "ownerId": 115988533,
+    "repository": "447662/orca-wallpaper",
+    "firstSeen": "2026-12-15T12:26:57.630Z"
+  },
   "4bdullatif.php-syntax": {
     "repoId": 1455003537,
     "ownerId": 152618437,
@@ -1409,11 +1415,23 @@
     "repository": "Dbraum/tapd-for-orca",
     "firstSeen": "2026-11-26T10:42:53.718Z"
   },
+  "dbworkx.retro-classic": {
+    "repoId": 1497715720,
+    "ownerId": 217116569,
+    "repository": "dbworkx/retro-classic-theme",
+    "firstSeen": "2026-12-15T12:26:57.630Z"
+  },
   "dbworkx.retro-mix": {
     "repoId": 1497638437,
     "ownerId": 217116569,
     "repository": "dbworkx/retro-mix-theme",
     "firstSeen": "2026-12-15T11:19:27.593Z"
+  },
+  "dbworkx.ticket-to-pr": {
+    "repoId": 1497716514,
+    "ownerId": 217116569,
+    "repository": "dbworkx/ticket-to-pr",
+    "firstSeen": "2026-12-15T12:26:57.630Z"
   },
   "ddantran.rails-syntax": {
     "repoId": 1443894440,
