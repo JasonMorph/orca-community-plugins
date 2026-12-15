@@ -17,6 +17,12 @@
     "repoId": 1491446038,
     "firstSeen": "2026-12-12T04:21:24.171Z"
   },
+  "0xnicholasy.agent-board@0.2.2": {
+    "commit": "e823a43f2f551d385e7206e1359f73bc937d34b4",
+    "contentHash": "acd00dd92c3afc5266e249beff7ae7971a85599a483640f88efe4f2656e83402",
+    "repoId": 1491446038,
+    "firstSeen": "2026-12-15T01:22:57.385Z"
+  },
   "0xskars.agent-monitor-mimamori@0.1.0": {
     "commit": "e34bd19fb1a061df2237a581e24002947355f1e7",
     "contentHash": "2a88286fab01703a9917422dc5795c25d47d2aac7ecc4d7d94b157acb7294f24",
