@@ -9239,6 +9239,12 @@
     "repoId": 1486173516,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "janiceho96.branch-map@0.1.1": {
+    "commit": "9b03892ff4fc813ea57efe74f4f5b746c7ff3c1f",
+    "contentHash": "9c744e7a9ad80148eef53f09133552f5a0a49ff50b64be398f8bc9ca1334a288",
+    "repoId": 1486173516,
+    "firstSeen": "2026-12-15T21:09:15.552Z"
+  },
   "jargez.docker-vm@0.1.0": {
     "commit": "10aed332baf67bd505ae3228b84b358f847b028a",
     "contentHash": "da8de6c03a747d48d7b67d04e5e3615c062982632e809984dca372833273a218",
