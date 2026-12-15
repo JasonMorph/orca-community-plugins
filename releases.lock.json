@@ -815,6 +815,12 @@
     "repoId": 1495990362,
     "firstSeen": "2026-12-14T08:07:37.857Z"
   },
+  "akaganeite.pdf-annotator@0.1.1": {
+    "commit": "bf4211e9eefadd64fe613fcc9ef842f122c3e559",
+    "contentHash": "d76922c726aea1a1b31e90de64388201bfcb0e2d2c68faba4f78eeb890585ede",
+    "repoId": 1495990362,
+    "firstSeen": "2026-12-15T01:48:49.658Z"
+  },
   "akdr.slack-start@0.1.0": {
     "commit": "fb96a3c3333992e759cbb498435c19a10b15951f",
     "contentHash": "20caec73702453ccce0a3d9c9ca2c68a223ff72d7dcfe43a0d643e5aee26f813",
@@ -5303,6 +5309,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-13T01:23:22.932Z"
   },
+  "duegin.ensemble@0.5.20": {
+    "commit": "08bdf5455100cb4d7128aa9a7764bb4598d392a9",
+    "contentHash": "381066bb8049b9151234c499a1209766e3022fb4867a2f46179cf6b98484834a",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-15T01:48:49.658Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -6574,6 +6586,12 @@
     "contentHash": "3cf4e798a16a7e0634944db82e05655f83ec2b770acdba435e5edd9d5366b442",
     "repoId": 1471124893,
     "firstSeen": "2026-12-14T06:08:30.869Z"
+  },
+  "flylink-code.chat-gauge@0.4.1": {
+    "commit": "4aca227e81bf5e699fab15cdfd95507dc55694a1",
+    "contentHash": "d0d82023b2b3430a3d086ea174180c8f3d99ab0291b93e85e0c8f8e762a74744",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-15T01:48:49.658Z"
   },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
@@ -11375,6 +11393,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-15T00:42:22.005Z"
   },
+  "matrix7095.owlgate@4.5.1": {
+    "commit": "b0c94e33e185cf5d534707e651f461022b2ad225",
+    "contentHash": "21f0b6310af2fa193922c2aa79bb88e6ab0226e0ccbe1fe1fc97506caaf11f7e",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-15T01:48:49.658Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -15688,6 +15712,12 @@
     "contentHash": "408995895b22a0fee4bbcb4d3eeb78795a0a712c0d6c88e0b2e4d70ea43d32f8",
     "repoId": 1496937955,
     "firstSeen": "2026-12-15T00:42:22.005Z"
+  },
+  "rifat1.pomo-music@1.0.3": {
+    "commit": "7d426207079348b652b033f4554973b2aae8e870",
+    "contentHash": "e9d6ac91f07bf258df4ca40030be23ab11635ca1e54874ca8d9db2720e2d092d",
+    "repoId": 1496937955,
+    "firstSeen": "2026-12-15T01:48:49.658Z"
   },
   "rizanw.steno@0.1.6": {
     "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
