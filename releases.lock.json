@@ -10493,6 +10493,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T17:43:43.204Z"
   },
+  "leekh4232.hossam-orcaboard@0.8.9": {
+    "commit": "29c0abb6c0b7aab4d2afd900e4e82d3f7d9d7e79",
+    "contentHash": "49765c73dc6eb1fb53aacac1e5846dd4c37e4b53cce1b139e8f70bd82ff068ec",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T18:24:05.460Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -18899,6 +18905,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-15T15:11:17.667Z"
   },
+  "thingweave.thingweave@0.9.5": {
+    "commit": "33b652c2672ae1288ff87489bd45be7b91d8a32a",
+    "contentHash": "a991623d39b7a088c210583dd7cf749d9ac38fe1e062920e99ce3172a0d33790",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-15T18:24:05.460Z"
+  },
   "thinkjson.worktree-dashboard@0.1.0": {
     "commit": "858137b0b4d603b1f061fa752f2ee3d5f64ff17e",
     "contentHash": "d03757e7b6d93eb7e80744368b3169a101e1770892a17af0189d8c3623086790",
@@ -20920,6 +20932,12 @@
     "contentHash": "b2728ece69979a21f14f8c5e527d6af3f98afbff80875bbcc287b3a3f365e273",
     "repoId": 1432367082,
     "firstSeen": "2026-12-15T17:18:31.867Z"
+  },
+  "yeleup.agent-queue@0.3.9": {
+    "commit": "6919fb6559b8289f126a173ff3045f2785d44133",
+    "contentHash": "0bbb0130106cb31c565a5579faf2a2f2fe871bed6c3c850ceb45cdfea6cdd3a9",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-15T18:24:05.460Z"
   },
   "yeonjin1357.line-blame@0.1.0": {
     "commit": "45165ad5e5f9ea0b2978c7b0a8ea1f72c171a996",
