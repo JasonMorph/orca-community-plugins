@@ -10229,6 +10229,12 @@
     "repoId": 1460948798,
     "firstSeen": "2026-12-15T06:31:00.204Z"
   },
+  "leeleelee3264.spyhop-orca@0.1.8": {
+    "commit": "952c0aaa8c2e630da2eadda58d3d421c98d9b312",
+    "contentHash": "815b5684057e04bfe772395c642c0e11d29107143d38b574ba31a512e64e0e89",
+    "repoId": 1460948798,
+    "firstSeen": "2026-12-15T07:45:58.613Z"
+  },
   "lei0320.workspace-diff@0.19.1": {
     "commit": "e018bf6e3a94e06c352c6a21c7a831cb91e93389",
     "contentHash": "1852a437bae0590f1a69f1bd8ca04f4204b5f69f14c92c92db2b1f33039ff573",
@@ -11596,6 +11602,12 @@
     "contentHash": "b9c308ae90e652cad3ea1bc7c616fdb99fda9ea8c763064368004a2724ef4147",
     "repoId": 1486323744,
     "firstSeen": "2026-12-15T06:56:37.437Z"
+  },
+  "matrix7095.owlgate@4.5.5": {
+    "commit": "c68e8b58228b21631130b2750f81ecb43fe259b4",
+    "contentHash": "0c60d5ef6a5d88dd92a755af3db7178aa18dcb7246d921494627af986d450632",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-15T07:45:58.613Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
