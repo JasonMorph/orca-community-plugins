@@ -1139,6 +1139,12 @@
     "repoId": 1494840040,
     "firstSeen": "2026-12-13T10:18:39.793Z"
   },
+  "amalhanaja.primordial-theme@1.2.0": {
+    "commit": "5532cce9219d4166a27af83eebce3fd553e127a0",
+    "contentHash": "e8e001ad7750ca0d78d4c6080b8df266c1fe5497b316cf822ecea2daf2ca8529",
+    "repoId": 1494840040,
+    "firstSeen": "2026-12-15T08:25:08.194Z"
+  },
   "amethystliang.emoji-picker@1.0.0": {
     "commit": "29a68b76aec9030ac9b2a7512b19b2c1917ccb69",
     "contentHash": "bc53b34f1b9ea1c3c391bc806a6b8fbe53ea2ca295f385c18cdfeb998a200db3",
@@ -2452,6 +2458,12 @@
     "contentHash": "5036401bdd4e335fd5024d2ce9bf34f892f7cb4ca7b7770319a5a739b738db00",
     "repoId": 1474584959,
     "firstSeen": "2026-12-15T07:07:03.564Z"
+  },
+  "bf16-ai.bf16@1.1.0": {
+    "commit": "d7a07aea34e7027545322aacbfcb0c232fc52e37",
+    "contentHash": "eab8e6e8fc2b51565d8d8c4b3e4c8b0e09683f4d5487cc22e7c4f4c117f71e11",
+    "repoId": 1474584959,
+    "firstSeen": "2026-12-15T08:25:08.194Z"
   },
   "bhojanibilal24.activity-calendar@0.1.4": {
     "commit": "a87286c0f76cb7b5d3d079c1fbe7d2833343dacc",
@@ -4744,6 +4756,12 @@
     "contentHash": "725153fc27b64cb9ae730cad72d0af6bb46c94f2d15ffb2ff35018a30fcb3dab",
     "repoId": 1497442648,
     "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
+  "dengsixue-stack.mail-trigger@0.3.0": {
+    "commit": "f7ee485b3c972304b6244f2c2267ed51a9c56bb0",
+    "contentHash": "9bddc5228648d68f414e4c748a4ae4527db09c5a6e05b163d68f83369c84d431",
+    "repoId": 1497442648,
+    "firstSeen": "2026-12-15T08:25:08.194Z"
   },
   "dennib.finline@0.2.0": {
     "commit": "9e6cdce0602ee3df018261bea5bdd2ce2007440e",
@@ -20440,6 +20458,12 @@
     "contentHash": "70e95fd2c25e6649702eec86b6442c03f1cc6fa87144da84b7ca289b175b4b3a",
     "repoId": 1432367082,
     "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
+  "yeleup.agent-queue@0.3.3": {
+    "commit": "d38e1586fcc93b5830efbe5ef4acc6fbe574a56d",
+    "contentHash": "87d3d30fcda3e597f51a47cc5cdc58f630304fa7957bd3307406a604af04d8cc",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-15T08:25:08.194Z"
   },
   "yeonjin1357.line-blame@0.1.0": {
     "commit": "45165ad5e5f9ea0b2978c7b0a8ea1f72c171a996",
