@@ -395,6 +395,12 @@
     "repoId": 1498278202,
     "firstSeen": "2026-12-15T19:43:15.028Z"
   },
+  "adamrussak.graphify-studio@0.1.1": {
+    "commit": "46f8c1f857ed69e6df86138f8d8d68c8bd5b3d2f",
+    "contentHash": "0df61bed4a3a53712863690e03f419da44717a2682f81f0ec731120fa4b2a528",
+    "repoId": 1498278202,
+    "firstSeen": "2026-12-15T20:19:36.041Z"
+  },
   "adamski93.whalesong@1.0.0": {
     "commit": "c1647f86a3951163113f8c296e28dbf850e9fad5",
     "contentHash": "c26239cc8f1e7cc25a4a5016dfb7af1f8783fafd0dd8817bd8ae0a9d33978ce5",
@@ -4739,6 +4745,12 @@
     "repoId": 1497716514,
     "firstSeen": "2026-12-15T13:44:48.173Z"
   },
+  "dbworkx.ticket-to-pr@0.3.1": {
+    "commit": "1f0ad3a6c6f0d8d25ea75123886857648f910c14",
+    "contentHash": "c4874767fb255a45c276f578a65566379362d8d4e03e05e937c20f1fccfe4454",
+    "repoId": 1497716514,
+    "firstSeen": "2026-12-15T20:19:36.041Z"
+  },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
     "contentHash": "3aa9dec7d21f05588c3b7483ed858ac62eb170cebe4043f6ce38cead29e05eab",
@@ -7906,6 +7918,12 @@
     "contentHash": "259f9fbac8e6b4c77b9b4d62d1937c36ccc4536386ae2a6fb32dc25642e33adc",
     "repoId": 1497512918,
     "firstSeen": "2026-12-15T11:19:27.593Z"
+  },
+  "haspetltd.mattermost@0.3.0": {
+    "commit": "0d464c3c3732088a4f9875f8f503448588e77d8f",
+    "contentHash": "d7ca69748c60b0d0531ca1e4a1c011626de8107c764452d2396f25895f48a3f7",
+    "repoId": 1497512918,
+    "firstSeen": "2026-12-15T20:19:36.041Z"
   },
   "haxudev.foundry-hosted-agents@0.1.0": {
     "commit": "786b0640081f2ae228c277884b1532bb38f726d7",
@@ -15640,6 +15658,12 @@
     "contentHash": "7769ee6139242c14b4c8a8a5d1b2a7f02ace328a52544aefd67a5c252339015c",
     "repoId": 1497021128,
     "firstSeen": "2026-12-15T10:44:25.340Z"
+  },
+  "polymath-ai-labs.meadow@0.1.2": {
+    "commit": "6cdeefedbed4d16b88fe28c1cc2e91a062af8802",
+    "contentHash": "e44f406373f854d48dcdc55f6c37c751ed290790f597be073fb530ba1228d53b",
+    "repoId": 1497021128,
+    "firstSeen": "2026-12-15T20:19:36.041Z"
   },
   "pomelo2000.multi-repo-cards@0.1.0": {
     "commit": "0131300704698edd411d91a34b047dcf8566a5f8",
