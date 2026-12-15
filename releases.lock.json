@@ -785,6 +785,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-14T02:27:34.189Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.310": {
+    "commit": "ae0ca4983e99342e326d10e3c4498ecf21b45af4",
+    "contentHash": "eda0b2dec0a2eecde6662facab35116eb20786b32354ebb682474f4b07849ab1",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -10043,6 +10049,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-14T14:22:41.956Z"
   },
+  "leekh4232.hossam-orcaboard@0.4.1": {
+    "commit": "3c557e20d0addb7e82a44d7e8acd570acb0186d2",
+    "contentHash": "ed889256d5f65239b2af61885094c9452b5ac7ba81ec6e1abef0ca640411e364",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -10168,6 +10180,12 @@
     "contentHash": "6a7656a7c3af2a91f02e8216f6fdc4e57d0cc864a5f49c4c3d05e791a4e27d92",
     "repoId": 1460156950,
     "firstSeen": "2026-12-11T10:10:22.887Z"
+  },
+  "leriuslei.multi-agent-captain@1.1.0": {
+    "commit": "8b55b7a5d1b0abadb0cd0060d4ddaec5108e2c03",
+    "contentHash": "8b0da5bbf8d56c445f051c431969edd7db844d110d3657d2d13fdf231b3edb07",
+    "repoId": 1496415992,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
   },
   "li363920783.office-panel@0.1.1": {
     "commit": "78cc3a4dfa9fd4fd8849a19ac24cf5a5ffc3f2d9",
@@ -14003,6 +14021,12 @@
     "repoId": 1496308183,
     "firstSeen": "2026-12-14T15:08:15.013Z"
   },
+  "ohthanasak.thai-language-pack@0.1.4": {
+    "commit": "00fc470564d5f4118dfe36b40853a4bf0e4b97c5",
+    "contentHash": "612c175d4e6cf032d4b035e351f69b45c9ef558568775aca55ed5693ea0464bb",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
   "olegoliyar-cmd.oliyar-uk@1.4.278": {
     "commit": "d4cdb18595d04fd414f69391a679beb241968886",
     "contentHash": "473a932d07a1fb81d903a371241e4748223c4ea13da3549420550edd84eb2506",
@@ -15718,6 +15742,12 @@
     "contentHash": "e9d6ac91f07bf258df4ca40030be23ab11635ca1e54874ca8d9db2720e2d092d",
     "repoId": 1496937955,
     "firstSeen": "2026-12-15T01:48:49.658Z"
+  },
+  "rifat1.pomo-music@1.0.4": {
+    "commit": "b86e75104487659cf72c489d0628262df2bdb7f6",
+    "contentHash": "761dfef58af6b20f46a98f489735c5e5d9dbae794a05bd075febd1738b54937f",
+    "repoId": 1496937955,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
   },
   "rizanw.steno@0.1.6": {
     "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
@@ -17741,6 +17771,12 @@
     "repoId": 1495722420,
     "firstSeen": "2026-12-14T06:08:30.869Z"
   },
+  "supungbab.webstorm-new-dark-theme@1.1.0": {
+    "commit": "5d11f68b4209b3f4f22191cd63c6c0118ab61134",
+    "contentHash": "55974540a006bedbac395a968a8fa887bd588e2c6eefa095cc638777ec49c005",
+    "repoId": 1495722420,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
     "contentHash": "c55d718f41ab59be3fa4ff11948258def2540c99c2a7109e42466523bb0de8a9",
@@ -19714,6 +19750,12 @@
     "contentHash": "1e9ea2dc9c96e6374ad8e920b662efb020af40178415a998488249d0117e9173",
     "repoId": 1496135031,
     "firstSeen": "2026-12-14T10:33:02.915Z"
+  },
+  "wuh15.devloop-monitor@0.2.0": {
+    "commit": "fa97da8cc53fdec8a702c18566715af887e1748f",
+    "contentHash": "1106724cb3a4611ac2c5aedc36b0c9d0dd0530595514a1d1c3ad2cf46dfdbc73",
+    "repoId": 1496135031,
+    "firstSeen": "2026-12-15T02:26:25.233Z"
   },
   "wujiahu.antigravity-swarm-hive@0.1.0": {
     "commit": "501b54f38c344ecc4ba2c5a2a801705be1a7c3ab",
