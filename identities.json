@@ -2768,6 +2768,12 @@
     "repository": "innerfind/Orca-Weread",
     "firstSeen": "2026-12-12T14:18:08.298Z"
   },
+  "innerfind.x-sidebar": {
+    "repoId": 1497076710,
+    "ownerId": 62981381,
+    "repository": "innerfind/Orca-X",
+    "firstSeen": "2026-12-15T00:42:22.005Z"
+  },
   "inody.solarized-dark-theme": {
     "repoId": 1464184104,
     "ownerId": 13987367,
@@ -4117,6 +4123,12 @@
     "ownerId": 4633237,
     "repository": "Nagell/python-rich-syntax",
     "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
+  "nagell.toml-rich-syntax": {
+    "repoId": 1497024559,
+    "ownerId": 4633237,
+    "repository": "Nagell/toml-rich-syntax",
+    "firstSeen": "2026-12-15T00:42:22.005Z"
   },
   "naitsric.claude-procesos": {
     "repoId": 1456855616,

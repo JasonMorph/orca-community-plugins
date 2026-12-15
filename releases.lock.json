@@ -2249,6 +2249,12 @@
     "repoId": 1487733521,
     "firstSeen": "2026-12-10T01:08:23.811Z"
   },
+  "bandersnatch0x.taskharbor@0.0.4": {
+    "commit": "e290b91082dd791bcb2c961e1cc7fe4991e7b656",
+    "contentHash": "b290783d8e73babfcbeb9e89c641131e6f31dd9001a45de01f726ff167064511",
+    "repoId": 1487733521,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
+  },
   "baroned1707.claude-accounts@0.13.0": {
     "commit": "de49b04d1bbeeb9bb60355e76594b3af20b818af",
     "contentHash": "8add27194c4c6438f3ccca7b828d435382db36d222c21697b0f16087b98c062a",
@@ -7469,6 +7475,12 @@
     "repoId": 1450798059,
     "firstSeen": "2026-12-14T04:24:11.733Z"
   },
+  "hadisd.markdown-colorize@1.5.2": {
+    "commit": "cec4dd72ca440fa26ed364d102d659285bea5d09",
+    "contentHash": "e6cd6b5920b780ff05ab9fa6f63b8eb50a68c5a19bfdc928508ebcebdee3b2df",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
+  },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
     "contentHash": "0d5788a8b5a69889373e0234385e8d0f18d19ade776b1a72d4edf7a0b75adf56",
@@ -7684,6 +7696,12 @@
     "contentHash": "9d3ad1668c885f655a72b9ddd88a84deb4473f266c2d6c0b2b930aff94ee2a07",
     "repoId": 1495574294,
     "firstSeen": "2026-12-13T23:17:11.229Z"
+  },
+  "hermes-labs-ai.evidence-review@1.0.1": {
+    "commit": "5ad1c2e8a17168e3ae1cf4ed359d02b915f8a35f",
+    "contentHash": "a7ab13e8ecfda71524aec02b84c6e610b5cb64844f39e8ad6106453c85a2238f",
+    "repoId": 1495574294,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
   },
   "hexmyn.service-pack-sky@1.0.1": {
     "commit": "92c98bea40bade7b8f2e0cdd2574ba009a4b4646",
@@ -8386,6 +8404,12 @@
     "contentHash": "cd9bafcc4f6a7035e824c5d3ef68111f9ef3e6c582b6df5030f18e022aa7c4aa",
     "repoId": 1493916654,
     "firstSeen": "2026-12-12T14:18:08.298Z"
+  },
+  "innerfind.x-sidebar@0.1.0": {
+    "commit": "e305534835eee5c802325e0c9dfe64930d53cf17",
+    "contentHash": "5569701a1fd333a7b0476b4f392076fa2c58592cf60056706cabf8854c0957af",
+    "repoId": 1497076710,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
   },
   "inody.solarized-dark-theme@0.2.1": {
     "commit": "a49a18a820c2c0de40c659035a2244eecc52ce46",
@@ -10697,6 +10721,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-13T18:44:55.177Z"
   },
+  "lucas-caribe.agent-kanban@0.6.0": {
+    "commit": "839026cceace98e3fd93d67dc731f226abdce876",
+    "contentHash": "e87cac79c899dd447d492c99b52d225ebd941f6542b40e985ff7b7e0ffb80ac0",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
+  },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
     "contentHash": "7638d58125bd72623e7617edfda929d937799630034a4e6f028f66229b9330af",
@@ -11332,6 +11362,12 @@
     "contentHash": "4267f650f6fd286dcee647e80fadbb52fc981359411c890aa6e385fe5bf03a0c",
     "repoId": 1486323744,
     "firstSeen": "2026-12-14T16:08:22.832Z"
+  },
+  "matrix7095.owlgate@4.5.0": {
+    "commit": "5be2406f709ae13215c0b4989a3c11d8484cbe63",
+    "contentHash": "d0e5f4992661fae1049859e161ab539fc09817f0041a60fa37943a1fd597c78e",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -13361,6 +13397,12 @@
     "repoId": 1494570576,
     "firstSeen": "2026-12-13T04:45:54.900Z"
   },
+  "nagell.dimmed-graphite@1.2.2": {
+    "commit": "ff9b64ee03038b9f1fd7d9b3455401e2b4c6ebe2",
+    "contentHash": "b7325187d4e5eb92d7920b8248442e6f54966641bd4d1e8c4f407966638c59cb",
+    "repoId": 1494570576,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
+  },
   "nagell.python-rich-syntax@1.0.0": {
     "commit": "0c289832b44b09957541269b5892a66a25bbce6f",
     "contentHash": "011f3a35f740f9bf87d5a1a404c20a4f891e7d57e941b2959dc4996d1f798eb6",
@@ -13378,6 +13420,12 @@
     "contentHash": "e8b7f1b505b52ff03205d315c9942b96c6c4b898f36db9e7599d04d761957885",
     "repoId": 1494570621,
     "firstSeen": "2026-12-13T04:45:54.900Z"
+  },
+  "nagell.toml-rich-syntax@1.0.0": {
+    "commit": "3b63ee040f86bd12e696971469bc69fa27a1e2e0",
+    "contentHash": "eb1c6a5806af68c393943035b0351887457d0823f95aa513f4b046e3192a3208",
+    "repoId": 1497024559,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
   },
   "naitsric.claude-procesos@0.1.1": {
     "commit": "901bc88e3afaa6b9d94cde7e7efd715848cbcb01",
@@ -15628,6 +15676,12 @@
     "contentHash": "35d04e5c4551cf3ef4c515b28e68f52379b9fe0e9d37ac4f337e59a4c251d57e",
     "repoId": 1496937955,
     "firstSeen": "2026-12-14T22:43:33.938Z"
+  },
+  "rifat1.pomo-music@1.0.2": {
+    "commit": "dd6fba4ab6ac74798d31a57f70fbc722c51e17ec",
+    "contentHash": "408995895b22a0fee4bbcb4d3eeb78795a0a712c0d6c88e0b2e4d70ea43d32f8",
+    "repoId": 1496937955,
+    "firstSeen": "2026-12-15T00:42:22.005Z"
   },
   "rizanw.steno@0.1.6": {
     "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
