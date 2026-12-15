@@ -10073,6 +10073,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T02:26:25.233Z"
   },
+  "leekh4232.hossam-orcaboard@0.5.0": {
+    "commit": "257f8eaa6c7834ab006488588461841a627dee5b",
+    "contentHash": "3b40a4085ee2d8ab6fb8f72bf83460f807cf14e77eecccc77e06db4daeef0033",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T04:08:47.694Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -18190,6 +18196,12 @@
     "contentHash": "f0367c504cde09e57e64aef9d108eec242e76186d2d376c42825449f479982b7",
     "repoId": 1494545800,
     "firstSeen": "2026-12-13T02:26:21.818Z"
+  },
+  "themountaintree.agy-codex-powertools@0.2.0": {
+    "commit": "3b4ef6bb4bc1147a3d72e28ed7c275b2d7d56933",
+    "contentHash": "67a8e520c461f631ea0b48289ae99b580c269c2eb8f1681eb44b68b498af5566",
+    "repoId": 1494545800,
+    "firstSeen": "2026-12-15T04:08:47.694Z"
   },
   "thephani.sf-deploy@0.1.0": {
     "commit": "fb888ed7ef70f9e114c2b220b6de4ce29125ef33",
