@@ -10721,6 +10721,12 @@
     "repoId": 1486764824,
     "firstSeen": "2026-12-14T06:08:30.869Z"
   },
+  "longnm2704.vietnamese@1.7.0": {
+    "commit": "bf18c000fa9210cbb524b53444177d50e31e8b9a",
+    "contentHash": "5c4975f7b64c049ecb8c460ded705a4892e05462a3b0c7828ca54cc3596b868e",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-15T02:48:03.579Z"
+  },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
     "contentHash": "e28a427cf9e1fc0d6471a37faeefd5fb08eb3866f4fb673218815cbf8d9bfb67",
@@ -11416,6 +11422,12 @@
     "contentHash": "21f0b6310af2fa193922c2aa79bb88e6ab0226e0ccbe1fe1fc97506caaf11f7e",
     "repoId": 1486323744,
     "firstSeen": "2026-12-15T01:48:49.658Z"
+  },
+  "matrix7095.owlgate@4.5.2": {
+    "commit": "cb42ed03c3305f7379d3e4b8bc952a6b241b8bb8",
+    "contentHash": "7732e21aed07f8941fd025925c6ce057b0490737faf08237637780458f08de5b",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-15T02:48:03.579Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -14026,6 +14038,12 @@
     "contentHash": "612c175d4e6cf032d4b035e351f69b45c9ef558568775aca55ed5693ea0464bb",
     "repoId": 1496308183,
     "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
+  "ohthanasak.thai-language-pack@0.1.5": {
+    "commit": "784dd8ddf98b24406ca37f62d366acd75c09ceea",
+    "contentHash": "a6591ea9e664fd97f57fa3f2384b7250966acc36943b40aa759dbd2373f268ac",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-15T02:48:03.579Z"
   },
   "olegoliyar-cmd.oliyar-uk@1.4.278": {
     "commit": "d4cdb18595d04fd414f69391a679beb241968886",
