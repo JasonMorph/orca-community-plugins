@@ -10463,6 +10463,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T06:56:37.437Z"
   },
+  "leekh4232.hossam-orcaboard@0.8.6": {
+    "commit": "4f75a80f8470fa73187df9b55337669031673eb1",
+    "contentHash": "c55e48255f7070d102a67aae9c2c245a33cb362659e46d7b9449279b399d8563",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T17:09:10.664Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -14285,6 +14291,12 @@
     "repoId": 1458025821,
     "firstSeen": "2026-12-09T08:25:29.922Z"
   },
+  "nilsfreund.stacks@0.1.2": {
+    "commit": "ee5066b31cfc29e7d43c2f0706b3009f4237a98a",
+    "contentHash": "b2eb37e4107310347edf25d2d84e9840038a7800f57d4653fb76ccf305069247",
+    "repoId": 1498025157,
+    "firstSeen": "2026-12-15T17:09:10.664Z"
+  },
   "ninjars.pr-radar@0.2.1": {
     "commit": "7d674b7559f5ff94b2b0ac684072318f5316d6cc",
     "contentHash": "510ff586c84694352f35737d59a08ca14ba84c3e84131e66594bdbb3b20d2371",
@@ -17501,6 +17513,12 @@
     "repoId": 1451239680,
     "firstSeen": "2026-12-03T10:47:38.581Z"
   },
+  "shaurgon.conport-orca@0.11.6": {
+    "commit": "0b96d300d9e847996defe32bf5fa0dc6982fc994",
+    "contentHash": "4e660ce91347bc4c460f98a741ced97b827850e7c93365da204f29c3be4f4b54",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-15T17:09:10.664Z"
+  },
   "shaurgon.conport-orca@0.2.0": {
     "commit": "4d2cd9f9d21974de62cc36639bb5b9153880721c",
     "contentHash": "6e3a840474588e334ecb68b9b703417d0f273ce38ff1e75c32e50e93887295ca",
@@ -17704,6 +17722,12 @@
     "contentHash": "3083fb1ead1d1d257c355a3251aac6a54326780ce975b77572837c78fcc9f850",
     "repoId": 1455716056,
     "firstSeen": "2026-11-12T19:12:38.846Z"
+  },
+  "shugar03.stream-guard@0.1.2": {
+    "commit": "a8d1df06b7c8cfd1ea1a303edfa93142adf9fc6c",
+    "contentHash": "643fdd6c8349444c022773cb2cb3de8cdf0b5e644f166b66977d32b95e414c79",
+    "repoId": 1498021575,
+    "firstSeen": "2026-12-15T17:09:10.664Z"
   },
   "shumkov.cliproxy-usage@0.1.0": {
     "commit": "ffe80713ec5186ebfed6ad93d9552c86726221cb",
