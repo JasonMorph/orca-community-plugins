@@ -4673,6 +4673,12 @@
     "repoId": 1497716514,
     "firstSeen": "2026-12-15T12:26:57.630Z"
   },
+  "dbworkx.ticket-to-pr@0.2.1": {
+    "commit": "101432b68d66001260c6ccff44242d93719deef7",
+    "contentHash": "83b06ad56096bcf51506b14218319b347d5d2336f2aa677d2c88ba4fc53b3ddd",
+    "repoId": 1497716514,
+    "firstSeen": "2026-12-15T13:21:20.417Z"
+  },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
     "contentHash": "3aa9dec7d21f05588c3b7483ed858ac62eb170cebe4043f6ce38cead29e05eab",
@@ -8549,6 +8555,12 @@
     "repoId": 1496378581,
     "firstSeen": "2026-12-14T17:18:46.166Z"
   },
+  "icodelifee.dither-glass@0.7.0": {
+    "commit": "8d2b2cc35933594e31549098a6dad2f6d586acb0",
+    "contentHash": "6b23b1a611ad8b11fd83730eb8ad29e4fb291c333c00b628f6904935c5344e9f",
+    "repoId": 1496378581,
+    "firstSeen": "2026-12-15T13:21:20.417Z"
+  },
   "igorgsduarte.image-canvas@0.3.0": {
     "commit": "5e75d5460d9fef59f0c11651bb084b8516476acc",
     "contentHash": "a1efa442e715a76bea6d5e4e548d23864ccca374f5e5026d3e5274702baedb19",
@@ -9623,6 +9635,12 @@
     "repoId": 1468725454,
     "firstSeen": "2026-12-13T12:08:08.592Z"
   },
+  "juanpe.pit-wall@0.4.5": {
+    "commit": "e61f31dc4d30e731bbcde8c69d8e4e236233adc5",
+    "contentHash": "b56ce13c325377d0ccb89743f6f1b95cac31bee286d704d12f046daaf8c96b58",
+    "repoId": 1468725454,
+    "firstSeen": "2026-12-15T13:21:20.417Z"
+  },
   "juansarnaude.orcaj@0.5.0": {
     "commit": "daa25a4685b47cf9114ba6e7e1dc5467b45091be",
     "contentHash": "17d96afff6fe3f26535166951c9d0572fb921711e92b5d56a0a6e3436aabefc6",
@@ -9652,6 +9670,12 @@
     "contentHash": "e6cd78738b286d19d865dd9034e7cfd3bcfe2cd0d3189fe2b7cf916c60a121f3",
     "repoId": 1491805490,
     "firstSeen": "2026-12-14T16:44:14.009Z"
+  },
+  "jvm-builds.runner@0.6.0": {
+    "commit": "ae52406216f025a9e6a303fbdda7132e35aee458",
+    "contentHash": "83e2a7a3cf15034266b0fe1eec3890d76dfbed31a655fafd35205a5c808d0de9",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-15T13:21:20.417Z"
   },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
