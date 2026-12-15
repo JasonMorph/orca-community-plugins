@@ -2237,6 +2237,12 @@
     "repoId": 1493554660,
     "firstSeen": "2026-12-14T11:44:28.437Z"
   },
+  "backtthefuture.bot-command-center@1.3.1": {
+    "commit": "053d36abe6a0b79da91c9ba63c7d060df5535f5c",
+    "contentHash": "2dd8975ce1bfd904dff6d8fb4eaf1343b662ac49464a6c24ed93d279dcf7b07e",
+    "repoId": 1493554660,
+    "firstSeen": "2026-12-15T07:16:21.690Z"
+  },
   "bahachammakhi.kube-panel@0.1.0": {
     "commit": "c379f36d6670edd7b58a832aad0fbede0e5069d9",
     "contentHash": "2daf358b249bdf5b0d64416fa5bb3163eb6f381ace60db1833cc374db660530c",
@@ -10708,6 +10714,12 @@
     "contentHash": "e511adc4224ee9c85b1e808027def5463ed825485ca61ffd6ed80b285eec525e",
     "repoId": 1487280331,
     "firstSeen": "2026-12-07T16:18:39.247Z"
+  },
+  "lincq-cn.ttft-tps@0.3.0": {
+    "commit": "cea26c5e642345f97c3b119957b256576cb782e4",
+    "contentHash": "d20eb7b1706b43712d11a72f0287092bd5b41b5098d2bab4b0e2c07cc6d919ee",
+    "repoId": 1487280331,
+    "firstSeen": "2026-12-15T07:16:21.690Z"
   },
   "lindoo67.drawio@0.1.5": {
     "commit": "4ca1f4e301b149f06d0252111406611c74947116",
