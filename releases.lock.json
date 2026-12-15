@@ -12239,6 +12239,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-14T23:18:20.873Z"
   },
+  "matteoeusebi.italiano@1.4.311": {
+    "commit": "d162eadd8058f31a9702d3a81a042d4f8aa17426",
+    "contentHash": "f3d68c977caddac616ba1288e62e811006fe40661ffd977da23e4df8d20471bf",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-15T23:09:01.420Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
@@ -18971,6 +18977,12 @@
     "repoId": 1492517021,
     "firstSeen": "2026-12-12T11:17:07.547Z"
   },
+  "thes1ngularity.thread-card@0.4.0": {
+    "commit": "53db944ac73ce3f755d43df5a51a7da428a3fd9e",
+    "contentHash": "023fcb0d7fd3be38e1f4de4499cad8bdd22b908c0a9c8bbe42a1a708d5947f43",
+    "repoId": 1492517021,
+    "firstSeen": "2026-12-15T23:09:01.420Z"
+  },
   "thingweave.thingweave@0.9.0": {
     "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
     "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
@@ -20140,6 +20152,12 @@
     "contentHash": "b6fd4d2ad0e27b6dc838d31cf00d28678ed1e7f7825c3206ea9d61ada492cd45",
     "repoId": 1497313235,
     "firstSeen": "2026-12-15T06:56:37.437Z"
+  },
+  "williaminla.founders-guide@0.5.0": {
+    "commit": "944116f05cdedc7d68189884465889f971cb694e",
+    "contentHash": "8c106c01f55afeb15312a89e057c1869fc28f254923b13b7afe87226b2879569",
+    "repoId": 1497313235,
+    "firstSeen": "2026-12-15T23:09:01.420Z"
   },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
