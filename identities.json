@@ -2126,6 +2126,12 @@
     "repository": "Fisfzy/ORCA-TypstWriter",
     "firstSeen": "2026-12-10T14:10:31.119Z"
   },
+  "fission-systems.fission": {
+    "repoId": 1498032517,
+    "ownerId": 304260292,
+    "repository": "fission-systems/orca-fission",
+    "firstSeen": "2026-12-15T16:22:40.548Z"
+  },
   "fjdaj0419.prompt-enhance": {
     "repoId": 1492819241,
     "ownerId": 315866431,
@@ -4711,6 +4717,12 @@
     "ownerId": 49933188,
     "repository": "posaune0423/pstack-orca",
     "firstSeen": "2026-12-12T13:08:51.096Z"
+  },
+  "pr1p.learn-orca": {
+    "repoId": 1497833582,
+    "ownerId": 48266347,
+    "repository": "Pr1p/learn-orca",
+    "firstSeen": "2026-12-15T16:22:40.548Z"
   },
   "pr1p.mermaid-editor": {
     "repoId": 1439803990,

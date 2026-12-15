@@ -3245,6 +3245,12 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-15T09:45:52.604Z"
   },
+  "cedarloom.cswap@0.5.1": {
+    "commit": "04084735dbdf237bbc4f63fa965e5d28e599a295",
+    "contentHash": "f0a7574ffc022a95b2b977920e56c0880380618853079ad0744025da34ac7ccb",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-15T16:22:40.548Z"
+  },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
     "contentHash": "327bb2839c85c49be95523dd10cde7556dd458a96bacb19c1810e25a407f4768",
@@ -6754,6 +6760,12 @@
     "contentHash": "05173d3c3a112c63d834d5adc99ce1c76254e995c0954925b90307e7b5720d56",
     "repoId": 1491202792,
     "firstSeen": "2026-12-14T06:08:30.869Z"
+  },
+  "fission-systems.fission@1.2.0": {
+    "commit": "f697b5a93b37a734445f0a634c1f03a193a27c9c",
+    "contentHash": "5982b5ace87e6c7ce830d49d74463c4a95bb2e1f065ae9bc1946be309fc6a628",
+    "repoId": 1498032517,
+    "firstSeen": "2026-12-15T16:22:40.548Z"
   },
   "fjdaj0419.prompt-enhance@0.3.0": {
     "commit": "cc1a4976121a90479fdb6760eae83f1da2ec1289",
@@ -15574,6 +15586,12 @@
     "contentHash": "7ab6b0b50cd04d90c0b81b0a52efd6a5c576b534129f6bebe35bdb0a1439eec8",
     "repoId": 1488081547,
     "firstSeen": "2026-12-14T06:08:30.869Z"
+  },
+  "pr1p.learn-orca@0.4.2": {
+    "commit": "79af8e09fd430d7efc17f5182662e6ad2be98b48",
+    "contentHash": "93a2407e370e34465ee4e1c004ecc63d5cbbef81dbaf2baaf435ab4296336bc7",
+    "repoId": 1497833582,
+    "firstSeen": "2026-12-15T16:22:40.548Z"
   },
   "pr1p.mermaid-editor@0.3.1": {
     "commit": "d9acc95731c13f04dbe38766d202cfff36db0750",
