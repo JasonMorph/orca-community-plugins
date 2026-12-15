@@ -14069,6 +14069,12 @@
     "repoId": 1472732560,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "noppu-labs.phpantom@0.7.0": {
+    "commit": "ae5509da36b607c72f8802b630be52f4e19ad082",
+    "contentHash": "243e60b6254c5b34eaadc9ebb11260ae07ae25214bb4b2099d3fb05099b763cd",
+    "repoId": 1472732560,
+    "firstSeen": "2026-12-15T07:24:44.518Z"
+  },
   "noripi10.expo-themes@1.0.0": {
     "commit": "692eb4d00b3f25891c5ff89916fd864077fe4558",
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
@@ -15784,6 +15790,12 @@
     "contentHash": "3297d255690ffc4e924277776bb718b1d8aa9090dff502a41a3f0084ae106a61",
     "repoId": 1496001635,
     "firstSeen": "2026-12-14T18:07:10.578Z"
+  },
+  "ricardo121380.botstack@0.6.0": {
+    "commit": "e386e1af5ec22bb50dc8925a21a5a0fdb8733f0e",
+    "contentHash": "126b81f0055372e7ff0fe2108668b0df72a6d23286840fc4c1f703c1a7fd0dc5",
+    "repoId": 1496001635,
+    "firstSeen": "2026-12-15T07:24:44.518Z"
   },
   "ricardogranar.touch-bar@0.1.2": {
     "commit": "f137ea4f6a7f3235f6e1f7d7f80810503a01fbac",
