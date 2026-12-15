@@ -257,6 +257,12 @@
     "repoId": 1492075106,
     "firstSeen": "2026-12-11T02:26:18.639Z"
   },
+  "a-dangelo.lean4@0.1.0": {
+    "commit": "0a3dbfe91bd4da19b70ea9fe9fa4b1ddfd101549",
+    "contentHash": "fcb0b6f97a9bb729a9b1998ace427a6276512fc37c25a2b5fba6a120563deaba",
+    "repoId": 1483848210,
+    "firstSeen": "2026-12-15T22:43:40.812Z"
+  },
   "a-runshine.github-board@0.2.5": {
     "commit": "e8be374b1f7278562c0000f92a02b300cfbcc0de",
     "contentHash": "e13a93d98cb29d8190c11f5a67bb581da9870551d09c50bfc7cdf8a1f7cf082f",
