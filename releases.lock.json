@@ -3449,6 +3449,12 @@
     "repoId": 1480439235,
     "firstSeen": "2026-12-04T06:26:04.359Z"
   },
+  "chiduk.project-canvas@1.0.3": {
+    "commit": "5a4d0f6d0958e357a2ff1222b4e798170d8c011f",
+    "contentHash": "12a597cbc49a3d8ff3a5ce91bf55119fd8b0cc89f1f4e81cdc073918c42853e1",
+    "repoId": 1480439235,
+    "firstSeen": "2026-12-15T06:31:00.204Z"
+  },
   "chilango74.agent-preflight@0.1.0": {
     "commit": "7317ee4f7b651a05acbea47d11960c9f69621f62",
     "contentHash": "a9e0dd9f9bd1520136cc5986be6c62ee1abb486124259738bd224c895639d32a",
@@ -10139,6 +10145,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T06:10:48.821Z"
   },
+  "leekh4232.hossam-orcaboard@0.6.1": {
+    "commit": "d87e7dacd61eae67d388814752418fd3b6406a15",
+    "contentHash": "fe5e89fe0aa9361f6a746de94dbc7c504fc5fa458e598b20f5a5aa93f5a05ba4",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T06:31:00.204Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -10174,6 +10186,12 @@
     "contentHash": "b4ef5710dcb530a66bca9560303f33054575e032a3b43b06990ff344ad09d4f2",
     "repoId": 1460948798,
     "firstSeen": "2026-12-14T07:09:56.026Z"
+  },
+  "leeleelee3264.spyhop-orca@0.1.7": {
+    "commit": "2e9b3fd3412b9c32f4865e666d682ad684a90394",
+    "contentHash": "5a2f023b44be54336cf6672caa8d41da7bd84edd7fe2570ac160c2f0ee3d860b",
+    "repoId": 1460948798,
+    "firstSeen": "2026-12-15T06:31:00.204Z"
   },
   "lei0320.workspace-diff@0.19.1": {
     "commit": "e018bf6e3a94e06c352c6a21c7a831cb91e93389",
