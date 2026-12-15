@@ -10889,6 +10889,12 @@
     "repoId": 1483624256,
     "firstSeen": "2026-12-13T14:08:28.918Z"
   },
+  "lilykos.fishbone-api-usage@1.3.0": {
+    "commit": "e434097fc4607c7e958e97dea31be4eae7a9991b",
+    "contentHash": "bcb95533ac872a6df2e9f9a2512ed22d37253b829c450fe6249eae46fd0e5087",
+    "repoId": 1483624256,
+    "firstSeen": "2026-12-15T17:18:31.867Z"
+  },
   "lilykos.fishbone-progress@1.0.7": {
     "commit": "f11a6e013a3c5207afbbfb5750b506ba4851650a",
     "contentHash": "248a61cb945bd52fcc89608786264c2ee3fd8d248bf528a8431e3ba69d86d3cb",
@@ -20884,6 +20890,12 @@
     "contentHash": "34acf344ed84082fbb0af2e2cbdd926a4f6bc2791601f02eca04d891733f7204",
     "repoId": 1432367082,
     "firstSeen": "2026-12-15T15:44:44.552Z"
+  },
+  "yeleup.agent-queue@0.3.8": {
+    "commit": "eff8a3c2f36b7af839278254d0f2fc684f4e0e17",
+    "contentHash": "b2728ece69979a21f14f8c5e527d6af3f98afbff80875bbcc287b3a3f365e273",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-15T17:18:31.867Z"
   },
   "yeonjin1357.line-blame@0.1.0": {
     "commit": "45165ad5e5f9ea0b2978c7b0a8ea1f72c171a996",
