@@ -1439,6 +1439,12 @@
     "repository": "Dbraum/tapd-for-orca",
     "firstSeen": "2026-11-26T10:42:53.718Z"
   },
+  "dbworkx.mint-brut": {
+    "repoId": 1498375186,
+    "ownerId": 217116569,
+    "repository": "dbworkx/mint-brut-theme",
+    "firstSeen": "2026-12-15T21:43:30.823Z"
+  },
   "dbworkx.retro-classic": {
     "repoId": 1497715720,
     "ownerId": 217116569,
@@ -6493,6 +6499,12 @@
     "ownerId": 85864510,
     "repository": "yeonjin1357/orca-line-blame",
     "firstSeen": "2026-11-12T02:18:53.360Z"
+  },
+  "yiju-zhao.session-map": {
+    "repoId": 1498372870,
+    "ownerId": 29761446,
+    "repository": "yiju-zhao/orca-session-map",
+    "firstSeen": "2026-12-15T21:43:30.823Z"
   },
   "ymriri.intranet-share": {
     "repoId": 1494747069,
