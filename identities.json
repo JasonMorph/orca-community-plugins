@@ -239,6 +239,12 @@
     "repository": "aiua-dev/freehand-acp-bridge",
     "firstSeen": "2026-12-09T02:45:15.428Z"
   },
+  "aiueokaki0.noctis-plus-orca": {
+    "repoId": 1497492183,
+    "ownerId": 27180592,
+    "repository": "aiueokaki0/noctis-plus-orca",
+    "firstSeen": "2026-12-15T10:44:25.340Z"
+  },
   "aiurartanis.texzi-origami-orca": {
     "repoId": 1485914768,
     "ownerId": 98091664,
@@ -5456,11 +5462,23 @@
     "repository": "STAIxBWLB/ahub-orca",
     "firstSeen": "2026-12-11T01:24:37.718Z"
   },
+  "stanleytejakusuma.prompt-studio": {
+    "repoId": 1497629102,
+    "ownerId": 70442355,
+    "repository": "stanleytejakusuma/orca-prompt-studio",
+    "firstSeen": "2026-12-15T10:44:25.340Z"
+  },
   "steinlabz.octopus": {
     "repoId": 1469152173,
     "ownerId": 278769479,
     "repository": "SteinLabz/octopus",
     "firstSeen": "2026-11-23T19:13:45.185Z"
+  },
+  "stochastic-resonance-studio.ticgit-ui": {
+    "repoId": 1496996926,
+    "ownerId": 50203867,
+    "repository": "stochastic-resonance-studio/ticgit-orca",
+    "firstSeen": "2026-12-15T10:44:25.340Z"
   },
   "structworks.richdown": {
     "repoId": 1466277162,
