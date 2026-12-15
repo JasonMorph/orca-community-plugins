@@ -47,6 +47,12 @@
     "repoId": 1482354591,
     "firstSeen": "2026-12-08T15:43:16.859Z"
   },
+  "0xskars.agent-monitor-mimamori@0.1.4": {
+    "commit": "78136f2b8716be28365713e2230ab7d0cc82d728",
+    "contentHash": "836f1370b59365fe037649f9544a1c7d0c42bc14d070dcaa33adfe55f817cf87",
+    "repoId": 1482354591,
+    "firstSeen": "2026-12-15T07:07:03.564Z"
+  },
   "0xskars.todo-kanso@0.1.0": {
     "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
     "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
@@ -2428,6 +2434,12 @@
     "contentHash": "c3061597e17dcb9b9cb095b905243465be0beb1513275a6303617768a4791ce1",
     "repoId": 1474584959,
     "firstSeen": "2026-11-27T16:18:19.985Z"
+  },
+  "bf16-ai.bf16@1.0.2": {
+    "commit": "4f2feac84665a36afed991149bc807af7fac25e6",
+    "contentHash": "5036401bdd4e335fd5024d2ce9bf34f892f7cb4ca7b7770319a5a739b738db00",
+    "repoId": 1474584959,
+    "firstSeen": "2026-12-15T07:07:03.564Z"
   },
   "bhojanibilal24.activity-calendar@0.1.4": {
     "commit": "a87286c0f76cb7b5d3d079c1fbe7d2833343dacc",
@@ -8452,6 +8464,12 @@
     "contentHash": "cd3c41b40cc313dc6d2798d4824ff92a175b5041703830a9553afa3c1aadeb41",
     "repoId": 1445257937,
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "impinethanku.cot-panel@1.0.1": {
+    "commit": "539222f6f6715d63df1c387b624d1ef0ea128f16",
+    "contentHash": "937b84cf6f650cdeb868dd459ff65d2633bfb85e32b732aa749ce620f5d3b70c",
+    "repoId": 1497120422,
+    "firstSeen": "2026-12-15T07:07:03.564Z"
   },
   "impinethanku.speak-to-me@1.2.0": {
     "commit": "0c140d3ac56db58f01907e14c73a7157c5e9dcf4",
