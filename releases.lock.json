@@ -23,6 +23,12 @@
     "repoId": 1491446038,
     "firstSeen": "2026-12-15T01:22:57.385Z"
   },
+  "0xnicholasy.git-tasks@0.1.0": {
+    "commit": "571930ceeeb08020a1fb3f5510094bff9892201a",
+    "contentHash": "505f23ab9ebd6d4655ccd61df1c83671c2201c72c0759c957fb1d02e57c78c83",
+    "repoId": 1497547684,
+    "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
   "0xskars.agent-monitor-mimamori@0.1.0": {
     "commit": "e34bd19fb1a061df2237a581e24002947355f1e7",
     "contentHash": "2a88286fab01703a9917422dc5795c25d47d2aac7ecc4d7d94b157acb7294f24",
@@ -10361,6 +10367,12 @@
     "repoId": 1488772597,
     "firstSeen": "2026-12-14T13:45:15.917Z"
   },
+  "lciop123.turn-metrics@1.9.0": {
+    "commit": "767a6fcdadd566f13de517d061404e40969a00a8",
+    "contentHash": "ac49d475f381b65a886911473c33636127241761a9292fa4ade6e5ce172a8611",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
   "leekh4232.hossam-orcaboard@0.4.0": {
     "commit": "ad4fcf32df5395db6b0dc06e9f703293678aa6e2",
     "contentHash": "1f9cee8e9cdffb29a6a0135849d7f23090164a000bcb8db5d16c87ea46643264",
@@ -14363,6 +14375,12 @@
     "repoId": 1472732560,
     "firstSeen": "2026-12-15T07:24:44.518Z"
   },
+  "noppu-labs.phpantom@0.8.0": {
+    "commit": "f931d0995ce7d06154f85cb04737f8e5be4132bd",
+    "contentHash": "6bcff9c11e4e99a1bfac98e722b6c5d1703bcd45d9ffc34a5d18adeb81579d38",
+    "repoId": 1472732560,
+    "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
   "noripi10.expo-themes@1.0.0": {
     "commit": "692eb4d00b3f25891c5ff89916fd864077fe4558",
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
@@ -17609,6 +17627,12 @@
     "repoId": 1494599257,
     "firstSeen": "2026-12-13T11:17:21.595Z"
   },
+  "shimabox.orukai@0.8.1": {
+    "commit": "fde9b6a3c5c25810fd953bec96056d4f89ea2a36",
+    "contentHash": "dd92d3711494ee3d906d672c3d1a4dc467cacd5a697d65ffe27b46856d804cc9",
+    "repoId": 1494599257,
+    "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
   "shu-vro.read-aloud@0.1.0": {
     "commit": "7e0b47b37dd029940197d116f090a67b07642579",
     "contentHash": "3083fb1ead1d1d257c355a3251aac6a54326780ce975b77572837c78fcc9f850",
@@ -19924,6 +19948,12 @@
     "contentHash": "46eb73ec1b39bb062d13fec922ea5e79b19a28d7a4288112a125f4ca1dfd282b",
     "repoId": 1480328558,
     "firstSeen": "2026-12-13T00:46:24.889Z"
+  },
+  "williamscohen.feishu-bridge@0.6.0": {
+    "commit": "0504e92dac02ccc2ec28882834f8d45429824bab",
+    "contentHash": "b4bb51cc4a72c77b3d30cbe5f0a27cf445de969e195e8d07826c5724a8563949",
+    "repoId": 1480328558,
+    "firstSeen": "2026-12-15T14:21:33.536Z"
   },
   "williamwxz.bot-for-orca@0.1.4": {
     "commit": "3a9eda639bad9273e12d47d325b41d819c32fb35",
