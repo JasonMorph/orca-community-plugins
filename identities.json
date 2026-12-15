@@ -2759,7 +2759,7 @@
   "impinethanku.speak-to-me": {
     "repoId": 1492885877,
     "ownerId": 153376208,
-    "repository": "impinethanku/speak-to-me",
+    "repository": "impinethanku/speak-to-me-for-orca",
     "firstSeen": "2026-12-11T17:10:50.538Z"
   },
   "incompletebiped.localdock": {
@@ -5540,11 +5540,11 @@
     "repository": "Tauri-EPO/pstack-orca",
     "firstSeen": "2026-11-22T18:42:33.872Z"
   },
-  "tayduynguyen.legacy-encoding-viewer": {
+  "tayduynguyen.encoding-explorer": {
     "repoId": 1492177479,
     "ownerId": 194373571,
-    "repository": "TayDuyNguyen/orca-legacy-encoding-viewer",
-    "firstSeen": "2026-12-11T04:22:21.143Z"
+    "repository": "TayDuyNguyen/orca-encoding-explorer",
+    "firstSeen": "2026-12-15T05:22:03.124Z"
   },
   "tazaq.jb-containers": {
     "repoId": 1443463783,
