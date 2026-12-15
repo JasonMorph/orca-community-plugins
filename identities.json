@@ -5522,6 +5522,12 @@
     "repository": "talas9/orca-anti-hall",
     "firstSeen": "2026-12-10T17:41:39.483Z"
   },
+  "tankgit.bot-board": {
+    "repoId": 1497307373,
+    "ownerId": 7694464,
+    "repository": "tankgit/orca-bot-board",
+    "firstSeen": "2026-12-15T05:46:33.287Z"
+  },
   "taoxiaonj.api-usage-panel": {
     "repoId": 1489548322,
     "ownerId": 167599205,

@@ -8441,6 +8441,12 @@
     "repoId": 1492885877,
     "firstSeen": "2026-12-15T05:22:03.124Z"
   },
+  "impinethanku.speak-to-me@1.3.1": {
+    "commit": "b8fae7a82409a9ba217ae68e0935cf5b7db004b9",
+    "contentHash": "ba40f0165e406ed286dd032704cf722b5c344a711086d7d092f637bcaedaeaf2",
+    "repoId": 1492885877,
+    "firstSeen": "2026-12-15T05:46:33.287Z"
+  },
   "incompletebiped.localdock@0.1.0": {
     "commit": "ad2d82a22e76368d18495adfb7c0581ddf8ef0d9",
     "contentHash": "10a07c571fb07ae537764f4f7e7e06db862b0e53f9b2b1421f1d6f8503172a2a",
@@ -10102,6 +10108,12 @@
     "contentHash": "b39ff05bd1ec34968c1052c836a094cf3503c7daab72523fc3beb6d376ca25a2",
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T05:22:03.124Z"
+  },
+  "leekh4232.hossam-orcaboard@0.5.4": {
+    "commit": "989aae61fa3dd350d041bcb511c44b3e6c1a54ee",
+    "contentHash": "91367d34c51b7d2b81bb1095eb342188c0cae933b803961f937a5bbabcae7beb",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-15T05:46:33.287Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
@@ -17950,6 +17962,12 @@
     "contentHash": "569ba9079185b8d935feb1b4786356971ba5cfd3dcc5839e69fff75f4a4f381a",
     "repoId": 1491608456,
     "firstSeen": "2026-12-10T17:41:39.483Z"
+  },
+  "tankgit.bot-board@1.0.0": {
+    "commit": "39f44bd65efe4a2cddf0d34fab4bf115f8b91055",
+    "contentHash": "ca72ce639f9f1f50311a698daa24b796d88f9a4ff51a66f047015bb0325835ce",
+    "repoId": 1497307373,
+    "firstSeen": "2026-12-15T05:46:33.287Z"
   },
   "taoxiaonj.api-usage-panel@0.1.1": {
     "commit": "688146aa2d3ce148b7a285200e5a02d6ea523c50",
