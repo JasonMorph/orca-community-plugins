@@ -4763,6 +4763,12 @@
     "repoId": 1497442648,
     "firstSeen": "2026-12-15T08:25:08.194Z"
   },
+  "dengsixue-stack.mail-trigger@0.3.1": {
+    "commit": "598cb6ead0f2ec2e763adfec0446f34ea0f9c626",
+    "contentHash": "42cb1624e90d3adbc2ea73389adbd1c302ed3fb414bfc6a8cdbbc0472606ac95",
+    "repoId": 1497442648,
+    "firstSeen": "2026-12-15T09:22:24.919Z"
+  },
   "dennib.finline@0.2.0": {
     "commit": "9e6cdce0602ee3df018261bea5bdd2ce2007440e",
     "contentHash": "73efee03245fb9d27c562325e5f243fc9aba6c57d4f2acbedd84548ef23e35d8",
@@ -4918,6 +4924,12 @@
     "contentHash": "c6d0e67672c0d69b1d9c0e952c6e3cd4fea8ad65b505e4913aa90ad88c0ca9d4",
     "repoId": 1454847441,
     "firstSeen": "2026-11-16T08:36:55.622Z"
+  },
+  "diqibadao.ai-council@0.4.0": {
+    "commit": "9717952632f8839f3b078ca17d6fc49ac81adf8a",
+    "contentHash": "1e24fa6e142ba9a69f0f418e9d2589970feaa8d5e85d88740db21a36f74a1364",
+    "repoId": 1497525863,
+    "firstSeen": "2026-12-15T09:22:24.919Z"
   },
   "divlook.sidenote@0.10.0": {
     "commit": "16394c9af822c457ca5057b3d79cec7004d95534",
@@ -6694,6 +6706,12 @@
     "contentHash": "d0d82023b2b3430a3d086ea174180c8f3d99ab0291b93e85e0c8f8e762a74744",
     "repoId": 1471124893,
     "firstSeen": "2026-12-15T01:48:49.658Z"
+  },
+  "flylink-code.chat-gauge@0.4.2": {
+    "commit": "b16adea68e2d69a4af08d940be56a22bca6023e1",
+    "contentHash": "50c4437b2c7d7ccf787178faa3a664b0ccc80cfb6d37eb3e9ccff6553a54bf39",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-15T09:22:24.919Z"
   },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
@@ -16492,6 +16510,12 @@
     "contentHash": "7a76e64c288697397a34fa875bf266dc2c9a9f0503d39cbac00b50b911a9e56d",
     "repoId": 1453962022,
     "firstSeen": "2026-12-11T08:45:43.507Z"
+  },
+  "samfaina.kickoff@0.8.1": {
+    "commit": "44e534c0cd9447517f45631aa2b4a6129025fe27",
+    "contentHash": "56cd387d091bc9db06031b66c1f1ea16156f457c8e23db4c45d1b0651bbcc533",
+    "repoId": 1453962022,
+    "firstSeen": "2026-12-15T09:22:24.919Z"
   },
   "samwei12.laurel-theme@0.1.0": {
     "commit": "c90644e9fa2a67ef3dbcca66f69e35d699e223f7",
