@@ -401,6 +401,12 @@
     "repoId": 1498278202,
     "firstSeen": "2026-12-15T20:19:36.041Z"
   },
+  "adamrussak.graphify-studio@0.1.2": {
+    "commit": "d5abecfb8eb369a1d5dc7a8e421704c269481d10",
+    "contentHash": "78ad4539313051b803f593b9d49c9af2640d1efda563ec0ee0ed13122262e3fb",
+    "repoId": 1498278202,
+    "firstSeen": "2026-12-15T20:44:20.942Z"
+  },
   "adamski93.whalesong@1.0.0": {
     "commit": "c1647f86a3951163113f8c296e28dbf850e9fad5",
     "contentHash": "c26239cc8f1e7cc25a4a5016dfb7af1f8783fafd0dd8817bd8ae0a9d33978ce5",
@@ -3508,6 +3514,12 @@
     "contentHash": "65708bd02c875a6cdfc7059500b23cc5d366896784cf9fb015069bdfd7d330ee",
     "repoId": 1494006730,
     "firstSeen": "2026-12-15T03:47:38.883Z"
+  },
+  "chaoc2624.board-pro@0.8.23": {
+    "commit": "48f4962e26647b2d20f91ec249ab1b279d6689b9",
+    "contentHash": "b1ac3cfd7cd400addff9a6b81bd14b179603004b78f973b176e148c01be4738c",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-15T20:44:20.942Z"
   },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
