@@ -2480,6 +2480,12 @@
     "repository": "hasanalituran/orca-auto-dark-mode-windows",
     "firstSeen": "2026-11-21T11:14:00.764Z"
   },
+  "haspetltd.mattermost": {
+    "repoId": 1497512918,
+    "ownerId": 291028682,
+    "repository": "HasPetLTD/orca-mattermost",
+    "firstSeen": "2026-12-15T09:45:52.604Z"
+  },
   "haxudev.foundry-hosted-agents": {
     "repoId": 1489406402,
     "ownerId": 4555094,
