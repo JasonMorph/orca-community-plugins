@@ -3650,6 +3650,12 @@
     "repository": "Lukkaz/OrcaAutopilot",
     "firstSeen": "2026-12-04T16:19:58.825Z"
   },
+  "lutraden.trim-trailing-whitespace": {
+    "repoId": 1495802168,
+    "ownerId": 368796231,
+    "repository": "LutraDen/orca-trim-trailing-whitespace",
+    "firstSeen": "2026-12-15T03:47:38.883Z"
+  },
   "luxiangze.plasmid-viewer": {
     "repoId": 1474437404,
     "ownerId": 48643189,
@@ -4549,6 +4555,12 @@
     "ownerId": 639590,
     "repository": "piter75/orca-gruvbox-material-theme",
     "firstSeen": "2026-10-31T22:12:32.874Z"
+  },
+  "plataforma-a74.workflow-levels": {
+    "repoId": 1497211196,
+    "ownerId": 88054245,
+    "repository": "Plataforma-A74/workflow-levels",
+    "firstSeen": "2026-12-15T03:47:38.883Z"
   },
   "plozmun.redmine-tasks": {
     "repoId": 1444025053,

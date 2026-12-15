@@ -1499,6 +1499,12 @@
     "repoId": 1488179846,
     "firstSeen": "2026-12-14T04:24:11.733Z"
   },
+  "apple-ouyang.git-atlas@1.2.2": {
+    "commit": "0b208105330927cad52121fdbde03d609c4122a9",
+    "contentHash": "d8d13ed625cf20fb3108de83926b51eef1059fafba353a6a74a8372ffb4fad2f",
+    "repoId": 1488179846,
+    "firstSeen": "2026-12-15T03:47:38.883Z"
+  },
   "apple-ouyang.live-usage@1.0.0": {
     "commit": "06bed07f49d910ac2a49e7f957231bce42a5cc4f",
     "contentHash": "b78e44a6473b81527b8b4be85b2f47d0fbec87fb6e32c20d6883966a1cea11ad",
@@ -3358,6 +3364,12 @@
     "contentHash": "9f0d382cf6400230764ebf0eca706ee40d609bec5ed7859338643a457db4fac3",
     "repoId": 1494006730,
     "firstSeen": "2026-12-14T07:30:39.311Z"
+  },
+  "chaoc2624.board-pro@0.8.22": {
+    "commit": "79a042f18a4f4b63203f3847fdeb4a93f24ff90b",
+    "contentHash": "65708bd02c875a6cdfc7059500b23cc5d366896784cf9fb015069bdfd7d330ee",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-15T03:47:38.883Z"
   },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
@@ -10967,6 +10979,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-10T19:43:38.956Z"
   },
+  "lutraden.trim-trailing-whitespace@0.1.1": {
+    "commit": "29b457b906d87c80905f4a9f8e267608add3a973",
+    "contentHash": "bbd32ea0bc38d3f27f1f35e4ef1862ece28a90cdc0da51a8b2c150926503c0b4",
+    "repoId": 1495802168,
+    "firstSeen": "2026-12-15T03:47:38.883Z"
+  },
   "luxiangze.plasmid-viewer@0.1.0": {
     "commit": "e03cc2fa23a3010811de2b3671686e15055173f1",
     "contentHash": "e632bb4074beeb0fef4611bab76e2828b0cb9fc36fda9ed742ab0a2af8880316",
@@ -14962,6 +14980,12 @@
     "contentHash": "b6c1e928b52b5cbc6816bdd66e23fe3cda85c1bdf072cfe2cc0056f698fc1d8b",
     "repoId": 1441284983,
     "firstSeen": "2026-12-07T21:42:44.382Z"
+  },
+  "plataforma-a74.workflow-levels@0.1.0": {
+    "commit": "1008e135da16a40c46807e79865e5243d4d885da",
+    "contentHash": "6d92c0f3c342ff742cd3d6a22d4d08f7fd18afbc0fd373993f55490000dee6e6",
+    "repoId": 1497211196,
+    "firstSeen": "2026-12-15T03:47:38.883Z"
   },
   "plozmun.redmine-tasks@0.1.7": {
     "commit": "de6815dbe7d07366595e87ca5b8f496ab2c1d0c4",
