@@ -1517,6 +1517,12 @@
     "repoId": 1386820680,
     "firstSeen": "2026-12-15T14:08:28.991Z"
   },
+  "appetizers-io.outrider@0.4.0": {
+    "commit": "cce1e8be20fee0d8d5392df4c004b8ff9729be8e",
+    "contentHash": "87970ef55795bf5952b579fa6e2107b658a37141137d200eb3c8a3ce496b9d97",
+    "repoId": 1386820680,
+    "firstSeen": "2026-12-15T15:11:17.667Z"
+  },
   "apple-ouyang.ai-tab-rename@1.0.0": {
     "commit": "bfcc3bc35ba1689c9284fb4caf6dd885ef1a6c25",
     "contentHash": "50c3092844ef1229ee6c54065af09a92d4e5633f27ed55e2a964a4b21122fde8",
@@ -6928,6 +6934,12 @@
     "contentHash": "7f8d3949ca9428308893d2d69a9c19902b2777804977b61911b0fd12b56c58e9",
     "repoId": 1495102467,
     "firstSeen": "2026-12-14T05:23:06.585Z"
+  },
+  "galician-translators.galician-language-pack@1.0.4": {
+    "commit": "75a42c29b5da3f0460dd6f6bc7df9ca827129de4",
+    "contentHash": "228d5aba14b9f8135e3dc10b5ac133dd93b8ca547d9cd05a533054538b456e86",
+    "repoId": 1495102467,
+    "firstSeen": "2026-12-15T15:11:17.667Z"
   },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
@@ -14057,6 +14069,12 @@
     "repoId": 1447300057,
     "firstSeen": "2026-11-07T19:10:58.378Z"
   },
+  "neoagentman.feishu-notify@0.3.0": {
+    "commit": "9a7db42ff9c39222a31b7c2b72864c539cea45c3",
+    "contentHash": "ca340fc223dfdcf18c5c1354c2a0fba28f8fc9ce562b177fe9c049ee30e83834",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-15T15:11:17.667Z"
+  },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
     "contentHash": "2f1cd7b78f22c87d4ff5bbfd720582b7ba5f690856c250fa76bbc2e11dfdca41",
@@ -14968,6 +14986,12 @@
     "contentHash": "c1f866cf937a0a5fede974373a3e00a702e2a29d1d43d60724629e8059029f8c",
     "repoId": 1446103121,
     "firstSeen": "2026-11-17T16:18:00.553Z"
+  },
+  "parkth1026.parkth1026-pstack-orca@0.6.0": {
+    "commit": "88de7bd1b09cf8c059bbc30ad01d2970c8e592b7",
+    "contentHash": "f7c88f1fd127db861725fb7c4707cf65b214fd65f7a0bb461c1338043300c1e5",
+    "repoId": 1493113379,
+    "firstSeen": "2026-12-15T15:11:17.667Z"
   },
   "patrickschababerle.peer-bridge@0.1.0": {
     "commit": "df2153e93ca7d667f7d1c5241995bdb00f00da28",
@@ -18772,6 +18796,12 @@
     "contentHash": "cd2474f73e079326200dc80e568f5afb785ba97ef8e0f6e5ebdec9917f3195d5",
     "repoId": 1488083623,
     "firstSeen": "2026-12-14T18:07:10.578Z"
+  },
+  "thingweave.thingweave@0.9.4": {
+    "commit": "98a2e1cf999ef07fc280d2df37c788af0ec1af83",
+    "contentHash": "868254f7f0f5437e81663d980e5119dec1bab3565857d9986c190a383ae8b95c",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-15T15:11:17.667Z"
   },
   "thinkjson.worktree-dashboard@0.1.0": {
     "commit": "858137b0b4d603b1f061fa752f2ee3d5f64ff17e",

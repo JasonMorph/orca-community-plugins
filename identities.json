@@ -4286,6 +4286,12 @@
     "repository": "narimanisakhanov-creator/orca-xlsx-editor",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "neoagentman.feishu-notify": {
+    "repoId": 1497379241,
+    "ownerId": 279371579,
+    "repository": "NeoAgentman/orca-feishu-notify",
+    "firstSeen": "2026-12-15T15:11:17.667Z"
+  },
   "net-runners-com.everything-viewer": {
     "repoId": 1468939093,
     "ownerId": 240148764,
@@ -4519,6 +4525,12 @@
     "ownerId": 15814449,
     "repository": "palulabs/orca-tycoon",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "parkth1026.parkth1026-pstack-orca": {
+    "repoId": 1493113379,
+    "ownerId": 18716852,
+    "repository": "parkth1026/pstack-orca",
+    "firstSeen": "2026-12-15T15:11:17.667Z"
   },
   "patrickschababerle.peer-bridge": {
     "repoId": 1489776146,
