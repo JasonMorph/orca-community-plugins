@@ -6959,6 +6959,12 @@
     "repoId": 1471124893,
     "firstSeen": "2026-12-16T05:08:43.476Z"
   },
+  "flylink-code.chat-gauge@0.4.4": {
+    "commit": "aa223ae81c14a9704a5eaac12c0725cbae8e8a4d",
+    "contentHash": "5eeccdd599003fbebf4575211d5a0267a7e86c25b8fec479ae605c239a0937a7",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-16T05:42:45.922Z"
+  },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
     "contentHash": "19bc7420caed9bd5fa6d9b3befffeabf24db541264d57360037029f7549a6744",
@@ -10690,6 +10696,12 @@
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
     "repoId": 1460948798,
     "firstSeen": "2026-11-17T05:39:16.536Z"
+  },
+  "leeleelee3264.spyhop-orca@0.1.10": {
+    "commit": "56433f04183987572af58abe9ef46bfb0d144af8",
+    "contentHash": "df638ba0b37fa6793a1d5b8350647c659000897e8b3f074104fcc828eb3aa00b",
+    "repoId": 1460948798,
+    "firstSeen": "2026-12-16T05:42:45.922Z"
   },
   "leeleelee3264.spyhop-orca@0.1.2": {
     "commit": "1984f4bfda65b2c84a63af48494173580e7c00cd",
@@ -18778,6 +18790,12 @@
     "contentHash": "90ca8fd259678cab39f7e0fb119f9cc71a0cc6711ffa60c25aca314f69977ea8",
     "repoId": 1497682455,
     "firstSeen": "2026-12-16T04:42:48.188Z"
+  },
+  "suqihui1102-a11x.agent-todos@0.5.0": {
+    "commit": "3f2d02a9283d3ddc2ce97ad320e718e5a3978895",
+    "contentHash": "1a2647e58a7bfa34a53b259e0734f1ef7fd7678a538e5160ea84a531dc484c2f",
+    "repoId": 1497682455,
+    "firstSeen": "2026-12-16T05:42:45.922Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
