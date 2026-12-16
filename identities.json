@@ -4478,6 +4478,12 @@
     "repository": "Nemreaper/Nem-Obsidian-Orca",
     "firstSeen": "2026-12-16T17:12:43.318Z"
   },
+  "nemreaper.nem-voice": {
+    "repoId": 1499483357,
+    "ownerId": 282402703,
+    "repository": "Nemreaper/Nem-Orca-Voice-Plugin",
+    "firstSeen": "2026-12-16T17:37:36.030Z"
+  },
   "neoagentman.feishu-notify": {
     "repoId": 1497379241,
     "ownerId": 279371579,
@@ -6871,6 +6877,12 @@
     "ownerId": 119084655,
     "repository": "Zhaoyikaiii/leaf-orca-plugin",
     "firstSeen": "2026-12-10T14:45:20.409Z"
+  },
+  "zhtguan.slurm-monitor": {
+    "repoId": 1499541419,
+    "ownerId": 49611282,
+    "repository": "zhtguan/orca-slurm-monitor",
+    "firstSeen": "2026-12-16T17:37:36.030Z"
   },
   "zhucl1006.needs-you-inbox": {
     "repoId": 1482954506,
