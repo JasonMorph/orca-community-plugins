@@ -6971,11 +6971,23 @@
     "repoId": 1483379500,
     "firstSeen": "2026-12-04T11:02:34.355Z"
   },
+  "fernando24164.clippy-companion@0.2.0": {
+    "commit": "6b73d48a67c4b81226e0fd3d4db56f9c9c8d0211",
+    "contentHash": "6694c0b897df9a82acde98f3d804de3bb8173bfbcd99e59a7fca1724d8e4c59d",
+    "repoId": 1483379500,
+    "firstSeen": "2026-12-16T16:42:43.284Z"
+  },
   "fernando24164.vault-secrets@0.1.0": {
     "commit": "29514341a03e5aab66d16996944c0b1cc00352d0",
     "contentHash": "19df048c7bfcd6978756e5a796ed1a2129d7ac0ab328a2e1590930e84411667d",
     "repoId": 1483458605,
     "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
+  "fernando24164.vault-secrets@0.2.0": {
+    "commit": "52360b1009075c2f48d24333c0509cca5ca74081",
+    "contentHash": "b61948da15b11c5e0dbd77c601caa32788448ed9a9b9b1f6176b5d710b369812",
+    "repoId": 1483458605,
+    "firstSeen": "2026-12-16T16:42:43.284Z"
   },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
@@ -10025,6 +10037,12 @@
     "repoId": 1497409009,
     "firstSeen": "2026-12-16T15:42:48.550Z"
   },
+  "jinhaocong.sprintkit@2.5.0": {
+    "commit": "4793a9df6b4fb860afd1e99a6434c9d9452b687c",
+    "contentHash": "2238e5429cb81ca7f2f9031b74575d7e2be76d0dd2327a3d5b7131aa1076a153",
+    "repoId": 1497409009,
+    "firstSeen": "2026-12-16T16:42:43.284Z"
+  },
   "jinjin9876.agent-load@1.0.1": {
     "commit": "4a90828f07cef6ab77177e5084a01fe0096962bf",
     "contentHash": "4a23773a6f93528c461cc41e607eebe397c4ac67786bc99272bdd96d46bf481a",
@@ -12634,6 +12652,12 @@
     "contentHash": "a8acb6302f2ac9967312c974a3fef2c6ff968bff80fb5727a9e34a5dc76772a9",
     "repoId": 1486323744,
     "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "matrix7095.owlgate@4.8.2": {
+    "commit": "1ccd6a1bdbe7d35e0422cc99e7e3b4573efdfe13",
+    "contentHash": "60dc296c53889c72b767bc80fc1bd980d946e79da37eb638754cd80008848da8",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-16T16:42:43.284Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -19126,6 +19150,12 @@
     "contentHash": "9c5d6eaba305cf7536144141bb593c97dc1bd590e748b687fda473d77ac1bc02",
     "repoId": 1496996926,
     "firstSeen": "2026-12-16T09:42:29.519Z"
+  },
+  "stochastic-resonance-studio.ticgit-ui@0.3.3": {
+    "commit": "3f041b94766ecdbef0452cf95ad5d49185c30379",
+    "contentHash": "450097066afa7402cd5aac9b9e5353a042a55d52569023513ab361ad0fae77ba",
+    "repoId": 1496996926,
+    "firstSeen": "2026-12-16T16:42:43.284Z"
   },
   "structworks.richdown@0.13.0": {
     "commit": "75c151856c375264e77c3f9389a290c208a00e58",
