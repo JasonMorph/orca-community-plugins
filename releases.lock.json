@@ -305,6 +305,12 @@
     "repoId": 1498732778,
     "firstSeen": "2026-12-16T07:08:56.124Z"
   },
+  "a97652216-oss.regia-beta@1.0.4": {
+    "commit": "478b1e055f5ce8ca6d03dd31c203192c804267ab",
+    "contentHash": "139026a57e5d261b85b9dfec50e1661fed3fcbeb7ace51fac57bfc2aeefb8ac0",
+    "repoId": 1498732778,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
   "aamonnaig4.activity-monitor@1.0.0": {
     "commit": "0aa7174d882d23a29c0b45b7f9cb1bcacefb94f9",
     "contentHash": "376839067d6b90578025765378b5ad6ce1c93493452836a0fd37737af4d81821",
@@ -3574,6 +3580,12 @@
     "contentHash": "b1ac3cfd7cd400addff9a6b81bd14b179603004b78f973b176e148c01be4738c",
     "repoId": 1494006730,
     "firstSeen": "2026-12-15T20:44:20.942Z"
+  },
+  "chaoc2624.board-pro@0.8.24": {
+    "commit": "a11c65e4ed3cc87942255217e4fbdafeca3225a2",
+    "contentHash": "4c8bff6aa5be01460f521c70bc4cef39ce51da31bbe9d349c01a78c1cbd80387",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
   },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
@@ -8057,6 +8069,12 @@
     "repoId": 1497512918,
     "firstSeen": "2026-12-16T07:42:25.539Z"
   },
+  "haspetltd.mattermost@0.6.0": {
+    "commit": "31b8f40cb20d3b168f1c2a9f786c701d6d8b714d",
+    "contentHash": "2937ec029d85207b94e2e168b6a6c716417c14d3506dde7b35ceb95c9d3461f6",
+    "repoId": 1497512918,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
   "haxudev.foundry-hosted-agents@0.1.0": {
     "commit": "786b0640081f2ae228c277884b1532bb38f726d7",
     "contentHash": "ffe71969692c808a5d4e56f6384e7bd5fac67dc1a946dbbb77407423dfd74fa8",
@@ -8962,6 +8980,18 @@
     "contentHash": "93e5f6a985086d8b81d131593ed2be6e98d1749d7ab62a1647fd90c82e8509fc",
     "repoId": 1492885877,
     "firstSeen": "2026-12-15T17:43:43.204Z"
+  },
+  "imzhizi.wechat-dark@0.1.4": {
+    "commit": "7ffede3355d7eff721d3551232a3d31542084c87",
+    "contentHash": "70926b7c0c84119e334724ea69931e677b8fce737fef825f013bafa49dc1be5d",
+    "repoId": 1498921712,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
+  "imzhizi.wechat-terminal@0.1.1": {
+    "commit": "6227fd021db1d80c11c2103facf4138f03918ea7",
+    "contentHash": "acdbf9fe5cc7773f2ff38cde4ecc362aece29c5870fee2ecb267f5e473e96304",
+    "repoId": 1498921910,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
   },
   "incompletebiped.localdock@0.1.0": {
     "commit": "ad2d82a22e76368d18495adfb7c0581ddf8ef0d9",
@@ -10744,6 +10774,12 @@
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
     "repoId": 1496075477,
     "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.5": {
+    "commit": "4734f3488283b6b2c68ab78abc3a596f857ea762",
+    "contentHash": "0947148661a6c1b5cf58ebb0b03924480a6246ef0a4680c9881d2fc24ae9ab60",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
   },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
@@ -12604,6 +12640,12 @@
     "contentHash": "735aa4b7e147645bccdc2d293225f241f4efc97861d1c6ee6d59a1442e76a130",
     "repoId": 1495836999,
     "firstSeen": "2026-12-14T07:09:56.026Z"
+  },
+  "mculp.usage-governor@0.1.3": {
+    "commit": "7232365faf1ae7d02bc7c107807b10c4d737274a",
+    "contentHash": "c32843b6c12189344cc76d3bef84bfb4eb2c4ffe0feb4c692cbb7c2e84a8f612",
+    "repoId": 1495836999,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
   },
   "mcxinyu.adb-helper@0.1.0": {
     "commit": "6ec1408270c24c459c2816df12bf91ad0ed63335",
@@ -20369,6 +20411,12 @@
     "repoId": 1457921937,
     "firstSeen": "2026-11-28T05:16:04.915Z"
   },
+  "wallowbear.pixel-office@0.2.0": {
+    "commit": "613dfa9cd5c363fc347b3c390303f003d394535f",
+    "contentHash": "9a314eee77cb47b39486d540971ba61ab99af877bee412aac3350ec007e1f3b4",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
   "wangdf-x.usage-meter@1.0.0": {
     "commit": "49a5e583bc7e127fc3225a8fc05d7d1180635a45",
     "contentHash": "77ce5c5e9652d36db492a20f234c3b9c55840f65c86dbf82508e74205a566cf3",
@@ -20957,6 +21005,12 @@
     "repoId": 1486643175,
     "firstSeen": "2026-12-14T13:22:08.170Z"
   },
+  "woyun520.weixin-bot@0.1.3": {
+    "commit": "2996a1f9bb8f5bf3ad0cd5c7be50131e6e8a3966",
+    "contentHash": "71bcfe66f6f56620d774b80e908e786dc66d21bb78c277ceddf56b507c1dd730",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
   "wqliang.wecom-bridge@1.0.0": {
     "commit": "490ca55f395c294a60f06dfbd8df65ac55ddb66c",
     "contentHash": "337e1c78c72ee17881c5bbc733de95cf34dea3810756190f870edbdeda1632ad",
@@ -21358,6 +21412,12 @@
     "contentHash": "6c94ef7f82856bc20b135a9bbffb48d296cc942d3ccc739e8f5bc85861f43c80",
     "repoId": 1488134976,
     "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
+  "yakwu.feishu-bots@0.6.0": {
+    "commit": "71e11b64062a4372a2d03bbffef80958ec366847",
+    "contentHash": "2ae94622679953e04f9ecb783600381ab1f33858fece7bdd6f10baf6f7fb5507",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-16T08:21:27.292Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",

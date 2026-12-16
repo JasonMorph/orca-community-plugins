@@ -2924,6 +2924,18 @@
     "repository": "impinethanku/speak-to-me-for-orca",
     "firstSeen": "2026-12-11T17:10:50.538Z"
   },
+  "imzhizi.wechat-dark": {
+    "repoId": 1498921712,
+    "ownerId": 38089699,
+    "repository": "imzhizi/orca-wechat-dark-theme",
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
+  "imzhizi.wechat-terminal": {
+    "repoId": 1498921910,
+    "ownerId": 38089699,
+    "repository": "imzhizi/orca-wechat-dark-terminal-theme",
+    "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
   "incompletebiped.localdock": {
     "repoId": 1410848657,
     "ownerId": 16612816,
@@ -6289,6 +6301,12 @@
     "ownerId": 61113260,
     "repository": "wahaha1024/inkstone-orca",
     "firstSeen": "2026-11-14T16:13:50.148Z"
+  },
+  "wallowbear.pixel-office": {
+    "repoId": 1498921703,
+    "ownerId": 1463755,
+    "repository": "wallowbear/orca-pixel-office",
+    "firstSeen": "2026-12-16T08:21:27.292Z"
   },
   "wangdf-x.usage-meter": {
     "repoId": 1486713524,
