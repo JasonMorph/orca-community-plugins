@@ -6941,6 +6941,12 @@
     "repoId": 1480876565,
     "firstSeen": "2026-12-04T21:42:56.419Z"
   },
+  "frehu.arbitrary-ui@0.11.0": {
+    "commit": "49af73ce620c5c1d21f5b18be36b17fcc21e3d2f",
+    "contentHash": "e9dbf87e0eb4215a042c3a41fed0bafb2961235b0c1e233ff97a901776ad63be",
+    "repoId": 1448043098,
+    "firstSeen": "2026-12-16T00:08:35.484Z"
+  },
   "funnysomething.idleorca@1.1.0": {
     "commit": "644c6f053ab709fea4ed74696d75becfc129e271",
     "contentHash": "17c8775ba9b85156d02b41f1545a40be59fc3d50d26df27967ad417683cb7dd0",
@@ -12563,6 +12569,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-11T00:41:19.454Z"
   },
+  "meteorpark.looknmedam@0.14.0": {
+    "commit": "a90d3f2efc0ed347306f52310506e3c55e4d4a89",
+    "contentHash": "c8547f0fdf6ec1d600132ae30d92142b73ecb1041f062fed7d5d356501522f73",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-16T00:08:35.484Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -15707,6 +15719,12 @@
     "repoId": 1497021128,
     "firstSeen": "2026-12-15T20:19:36.041Z"
   },
+  "polymath-ai-labs.meadow@0.1.3": {
+    "commit": "e12b2a47e525083a3bdc80b032264f4bacbc44e0",
+    "contentHash": "12dc4749bf1c830e70c939f0d640aeaf376d913c32255814524624e9283f614a",
+    "repoId": 1497021128,
+    "firstSeen": "2026-12-16T00:08:35.484Z"
+  },
   "pomelo2000.multi-repo-cards@0.1.0": {
     "commit": "0131300704698edd411d91a34b047dcf8566a5f8",
     "contentHash": "06326989ac9a5875514bafb4cc331ac071506688e91f5760281346df50dcc924",
@@ -15874,6 +15892,12 @@
     "contentHash": "46da68e73c224f4903aa0da81ffc4e2178260b86f3757593ee49b00f4ea24238",
     "repoId": 1494858678,
     "firstSeen": "2026-12-13T10:18:39.793Z"
+  },
+  "qtssuisz.bot-timeline@0.1.2": {
+    "commit": "6fcd49a0903a43eaa588d1882779b3b071943508",
+    "contentHash": "fc7cbbc7d1a36f1e4c3d5b433cc59d9e344d3076bca4e3984ce94cd2ecca4d48",
+    "repoId": 1494858678,
+    "firstSeen": "2026-12-16T00:08:35.484Z"
   },
   "quanghau123.openvpn-auto@0.1.1": {
     "commit": "0a1b149c3f972d1bea9ebfd726c5861481909e7a",
