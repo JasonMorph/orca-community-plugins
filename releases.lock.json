@@ -5165,6 +5165,12 @@
     "repoId": 1497525863,
     "firstSeen": "2026-12-15T09:22:24.919Z"
   },
+  "diqibadao.ai-council@0.5.0": {
+    "commit": "98cb515424f71a17d2d09c0b675cbacec3c769a1",
+    "contentHash": "779ab5b40082c63013524bd7402e3699c2809ca8b3d268cd77542778b15e5462",
+    "repoId": 1497525863,
+    "firstSeen": "2026-12-16T08:42:28.407Z"
+  },
   "divlook.sidenote@0.10.0": {
     "commit": "16394c9af822c457ca5057b3d79cec7004d95534",
     "contentHash": "8edee4b092e4a70d14f2dc18dd106db2cbb5f6f4548248f63186f2417544c235",
@@ -9712,6 +9718,12 @@
     "contentHash": "b4610436d940ac6b6c36f0739f9b15dc3fd6aa537867aae43728b387959c7688",
     "repoId": 1497409009,
     "firstSeen": "2026-12-16T07:08:56.124Z"
+  },
+  "jinhaocong.sprintkit@2.2.1": {
+    "commit": "722da58c4b9dc2cc989f994d72ecbe29f8465fac",
+    "contentHash": "c6356ebe4a88889ba2bb3be84f0cfdf56395d8e9f44657b0981fe712ccb40320",
+    "repoId": 1497409009,
+    "firstSeen": "2026-12-16T08:42:28.407Z"
   },
   "jinjin9876.agent-load@1.0.1": {
     "commit": "4a90828f07cef6ab77177e5084a01fe0096962bf",
@@ -19109,6 +19121,12 @@
     "repoId": 1464775734,
     "firstSeen": "2026-11-23T04:20:46.997Z"
   },
+  "th-yong.agent-run-inspector-team@0.7.10": {
+    "commit": "b16ae242af02a7391749b39c13d9295309c90dd6",
+    "contentHash": "34d8510f319373b8be62114fe7a7e318bf4ba369bfea2a06d7198de86998e659",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-16T08:42:28.407Z"
+  },
   "th-yong.agent-run-inspector-team@0.7.3": {
     "commit": "abee45b49928cac2140ed7b5974d96fca5150e78",
     "contentHash": "d2ee6660be4ca8ea2d2a542d3894df5aec21d57ba86a0bcfe481364b1a2006dd",
@@ -20417,6 +20435,12 @@
     "repoId": 1498921703,
     "firstSeen": "2026-12-16T08:21:27.292Z"
   },
+  "wallowbear.pixel-office@0.2.1": {
+    "commit": "d2585ac88624cca3b16bac6f06a340fab4594dec",
+    "contentHash": "ed696cb9655a3ea43cf5cbddccd00a8da5834f700686620d6ccd66fa1acd4ddd",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-16T08:42:28.407Z"
+  },
   "wangdf-x.usage-meter@1.0.0": {
     "commit": "49a5e583bc7e127fc3225a8fc05d7d1180635a45",
     "contentHash": "77ce5c5e9652d36db492a20f234c3b9c55840f65c86dbf82508e74205a566cf3",
@@ -21418,6 +21442,12 @@
     "contentHash": "2ae94622679953e04f9ecb783600381ab1f33858fece7bdd6f10baf6f7fb5507",
     "repoId": 1488134976,
     "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
+  "yakwu.feishu-bots@0.6.1": {
+    "commit": "84720f9074399360cb39e3298cc279cf6d66717e",
+    "contentHash": "213ad936dcf9f727ac38cf77ab0578b493b9c6cd72dcb649502d9e1675059b47",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-16T08:42:28.407Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
