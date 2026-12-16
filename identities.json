@@ -2174,6 +2174,12 @@
     "repository": "fernando24164/vault-secrets",
     "firstSeen": "2026-12-04T12:23:01.782Z"
   },
+  "fhat-dev.openpbs-toolkit": {
+    "repoId": 1497272758,
+    "ownerId": 362932366,
+    "repository": "fhat-dev/orca-openpbs-toolkit",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
   "fireworkofsummer.smart-chat-namer": {
     "repoId": 1485806407,
     "ownerId": 113152549,
@@ -2899,6 +2905,66 @@
     "ownerId": 46880961,
     "repository": "im-adarsh/orca",
     "firstSeen": "2026-12-05T02:42:36.160Z"
+  },
+  "im-adarsh.im-mono-icons": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-filled-dark": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-filled-light": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-filled-paper": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-tinted-dark": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-tinted-light": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-tinted-paper": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-underline-dark": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-underline-light": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-underline-paper": {
+    "repoId": 1438372971,
+    "ownerId": 46880961,
+    "repository": "im-adarsh/orca",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
   },
   "im-adarsh.jetbrains-icons": {
     "repoId": 1438372971,
@@ -5701,6 +5767,12 @@
     "ownerId": 278769479,
     "repository": "SteinLabz/octopus",
     "firstSeen": "2026-11-23T19:13:45.185Z"
+  },
+  "steinx.magpie-route": {
+    "repoId": 1499406825,
+    "ownerId": 3668417,
+    "repository": "SteinX/orca-magpie-route",
+    "firstSeen": "2026-12-16T15:14:08.154Z"
   },
   "stixhub.omniquota": {
     "repoId": 1498642129,

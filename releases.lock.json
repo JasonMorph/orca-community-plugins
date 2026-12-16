@@ -1853,6 +1853,12 @@
     "repoId": 1480629058,
     "firstSeen": "2026-12-10T06:31:12.771Z"
   },
+  "aprilvkuo.bot-projects-board@0.9.3": {
+    "commit": "610a07bcb8197edafcbf677c6ef6dc3cb3ba9e6c",
+    "contentHash": "a3d16ef0c195113df9cd0e040f2256a25d1fa2741b56a3c1ab8b2b39d60ccb4e",
+    "repoId": 1480629058,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
   "aprilvkuo.host-resource-board@0.3.1": {
     "commit": "0e7a9fc964036a6d862fac329f2cec9af5f13e64",
     "contentHash": "d84ec6656788d156060bddd1c88917b54af218204cf533d85d8359270309031c",
@@ -6947,6 +6953,12 @@
     "repoId": 1483458605,
     "firstSeen": "2026-12-04T12:23:01.782Z"
   },
+  "fhat-dev.openpbs-toolkit@0.1.1": {
+    "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
+    "contentHash": "d938b2adfbce0164db0f4b779a97df3ea4b3dcac3ba524758ceb49e6f0ff4fa4",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -9005,11 +9017,77 @@
     "repoId": 1438372971,
     "firstSeen": "2026-12-05T07:16:34.351Z"
   },
+  "im-adarsh.herdr-style@1.0.1": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "020a5a3fd76e86683194bd3ef83246eb42a54efcf3a23b12789323c9e96832f5",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
   "im-adarsh.im-material-icons@1.0.0": {
     "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
     "contentHash": "c0d1d4138591673385aeb0b89e92ad41888fbb917bf7c15ca2fe123e607f907d",
     "repoId": 1438372971,
     "firstSeen": "2026-12-05T02:42:36.160Z"
+  },
+  "im-adarsh.im-mono-icons@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "78b95963cb24d1cad912998b2a700a31dae90a13f53c7318c00ea100acaddf36",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-filled-dark@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "ac57e49915c80762276c03fb3e7370d5098250bbb6090e54c9219e5e79e74d85",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-filled-light@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "4af2e23dbc3bf98197eac8289aa0438fbc1173b8c39d540baf94eda1d881a071",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-filled-paper@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "872639ea95d332a884b9e34fc1cac6b06778ea4d9ff4165da141e2c5122e708b",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-tinted-dark@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "2bb1234992d4c78c73645cca33fe10b88498bbbac77b7388e9be66e790532de4",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-tinted-light@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "daccad505a739274077e642658359206270a47fdbef2d5570f21966918036b45",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-tinted-paper@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "98c442782dc011fba96fb9a135e18354b21c6cc1a545ea0d9d4297613411767f",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-underline-dark@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "2727f98d3c3423e57b82f33a2cf515317bbe6f686ec859b3d931409ab662ccb8",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-underline-light@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "fc5805ecb0b6e5b28cf9ed9237d1750f1f08c3ec9d88fc7f60bd8a72547310e6",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
+  },
+  "im-adarsh.im-themes-underline-paper@1.0.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "110a71419fc3446398ee1d9e96d7d14f3285a6ec67086b348b38a82864c32119",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
   },
   "im-adarsh.jetbrains-icons@1.1.0": {
     "commit": "a249042c0d310d917983858041b0f4f0aa05037d",
@@ -9022,6 +9100,12 @@
     "contentHash": "1064e511f4523e7d343c94de76f003f986404a40ea5867a165baef560c9581e7",
     "repoId": 1438372971,
     "firstSeen": "2026-12-05T02:42:36.160Z"
+  },
+  "im-adarsh.jetbrains-themes@2.6.0": {
+    "commit": "6f044ab8421dbd15977e5e3a016bf6e0c167366c",
+    "contentHash": "b73c0888e9ca391a5188b22fdd14ea527035ea63b10d8faee08fb74ef762e824",
+    "repoId": 1438372971,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
   },
   "iml885203.orbit-status@0.1.1": {
     "commit": "11f2753266f23cf82f1abc8fef0a68afaed8d021",
@@ -12442,6 +12526,12 @@
     "contentHash": "1944fadfb55e40ea368ce4a82f2a8a6c97e3f4bca562dd98f14c517de9b87e61",
     "repoId": 1486323744,
     "firstSeen": "2026-12-16T13:16:10.519Z"
+  },
+  "matrix7095.owlgate@4.8.1": {
+    "commit": "cd8c3097767d19184d7e1234654c9afa0958933c",
+    "contentHash": "a8acb6302f2ac9967312c974a3fef2c6ff968bff80fb5727a9e34a5dc76772a9",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -18910,6 +19000,12 @@
     "contentHash": "07bfe58c7a8d4f29ffe8802855b5c4e7d601d91037a8fdbe6469f0f52a6eac43",
     "repoId": 1469152173,
     "firstSeen": "2026-11-23T19:13:45.185Z"
+  },
+  "steinx.magpie-route@1.0.0": {
+    "commit": "4c827c1bea0bfb42d79c9904e7cddc6266e13f0d",
+    "contentHash": "d79b9d42083a2da751226d01f4259c7a26c60e5bcb16849bb2e603e72ecd69be",
+    "repoId": 1499406825,
+    "firstSeen": "2026-12-16T15:14:08.154Z"
   },
   "stixhub.omniquota@0.1.1": {
     "commit": "86aaf950c6516bebf9210da7f0379d422df702ee",
