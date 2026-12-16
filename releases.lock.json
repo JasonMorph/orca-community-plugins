@@ -4187,6 +4187,12 @@
     "repoId": 1496498872,
     "firstSeen": "2026-12-16T10:10:20.048Z"
   },
+  "computerhof.pod@0.6.0": {
+    "commit": "fff90a10527fc3eb2a3e331e22db1921dbd573d2",
+    "contentHash": "de972f2d726cb07d23f5ca0a6f7afd3c94dbe1efd0b1cbc34b7e873f42bea62a",
+    "repoId": 1496498872,
+    "firstSeen": "2026-12-16T12:19:42.560Z"
+  },
   "confuseddays.session-usage@1.3.0": {
     "commit": "d0aad5006e4903b74eede8a33b80295742d2020e",
     "contentHash": "7511c35828af8759b1233118f082f7231ce5f84a6d4ad27821f45c09b4bbdcf6",
