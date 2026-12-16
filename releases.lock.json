@@ -833,6 +833,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-15T02:26:25.233Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.311": {
+    "commit": "1f2edced4b878e8b9a05c1782968ad02ffbbaf92",
+    "contentHash": "5147f5a95371b7412ec8e4a4837ecd2ea99706ec3ebe8762ef103757e0e74318",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-16T02:18:45.407Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -5591,6 +5597,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-15T01:48:49.658Z"
   },
+  "duegin.ensemble@0.5.21": {
+    "commit": "c5b7c711e756b51937de51529a0b64b889d7666c",
+    "contentHash": "dd39c2930983a9432b3d44a45f99de5ff9f6a109e1cbc53e82d407b8d7ce3ad7",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-16T02:18:45.407Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -9616,6 +9628,12 @@
     "contentHash": "a2fbd3d1f0afa7df2534d98065608f6a96fdd9a8ec9453df96f1d23779c1411d",
     "repoId": 1443512208,
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "joe-bren.thread-inbox@1.0.0": {
+    "commit": "9d53c6cf72c29650031804bc380c7e79be878e08",
+    "contentHash": "65ad0893e2ff78e637c8ae5eceacab34e7712db7f461663453b7b77052b14321",
+    "repoId": 1498574609,
+    "firstSeen": "2026-12-16T02:18:45.407Z"
   },
   "jolynestarchaser.svg-annotate@0.1.1": {
     "commit": "7975074b4907dde050523c81218a18e72eb27950",
@@ -20230,6 +20248,12 @@
     "contentHash": "8c106c01f55afeb15312a89e057c1869fc28f254923b13b7afe87226b2879569",
     "repoId": 1497313235,
     "firstSeen": "2026-12-15T23:09:01.420Z"
+  },
+  "williaminla.founders-guide@0.6.0": {
+    "commit": "acfa3075025e770caba4d9433583062aa3823c90",
+    "contentHash": "ff08e61da69cde07da01fe5fa72554c93ca0efb644e4c6bbfb39686f875f3bbe",
+    "repoId": 1497313235,
+    "firstSeen": "2026-12-16T02:18:45.407Z"
   },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
