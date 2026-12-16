@@ -2189,6 +2189,12 @@
     "repoId": 1486840766,
     "firstSeen": "2026-12-09T03:11:27.565Z"
   },
+  "atimhome.work-checklist@0.3.0": {
+    "commit": "ee35d2adf9c014a2c871f13e212e274f51771450",
+    "contentHash": "cc874a19fddda2c26c8392dce943a939b7cf33e41cab8feb6fd956cd75a57d29",
+    "repoId": 1486840766,
+    "firstSeen": "2026-12-16T10:10:20.048Z"
+  },
   "atme0627.md-spotlight@0.2.0": {
     "commit": "4f250f4eabbfd07fc6fc6e81b12c3cbd4f88ec52",
     "contentHash": "c2aa23deb2e046595183851e0a68c9cb3998ed4867961177cc583809939d788a",
@@ -3016,6 +3022,12 @@
     "contentHash": "39ec3b840932134f455178ee1a5b2952be4dda1243d1e858d7815fd9657d6ed2",
     "repoId": 1466937290,
     "firstSeen": "2026-12-11T12:49:30.680Z"
+  },
+  "callumjmac.talkback@0.5.0": {
+    "commit": "f30dabeb2b9f8b9aacc81eda117fecd2f7a6d147",
+    "contentHash": "7c3100d0a58d64a9d377b8ada712167e126b5f01e0fc7f1e37f3b9fd9227e322",
+    "repoId": 1466937290,
+    "firstSeen": "2026-12-16T10:10:20.048Z"
   },
   "canhta.orcaffein@0.1.0": {
     "commit": "62a1d46a77cd8194401e5903b450fdd19bada8e2",
@@ -4168,6 +4180,12 @@
     "contentHash": "26881added8f8762e892cab3ca911a8c97be8f3e3287dbf64f5d3ab711cf4cdc",
     "repoId": 1496498872,
     "firstSeen": "2026-12-16T09:42:29.519Z"
+  },
+  "computerhof.pod@0.5.1": {
+    "commit": "0383dd3fe7c859124787ef342af028ad67af59a9",
+    "contentHash": "85eb550e21cfbbd49d94ab3c40f8c60ae1f86eb56626e20355e011eacde169be",
+    "repoId": 1496498872,
+    "firstSeen": "2026-12-16T10:10:20.048Z"
   },
   "confuseddays.session-usage@1.3.0": {
     "commit": "d0aad5006e4903b74eede8a33b80295742d2020e",
@@ -12688,6 +12706,12 @@
     "contentHash": "c32843b6c12189344cc76d3bef84bfb4eb2c4ffe0feb4c692cbb7c2e84a8f612",
     "repoId": 1495836999,
     "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
+  "mculp.usage-governor@0.2.0": {
+    "commit": "8cbc897800089ceb63a360b9b8c67197b9adf61c",
+    "contentHash": "b2556fbcac73a4ae18a9fbf54652d6cd1e4b9ce3270dd67c24afee3a10eb6c37",
+    "repoId": 1495836999,
+    "firstSeen": "2026-12-16T10:10:20.048Z"
   },
   "mcxinyu.adb-helper@0.1.0": {
     "commit": "6ec1408270c24c459c2816df12bf91ad0ed63335",
