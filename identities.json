@@ -443,6 +443,12 @@
     "repository": "andreabuttarelli/feega-orca",
     "firstSeen": "2026-12-06T11:14:22.089Z"
   },
+  "andreeyka.openspec-pilot": {
+    "repoId": 1499862484,
+    "ownerId": 3373442,
+    "repository": "andreeyka/orca-plugin-openspec-pilot",
+    "firstSeen": "2026-12-16T22:42:41.156Z"
+  },
   "andypeters.changes-and-pr-sidebar": {
     "repoId": 1478578028,
     "ownerId": 5821,
