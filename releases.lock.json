@@ -15545,6 +15545,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-14T19:43:15.652Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.312": {
+    "commit": "a1d27edead90a273b199019af2999f291f3474b7",
+    "contentHash": "e8d344c6781d4250ccd47c465d5469f09df26a1b1d30c3c03a2c461a9d6abc39",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-16T19:42:58.364Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
@@ -17032,6 +17038,12 @@
     "contentHash": "98163d8ef0d735476c6a6b38bfa01413a80fa50a55ea64255bff2c7599442134",
     "repoId": 1488353164,
     "firstSeen": "2026-12-08T12:09:42.787Z"
+  },
+  "reworkio.rework-proof-and-scan@1.0.0": {
+    "commit": "4a3d3503b2f398f72b16835396fe6313f614d31d",
+    "contentHash": "13464005bc0fd3df52d1430cb84ca7890d933b7c392f7bd2ff04e5d5d5aa0cb4",
+    "repoId": 1499657476,
+    "firstSeen": "2026-12-16T19:42:58.364Z"
   },
   "rgarciade.containers@0.1.1": {
     "commit": "b378065f81db7cc1998147bdc1ef89fa5e92c29f",
