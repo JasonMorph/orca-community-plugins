@@ -7253,6 +7253,12 @@
     "repoId": 1448043098,
     "firstSeen": "2026-12-16T00:08:35.484Z"
   },
+  "fromnextworld.agent-factory-lab@0.1.0": {
+    "commit": "649cc6c835237b91e6b7d3c986b6038981643f34",
+    "contentHash": "b8a5128935b688d2fa6d841c68c988e8eed2c3e75d8b5f25763d0e98d5e227eb",
+    "repoId": 1499707486,
+    "firstSeen": "2026-12-16T22:13:47.203Z"
+  },
   "funnysomething.idleorca@1.1.0": {
     "commit": "644c6f053ab709fea4ed74696d75becfc129e271",
     "contentHash": "17c8775ba9b85156d02b41f1545a40be59fc3d50d26df27967ad417683cb7dd0",
@@ -21238,6 +21244,12 @@
     "contentHash": "73ef16765425191e1274a18546934353ed29ac8c3fca23b863a97a23cc354865",
     "repoId": 1497313235,
     "firstSeen": "2026-12-16T17:37:36.030Z"
+  },
+  "williaminla.founders-guide@1.1.0": {
+    "commit": "f1313aa58a23a1a0145fdb754fda3504ed6c81c7",
+    "contentHash": "f568d30fc617676c6312769d3ed724c66e474a014f913e35d98e7c7b8a897db5",
+    "repoId": 1497313235,
+    "firstSeen": "2026-12-16T22:13:47.203Z"
   },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
