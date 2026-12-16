@@ -1499,6 +1499,12 @@
     "repository": "Ddoobyddooby/orca-retro-theme",
     "firstSeen": "2026-11-25T01:18:31.688Z"
   },
+  "deaglepc.grok-template-importer": {
+    "repoId": 1487394592,
+    "ownerId": 37633686,
+    "repository": "DeaglePC/orca-grok-template-importer",
+    "firstSeen": "2026-12-16T04:16:54.688Z"
+  },
   "deaglepc.pulse-monitor": {
     "repoId": 1494279682,
     "ownerId": 37633686,
@@ -5617,6 +5623,12 @@
     "ownerId": 278769479,
     "repository": "SteinLabz/octopus",
     "firstSeen": "2026-11-23T19:13:45.185Z"
+  },
+  "stixhub.omniquota": {
+    "repoId": 1498642129,
+    "ownerId": 35223479,
+    "repository": "StixHub/omniquota-orca",
+    "firstSeen": "2026-12-16T04:16:54.688Z"
   },
   "stochastic-resonance-studio.ticgit-ui": {
     "repoId": 1496996926,
