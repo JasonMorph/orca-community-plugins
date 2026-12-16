@@ -9329,6 +9329,12 @@
     "repoId": 1498921712,
     "firstSeen": "2026-12-16T08:21:27.292Z"
   },
+  "imzhizi.wechat-dark@0.1.5": {
+    "commit": "e1b39cc9505380d1c1a19f003dd6f5eedcd6e647",
+    "contentHash": "977191bd302e33acc1be8f9523fd66aa4a2cd1bb12948989771b5f2f64c42747",
+    "repoId": 1498921712,
+    "firstSeen": "2026-12-16T18:16:48.566Z"
+  },
   "imzhizi.wechat-terminal@0.1.1": {
     "commit": "6227fd021db1d80c11c2103facf4138f03918ea7",
     "contentHash": "acdbf9fe5cc7773f2ff38cde4ecc362aece29c5870fee2ecb267f5e473e96304",
@@ -17459,6 +17465,12 @@
     "repoId": 1451877372,
     "firstSeen": "2026-12-14T09:26:09.292Z"
   },
+  "rr235.power-sessions@0.2.5": {
+    "commit": "6d858f1b4c7dd8055df2405cac4e057175f65f2d",
+    "contentHash": "3c178445e49badfb2ed0c5fd23a9094ba346141b9d5bc2cef6eb7f8bc8915561",
+    "repoId": 1451877372,
+    "firstSeen": "2026-12-16T18:16:48.566Z"
+  },
   "rr235.task-launcher@0.1.0": {
     "commit": "e0e89ede4e2843e9077eadc5c9fa241fd441e0f3",
     "contentHash": "af3aea867bd01d077096b0d52524d7074cf7384ee3aa44631757105700fc6204",
@@ -22061,6 +22073,12 @@
     "repoId": 1488134976,
     "firstSeen": "2026-12-16T17:37:36.030Z"
   },
+  "yakwu.feishu-bots@0.7.4": {
+    "commit": "82c7cc2f53abd6a686857eb81ea5cb11a1b6befc",
+    "contentHash": "76129937cf0d6b8b5813d59b081600522e0c19f093dc073b5be6154a954f90b3",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-16T18:16:48.566Z"
+  },
   "yekz.agent-tree@1.0.1": {
     "commit": "4fe133aad5596c6d8e9182b4aab3df58d016f7dd",
     "contentHash": "797f9e192696786c71f745fc6dfd6d5c80bd31f2054151b1bb4e468eacb8814c",
@@ -22216,6 +22234,12 @@
     "contentHash": "7dd9bddf56a4237d5a31c30fd82605b7aa9c6bbfa7bda72ee16f723f08c322ce",
     "repoId": 1494747069,
     "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
+  "ymriri.intranet-share@0.6.1": {
+    "commit": "f7fb05ef0bf9538cabdfb8f4e42945b41c90a80e",
+    "contentHash": "a7c70af5428ea96d161134bc752f73852ed9f83139f6e3d9602f47904bb11bed",
+    "repoId": 1494747069,
+    "firstSeen": "2026-12-16T18:16:48.566Z"
   },
   "yohaneowo.grill-me-orca-sync@0.1.0": {
     "commit": "74a1ef9f4a1152a68ecad2b2bb15c112690f6581",
