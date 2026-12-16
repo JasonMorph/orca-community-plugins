@@ -293,6 +293,12 @@
     "repoId": 1486433746,
     "firstSeen": "2026-12-12T07:19:59.678Z"
   },
+  "a97652216-oss.regia-beta@1.0.0": {
+    "commit": "3f953b84b4c214bf4f01419645c5684a79104b53",
+    "contentHash": "12f7965d219877278f4cb4c2489bc42e6ba384ea0f5e77a56451e1feb36eedc9",
+    "repoId": 1498732778,
+    "firstSeen": "2026-12-16T06:44:24.322Z"
+  },
   "aamonnaig4.activity-monitor@1.0.0": {
     "commit": "0aa7174d882d23a29c0b45b7f9cb1bcacefb94f9",
     "contentHash": "376839067d6b90578025765378b5ad6ce1c93493452836a0fd37737af4d81821",
@@ -14410,6 +14416,12 @@
     "contentHash": "4600edd705232c9cfadcb1ac45c5ee58440b66399021fa5b3e9707c36fc1ef0c",
     "repoId": 1497379241,
     "firstSeen": "2026-12-16T05:08:43.476Z"
+  },
+  "neoagentman.feishu-notify@0.4.4": {
+    "commit": "d6f52eebe7aacdad6915732549ad4c8afbb2893a",
+    "contentHash": "0b3ac96f0b90743e6acc596de6d9e9dba14a6c59b2f8f0ec6d197ceb2bd84e92",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-16T06:44:24.322Z"
   },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
