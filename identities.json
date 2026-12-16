@@ -647,6 +647,12 @@
     "repository": "ArthurLauCS/agent-ansi-palettes",
     "firstSeen": "2026-11-06T06:24:23.168Z"
   },
+  "artzeeker.opencode-go-forecast": {
+    "repoId": 1498762348,
+    "ownerId": 10533911,
+    "repository": "artzeeker/opencode-go-forecast",
+    "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
   "arvinho2020.bot-todo-md": {
     "repoId": 1477986734,
     "ownerId": 73999996,
@@ -5108,6 +5114,12 @@
     "repository": "rusharlabs/party-wave",
     "firstSeen": "2026-11-26T15:17:09.030Z"
   },
+  "ryannnnnya.silurus-pptx": {
+    "repoId": 1498774416,
+    "ownerId": 265471732,
+    "repository": "Ryannnnnya/orca-pptx-preview",
+    "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
   "ryujiyasu.oxi-slides": {
     "repoId": 1466485479,
     "ownerId": 15918865,
@@ -6457,6 +6469,12 @@
     "ownerId": 45727554,
     "repository": "wwzz0314/orca-python-editor",
     "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
+  "wxxb789.opendesign-quota": {
+    "repoId": 1498781713,
+    "ownerId": 49564443,
+    "repository": "wxxb789/orca-opendesign-quota",
+    "firstSeen": "2026-12-16T06:08:06.877Z"
   },
   "wy3388.ollama-usage": {
     "repoId": 1489681320,

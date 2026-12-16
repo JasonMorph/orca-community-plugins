@@ -2057,6 +2057,12 @@
     "repoId": 1447876169,
     "firstSeen": "2026-11-06T06:24:23.168Z"
   },
+  "artzeeker.opencode-go-forecast@1.0.0": {
+    "commit": "2e80f1ec61698c5cd762458c4b68ff7b0d2b5e2e",
+    "contentHash": "701cfddd8db53405f6aefe08a270b53936ce05e29358a1b0ae8a043130e7c90f",
+    "repoId": 1498762348,
+    "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
   "arvinho2020.bot-todo-md@0.1.0": {
     "commit": "ead7e1f7fad92207b12817a88f841c07a974c9b8",
     "contentHash": "cecbd943f4763ac6646e3d5d1582e7cdc498462e3e957af086eb457dcca6744d",
@@ -10691,6 +10697,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-15T18:24:05.460Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.4": {
+    "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
+    "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -17045,6 +17057,12 @@
     "repoId": 1469627641,
     "firstSeen": "2026-12-03T21:19:32.172Z"
   },
+  "ryannnnnya.silurus-pptx@0.1.1": {
+    "commit": "2ade6424b3752fc82ade90e4dd3335af6978064d",
+    "contentHash": "068d2d7caaddac36ed9d27477b28436c30e558f48a8b2e9530e14f3023118a7f",
+    "repoId": 1498774416,
+    "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
   "ryujiyasu.oxi-slides@0.1.3": {
     "commit": "3e2b76872a0434bee1b95a0875d5b91467ce4171",
     "contentHash": "4ede4450ce9bf9547278705926d264581cfa473973cd175bcb6dc252c60cc997",
@@ -20381,6 +20399,12 @@
     "repoId": 1495433179,
     "firstSeen": "2026-12-16T00:52:14.862Z"
   },
+  "whitepage.dungeon-guild@0.4.1": {
+    "commit": "2c7aeb99068ac72aa8c0ad9de147e258cebb2eed",
+    "contentHash": "c377a9888b46099e0de7f0623e91bc982c300610e8966d9017bf82cb93324164",
+    "repoId": 1495433179,
+    "firstSeen": "2026-12-16T06:08:06.877Z"
+  },
   "wilkywayre.orcarchy@0.3.0": {
     "commit": "b10655b96e5e4c0605e9dccfd85aa5d4d0705495",
     "contentHash": "047edb7fef8e508605c29b36f633ffb724bf6ab2419cfa45f0e83cfb59dbd84b",
@@ -20974,6 +20998,12 @@
     "contentHash": "a79f4db76144eda4b3fa9985ed435f1415ffd3188f296c4b7967c5a4581619f8",
     "repoId": 1494733502,
     "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
+  "wxxb789.opendesign-quota@0.2.0": {
+    "commit": "c8001135c798b0fd82feb6633713edd0b5449ebd",
+    "contentHash": "38531a0aeca8053938a65e15b00986106e92526639b5c5453765fc66491ade11",
+    "repoId": 1498781713,
+    "firstSeen": "2026-12-16T06:08:06.877Z"
   },
   "wy3388.ollama-usage@0.1.0": {
     "commit": "df16e63774cb8e09fa67a0b8277d0532248da843",
