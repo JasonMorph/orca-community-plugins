@@ -8039,6 +8039,12 @@
     "repoId": 1497512918,
     "firstSeen": "2026-12-15T20:19:36.041Z"
   },
+  "haspetltd.mattermost@0.4.0": {
+    "commit": "aa103067350ea80dc8aee660e18711b5a21cbee8",
+    "contentHash": "a15eb07b77552d0e9248180314317575f9676c86e120db50a80d92ef898f9068",
+    "repoId": 1497512918,
+    "firstSeen": "2026-12-16T07:17:38.701Z"
+  },
   "haxudev.foundry-hosted-agents@0.1.0": {
     "commit": "786b0640081f2ae228c277884b1532bb38f726d7",
     "contentHash": "ffe71969692c808a5d4e56f6384e7bd5fac67dc1a946dbbb77407423dfd74fa8",
@@ -21052,6 +21058,12 @@
     "contentHash": "f13f7ac9e681ff10cbe3fb91c271f8456a2c951575f06be4728561301f2096e4",
     "repoId": 1498781713,
     "firstSeen": "2026-12-16T07:08:56.124Z"
+  },
+  "wxxb789.opendesign-quota@0.2.3": {
+    "commit": "64efc12c14478ccd7e256d55d135f58ec866c779",
+    "contentHash": "daf70e3e0062884cf054a29f4805a7300f5e59316d0f357ede5a4cf5f8a04713",
+    "repoId": 1498781713,
+    "firstSeen": "2026-12-16T07:17:38.701Z"
   },
   "wy3388.ollama-usage@0.1.0": {
     "commit": "df16e63774cb8e09fa67a0b8277d0532248da843",
