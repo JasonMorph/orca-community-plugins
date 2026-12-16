@@ -1283,6 +1283,12 @@
     "repository": "Computerhof/orca-merge-review",
     "firstSeen": "2026-11-23T15:45:08.858Z"
   },
+  "computerhof.pod": {
+    "repoId": 1496498872,
+    "ownerId": 276100142,
+    "repository": "Computerhof/orca-pod",
+    "firstSeen": "2026-12-16T09:42:29.519Z"
+  },
   "confuseddays.session-usage": {
     "repoId": 1495238865,
     "ownerId": 222128063,
@@ -5419,6 +5425,12 @@
     "ownerId": 3669124,
     "repository": "shaurgon/conport-orca",
     "firstSeen": "2026-11-09T11:14:18.152Z"
+  },
+  "shawnova.git-workspace": {
+    "repoId": 1499008786,
+    "ownerId": 38008197,
+    "repository": "ShawNova/orca-git-workspace",
+    "firstSeen": "2026-12-16T09:42:29.519Z"
   },
   "sheaguev.cursor-dark-theme": {
     "repoId": 1473779490,
