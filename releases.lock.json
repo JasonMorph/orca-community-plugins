@@ -21821,6 +21821,12 @@
     "repoId": 1499226125,
     "firstSeen": "2026-12-16T13:16:10.519Z"
   },
+  "yekz.agent-tree@1.0.5": {
+    "commit": "de853cfaefc3e8b0ebf5ab823e25ad780aee61f2",
+    "contentHash": "850462443462cec8b051bffc4a9021fde7d9946156cd9b7b88eee0111259616a",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-16T15:25:29.513Z"
+  },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
     "contentHash": "25e6c07488f2aea4d630a125731681bb3af9e9d3369ff63706de8148e7c41292",
