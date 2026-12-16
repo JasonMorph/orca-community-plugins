@@ -5666,6 +5666,12 @@
     "repository": "spgsroot/orca-usage-plugin",
     "firstSeen": "2026-11-10T12:20:14.540Z"
   },
+  "splaika.aquarium": {
+    "repoId": 1499216579,
+    "ownerId": 40651921,
+    "repository": "splaika/orca-aquarium",
+    "firstSeen": "2026-12-16T12:42:51.122Z"
+  },
   "spscream.fairway": {
     "repoId": 1467078314,
     "ownerId": 116317,

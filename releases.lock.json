@@ -18677,6 +18677,12 @@
     "repoId": 1452554647,
     "firstSeen": "2026-11-10T13:39:20.220Z"
   },
+  "splaika.aquarium@1.0.0": {
+    "commit": "d25b9c3250e611e356ff0556364e2df73cde9861",
+    "contentHash": "4684cd06390435436a84de2182453859ccd35a6a1c32abe126a280cc0adf2545",
+    "repoId": 1499216579,
+    "firstSeen": "2026-12-16T12:42:51.122Z"
+  },
   "spscream.fairway@0.10.1": {
     "commit": "8549e3411b9d82c50095c4645cc9e28a3b625b45",
     "contentHash": "c80466a8b1039912253de453ee4f1f7c516dd4565ace62e413daad4e8fd58d9d",
@@ -19054,6 +19060,12 @@
     "contentHash": "d8f9d48a90266606240d1b0d8e2af385a37515a245bc080d741c1331965b06b8",
     "repoId": 1497682455,
     "firstSeen": "2026-12-16T09:42:29.519Z"
+  },
+  "suqihui1102-a11x.agent-todos@0.5.3": {
+    "commit": "50edae1df33a6c2903bb2e72034467708fb3ebf5",
+    "contentHash": "5b8e6aeb14c4654fed5907a3fc5e281961e24204bec0d0692d66887214ab910c",
+    "repoId": 1497682455,
+    "firstSeen": "2026-12-16T12:42:51.122Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
@@ -22330,5 +22342,11 @@
     "contentHash": "ee6a411f7c18a7305d434e562c3d66d3161f0c141b6163d06bd72b6e965a396d",
     "repoId": 1498633082,
     "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
+  "zydtiger.cobalt-themes@0.1.5": {
+    "commit": "e242deae968cdf57bf653a6332553c6ac7e5099b",
+    "contentHash": "db73bfbe021e937d2f81d6774443839b1bf81a6a2252f230fc9c38643aa9be77",
+    "repoId": 1498633082,
+    "firstSeen": "2026-12-16T12:42:51.122Z"
   }
 }
