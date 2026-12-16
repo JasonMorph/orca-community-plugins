@@ -5201,6 +5201,12 @@
     "repoId": 1473499544,
     "firstSeen": "2026-11-27T20:43:13.953Z"
   },
+  "dev-6845284.tram-kit@0.8.0": {
+    "commit": "6ff1896904552133dd715b31c03d3804d5a5e8e9",
+    "contentHash": "e5c1be98f0e268fef78eba64cc29b9ff1616e6e3c7862c323a241edd45e7d215",
+    "repoId": 1499637465,
+    "firstSeen": "2026-12-16T20:16:19.284Z"
+  },
   "devdog-lab.antigravity-usage@0.1.0": {
     "commit": "144d83b5ca012506958380e67a20ca0f876a6e5b",
     "contentHash": "170d1b75c397f0eac8ee376b125af377f66091d626bc614c94160768d2cb0c3b",
@@ -10402,6 +10408,12 @@
     "contentHash": "47167c75b01dde58d6f754cb00ca1fed36701296e1ec50a7ec46dc8377d263ac",
     "repoId": 1473252385,
     "firstSeen": "2026-12-10T16:04:19.119Z"
+  },
+  "juantorchia.gmm-gitea@0.1.0": {
+    "commit": "e59cbfbdc2ad66d47d047e668692d0c5da797c67",
+    "contentHash": "22e40bb0f8192f2ff72b721cc1cff0e50d3fe65d30b0dc97d74071a146f2a177",
+    "repoId": 1499454762,
+    "firstSeen": "2026-12-16T20:16:19.284Z"
   },
   "jvm-builds.runner@0.3.0": {
     "commit": "c59cd82487ab42352d7eb35f6a6789268172116f",
@@ -19258,6 +19270,12 @@
     "contentHash": "fc37674b7a8ba8a6ef8ac5a3f4ae9ac7149fe05a9c0d44abc73ab1e83d38c1f6",
     "repoId": 1498642129,
     "firstSeen": "2026-12-16T04:16:54.688Z"
+  },
+  "stixhub.omniquota@0.2.0": {
+    "commit": "bbd6365d10b13672ee50a4633b0b10b5c3d55528",
+    "contentHash": "dcaebcc759d504a158e3e6e2f07200e0797874a488b39e4119a2a2d3df151992",
+    "repoId": 1498642129,
+    "firstSeen": "2026-12-16T20:16:19.284Z"
   },
   "stochastic-resonance-studio.ticgit-ui@0.3.0": {
     "commit": "83bcc550210cff16303c8a04280236438e371501",
