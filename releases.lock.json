@@ -3359,6 +3359,12 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-15T19:17:06.345Z"
   },
+  "cedarloom.cswap@0.6.0": {
+    "commit": "74e828ff2139a1f9d7ea32e9fbf6fec913a40e3e",
+    "contentHash": "9ecf165d30304ecc4849ddc6258814ab061bf09a54f4a900fef0706978d62ba0",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-16T13:16:10.519Z"
+  },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
     "contentHash": "327bb2839c85c49be95523dd10cde7556dd458a96bacb19c1810e25a407f4768",
@@ -9809,6 +9815,12 @@
     "repoId": 1486731274,
     "firstSeen": "2026-12-10T05:21:20.641Z"
   },
+  "jinjin9876.agent-load@1.0.3": {
+    "commit": "a11882e4debdf07043cbf3f531df513963456a74",
+    "contentHash": "6c2fd1772bacc7e84411203755a0ea82dbee183981ebf3733d48c0c70cbdb683",
+    "repoId": 1486731274,
+    "firstSeen": "2026-12-16T13:16:10.519Z"
+  },
   "jjgouveia.agent-context-bridge@0.3.2": {
     "commit": "95f5335f816b410bdb0e8c92301645f0663a925e",
     "contentHash": "75b28343dfdc8f48918a2c05e7cf3f6a69499a2edcde5e49b479437c7cfb1f03",
@@ -12371,6 +12383,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-15T13:44:48.173Z"
   },
+  "matrix7095.owlgate@4.8.0": {
+    "commit": "5e1067c56f4f6fc16695bdcbf183aeefeee57d24",
+    "contentHash": "1944fadfb55e40ea368ce4a82f2a8a6c97e3f4bca562dd98f14c517de9b87e61",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-16T13:16:10.519Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -13348,6 +13366,12 @@
     "contentHash": "267f5f721f4edbf52f606198407575810a4de9b5d38ebd82ee276f6f09499c45",
     "repoId": 1446885777,
     "firstSeen": "2026-12-14T23:18:20.873Z"
+  },
+  "miragon.bpmn-modeler@0.10.1": {
+    "commit": "f1a175563dfb5bdbf0c87de754ec2deef83b7bd1",
+    "contentHash": "3e28ad0cfd8c18277f8fb64fcc9b09bc9312c7b19b402455fc84e8eb48610d7d",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-16T13:16:10.519Z"
   },
   "miragon.bpmn-modeler@0.2.0": {
     "commit": "57a62cf5ccf9d59e240b19812639a4a8f2252db8",
@@ -15526,6 +15550,12 @@
     "contentHash": "c1f866cf937a0a5fede974373a3e00a702e2a29d1d43d60724629e8059029f8c",
     "repoId": 1446103121,
     "firstSeen": "2026-11-17T16:18:00.553Z"
+  },
+  "parallax-rn.parallax-orca@0.1.0": {
+    "commit": "dff7df8ded0600766bb20721ffc9692b9e45650d",
+    "contentHash": "51aff08bf714a0a35d3417f9dd5b236c44c6287f75c8ba5110b0b9cfcd8aa4f6",
+    "repoId": 1499234485,
+    "firstSeen": "2026-12-16T13:16:10.519Z"
   },
   "parkth1026.parkth1026-pstack-orca@0.6.0": {
     "commit": "88de7bd1b09cf8c059bbc30ad01d2970c8e592b7",
@@ -21616,6 +21646,12 @@
     "contentHash": "213ad936dcf9f727ac38cf77ab0578b493b9c6cd72dcb649502d9e1675059b47",
     "repoId": 1488134976,
     "firstSeen": "2026-12-16T08:42:28.407Z"
+  },
+  "yekz.agent-tree@1.0.1": {
+    "commit": "4fe133aad5596c6d8e9182b4aab3df58d016f7dd",
+    "contentHash": "797f9e192696786c71f745fc6dfd6d5c80bd31f2054151b1bb4e468eacb8814c",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-16T13:16:10.519Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
