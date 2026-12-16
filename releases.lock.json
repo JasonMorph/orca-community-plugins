@@ -2657,6 +2657,12 @@
     "repoId": 1444720222,
     "firstSeen": "2026-11-04T12:20:02.665Z"
   },
+  "bertrank.stryl-bot@0.1.0": {
+    "commit": "3cb1b0c0ce2c97ab89e836e545cead67876e45a6",
+    "contentHash": "1bae8c601669fc56cc0c06a34f591c55a7abfd1db6345b5f697b73713319f96d",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-16T17:46:44.840Z"
+  },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
     "contentHash": "ee1ee29f34ac8401e9d4fd470cd5114e539d1d497a99cbabe1ba1b55c16610ee",
@@ -3683,6 +3689,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-16T16:08:21.141Z"
   },
+  "chaoc2624.board-pro@0.8.26": {
+    "commit": "42a580aa2f5ca0148ebb5cf9d1495a4964a19126",
+    "contentHash": "584e7ff29dc44ada80f32c0e6b38ab168c0f5895e290c53a29a7122b87359eff",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-16T17:46:44.840Z"
+  },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
     "contentHash": "2f5b626792d1ea8356cb9d0654223636be52faa77d257b87c2845e0023cb783b",
@@ -3970,6 +3982,12 @@
     "contentHash": "75d00a99b069be4049c872c10e4a57a3ceb9de5cda566e8ff357a19b7ff84db6",
     "repoId": 1482992912,
     "firstSeen": "2026-12-11T10:10:22.887Z"
+  },
+  "claygao.fleet-flow@0.1.0": {
+    "commit": "79afe31c7eb0a0cb12a31ec232a19f09f7bb2a69",
+    "contentHash": "2c49a99dbff7bc2f071f7de45d00210ac4158bbd63727b6f4ddfc1372180672d",
+    "repoId": 1499593616,
+    "firstSeen": "2026-12-16T17:46:44.840Z"
   },
   "cmdaltctr.openspec@0.2.0": {
     "commit": "f3b786daa9982def80bfde7ef4436001cea29112",

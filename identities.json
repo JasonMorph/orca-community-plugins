@@ -851,6 +851,12 @@
     "repository": "be0hhh/orca-cpp-kit",
     "firstSeen": "2026-11-03T20:39:21.020Z"
   },
+  "bertrank.stryl-bot": {
+    "repoId": 1499592408,
+    "ownerId": 111403561,
+    "repository": "BertranK/stryl-orca-plugin",
+    "firstSeen": "2026-12-16T17:46:44.840Z"
+  },
   "bf16-ai.bf16": {
     "repoId": 1474584959,
     "ownerId": 355688341,
@@ -1234,6 +1240,12 @@
     "ownerId": 270970939,
     "repository": "cjqza/orca-gitee",
     "firstSeen": "2026-12-10T08:09:59.829Z"
+  },
+  "claygao.fleet-flow": {
+    "repoId": 1499593616,
+    "ownerId": 48955965,
+    "repository": "ClayGao/orca-fleet-flow",
+    "firstSeen": "2026-12-16T17:46:44.840Z"
   },
   "cmdaltctr.openspec": {
     "repoId": 1444201316,
