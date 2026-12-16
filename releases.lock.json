@@ -2621,6 +2621,12 @@
     "repoId": 1499447948,
     "firstSeen": "2026-12-16T16:08:21.141Z"
   },
+  "bdjohnson72.anki-cards@1.0.0": {
+    "commit": "38d00f897990f0042023a1afd55db7413ed96037",
+    "contentHash": "cab33d12d374ad8b32d75b255ac71bad80c3f26d2a38710f5aa37db6889d1d7d",
+    "repoId": 1499638697,
+    "firstSeen": "2026-12-16T18:42:21.394Z"
+  },
   "bdjohnson72.orbit-panel@1.0.0": {
     "commit": "c9a206ec21e878363071bb2793c77a0f15bf99a4",
     "contentHash": "9ff940d42dfd0a24e01fc59ecc37269f22197750a78ceeb92cf8e7c0c2d511db",
