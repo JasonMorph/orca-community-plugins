@@ -14327,6 +14327,12 @@
     "repoId": 1497379241,
     "firstSeen": "2026-12-16T03:16:48.010Z"
   },
+  "neoagentman.feishu-notify@0.4.1": {
+    "commit": "5898d31b2786beaf119b314d51da9de106a7554c",
+    "contentHash": "a5669b4d5a901bb48af2028e3ead424a2353e050cfdaeaa5daa56c7a25bbddfb",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-16T03:42:18.413Z"
+  },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
     "contentHash": "2f1cd7b78f22c87d4ff5bbfd720582b7ba5f690856c250fa76bbc2e11dfdca41",
