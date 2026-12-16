@@ -5987,6 +5987,12 @@
     "repoId": 1492063211,
     "firstSeen": "2026-12-11T07:21:52.072Z"
   },
+  "echodongyu.android-runner@0.2.1": {
+    "commit": "c28000b1ec4eb33dc34bfffa99d71a0c965669e7",
+    "contentHash": "e6607b8bf7de4b6836460af3d1ca098758224aeecf7277814e555afca0d53c0f",
+    "repoId": 1492063211,
+    "firstSeen": "2026-12-16T10:42:59.333Z"
+  },
   "eddiejaoude.oss-health@0.1.0": {
     "commit": "d53174e2b9a2d611ac86d1a130d8129c53707dc4",
     "contentHash": "5a8d5179deeed5f13b73d71ed0691fb14d6dc3c8bab917981d71234d1a55c770",
@@ -10090,6 +10096,12 @@
     "contentHash": "83e2a7a3cf15034266b0fe1eec3890d76dfbed31a655fafd35205a5c808d0de9",
     "repoId": 1491805490,
     "firstSeen": "2026-12-15T13:21:20.417Z"
+  },
+  "jvm-builds.runner@0.8.0": {
+    "commit": "10608a24000107c0fe25ac199009ed95e61f98d7",
+    "contentHash": "95e58f3bbe1c8f6886dce2881008a5817582cb4bb6398ff9ef4274cac7a1890c",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-16T10:42:59.333Z"
   },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
