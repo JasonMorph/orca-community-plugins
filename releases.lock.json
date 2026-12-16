@@ -5645,6 +5645,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-16T02:18:45.407Z"
   },
+  "duegin.ensemble@0.5.22": {
+    "commit": "49bbed259da857b5c11205ee3492d0df2bdaf199",
+    "contentHash": "58a5a71ca82e04c1cf99a3cde01c6f2d1bec6f0e06ed068307a2caba852f7b46",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-16T07:42:25.539Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -8045,6 +8051,12 @@
     "repoId": 1497512918,
     "firstSeen": "2026-12-16T07:17:38.701Z"
   },
+  "haspetltd.mattermost@0.5.0": {
+    "commit": "03f68e83fecb93677117372b02840c7cb895934d",
+    "contentHash": "7de6d2ad533ac77c09b8b9d3bfe53d690143f2e3e6500bf2261162b6d7049be3",
+    "repoId": 1497512918,
+    "firstSeen": "2026-12-16T07:42:25.539Z"
+  },
   "haxudev.foundry-hosted-agents@0.1.0": {
     "commit": "786b0640081f2ae228c277884b1532bb38f726d7",
     "contentHash": "ffe71969692c808a5d4e56f6384e7bd5fac67dc1a946dbbb77407423dfd74fa8",
@@ -10180,6 +10192,12 @@
     "contentHash": "a55bf4c380718d30538f07eb720575c43b01c7979436ab607e147d21fc1a3c07",
     "repoId": 1471043244,
     "firstSeen": "2026-12-07T06:53:40.071Z"
+  },
+  "kevinchu1110.driftnet@1.0.0": {
+    "commit": "4aabe47616f25fc6093106445ece4009b7a136d5",
+    "contentHash": "0404660aa4b667275c442dfa262da71caac5b533f48266104aa3883b2d54bba9",
+    "repoId": 1498790344,
+    "firstSeen": "2026-12-16T07:42:25.539Z"
   },
   "kianxm.luau-syntax@1.0.2": {
     "commit": "de2bdd778acb3925b2e024f8a0465ca429697e0f",
@@ -17896,6 +17914,12 @@
     "contentHash": "687c37ff8ddd0df95d28d77eb637206ee2a648e52fd296a58ec319e5c5e9acb5",
     "repoId": 1451239680,
     "firstSeen": "2026-12-16T04:42:48.188Z"
+  },
+  "shaurgon.conport-orca@0.11.8": {
+    "commit": "34ab5f82ec2d13310df5b6480e622237b0556018",
+    "contentHash": "3bc9407d86313f1e812b38473c5bf426a00068988136b3e2966458a7ff7369cb",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-16T07:42:25.539Z"
   },
   "shaurgon.conport-orca@0.2.0": {
     "commit": "4d2cd9f9d21974de62cc36639bb5b9153880721c",
