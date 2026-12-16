@@ -113,6 +113,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-10T20:43:26.221Z"
   },
+  "0xskars.todo-kanso@0.5.1": {
+    "commit": "6a803a90765c981bb1d383d2707acac6a3490eca",
+    "contentHash": "b5acc430ba0c5b6cd587ceadb3de370dfe7acbab9541885ceb2c741496fb97bd",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-16T04:42:48.188Z"
+  },
   "0xskars.umlando@0.1.1": {
     "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
     "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
@@ -17789,6 +17795,12 @@
     "repoId": 1451239680,
     "firstSeen": "2026-12-15T17:09:10.664Z"
   },
+  "shaurgon.conport-orca@0.11.7": {
+    "commit": "90f0dfcfd39609d45d23d01efebbcc782565ef14",
+    "contentHash": "687c37ff8ddd0df95d28d77eb637206ee2a648e52fd296a58ec319e5c5e9acb5",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-16T04:42:48.188Z"
+  },
   "shaurgon.conport-orca@0.2.0": {
     "commit": "4d2cd9f9d21974de62cc36639bb5b9153880721c",
     "contentHash": "6e3a840474588e334ecb68b9b703417d0f273ce38ff1e75c32e50e93887295ca",
@@ -18731,6 +18743,12 @@
     "repoId": 1497682455,
     "firstSeen": "2026-12-15T14:45:37.717Z"
   },
+  "suqihui1102-a11x.agent-todos@0.4.0": {
+    "commit": "dc286fae740856560430446bada1807cd99e4032",
+    "contentHash": "90ca8fd259678cab39f7e0fb119f9cc71a0cc6711ffa60c25aca314f69977ea8",
+    "repoId": 1497682455,
+    "firstSeen": "2026-12-16T04:42:48.188Z"
+  },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
     "contentHash": "c55d718f41ab59be3fa4ff11948258def2540c99c2a7109e42466523bb0de8a9",
@@ -18952,6 +18970,12 @@
     "contentHash": "209d79ed4519b540c3b9533b34273fab9aae9b5a4fffb463a9069a35f4935f94",
     "repoId": 1456312212,
     "firstSeen": "2026-12-16T00:35:51.034Z"
+  },
+  "th-yong.agent-run-inspector-team@0.7.9": {
+    "commit": "340d6384d3b093962414b5cce271b7556c695fbd",
+    "contentHash": "a224c995941e4cda5a5369348537fdbc4db1091d70807a38cddd5747b02da4ed",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-16T04:42:48.188Z"
   },
   "thailoc-dev.dev-toolbox@0.1.0": {
     "commit": "a890386f8215ae75445651a7075bcf0dd946c7ad",
