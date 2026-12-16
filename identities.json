@@ -1427,12 +1427,6 @@
     "repository": "davide97g/orchina",
     "firstSeen": "2026-12-01T12:54:34.616Z"
   },
-  "davidkellogg032290-collab.nem-obsidian": {
-    "repoId": 1493998635,
-    "ownerId": 282402703,
-    "repository": "davidkellogg032290-collab/nem-obsidian-orca",
-    "firstSeen": "2026-12-12T14:43:19.878Z"
-  },
   "davidseptimus.armada-theme": {
     "repoId": 1464938043,
     "ownerId": 110404901,
@@ -4477,6 +4471,12 @@
     "ownerId": 291232506,
     "repository": "narimanisakhanov-creator/orca-xlsx-editor",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "nemreaper.nem-obsidian": {
+    "repoId": 1493998635,
+    "ownerId": 282402703,
+    "repository": "Nemreaper/Nem-Obsidian-Orca",
+    "firstSeen": "2026-12-16T17:12:43.318Z"
   },
   "neoagentman.feishu-notify": {
     "repoId": 1497379241,

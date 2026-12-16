@@ -59,6 +59,12 @@
     "repoId": 1482354591,
     "firstSeen": "2026-12-15T07:07:03.564Z"
   },
+  "0xskars.agent-monitor-mimamori@0.1.5": {
+    "commit": "727363e5fdf113c6d37ad5ef7d3fb30043adfb0d",
+    "contentHash": "c15820a3cf8b222097da8e4e0ba82f7670ad712d8a5db28fb622ff78227ff202",
+    "repoId": 1482354591,
+    "firstSeen": "2026-12-16T17:12:43.318Z"
+  },
   "0xskars.todo-kanso@0.1.0": {
     "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
     "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
@@ -119,6 +125,12 @@
     "repoId": 1481208379,
     "firstSeen": "2026-12-16T04:42:48.188Z"
   },
+  "0xskars.todo-kanso@0.5.2": {
+    "commit": "4cb51c2a109486e9d787410bfb2a15c27a0eb9db",
+    "contentHash": "87e3d851539622af62bf7ac85484c4683389121fcb8d4914d5513f6eb1801e4d",
+    "repoId": 1481208379,
+    "firstSeen": "2026-12-16T17:12:43.318Z"
+  },
   "0xskars.umlando@0.1.1": {
     "commit": "32359e5f4429f4d7b441989b0972d9a59c14d75c",
     "contentHash": "260462a365f46d7041e5df9fc56bd4545549c7f4414575242acc16bb7df473fb",
@@ -142,6 +154,12 @@
     "contentHash": "b3e82ad1f424c4ccc97f9924d590f5745f24e4207b9f5ed178a50544c61d2049",
     "repoId": 1485849202,
     "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
+  "0xskars.umlando@0.2.1": {
+    "commit": "3dfe617c88a341e63f73d894da44771f7023eccd",
+    "contentHash": "c07f11d2200a0cd25624e23ad744dfb2770f4113b7cf4d7f8448fc2e6f067e4b",
+    "repoId": 1485849202,
+    "firstSeen": "2026-12-16T17:12:43.318Z"
   },
   "111e111.droid-usage@1.1.0": {
     "commit": "45eda4ac668afdeb7cf302bb0435d565a3938087",
@@ -11141,6 +11159,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-16T14:16:36.594Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.9": {
+    "commit": "e797758fb39eba9769c9559714e331c846d16597",
+    "contentHash": "595f5aabc462786b964cc2fac099f02aa413706a49fbc839b25fab2cbb89ccf8",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-16T17:12:43.318Z"
+  },
   "leeleelee3264.spyhop-orca@0.1.1": {
     "commit": "b8555f9cba1e65d015e1098d80f012787b607d3d",
     "contentHash": "3e3f28e966352e2e31110b01fee3f9cf7f713bc4a447e3b867f89ff3df87ac91",
@@ -14854,6 +14878,12 @@
     "contentHash": "06b4fd4336c0780cfbd36d5ed8bd06ed0135627807fdffc96ff9e967afc46def",
     "repoId": 1447300057,
     "firstSeen": "2026-11-07T19:10:58.378Z"
+  },
+  "nemreaper.nem-obsidian@1.1.2": {
+    "commit": "b8022129e38fbc465fa49486603f7cf205779cac",
+    "contentHash": "3e774c9120d1fabc350a5b14995f12122a22c43b6bd105b5b9246b2d651d9e2a",
+    "repoId": 1493998635,
+    "firstSeen": "2026-12-16T17:12:43.318Z"
   },
   "neoagentman.feishu-notify@0.3.0": {
     "commit": "9a7db42ff9c39222a31b7c2b72864c539cea45c3",
