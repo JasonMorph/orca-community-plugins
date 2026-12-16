@@ -1973,6 +1973,12 @@
     "repoId": 1487206342,
     "firstSeen": "2026-12-11T14:21:10.662Z"
   },
+  "arieladasme.git-sync@0.4.2": {
+    "commit": "01468373491d697cc9bbb73ec6e0109868e3c8da",
+    "contentHash": "636f0b963ad44e780d1acb69afc9b0899dd8ee7e6dff3f266c409409fffcc5e8",
+    "repoId": 1487206342,
+    "firstSeen": "2026-12-16T01:42:32.624Z"
+  },
   "arifirdaus3.session-insights@0.2.0": {
     "commit": "4e0e84424abaa8d73e7147962ca118dda3e6d4ff",
     "contentHash": "d99eca9ec1b833c60897bb500fe936c411a1ffe63e0eceea779d4b623ca6b052",
@@ -14260,6 +14266,12 @@
     "contentHash": "ca340fc223dfdcf18c5c1354c2a0fba28f8fc9ce562b177fe9c049ee30e83834",
     "repoId": 1497379241,
     "firstSeen": "2026-12-15T15:11:17.667Z"
+  },
+  "neoagentman.feishu-notify@0.3.1": {
+    "commit": "733fe977381653167b4565af696abd0a1a632a29",
+    "contentHash": "e751ac0a85f6f1f74f6fa93718c36cbf9323088e3aab2645770d77d90f010f2c",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-16T01:42:32.624Z"
   },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
