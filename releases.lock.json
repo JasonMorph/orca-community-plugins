@@ -473,6 +473,12 @@
     "repoId": 1498278202,
     "firstSeen": "2026-12-15T20:44:20.942Z"
   },
+  "adamrussak.graphify-studio@0.1.3": {
+    "commit": "69a42cc24f594f1f0c1c21870f7e8aabde8bb279",
+    "contentHash": "113e3835a888034ffa3390950c4f611c41db0f4901a168f332fb214b7c3ccdaa",
+    "repoId": 1498278202,
+    "firstSeen": "2026-12-16T17:21:48.989Z"
+  },
   "adamski93.whalesong@1.0.0": {
     "commit": "c1647f86a3951163113f8c296e28dbf850e9fad5",
     "contentHash": "c26239cc8f1e7cc25a4a5016dfb7af1f8783fafd0dd8817bd8ae0a9d33978ce5",
@@ -10139,6 +10145,12 @@
     "repoId": 1481984444,
     "firstSeen": "2026-12-03T10:47:38.581Z"
   },
+  "jonah-chan.gitee@0.2.0": {
+    "commit": "bf389acf72306beda7ea633fb55d075687366d9f",
+    "contentHash": "e137de86270b0289d85277b9d7721cca297e1f257a51c52bee1093ee09648ad7",
+    "repoId": 1481984444,
+    "firstSeen": "2026-12-16T17:21:48.989Z"
+  },
   "jondmarien.discord-presence@1.0.1": {
     "commit": "0c79d117f8f7b3a2205703e45176a8e7ffbe2246",
     "contentHash": "6163296b0d09136e1202692cee374ab991f27ef345f246f2fb77c7571ae29442",
@@ -14944,6 +14956,12 @@
     "contentHash": "33e4d53fd47238861b0a1ddec1e31fc2780e9648e4dbda71f788e7286f369964",
     "repoId": 1469690553,
     "firstSeen": "2026-11-24T05:43:14.370Z"
+  },
+  "net-runners-com.tube@1.1.4": {
+    "commit": "b34b60804e2a225392c0ca3530f41ffcdcb94488",
+    "contentHash": "e5df76fbe2eff9e20c61efa7d7084b06e14d2533b0de7372d4fa375ee9d7fcb8",
+    "repoId": 1469690553,
+    "firstSeen": "2026-12-16T17:21:48.989Z"
   },
   "neuraltrust.trustguard@0.1.0": {
     "commit": "77097e6629f48f835900db04f2b7f908b36c1113",
@@ -21988,6 +22006,12 @@
     "contentHash": "c9f6e4a958da5facb0ee059578797696c6540eed376957770d4ce3d72b639602",
     "repoId": 1488134976,
     "firstSeen": "2026-12-16T15:42:48.550Z"
+  },
+  "yakwu.feishu-bots@0.7.2": {
+    "commit": "c05e1154b2118515e1ca29dccf3dfbc76aae839e",
+    "contentHash": "9ce33659f0655a262902ca59addd55b33470219d6da3273c1d0eb593ad2dbdeb",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-16T17:21:48.989Z"
   },
   "yekz.agent-tree@1.0.1": {
     "commit": "4fe133aad5596c6d8e9182b4aab3df58d016f7dd",
