@@ -6095,6 +6095,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-15T06:10:48.821Z"
   },
+  "ebbop.italiano@1.4.312": {
+    "commit": "e5c53d6b61321dd17a440704e726ebfa2ebe978e",
+    "contentHash": "e706ad449ce765c6ef5324618a1f67ed0df9a0c2629343bb55281e4033ef3d75",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-16T21:15:00.791Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
