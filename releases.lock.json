@@ -9581,6 +9581,12 @@
     "repoId": 1481481792,
     "firstSeen": "2026-12-04T19:42:24.469Z"
   },
+  "jinhaocong.sprintkit@2.0.0": {
+    "commit": "4d57b8df56480264870f18980e3078157730503b",
+    "contentHash": "7ef140c036ec1d24d4effbcd51167f8f00a1571f64389d6cbec588a885a59e66",
+    "repoId": 1497409009,
+    "firstSeen": "2026-12-16T02:42:53.764Z"
+  },
   "jinjin9876.agent-load@1.0.1": {
     "commit": "4a90828f07cef6ab77177e5084a01fe0096962bf",
     "contentHash": "4a23773a6f93528c461cc41e607eebe397c4ac67786bc99272bdd96d46bf481a",
@@ -12700,6 +12706,12 @@
     "contentHash": "b7a8ced076584b8b1458961da624c0d0ee3b426e17dcd2260cf06f0b1a968c4d",
     "repoId": 1426611563,
     "firstSeen": "2026-12-06T04:42:47.981Z"
+  },
+  "miinwan.vietnamese@1.8.0": {
+    "commit": "c5f8c06a53924f4c5433266df4302fa47dc814d8",
+    "contentHash": "26c82449f8e1cded4d3667dbd8b6db87bb79ea763d07ab098b29d7933faa9120",
+    "repoId": 1426611563,
+    "firstSeen": "2026-12-16T02:42:53.764Z"
   },
   "mike623.kanagawa-theme@0.1.0": {
     "commit": "05c6b24f846cd4cf60dee831d3f766886f25a0e4",
@@ -20944,6 +20956,12 @@
     "contentHash": "78b37c314d98963a7eacf5def1bf44144d608b1297292bcbbf6578282cc8355c",
     "repoId": 1489515218,
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "xixian42.workinone@1.0.0": {
+    "commit": "a59a93855b22b14fe5f4ed05c230e26efc2a7ed2",
+    "contentHash": "52e8e5db9882b93c84530d314530e0cf95024078ade50a94865090b9a7637d51",
+    "repoId": 1498606994,
+    "firstSeen": "2026-12-16T02:42:53.764Z"
   },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",

@@ -3218,6 +3218,12 @@
     "repository": "JimLiu/open-artifact-orca",
     "firstSeen": "2026-12-03T03:51:01.465Z"
   },
+  "jinhaocong.sprintkit": {
+    "repoId": 1497409009,
+    "ownerId": 100753463,
+    "repository": "JinHaocong/orca-sprintkit",
+    "firstSeen": "2026-12-16T02:42:53.764Z"
+  },
   "jinjin9876.agent-load": {
     "repoId": 1486731274,
     "ownerId": 9165729,
@@ -6481,6 +6487,12 @@
     "ownerId": 198012440,
     "repository": "xiaolizi-ha-01/bg-task-runner",
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "xixian42.workinone": {
+    "repoId": 1498606994,
+    "ownerId": 287905893,
+    "repository": "XiXian42/orca-workinone",
+    "firstSeen": "2026-12-16T02:42:53.764Z"
   },
   "xuan666-lab.artifact-workbench": {
     "repoId": 1455563571,
