@@ -833,6 +833,12 @@
     "repository": "bawakul/orca-go-quota",
     "firstSeen": "2026-11-21T09:16:27.576Z"
   },
+  "bayarjawkhlan.ocean-theme": {
+    "repoId": 1499447948,
+    "ownerId": 110808418,
+    "repository": "Bayarjawkhlan/orca-ocean-theme",
+    "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
   "bdjohnson72.orbit-panel": {
     "repoId": 1496244741,
     "ownerId": 30214126,
@@ -1903,6 +1909,12 @@
     "ownerId": 2772936,
     "repository": "eppen/luban-orca-plugin",
     "firstSeen": "2026-11-24T14:43:22.375Z"
+  },
+  "erizo0818.idea-pad": {
+    "repoId": 1499154655,
+    "ownerId": 98163521,
+    "repository": "Erizo0818/idea-pad",
+    "firstSeen": "2026-12-16T16:08:21.141Z"
   },
   "erlhon9.pod": {
     "repoId": 1456275386,
@@ -4040,6 +4052,12 @@
     "repository": "mars-crater/orca-jsonnet-syntax",
     "firstSeen": "2026-11-03T12:40:04.830Z"
   },
+  "mars-crm-agent.openskydive": {
+    "repoId": 1499463215,
+    "ownerId": 297587227,
+    "repository": "Mars-CRM-Agent/openskydive-orca",
+    "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
   "matercomus.agent-gif-proof": {
     "repoId": 1483342772,
     "ownerId": 59767028,
@@ -6103,6 +6121,12 @@
     "ownerId": 58507353,
     "repository": "Tmauc/theme-studio",
     "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
+  "tom648773-hue.task-board": {
+    "repoId": 1499397508,
+    "ownerId": 341379142,
+    "repository": "tom648773-hue/orca-task-board",
+    "firstSeen": "2026-12-16T16:08:21.141Z"
   },
   "tomasmarik-sys.czech": {
     "repoId": 1462784659,

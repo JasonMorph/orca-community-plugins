@@ -137,6 +137,12 @@
     "repoId": 1485849202,
     "firstSeen": "2026-12-08T15:18:36.283Z"
   },
+  "0xskars.umlando@0.2.0": {
+    "commit": "37aba51d70a18bfc4fc01fc9398610d6e3910449",
+    "contentHash": "b3e82ad1f424c4ccc97f9924d590f5745f24e4207b9f5ed178a50544c61d2049",
+    "repoId": 1485849202,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
   "111e111.droid-usage@1.1.0": {
     "commit": "45eda4ac668afdeb7cf302bb0435d565a3938087",
     "contentHash": "7a35f41024c56dce3c311c174a4b557e8e78fec614fd9b3e27b17c1c102133a3",
@@ -2585,6 +2591,12 @@
     "repoId": 1466351480,
     "firstSeen": "2026-11-21T09:16:27.576Z"
   },
+  "bayarjawkhlan.ocean-theme@1.2.0": {
+    "commit": "e143cf813ce9ea2297706bbf568f26ba6e55b532",
+    "contentHash": "908d9f9dffaf730822480fbc85a57bb6322d64abd755ab39352bb90ce05e2aa7",
+    "repoId": 1499447948,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
   "bdjohnson72.orbit-panel@1.0.0": {
     "commit": "c9a206ec21e878363071bb2793c77a0f15bf99a4",
     "contentHash": "9ff940d42dfd0a24e01fc59ecc37269f22197750a78ceeb92cf8e7c0c2d511db",
@@ -3640,6 +3652,12 @@
     "contentHash": "4c8bff6aa5be01460f521c70bc4cef39ce51da31bbe9d349c01a78c1cbd80387",
     "repoId": 1494006730,
     "firstSeen": "2026-12-16T08:21:27.292Z"
+  },
+  "chaoc2624.board-pro@0.8.25": {
+    "commit": "29cb3163d992a66eb2d510b796550f3fb6c37d35",
+    "contentHash": "18ec3b4c025b3baa46ad1655501fb43b1a2817410f7e7a2ebd772d99f1f1ef51",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
   },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
@@ -6214,6 +6232,12 @@
     "contentHash": "98be1b2f7093bec11b566e497274a1cf97c107474ce43f2f966c5e159fc216f2",
     "repoId": 1470273502,
     "firstSeen": "2026-11-24T14:43:22.375Z"
+  },
+  "erizo0818.idea-pad@1.1.1": {
+    "commit": "908ab66cfb19d84311380ce82273abb06c1a506e",
+    "contentHash": "ccca2edfcbf7651a935f12d0ea5dcabe8eb74f8a52f1c937939db5401e07ddcb",
+    "repoId": 1499154655,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
   },
   "erlhon9.pod@0.1.0": {
     "commit": "6aa82a7e5d2511fbebad59200c5b8d3f3ff46220",
@@ -12262,6 +12286,12 @@
     "contentHash": "caabfd6b97349923b73285644d1147041d18d2300088e4c6ff028f1be2ab4da2",
     "repoId": 1444137360,
     "firstSeen": "2026-11-03T12:40:04.830Z"
+  },
+  "mars-crm-agent.openskydive@0.1.0": {
+    "commit": "2113f39425f57adbcdb0a878803f557c7165dca4",
+    "contentHash": "ec179784101ccf10709a1033c1bbafa534a2b6693848db0cd8b3615a9ec5cb57",
+    "repoId": 1499463215,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
   },
   "matercomus.agent-gif-proof@0.1.1": {
     "commit": "ff127403e40700e86d7f9156b6c2f2593931c94e",
@@ -20015,6 +20045,12 @@
     "repoId": 1488281488,
     "firstSeen": "2026-12-08T13:12:12.324Z"
   },
+  "tom648773-hue.task-board@0.4.23": {
+    "commit": "72dc08795567ab3fcc24141e119d2e26fb1f0ea6",
+    "contentHash": "69de6bbb32c455e30f55cdac6586fb8d993f67eb08c3b34644b991817c3ce065",
+    "repoId": 1499397508,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
   "tomasmarik-sys.czech@0.1.2": {
     "commit": "dbf8c2d615b86de003797b774ff4485ea3dc169d",
     "contentHash": "3003098d37bc187203236bf9997400a89f2ab6e5f5eb14ff8a0cc6fe436ab52d",
@@ -21904,6 +21940,12 @@
     "contentHash": "850462443462cec8b051bffc4a9021fde7d9946156cd9b7b88eee0111259616a",
     "repoId": 1499226125,
     "firstSeen": "2026-12-16T15:25:29.513Z"
+  },
+  "yekz.agent-tree@1.0.6": {
+    "commit": "f79ebca9a1ebbdf2d2ae2bd7cf4430683618d456",
+    "contentHash": "6a667175d85bcad8992a379fb7470e6ee6811a236b45bc0ed655e46cd194dea9",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-16T16:08:21.141Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
