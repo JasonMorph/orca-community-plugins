@@ -5699,6 +5699,12 @@
     "repoId": 1473911070,
     "firstSeen": "2026-11-27T07:42:51.937Z"
   },
+  "dungnt95.mermaid-studio@0.2.6": {
+    "commit": "1d24bf7c13aa85b8fb5fec60bc4cdf35cb2d5f7c",
+    "contentHash": "38970d4e964e8851058c2ee2e96e6cb527b86d1eff10d56eac42747cade3c46a",
+    "repoId": 1473911070,
+    "firstSeen": "2026-12-16T05:08:43.476Z"
+  },
   "dureclaw.dureclaw@0.1.0": {
     "commit": "618f38b96b2b663aa102cec659b4e72cd523447c",
     "contentHash": "ccd38cebfca355a822a33d1c93bf59eca7d7b091015398cebd2bcb31a6cfb579",
@@ -6946,6 +6952,12 @@
     "contentHash": "50c4437b2c7d7ccf787178faa3a664b0ccc80cfb6d37eb3e9ccff6553a54bf39",
     "repoId": 1471124893,
     "firstSeen": "2026-12-15T09:22:24.919Z"
+  },
+  "flylink-code.chat-gauge@0.4.3": {
+    "commit": "cf1e1ad1b26f6f936abc46600d37e2041d2251a1",
+    "contentHash": "1eefc09e460d3021aedc38d1f896434adefc83bd9ee72d4001a8620bb821d331",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-16T05:08:43.476Z"
   },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
@@ -9617,6 +9629,12 @@
     "repoId": 1497409009,
     "firstSeen": "2026-12-16T02:42:53.764Z"
   },
+  "jinhaocong.sprintkit@2.1.0": {
+    "commit": "8c5b497c74741b9f81ab32430f03cccf5f2e4bf1",
+    "contentHash": "6a18ddc180a265b92d3653dfcce26cdb5bf42f0b0d4461011e55759785141c12",
+    "repoId": 1497409009,
+    "firstSeen": "2026-12-16T05:08:43.476Z"
+  },
   "jinjin9876.agent-load@1.0.1": {
     "commit": "4a90828f07cef6ab77177e5084a01fe0096962bf",
     "contentHash": "4a23773a6f93528c461cc41e607eebe397c4ac67786bc99272bdd96d46bf481a",
@@ -11752,6 +11770,12 @@
     "contentHash": "d208d1c26bad3730634cf0634bb5359800d3b66cd4ea72f9aac9a7e32802a661",
     "repoId": 1477402530,
     "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
+  "maolouis.doubao-acp@0.4.2": {
+    "commit": "6796de95c503f67400332c0d304d5733620b45e4",
+    "contentHash": "4448dec54526c933ac4956aa29f9b4d7483fe3e83821d659fe1f1933f146dccc",
+    "repoId": 1477402530,
+    "firstSeen": "2026-12-16T05:08:43.476Z"
   },
   "marcelofrau.confluence@0.1.0": {
     "commit": "2b2afd2c8d51c5f0fc576fe3772eacd2b320b342",
@@ -14356,6 +14380,12 @@
     "contentHash": "868698760f0f17e04d2fee4355ed9656416b44b4089121adedd76880b7da8f15",
     "repoId": 1497379241,
     "firstSeen": "2026-12-16T04:16:54.688Z"
+  },
+  "neoagentman.feishu-notify@0.4.3": {
+    "commit": "f1f7261786bc3ab085cd7d31a02cff6db9cb3cff",
+    "contentHash": "4600edd705232c9cfadcb1ac45c5ee58440b66399021fa5b3e9707c36fc1ef0c",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-16T05:08:43.476Z"
   },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
