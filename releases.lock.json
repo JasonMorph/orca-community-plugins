@@ -1355,6 +1355,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-16T22:42:41.156Z"
   },
+  "andreeyka.openspec-pilot@1.1.0": {
+    "commit": "1aea18437f48fda601f15d3fe22b64e45db71bef",
+    "contentHash": "4b686ad8aade2703583236d5ae3fa6faae47dd12fed0c371891099452efb18e0",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-16T23:13:52.532Z"
+  },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
     "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
@@ -2848,6 +2854,12 @@
     "contentHash": "ef959d0d29e88756f40ac238b529ae9f39844da820092381d5792607ba79a7bd",
     "repoId": 1473014471,
     "firstSeen": "2026-12-13T21:17:30.864Z"
+  },
+  "bollekski.oxolotl@0.3.0": {
+    "commit": "338d5d9c85fefc1e384eeed866dffcc4a7a69b4e",
+    "contentHash": "9bf630469f37dbc81dc2e883917702dd42162b3aa672b807da93724bd662b670",
+    "repoId": 1473014471,
+    "firstSeen": "2026-12-16T23:13:52.532Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -12964,6 +12976,12 @@
     "contentHash": "f3d68c977caddac616ba1288e62e811006fe40661ffd977da23e4df8d20471bf",
     "repoId": 1455231145,
     "firstSeen": "2026-12-15T23:09:01.420Z"
+  },
+  "matteoeusebi.italiano@1.4.312": {
+    "commit": "ae44d4f9d135056ad6904e709e9fc39d0de48de0",
+    "contentHash": "d4b98a28b269413c07f60332c7c53b9d7846058fb5b9f0aba0c2835c9346c266",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-16T23:13:52.532Z"
   },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
