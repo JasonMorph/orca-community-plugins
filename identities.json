@@ -1253,6 +1253,12 @@
     "repository": "cnzgray/orca-mattpocock-workflow",
     "firstSeen": "2026-11-16T08:57:34.178Z"
   },
+  "coderabbitai.coderabbit": {
+    "repoId": 1145744625,
+    "ownerId": 132028505,
+    "repository": "coderabbitai/skills",
+    "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
   "coderhyh.git-graph": {
     "repoId": 1487867384,
     "ownerId": 84608497,
@@ -2941,6 +2947,12 @@
     "ownerId": 16612816,
     "repository": "incompletebiped/orca-localdock",
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "injaytseng.dmind": {
+    "repoId": 1498957089,
+    "ownerId": 5094932,
+    "repository": "InjayTseng/orca-dmind",
+    "firstSeen": "2026-12-16T09:08:42.136Z"
   },
   "innerfind.weread-reader": {
     "repoId": 1493916654,
@@ -5396,6 +5408,12 @@
     "repository": "shakedm100/orca-parquet-viewer",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "shanemmyang.workbuddy-community": {
+    "repoId": 1498916479,
+    "ownerId": 7679823,
+    "repository": "shanemmyang/workbuddy-community",
+    "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
   "shaurgon.conport-orca": {
     "repoId": 1451239680,
     "ownerId": 3669124,
@@ -6571,6 +6589,12 @@
     "ownerId": 287905893,
     "repository": "XiXian42/orca-workinone",
     "firstSeen": "2026-12-16T02:42:53.764Z"
+  },
+  "xrchitron.berth": {
+    "repoId": 1498617152,
+    "ownerId": 125111607,
+    "repository": "xrchitron/berth",
+    "firstSeen": "2026-12-16T09:08:42.136Z"
   },
   "xuan666-lab.artifact-workbench": {
     "repoId": 1455563571,

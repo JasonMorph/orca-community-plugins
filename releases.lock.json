@@ -4055,6 +4055,12 @@
     "repoId": 1457826992,
     "firstSeen": "2026-12-03T08:28:47.232Z"
   },
+  "coderabbitai.coderabbit@1.3.0": {
+    "commit": "994a4a84c41a9ba6c7c119d53f93fcdc03a846d0",
+    "contentHash": "9f30b7b52ebe588648debab84c676e1f128995f1f97d14bb5804cc9a3bc75266",
+    "repoId": 1145744625,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
   "coderhyh.git-graph@0.1.6": {
     "commit": "7c7de300bf212b4a94a8ad787047ba4867144093",
     "contentHash": "bffb64d901bf0e18fc1ff7595b0f227e589a4cb0d1bb1267bc82679f349cfca9",
@@ -9010,6 +9016,12 @@
     "contentHash": "5a6234e2ed18242a6f67612945772fc4377eec3fd3b11d6e322f8055a09c475d",
     "repoId": 1410848657,
     "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
+  "injaytseng.dmind@0.1.0": {
+    "commit": "7edfb8e8d62addda3d9fc5bd64dc76e846c2971a",
+    "contentHash": "79b0a6e5e81fcd1fd3a213b6663d3a5f427a3a7dd225fb63f1b230846b398d2e",
+    "repoId": 1498957089,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
   },
   "innerfind.weread-reader@0.2.0": {
     "commit": "e9df6f5fff9832933b4f82ae92201d628006fc67",
@@ -17915,6 +17927,12 @@
     "repoId": 1445326020,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "shanemmyang.workbuddy-community@1.0.0": {
+    "commit": "5fb828f5b8b284da0b08e238acc3dadf4a3cbf4b",
+    "contentHash": "ef7a651fe05d12bfe0926f24f4212a86e45c0077167b61fe0961882a4762bd49",
+    "repoId": 1498916479,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
   "shaurgon.conport-orca@0.1.0": {
     "commit": "00fab65ae82fbf9856e0f081173c0240fcff9d42",
     "contentHash": "bb1359b6b5c36c48542fe83ec8795cb3771f047c4e0834341a6044a5ecced1e3",
@@ -19126,6 +19144,12 @@
     "contentHash": "34d8510f319373b8be62114fe7a7e318bf4ba369bfea2a06d7198de86998e659",
     "repoId": 1456312212,
     "firstSeen": "2026-12-16T08:42:28.407Z"
+  },
+  "th-yong.agent-run-inspector-team@0.7.12": {
+    "commit": "240747e88d7fa9944f3d8105d5e97168d7bca600",
+    "contentHash": "bbd28618582250c23e7ae9736ec09b5f6471b66c010f796529913e2043847bac",
+    "repoId": 1456312212,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
   },
   "th-yong.agent-run-inspector-team@0.7.3": {
     "commit": "abee45b49928cac2140ed7b5974d96fca5150e78",
@@ -20429,6 +20453,12 @@
     "repoId": 1457921937,
     "firstSeen": "2026-11-28T05:16:04.915Z"
   },
+  "wahaha1024.inkstone-theme@0.5.3": {
+    "commit": "31f75419d82dd80d0e8230c141af5844a0530cba",
+    "contentHash": "264e39207fbd20871a8e02d4ba8a36327591c92bf8a2daa45bbaaae1b02fc035",
+    "repoId": 1457921937,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
   "wallowbear.pixel-office@0.2.0": {
     "commit": "613dfa9cd5c363fc347b3c390303f003d394535f",
     "contentHash": "9a314eee77cb47b39486d540971ba61ab99af877bee412aac3350ec007e1f3b4",
@@ -20440,6 +20470,12 @@
     "contentHash": "ed696cb9655a3ea43cf5cbddccd00a8da5834f700686620d6ccd66fa1acd4ddd",
     "repoId": 1498921703,
     "firstSeen": "2026-12-16T08:42:28.407Z"
+  },
+  "wallowbear.pixel-office@0.2.2": {
+    "commit": "1dbeb294277a6ad716d2ad3d2c4b32041fdb3e60",
+    "contentHash": "ae8ef58f89028ce2640668e5e4d8727f3a2930d656d18124e1d577f4d53d5699",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
   },
   "wangdf-x.usage-meter@1.0.0": {
     "commit": "49a5e583bc7e127fc3225a8fc05d7d1180635a45",
@@ -21316,6 +21352,12 @@
     "contentHash": "52e8e5db9882b93c84530d314530e0cf95024078ade50a94865090b9a7637d51",
     "repoId": 1498606994,
     "firstSeen": "2026-12-16T02:42:53.764Z"
+  },
+  "xrchitron.berth@0.1.0": {
+    "commit": "6d9316c3652ebdda2bbaf7efc516e553d2678efb",
+    "contentHash": "ae50ef93b021e3f7b41ad0699ddfb595c1023ab15458dae1a936682c857df0d8",
+    "repoId": 1498617152,
+    "firstSeen": "2026-12-16T09:08:42.136Z"
   },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",
