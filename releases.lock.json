@@ -257,6 +257,12 @@
     "repoId": 1492075106,
     "firstSeen": "2026-12-11T02:26:18.639Z"
   },
+  "812462657.multi-repo-git@0.1.0": {
+    "commit": "e0648ec58fa25d8f2bb9f73be257ab7c947be66c",
+    "contentHash": "d1caf6c5ced19052c84b7f35ef6efacad703557ecff1aa62fdd953bd51249a4c",
+    "repoId": 1498641240,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
   "a-dangelo.lean4@0.1.0": {
     "commit": "0a3dbfe91bd4da19b70ea9fe9fa4b1ddfd101549",
     "contentHash": "fcb0b6f97a9bb729a9b1998ace427a6276512fc37c25a2b5fba6a120563deaba",
@@ -2128,6 +2134,12 @@
     "contentHash": "afca1972094616c3814096b1bb92bc970eabffb592b233b89b2f7f436dfbe95d",
     "repoId": 1469824571,
     "firstSeen": "2026-11-25T10:17:47.584Z"
+  },
+  "athosroque.team-flow-cockpit@1.0.0": {
+    "commit": "1491b50d9ad6ab2622ee9f57e848652b5b2a3cf2",
+    "contentHash": "def3216b698aa1fc6542fd7f11b8c36f4707035d481bd2a154408fd9c3d76e6f",
+    "repoId": 1498657069,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
   },
   "atimhome.work-checklist@0.2.0": {
     "commit": "8a16890f898af3bee8b4367bad597dafcf536d84",
@@ -9641,6 +9653,12 @@
     "repoId": 1498574609,
     "firstSeen": "2026-12-16T02:18:45.407Z"
   },
+  "joe-bren.thread-inbox@1.1.2": {
+    "commit": "18732362eff019c253764fdc56dac06c465d2061",
+    "contentHash": "0b82983b6771b2d140ddf3392271be26f5b6a5fb4f00acc6c3798c56101c8fca",
+    "repoId": 1498574609,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
   "jolynestarchaser.svg-annotate@0.1.1": {
     "commit": "7975074b4907dde050523c81218a18e72eb27950",
     "contentHash": "6a34b1210b342bd412b62725053b01dea584503f1e1347d6470e777e81713d1a",
@@ -14303,6 +14321,12 @@
     "repoId": 1497379241,
     "firstSeen": "2026-12-16T01:42:32.624Z"
   },
+  "neoagentman.feishu-notify@0.4.0": {
+    "commit": "9b3ad890a5f961835c1b412ad3b07d855bb00a04",
+    "contentHash": "ae4bc248a90cd5306487925e9cab9818764bb3c910b331906c79adc4042dbb8b",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
     "contentHash": "2f1cd7b78f22c87d4ff5bbfd720582b7ba5f690856c250fa76bbc2e11dfdca41",
@@ -14782,6 +14806,12 @@
     "contentHash": "0fc6fb0a57ad0eeff66f7b1d3b9be5690f6cc5165ce213b80b07df3e078d1a66",
     "repoId": 1496308183,
     "firstSeen": "2026-12-15T03:23:45.775Z"
+  },
+  "ohthanasak.thai-language-pack@0.1.7": {
+    "commit": "8e0a07341e84547c167c62f9c854d6360928245d",
+    "contentHash": "0d659d58f32cedc7fb78bb357e944a8f9d116dc91e0781bb232e7a87b3d9c627",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
   },
   "olegoliyar-cmd.oliyar-uk@1.4.278": {
     "commit": "d4cdb18595d04fd414f69391a679beb241968886",
@@ -20267,6 +20297,12 @@
     "repoId": 1497313235,
     "firstSeen": "2026-12-16T02:18:45.407Z"
   },
+  "williaminla.founders-guide@0.7.0": {
+    "commit": "23db55491450f3f90038e5a909a16a9be50f1a19",
+    "contentHash": "97dfe2780a3042507936fc4e89ec96816ef6a6888bef297a222ff8e50444cbb0",
+    "repoId": 1497313235,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
     "contentHash": "ac2b19c663bf2a0834f5151be598d4dfca37c19d90b04b6fdaeb19e54ca6a012",
@@ -21077,6 +21113,12 @@
     "repoId": 1488134976,
     "firstSeen": "2026-12-11T05:20:59.371Z"
   },
+  "yakwu.feishu-bots@0.5.0": {
+    "commit": "038acc1275151562ca14963d71322a34e2848b29",
+    "contentHash": "6c94ef7f82856bc20b135a9bbffb48d296cc942d3ccc739e8f5bc85861f43c80",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
     "contentHash": "25e6c07488f2aea4d630a125731681bb3af9e9d3369ff63706de8148e7c41292",
@@ -21202,6 +21244,12 @@
     "contentHash": "48c31d73942d154ee0df0b1c2ac5d5937d8b8ea1879270e8189a6633b2e5226f",
     "repoId": 1494747069,
     "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
+  "ymriri.intranet-share@0.6.0": {
+    "commit": "f591be580011da443d9274bb6d458f72f477a32b",
+    "contentHash": "7dd9bddf56a4237d5a31c30fd82605b7aa9c6bbfa7bda72ee16f723f08c322ce",
+    "repoId": 1494747069,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
   },
   "yohaneowo.grill-me-orca-sync@0.1.0": {
     "commit": "74a1ef9f4a1152a68ecad2b2bb15c112690f6581",
@@ -21790,5 +21838,11 @@
     "contentHash": "8868aee63404f60041350002c9447b4299879b233b2ea895a3be9fcb83ef19e5",
     "repoId": 1471634005,
     "firstSeen": "2026-11-25T11:42:36.368Z"
+  },
+  "zydtiger.cobalt-themes@0.1.4": {
+    "commit": "6674a9f8f664a0a857038723a5c33aba2436068b",
+    "contentHash": "ee6a411f7c18a7305d434e562c3d66d3161f0c141b6163d06bd72b6e965a396d",
+    "repoId": 1498633082,
+    "firstSeen": "2026-12-16T03:16:48.010Z"
   }
 }
