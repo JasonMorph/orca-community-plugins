@@ -10715,6 +10715,12 @@
     "repoId": 1488772597,
     "firstSeen": "2026-12-09T05:20:48.289Z"
   },
+  "lciop123.turn-metrics@1.10.0": {
+    "commit": "310c12fb9baddcb65d42dab71057de7222718796",
+    "contentHash": "620e0b3e80586a2e94f0c80e7054674e2f6eef2f358800631f93c695a7871f93",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-16T11:15:17.293Z"
+  },
   "lciop123.turn-metrics@1.2.0": {
     "commit": "a0849a96bf492754177fd33f65030387660e6285",
     "contentHash": "866de13c9c2140e191a83f572eacdff9598a7d66fe3a0939a8e1e78d480bd8cc",
