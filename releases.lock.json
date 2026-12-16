@@ -18815,6 +18815,12 @@
     "repoId": 1497682455,
     "firstSeen": "2026-12-16T05:42:45.922Z"
   },
+  "suqihui1102-a11x.agent-todos@0.5.1": {
+    "commit": "8b265a8cc959889cd46360dc9e443b4ab5f52178",
+    "contentHash": "d37599717f824f9f05716414a7bc392ebc1f5b62ff609d0bb9112aaad350d1e8",
+    "repoId": 1497682455,
+    "firstSeen": "2026-12-16T06:22:38.318Z"
+  },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
     "contentHash": "c55d718f41ab59be3fa4ff11948258def2540c99c2a7109e42466523bb0de8a9",
