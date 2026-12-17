@@ -3968,6 +3968,12 @@
     "repository": "LiuQhahah/work-dashboard",
     "firstSeen": "2026-12-07T08:39:54.976Z"
   },
+  "lixeo.bots-context-hub": {
+    "repoId": 1500469926,
+    "ownerId": 109998053,
+    "repository": "lixeo/bots-context-hub",
+    "firstSeen": "2026-12-17T10:11:20.389Z"
+  },
   "lkgilgamesh.ayu": {
     "repoId": 1440935757,
     "ownerId": 6620302,
@@ -6679,6 +6685,12 @@
     "ownerId": 23340720,
     "repository": "williamwxz/orca-bot",
     "firstSeen": "2026-11-18T05:11:23.926Z"
+  },
+  "wilsonliu123.bot-fleet": {
+    "repoId": 1500074142,
+    "ownerId": 11918825,
+    "repository": "wilsonliu123/orca-bot-fleet",
+    "firstSeen": "2026-12-17T10:11:20.389Z"
   },
   "wilsonliu123.token-pulse": {
     "repoId": 1453595219,
