@@ -1397,6 +1397,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T18:15:38.917Z"
   },
+  "andreeyka.openspec-pilot@1.11.0": {
+    "commit": "e4d42217233eff799d6d3cf2c6b8daa98109fa79",
+    "contentHash": "f4ae31b8ad3faef0fa0b5883168900741e6f915915e42331d473eafc642fa757",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T18:42:46.635Z"
+  },
   "andreeyka.openspec-pilot@1.4.1": {
     "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
     "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
@@ -3988,6 +3994,12 @@
     "contentHash": "efddad551d495b0ec46037ea8d15bac8ad90785a315b1dce6354baf1ad80afb5",
     "repoId": 1494006730,
     "firstSeen": "2026-12-17T17:10:32.736Z"
+  },
+  "chaoc2624.board-pro@0.8.34": {
+    "commit": "5f5eb1f6aa27229c009aa50b392f1fa2494e512f",
+    "contentHash": "27e65936119dca923ea1a162ad2355b637f4f0c098b2549ef810c7a83849c0e9",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-17T18:42:46.635Z"
   },
   "chaoc2624.board-pro@0.8.4": {
     "commit": "233b4cef8071a4c7ecf17c3dbe22220be53b6701",
