@@ -1403,6 +1403,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T18:42:46.635Z"
   },
+  "andreeyka.openspec-pilot@1.12.0": {
+    "commit": "a94ee7c8e60686bbc9228605a7dc0495cbc146b8",
+    "contentHash": "bed4b234cc3836119b096ef566519d349da7b603b4cc1116a4402ebbffb89b01",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T19:13:30.155Z"
+  },
   "andreeyka.openspec-pilot@1.4.1": {
     "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
     "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
