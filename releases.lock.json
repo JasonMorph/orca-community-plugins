@@ -7151,6 +7151,12 @@
     "repoId": 1497272758,
     "firstSeen": "2026-12-17T03:42:47.610Z"
   },
+  "fhat-dev.openpbs-toolkit@0.1.3": {
+    "commit": "f133a1a657ddbca4eabbb34603f1fdcb78607ce4",
+    "contentHash": "2206fb9f3d67ce78eecfe853262a8a53131a6da28e16cb38543e450c8a367c8e",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -8104,6 +8110,12 @@
     "contentHash": "3561903fe61092b840bd19a8324472d62d37a9e6cd63bfedb2e997615f419408",
     "repoId": 1500130236,
     "firstSeen": "2026-12-17T04:42:44.606Z"
+  },
+  "gwenmaxinestacy.magpie-hub@1.1.0": {
+    "commit": "7c1e2bfaac8cc6aec0398f3dd8392f956579f09e",
+    "contentHash": "a850bd41fd52781a66d2856e16d9b7f2ec2b3d945df1cde9d8f26a96e7550a26",
+    "repoId": 1500130236,
+    "firstSeen": "2026-12-17T06:10:11.602Z"
   },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
@@ -13192,6 +13204,18 @@
     "contentHash": "dc6aad850a3a20b467705acd0bb1c6cd0117542bbe7485dacace6a0458864be2",
     "repoId": 1453789863,
     "firstSeen": "2026-11-27T15:43:13.993Z"
+  },
+  "maxichao.bark-notify@0.1.1": {
+    "commit": "669ea9c0f825f35b03706e3fb70a8b6948190bf9",
+    "contentHash": "3b72dcf2ea8a4a08f2aa6f771817d3b133f6863e35d706e2f83198741bd1e719",
+    "repoId": 1497796060,
+    "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
+  "maxichao.feature-hub@0.2.4": {
+    "commit": "a8d1a30dd6952da2ab5c4a8754d7df6dea091dfc",
+    "contentHash": "372b9aca594fa5168bbd55b7ef3483e5ca8c365f511fcc99c2caea45af75ff23",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-17T06:10:11.602Z"
   },
   "maximeberetvas.dbt-syntax@0.1.0": {
     "commit": "0362066292e63eb6df8b3bbe99f48480b1d36bb4",
@@ -18323,6 +18347,12 @@
     "repoId": 1462045194,
     "firstSeen": "2026-11-21T23:14:12.253Z"
   },
+  "seawaylee.agent-team@0.6.1": {
+    "commit": "945232a705d33a7638a65a1908b93c4a06183a03",
+    "contentHash": "15c39f985109403f4a136d9ae8b1397d13c46f3738d979367180376e0003b738",
+    "repoId": 1500155838,
+    "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
   "sebasdb2111.ia-usage-map@0.2.2": {
     "commit": "a35f070ca7ac29db75f72a397712513192ecec3a",
     "contentHash": "094084d92dd4fb40bb540f96bb4cc2dc60ecfb22a4c0270c82ec23bdb26f7dcc",
@@ -20176,6 +20206,12 @@
     "contentHash": "67a8e520c461f631ea0b48289ae99b580c269c2eb8f1681eb44b68b498af5566",
     "repoId": 1494545800,
     "firstSeen": "2026-12-15T04:08:47.694Z"
+  },
+  "themountaintree.agy-codex-powertools@0.3.0": {
+    "commit": "3fb2a82e2c70234565dadd9a5f3f25504e7703da",
+    "contentHash": "4626add99c3af598d9b2d3f78d290fdabc3eb2c323f39a88398c0a8a6ac7ed63",
+    "repoId": 1494545800,
+    "firstSeen": "2026-12-17T06:10:11.602Z"
   },
   "thephani.sf-deploy@0.1.0": {
     "commit": "fb888ed7ef70f9e114c2b220b6de4ce29125ef33",

@@ -4184,6 +4184,18 @@
     "repository": "maxfedorov/youtrack-for-orca",
     "firstSeen": "2026-11-11T11:39:58.743Z"
   },
+  "maxichao.bark-notify": {
+    "repoId": 1497796060,
+    "ownerId": 74576238,
+    "repository": "maxichao/orca-bark-notify",
+    "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
+  "maxichao.feature-hub": {
+    "repoId": 1497301997,
+    "ownerId": 74576238,
+    "repository": "maxichao/orca-feature-hub",
+    "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
   "maximeberetvas.dbt-syntax": {
     "repoId": 1474335257,
     "ownerId": 295840340,
@@ -5461,6 +5473,12 @@
     "ownerId": 2528042,
     "repository": "seanrobertwright/Orchon",
     "firstSeen": "2026-11-21T23:14:12.253Z"
+  },
+  "seawaylee.agent-team": {
+    "repoId": 1500155838,
+    "ownerId": 14900238,
+    "repository": "seawaylee/orca-agent-team",
+    "firstSeen": "2026-12-17T06:10:11.602Z"
   },
   "sebasdb2111.ia-usage-map": {
     "repoId": 1496440344,
