@@ -2411,6 +2411,12 @@
     "repoId": 1498657069,
     "firstSeen": "2026-12-17T19:42:24.952Z"
   },
+  "athosroque.team-flow-cockpit@1.2.1": {
+    "commit": "6604409d34d143642b34a9a56b8b3b36284bf117",
+    "contentHash": "2a234dbbadf11b5a127770857341f0e372dc09b027ef82b5deb5c5ddb2e66908",
+    "repoId": 1498657069,
+    "firstSeen": "2026-12-17T21:14:22.277Z"
+  },
   "atimhome.work-checklist@0.2.0": {
     "commit": "8a16890f898af3bee8b4367bad597dafcf536d84",
     "contentHash": "4a9f0d384498d677b30f2c41ea5dd895a3ca6b5a3dd79058c4af3428b5b60ef3",
