@@ -3761,6 +3761,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-17T03:42:47.610Z"
   },
+  "chaoc2624.board-pro@0.8.28": {
+    "commit": "32711b11b7dbf2a8a6f3fd8795f25763af75cfbb",
+    "contentHash": "fed9e5b511f55acbeb91823e7217897a2492d64a7e2cc3a08289596854c9ad8c",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-17T04:42:44.606Z"
+  },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
     "contentHash": "2f5b626792d1ea8356cb9d0654223636be52faa77d257b87c2845e0023cb783b",
@@ -8086,6 +8092,12 @@
     "contentHash": "c44ef41311f55278f0c2ee2da0eaefde7ba55ed683a6be2e8c147bb1321f5666",
     "repoId": 1500130236,
     "firstSeen": "2026-12-17T04:10:19.535Z"
+  },
+  "gwenmaxinestacy.magpie-hub@1.0.1": {
+    "commit": "7dee0510a668f2cb5377147049c20d3ea6eef257",
+    "contentHash": "3561903fe61092b840bd19a8324472d62d37a9e6cd63bfedb2e997615f419408",
+    "repoId": 1500130236,
+    "firstSeen": "2026-12-17T04:42:44.606Z"
   },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
@@ -22390,6 +22402,12 @@
     "contentHash": "513b758d8c76c81ef0451ee2ca5099c7738460859d76141d3e5028612f113f98",
     "repoId": 1499226125,
     "firstSeen": "2026-12-17T02:42:25.761Z"
+  },
+  "yekz.agent-tree@1.2.2": {
+    "commit": "050dbf7488e6bcffe8df88d201598782f79da446",
+    "contentHash": "1627c90e019ad8cf65c26ece62f2f807179027cb5ba500ec7ddb4460a631c606",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-17T04:42:44.606Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
