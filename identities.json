@@ -1037,6 +1037,12 @@
     "repository": "BuildContext/orca-run-clipboard",
     "firstSeen": "2026-12-09T03:11:27.565Z"
   },
+  "bullmodel.bullmodel-gateway": {
+    "repoId": 1500765387,
+    "ownerId": 370313248,
+    "repository": "BullModel/bullmodel-gateway",
+    "firstSeen": "2026-12-17T14:17:12.733Z"
+  },
   "bwrong.codepulse": {
     "repoId": 1313422592,
     "ownerId": 20485299,

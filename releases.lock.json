@@ -3227,6 +3227,12 @@
     "repoId": 1489309943,
     "firstSeen": "2026-12-09T05:45:31.844Z"
   },
+  "bullmodel.bullmodel-gateway@1.0.0": {
+    "commit": "abdc765a26ec20891d41cb16c38880c70af92c31",
+    "contentHash": "8e55827b797c55f641c389c4ad79eb4c914cc06b02210f40b6f2685a6f494591",
+    "repoId": 1500765387,
+    "firstSeen": "2026-12-17T14:17:12.733Z"
+  },
   "bwrong.codepulse@1.1.6": {
     "commit": "e9950cb0e822bf0b00c3cc61e532bf54a6296450",
     "contentHash": "882700d2b8ca803d354d3ca1453ae55e0ca7eb914530d8267788c45a19cc73d1",
@@ -8074,6 +8080,12 @@
     "contentHash": "66ad3a749ef90528c5ef264f82ba405a8534fac2b7fc6028c2d4ac4caac7e750",
     "repoId": 1450372557,
     "firstSeen": "2026-12-08T08:13:40.372Z"
+  },
+  "gongxliang.claude-paper@0.8.0": {
+    "commit": "fc147eb1a025c15a51dacbc98c3f2aee497ca3fc",
+    "contentHash": "ff1ce368bfee4ba843e117fe63f2c0955f13d6a9951d84d9f0830ce414267dd7",
+    "repoId": 1450372557,
+    "firstSeen": "2026-12-17T14:17:12.733Z"
   },
   "gook-lab.agent-scheduler@0.11.2": {
     "commit": "263eceac9ccdd8131b156ceea469801b3a75a185",
