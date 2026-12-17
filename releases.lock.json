@@ -13517,6 +13517,12 @@
     "repoId": 1448636810,
     "firstSeen": "2026-11-30T20:43:09.205Z"
   },
+  "michelvelzr.ork-dbclient@0.4.0": {
+    "commit": "c2a1acaeeb6f2968cdf905d0fe6431f6310a2fee",
+    "contentHash": "33707ff9e01bdd67482e756c741a36ee189f12addcff58b60f986080b636b28b",
+    "repoId": 1448636810,
+    "firstSeen": "2026-12-17T05:42:37.073Z"
+  },
   "miinwan.vietnamese@1.5.1": {
     "commit": "cd47182f0af7d3be5d96d15c6829050b9996bb55",
     "contentHash": "9e5d30ce3002263cbf135c7a14272c7ec8a677a36b0a68f9e815a06c037d2013",
