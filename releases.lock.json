@@ -21101,6 +21101,12 @@
     "repoId": 1499802899,
     "firstSeen": "2026-12-17T07:09:19.412Z"
   },
+  "vibrafu.joycraft-orca@0.1.1": {
+    "commit": "35be076e5cbcfcae5def7961ebbf578f47b819c7",
+    "contentHash": "27b3e89d7d67a8547d494c39d0ae9e760b29322b62ca9c93ef835c12406e63de",
+    "repoId": 1499802899,
+    "firstSeen": "2026-12-17T07:16:09.084Z"
+  },
   "victorhmh18713.git-graph-diff@0.1.0": {
     "commit": "ce154ff5b177d725f3ccfac137fd906d72247be1",
     "contentHash": "98d5d7a7484bca3dfeccd23d75e3c8d33682c5d024fa08af95e8c471fc1ae90e",
