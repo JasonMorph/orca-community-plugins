@@ -22643,6 +22643,12 @@
     "repoId": 1480050998,
     "firstSeen": "2026-12-02T07:28:38.786Z"
   },
+  "zdraveski.mission-control@0.18.0": {
+    "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
+    "contentHash": "bdd0e5f854baae58ce2f4b47bb0cf641bc1fc4e0071a32e80d05c7c618ee82ee",
+    "repoId": 1499917637,
+    "firstSeen": "2026-12-17T00:10:31.998Z"
+  },
   "zeiion.pigeon@0.0.1": {
     "commit": "2804b2938944c108d0d763f766477a4d28ae48a9",
     "contentHash": "1d4c5d0f3eb42803d74abb267e4bf718ad09de76eab61e90097a44aca2287b7b",
