@@ -3749,6 +3749,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-16T17:46:44.840Z"
   },
+  "chaoc2624.board-pro@0.8.27": {
+    "commit": "e943a9a862ad42eb4843b9249dbd5c097e24f1f9",
+    "contentHash": "3771fcffa2124ba95871435cc7e7e57e23291933f6ccf419e92ce7486cf5f644",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-17T03:42:47.610Z"
+  },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
     "contentHash": "2f5b626792d1ea8356cb9d0654223636be52faa77d257b87c2845e0023cb783b",
@@ -4756,6 +4762,12 @@
     "contentHash": "c275cbf9f2389216ec2080d5638e311362f92c57409a8b7bf8f4e0f916338a97",
     "repoId": 1481537197,
     "firstSeen": "2026-12-10T03:47:40.447Z"
+  },
+  "csic21.finpulse@0.6.8": {
+    "commit": "c13cd274682671a52559e957b2ba78299a5e245f",
+    "contentHash": "31d22ff2a4cb0d5b15f28bb686f5b47c0582d6c5069bd805c91e49a6ce5bf74d",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-17T03:42:47.610Z"
   },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
@@ -7115,6 +7127,12 @@
     "repoId": 1497272758,
     "firstSeen": "2026-12-16T15:14:08.154Z"
   },
+  "fhat-dev.openpbs-toolkit@0.1.2": {
+    "commit": "19bfaa71de89719f0fe7fcf7a4f932d441cfe7df",
+    "contentHash": "e2ff5ab7bb279b110f52781f4e419136dfe06ae365ac6d8d766bab6a84297271",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-17T03:42:47.610Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -9454,6 +9472,12 @@
     "contentHash": "cd9bafcc4f6a7035e824c5d3ef68111f9ef3e6c582b6df5030f18e022aa7c4aa",
     "repoId": 1493916654,
     "firstSeen": "2026-12-12T14:18:08.298Z"
+  },
+  "innerfind.weread-reader@0.2.1": {
+    "commit": "2517da554ddeabacc2d2f253f68000781d25271b",
+    "contentHash": "db285d4f6ef2a6ceaee7867463fdee94d598769bed4dae9f701717538faeecd2",
+    "repoId": 1493916654,
+    "firstSeen": "2026-12-17T03:42:47.610Z"
   },
   "innerfind.x-sidebar@0.1.0": {
     "commit": "e305534835eee5c802325e0c9dfe64930d53cf17",
