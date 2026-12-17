@@ -5504,6 +5504,12 @@
     "repository": "rzkmak/orca-neuralwatt-usage",
     "firstSeen": "2026-11-10T13:14:32.720Z"
   },
+  "sabre-coder.dollar-press": {
+    "repoId": 1500715662,
+    "ownerId": 266278983,
+    "repository": "sabre-coder/dollar-press",
+    "firstSeen": "2026-12-17T13:42:28.419Z"
+  },
   "sabre-coder.release-downloads": {
     "repoId": 1500684945,
     "ownerId": 266278983,
@@ -5617,6 +5623,12 @@
     "ownerId": 3199330,
     "repository": "schowave/orca-asciidoc-diagrams",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "scroobius-pip.fudge": {
+    "repoId": 1312892569,
+    "ownerId": 11554364,
+    "repository": "scroobius-pip/fudge-mcp",
+    "firstSeen": "2026-12-17T13:42:28.419Z"
   },
   "seanrobertwright.orchon": {
     "repoId": 1462045194,

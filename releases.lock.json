@@ -1427,6 +1427,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T13:08:38.979Z"
   },
+  "andreeyka.openspec-pilot@1.8.3": {
+    "commit": "de853845d68675761d4e3207a824857a668a7716",
+    "contentHash": "1b0ef8492ac3c85d9cea01156d5c2ffc4c92fa9a85392268cf5635fc6158f31f",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T13:42:28.419Z"
+  },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
     "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
@@ -2812,6 +2818,12 @@
     "contentHash": "1b5af6191a926c17c297d78f742792c432c282186ee29c543b0210456b0c8672",
     "repoId": 1500548714,
     "firstSeen": "2026-12-17T13:08:38.979Z"
+  },
+  "bejibxeop.selective-stage@2.3.0": {
+    "commit": "3de6b7aad714904872b16080f37c9ce8dde0c557",
+    "contentHash": "ac4faa74340113778409e7754eb6cc88a0804163ae26c1cb5cc3493844785f31",
+    "repoId": 1500548714,
+    "firstSeen": "2026-12-17T13:42:28.419Z"
   },
   "bertrank.stryl-bot@0.1.0": {
     "commit": "3cb1b0c0ce2c97ab89e836e545cead67876e45a6",
@@ -7894,6 +7906,12 @@
     "contentHash": "609b346a78ba719e62cd9d5e2778257020d89743de44675209bce58d42bee1c3",
     "repoId": 1497126709,
     "firstSeen": "2026-12-17T12:42:45.371Z"
+  },
+  "glauberborges.agent-progress-tlc@0.1.2": {
+    "commit": "b5948cd12e16b0fcac2cc9c2cc0568b7ba1ce2d7",
+    "contentHash": "10ef85dd30049b9b91ed68ad8688d706b23ac0493e52b95755de53e5796dbf5c",
+    "repoId": 1497126709,
+    "firstSeen": "2026-12-17T13:42:28.419Z"
   },
   "gokul-kulkarni.narada@0.1.1": {
     "commit": "a2d68999f6072ac4b1c9831c4103eb32545ddbe5",
@@ -18419,6 +18437,12 @@
     "repoId": 1452666715,
     "firstSeen": "2026-12-05T00:36:16.466Z"
   },
+  "sabre-coder.dollar-press@1.0.0": {
+    "commit": "b9a0bcc695330f9d8d1ee2b9ac9e420703c62fa1",
+    "contentHash": "d2e11fefb1ba66f3c187bed500de9fd0aa6cf7c3ac0289b92c255999b8d3156c",
+    "repoId": 1500715662,
+    "firstSeen": "2026-12-17T13:42:28.419Z"
+  },
   "sabre-coder.release-downloads@1.0.0": {
     "commit": "333aeecc2de7536c7a77d56506024fd7498c456b",
     "contentHash": "2d223a97cbcf46f35e0ccfcdb31c7c9f07b71129cd2b38cc8d9c9b034b658be6",
@@ -18808,6 +18832,12 @@
     "contentHash": "1a1f490c1fb530827a14f36806ef7e52d768177c8ac4b28a9d21ac4108904eb9",
     "repoId": 1441331902,
     "firstSeen": "2026-12-16T07:08:56.124Z"
+  },
+  "scroobius-pip.fudge@1.0.0": {
+    "commit": "7f934ac99fbd7fe7495428de4916910d5c7c01ae",
+    "contentHash": "7a7b9f42ac6b849779ebbeb4dd1574bc7fac1d41cd00630330beab1ca8b732de",
+    "repoId": 1312892569,
+    "firstSeen": "2026-12-17T13:42:28.419Z"
   },
   "seanrobertwright.orchon@0.1.0": {
     "commit": "edbfe82acec90ed611d2b51fde1bdad9bc6608ce",
