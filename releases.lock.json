@@ -4025,6 +4025,12 @@
     "repoId": 1455955403,
     "firstSeen": "2026-11-13T03:16:28.833Z"
   },
+  "chuccv.vietnamese@0.1.0": {
+    "commit": "fbcbf1b9f0686e36a10e3a9c710c602cb4e6daa6",
+    "contentHash": "5d7a32429e072f09b32bd930b3f88e717e04474e97ded9904f83dd2741c0aa17",
+    "repoId": 1500291401,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
   "chulan-824.genui@0.1.0": {
     "commit": "9c0d615f78c208d2ee99181d68ba9b649e083ed1",
     "contentHash": "fe7e6995417e462117018983886ddc3c017ab3a1174703d044b66e4c89637752",
@@ -8165,6 +8171,12 @@
     "repoId": 1500130236,
     "firstSeen": "2026-12-17T07:09:19.412Z"
   },
+  "gwenmaxinestacy.magpie-hub@1.1.3": {
+    "commit": "8ca3439bbfed3c9756b1658841ba22309ed9ede7",
+    "contentHash": "d91e948363069cf4c49078e6ee5341b0d68f6b28f0537fe89edd676cd8c70f42",
+    "repoId": 1500130236,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
     "contentHash": "991730a90a9c681ed162847c60d8d19cda5c83bd1b748a753e97a69898ced02a",
@@ -10960,6 +10972,12 @@
     "contentHash": "c7bcb918e27096d1a29caca630d35215f9d26a8ebb3b1b42c983965787f4fbf3",
     "repoId": 1455781426,
     "firstSeen": "2026-11-13T16:15:35.112Z"
+  },
+  "klingai-developer.kling-ai@1.0.0": {
+    "commit": "493e960d0f310304782d21c99be3a19f50f81a98",
+    "contentHash": "f4477a1ae0a0bb0038d631944e2e012e5498e00703b605d68af4da24bd510da7",
+    "repoId": 1500354358,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
   },
   "kloppers-labs.azure-devops@0.2.0": {
     "commit": "6a72da5da364c10e38df83f32b8dd027263f72b9",
@@ -15329,6 +15347,12 @@
     "repoId": 1477653669,
     "firstSeen": "2026-12-17T06:23:27.197Z"
   },
+  "ngoclinh93qt.bot-factory@0.2.2": {
+    "commit": "a5114aecd18dfc2bcd7d6f2cbe58f169152b8e91",
+    "contentHash": "f56843f66e09411124fc2d52c1c6481b28b3596af21a6aa9e2e6880a14b5a8f3",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
     "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
@@ -15376,6 +15400,12 @@
     "contentHash": "88d5a937856dd47d71e879c3f69e69ce03bcd6e3192efd3c7fa8885894dfbfc8",
     "repoId": 1477653813,
     "firstSeen": "2026-12-17T06:44:29.145Z"
+  },
+  "ngoclinh93qt.bot-metrics@0.7.0": {
+    "commit": "6ed21f4037ff094416da388f573b1f3a58005d2f",
+    "contentHash": "b6a302c21f5895f6ffa31e41cade86eea43f7b05961721802d83010554ec9076",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
   },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
@@ -20579,6 +20609,12 @@
     "repoId": 1499397508,
     "firstSeen": "2026-12-17T01:42:44.211Z"
   },
+  "tom648773-hue.task-board@0.4.31": {
+    "commit": "54f7bf624aaef4a250a771052999fa758e090ea0",
+    "contentHash": "6652f62b856c09dc7ee621d7f9ab034d3e4361b7c9aef3bdf3b866bed01fa09f",
+    "repoId": 1499397508,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
   "tomasmarik-sys.czech@0.1.2": {
     "commit": "dbf8c2d615b86de003797b774ff4485ea3dc169d",
     "contentHash": "3003098d37bc187203236bf9997400a89f2ab6e5f5eb14ff8a0cc6fe436ab52d",
@@ -22000,6 +22036,12 @@
     "contentHash": "635d2ad1f1af787831169cd3970c352632175ff677c699c4687e3c0edcf3d025",
     "repoId": 1486643175,
     "firstSeen": "2026-12-12T15:17:33.310Z"
+  },
+  "woyun520.craft-flow@0.3.8": {
+    "commit": "7b6a7b6fcbadcab9761628a03d638716ef534fa4",
+    "contentHash": "6597e80e517218589a30b6e8161eb386d2e12fcbbb7c0892e798c8697a7da921",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-17T08:09:13.683Z"
   },
   "woyun520.disk-cleaner@0.2.0": {
     "commit": "c07f682007ea41e307076b0726928a3955ce69c5",

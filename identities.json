@@ -1253,6 +1253,12 @@
     "repository": "christinaxvg/orca-plugin-workshop",
     "firstSeen": "2026-11-13T03:16:28.833Z"
   },
+  "chuccv.vietnamese": {
+    "repoId": 1500291401,
+    "ownerId": 72536167,
+    "repository": "chuccv/orca-vietnamese",
+    "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
   "chulan-824.genui": {
     "repoId": 1492509873,
     "ownerId": 68859202,
@@ -3697,6 +3703,12 @@
     "ownerId": 26007047,
     "repository": "klcd/agent-cli-permissions",
     "firstSeen": "2026-11-13T07:15:49.640Z"
+  },
+  "klingai-developer.kling-ai": {
+    "repoId": 1500354358,
+    "ownerId": 367336135,
+    "repository": "klingai-developer/kling-ai-orca-plugin",
+    "firstSeen": "2026-12-17T08:09:13.683Z"
   },
   "kloppers-labs.azure-devops": {
     "repoId": 1449153492,
@@ -6697,6 +6709,12 @@
     "ownerId": 329836734,
     "repository": "WoYun520/orca-mira-plugins",
     "firstSeen": "2026-12-09T11:18:59.544Z"
+  },
+  "woyun520.craft-flow": {
+    "repoId": 1486643175,
+    "ownerId": 329836734,
+    "repository": "WoYun520/orca-mira-plugins",
+    "firstSeen": "2026-12-17T08:09:13.683Z"
   },
   "woyun520.disk-cleaner": {
     "repoId": 1486643175,
