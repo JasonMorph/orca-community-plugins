@@ -7361,6 +7361,12 @@
     "repoId": 1497272758,
     "firstSeen": "2026-12-17T09:42:47.620Z"
   },
+  "fhat-dev.openpbs-toolkit@0.1.6": {
+    "commit": "379e48be41ebcb75f1d755c352ebffaba87ebc03",
+    "contentHash": "ba482113ef72c25080a16dbc61d069febbd9adaa98bd7cd3e4c1ded2245a2482",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-17T13:18:09.784Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -8740,6 +8746,12 @@
     "contentHash": "0d252244ec5ab3a11141bb6ebed74ef15bc0f5903958224633f435724e213546",
     "repoId": 1475560025,
     "firstSeen": "2026-12-16T11:42:30.682Z"
+  },
+  "hds-vdomingos.github-explorer@0.8.6": {
+    "commit": "1f9bf77282fcc6a0203406550963c2410fecc109",
+    "contentHash": "cd8c100862faf426097bcdfe3ed0081ff3271c678e235e61e0f400330c374408",
+    "repoId": 1475560025,
+    "firstSeen": "2026-12-17T13:18:09.784Z"
   },
   "heartinsert.topology-dispatch@0.1.3": {
     "commit": "a1b2070ae11f3f9b7769c68b94464d4fb4ea8bd2",
@@ -18406,6 +18418,12 @@
     "contentHash": "575825151dba6dcc8a68b2f22a60dd92f57acad7a820c8bbebbcea21f8277499",
     "repoId": 1452666715,
     "firstSeen": "2026-12-05T00:36:16.466Z"
+  },
+  "sabre-coder.release-downloads@1.0.0": {
+    "commit": "333aeecc2de7536c7a77d56506024fd7498c456b",
+    "contentHash": "2d223a97cbcf46f35e0ccfcdb31c7c9f07b71129cd2b38cc8d9c9b034b658be6",
+    "repoId": 1500684945,
+    "firstSeen": "2026-12-17T13:18:09.784Z"
   },
   "sachabigou.synthwave-2077@1.0.2": {
     "commit": "db2e8c407d374aec209855ee9ac86ad5d94de226",
