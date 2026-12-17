@@ -737,6 +737,12 @@
     "repository": "awallsr/orca-beads",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "axl-zhang.jupyter-workbook": {
+    "repoId": 1492050091,
+    "ownerId": 15717611,
+    "repository": "Axl-zhang/OrcaNote",
+    "firstSeen": "2026-12-17T04:10:19.535Z"
+  },
   "axl-zhang.orcassh": {
     "repoId": 1500022415,
     "ownerId": 15717611,
@@ -2569,6 +2575,12 @@
     "ownerId": 33984823,
     "repository": "gustavoserao/van-helsing-orca-theme",
     "firstSeen": "2026-12-14T16:44:14.009Z"
+  },
+  "gwenmaxinestacy.magpie-hub": {
+    "repoId": 1500130236,
+    "ownerId": 97998127,
+    "repository": "GwenMaxineStacy/orca-magpie-hub",
+    "firstSeen": "2026-12-17T04:10:19.535Z"
   },
   "gyach.deepseek-balance": {
     "repoId": 1477577926,
