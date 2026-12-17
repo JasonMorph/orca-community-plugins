@@ -7223,6 +7223,12 @@
     "repoId": 1497272758,
     "firstSeen": "2026-12-17T09:10:00.194Z"
   },
+  "fhat-dev.openpbs-toolkit@0.1.5": {
+    "commit": "601001744752c3fa50242a94e50ce382469a5444",
+    "contentHash": "95463a0f34184cf80f6027d98e093edee4555df27034348cc874e1cc33177cbf",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-17T09:42:47.620Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -21778,6 +21784,12 @@
     "contentHash": "b4bb51cc4a72c77b3d30cbe5f0a27cf445de969e195e8d07826c5724a8563949",
     "repoId": 1480328558,
     "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
+  "williamscohen.feishu-bridge@0.7.0": {
+    "commit": "c057502e9a3cbb80071e55efe3eec463a7ef12cd",
+    "contentHash": "fa89a22c12c53fbb5b43d66f2d4790d9e8e242d0a4f9cc675ade6f447db13544",
+    "repoId": 1480328558,
+    "firstSeen": "2026-12-17T09:42:47.620Z"
   },
   "williamwxz.bot-for-orca@0.1.4": {
     "commit": "3a9eda639bad9273e12d47d325b41d819c32fb35",
