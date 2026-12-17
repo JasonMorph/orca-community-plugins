@@ -3287,6 +3287,12 @@
     "repoId": 1500675976,
     "firstSeen": "2026-12-17T13:08:38.979Z"
   },
+  "caleadfooter.system-monitor@0.1.2": {
+    "commit": "d52bf49502e9586791e5a4ee0562705a446c70b8",
+    "contentHash": "77cbfe31e02fba2daec78bc4870a8895128a377cf1a7502f3b964ee74369dfa0",
+    "repoId": 1500675976,
+    "firstSeen": "2026-12-17T14:42:56.879Z"
+  },
   "callumjmac.talkback@0.1.0": {
     "commit": "220822a037f421108b5b4a2672a0794ccd1ce069",
     "contentHash": "d8d973198e51b5a9b2f8ac3cc0ce605aa0292ae4df6727d79aac45f45dfb4e55",
@@ -18904,6 +18910,12 @@
     "contentHash": "094084d92dd4fb40bb540f96bb4cc2dc60ecfb22a4c0270c82ec23bdb26f7dcc",
     "repoId": 1496440344,
     "firstSeen": "2026-12-14T16:08:22.832Z"
+  },
+  "sebasdb2111.ia-usage-map@0.3.0": {
+    "commit": "181c7dade4e0c4f91214cda62dbe2860f8cf31c0",
+    "contentHash": "8ead9d7dddd8c638319aad3a6fb5d4262d3b091e893bfcff181eda71d53f6ed2",
+    "repoId": 1496440344,
+    "firstSeen": "2026-12-17T14:42:56.879Z"
   },
   "seigann.magpie-usage@0.2.26": {
     "commit": "1ac9318880040b4bc575aea07fd8aebf597a28ee",
