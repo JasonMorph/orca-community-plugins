@@ -8891,6 +8891,12 @@
     "repoId": 1464976261,
     "firstSeen": "2026-11-21T00:36:21.088Z"
   },
+  "hoangnguyen0403.omp-quota@0.2.1": {
+    "commit": "c48a8b40a0922549228e74303fd7e72700be585e",
+    "contentHash": "109e599b4628a7b8d65cc72b91da24e6e21dbe2507e07cca722c78259a48e85f",
+    "repoId": 1500444391,
+    "firstSeen": "2026-12-17T12:18:36.014Z"
+  },
   "hongsw.elixir@1.0.0": {
     "commit": "5419d0c6c9d17d030740a6e62c1b50290443715d",
     "contentHash": "5da6e3e9648c713d75e63f08ed79667b965b034d59086bfbe1b5f679f2fdc1cd",
@@ -22954,6 +22960,12 @@
     "contentHash": "4f1029e6c24d5f5eee37b07545041d9f32c7840a3531953b0bf17be956b5aa20",
     "repoId": 1499226125,
     "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "yekz.agent-tree@1.3.1": {
+    "commit": "ba5f1a1b3bd5ceee67b5bacd7ffbae10c69f2778",
+    "contentHash": "13d93a30bf414aa127ab927279c6767e8c106cd5ce5223e527723f6a067906fa",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-17T12:18:36.014Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",

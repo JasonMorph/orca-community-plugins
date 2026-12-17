@@ -2870,6 +2870,12 @@
     "repository": "HMDRAMS-DEV/orca-plugin-alias",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "hoangnguyen0403.omp-quota": {
+    "repoId": 1500444391,
+    "ownerId": 103477760,
+    "repository": "HoangNguyen0403/orca-omp-quota",
+    "firstSeen": "2026-12-17T12:18:36.014Z"
+  },
   "hongsw.elixir": {
     "repoId": 1485980916,
     "ownerId": 1100974,
