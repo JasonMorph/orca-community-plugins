@@ -1373,6 +1373,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-16T23:13:52.532Z"
   },
+  "andreeyka.openspec-pilot@1.4.1": {
+    "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
+    "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T09:20:10.463Z"
+  },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
     "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
@@ -4042,6 +4048,12 @@
     "contentHash": "1199cee882131e4ca7b2d1c31e86f5902f62cceb2d14244eceed8d205d524015",
     "repoId": 1500291401,
     "firstSeen": "2026-12-17T09:10:00.194Z"
+  },
+  "chuccv.vietnamese@0.1.2": {
+    "commit": "c4907394dd8c7aaff6414170a7b596a11c6850a9",
+    "contentHash": "a09ddf9de0f3e7404c5396419d0d778d1a3111d12128cafaca81f3eb52638768",
+    "repoId": 1500291401,
+    "firstSeen": "2026-12-17T09:20:10.463Z"
   },
   "chulan-824.genui@0.1.0": {
     "commit": "9c0d615f78c208d2ee99181d68ba9b649e083ed1",
@@ -13030,6 +13042,12 @@
     "contentHash": "f8f05a70cb4f483fd9db97042598fc3bc27a8adf9c2492761c5c360e8de74b32",
     "repoId": 1486323744,
     "firstSeen": "2026-12-17T08:42:49.198Z"
+  },
+  "matrix7095.owlgate@4.9.1": {
+    "commit": "879a7017427ed4d62a5aa9aa4af0343abd22c6ef",
+    "contentHash": "0c46595bda2078aa86e1376672552172c4919513933d2ac10c07cd1ac769cc8f",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-17T09:20:10.463Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -23122,6 +23140,12 @@
     "contentHash": "c33647157440c7190177856a447412ca9d437a1d27af8d25ebb94aec909ef4fe",
     "repoId": 1495312085,
     "firstSeen": "2026-12-17T00:32:19.048Z"
+  },
+  "zdraveski.dandori@0.12.0": {
+    "commit": "c81f55cfa9a785c5ad6cc17d2e73a030493b873c",
+    "contentHash": "36c2d9c748d01c46cd0109c27b017cee14daeb8f9b2950169720fba143c41426",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-17T09:20:10.463Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
