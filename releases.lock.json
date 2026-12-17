@@ -65,6 +65,12 @@
     "repoId": 1482354591,
     "firstSeen": "2026-12-16T17:12:43.318Z"
   },
+  "0xskars.session-bookmark-bokgwi@0.1.0": {
+    "commit": "dd5e0ccd854dc49aaf583cf996afa4d68e3eb49f",
+    "contentHash": "c9ba8dda97ec02d173e67c76316374828953fd1752dd9d5257d3d21852db7a2e",
+    "repoId": 1500298434,
+    "firstSeen": "2026-12-17T19:42:24.952Z"
+  },
   "0xskars.todo-kanso@0.1.0": {
     "commit": "11351bd367b0e0bc4a6fa70b536e4071e2660a02",
     "contentHash": "fa53feab3db8a247e1b1e902d1c44022129d3a8c8f0f6f9b4f36d1746f99d452",
@@ -1409,6 +1415,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T19:13:30.155Z"
   },
+  "andreeyka.openspec-pilot@1.12.1": {
+    "commit": "953578f3acb818ba130386381ea1cc00709a382c",
+    "contentHash": "6685b481f7ba59cefe6c27c32651e9f6fe810e54eac47f7c8dcd8b3944526efd",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T19:42:24.952Z"
+  },
   "andreeyka.openspec-pilot@1.4.1": {
     "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
     "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
@@ -2386,6 +2398,12 @@
     "contentHash": "055cbd0d8dfdebad5d1b66a021e6eb51ef640a771955376ac11b4bbac126ed20",
     "repoId": 1498657069,
     "firstSeen": "2026-12-17T17:43:01.504Z"
+  },
+  "athosroque.team-flow-cockpit@1.2.0": {
+    "commit": "e90ef84ef7683e29f6e729ac8d08588b0114a993",
+    "contentHash": "71e549a9e6de3afa9b907c4f4b84536005fb684fb960b70e6a1b196c7151362b",
+    "repoId": 1498657069,
+    "firstSeen": "2026-12-17T19:42:24.952Z"
   },
   "atimhome.work-checklist@0.2.0": {
     "commit": "8a16890f898af3bee8b4367bad597dafcf536d84",
@@ -16427,6 +16445,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-16T19:42:58.364Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.313": {
+    "commit": "7ede77c4b9adc1d3c3d711a02082daf13051cdb1",
+    "contentHash": "62eb5fd00072717fa78ac78d43522ca072eec08581468b693f6a88b4511e5839",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-17T19:42:24.952Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
@@ -21490,6 +21514,12 @@
     "contentHash": "e897f8f44b03448200eac5a3c5d047561abef9d224a8e446317e920cd4862eb6",
     "repoId": 1497571235,
     "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
+  "tux65.token-pilot@0.1.1": {
+    "commit": "e6a7634ef62e67fda72862ef443a81e241832287",
+    "contentHash": "4fb58b46c9c29c65f56c4aceb9dae6b0facb890769c04fd0712f08685909103e",
+    "repoId": 1497571235,
+    "firstSeen": "2026-12-17T19:42:24.952Z"
   },
   "tyrbok.http-requests@0.6.4": {
     "commit": "c532e4163469a13c977c6e20d9166ce53ab7eb5d",
