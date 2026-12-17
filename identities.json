@@ -1439,6 +1439,12 @@
     "repository": "danisoronellas/orca-dbt-syntax-highlighting",
     "firstSeen": "2026-12-03T12:55:09.590Z"
   },
+  "darklabs9.linear-workspace": {
+    "repoId": 1500302150,
+    "ownerId": 256111237,
+    "repository": "darklabs9/orca-linear",
+    "firstSeen": "2026-12-17T07:42:38.918Z"
+  },
   "dashing9527.pet-state-bridge": {
     "repoId": 1492456128,
     "ownerId": 49518549,
@@ -4237,6 +4243,12 @@
     "ownerId": 113261345,
     "repository": "Mbirepinte/Orca-asciidoc-viewer",
     "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "mcpware.ramroom": {
+    "repoId": 1476156954,
+    "ownerId": 269031962,
+    "repository": "mcpware/ramroom",
+    "firstSeen": "2026-12-17T07:42:38.918Z"
   },
   "mculp.usage-governor": {
     "repoId": 1495836999,

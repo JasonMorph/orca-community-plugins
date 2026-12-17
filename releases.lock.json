@@ -4847,6 +4847,12 @@
     "repoId": 1481963591,
     "firstSeen": "2026-12-07T10:18:02.481Z"
   },
+  "darklabs9.linear-workspace@0.1.0": {
+    "commit": "355908c9fea75592903eef046bbd4c91d9dc991e",
+    "contentHash": "03eef342df6d4b29bc826a95710d4a880e6226e4eb89f7fb851a673b9dfd609c",
+    "repoId": 1500302150,
+    "firstSeen": "2026-12-17T07:42:38.918Z"
+  },
   "dashing9527.pet-state-bridge@1.0.10": {
     "commit": "39a1f5b7921f6acf2ad5b5e2a8d8825e5d73767a",
     "contentHash": "2ff36f2d6394b3420fceeb4da9e6529b1eaad9d9f173d741fa46c313426444b7",
@@ -13342,6 +13348,12 @@
     "contentHash": "07d0bd9499d147fdecb87e8b8146050cd545e8c4c060edb6077591bf9e859bbe",
     "repoId": 1439885549,
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "mcpware.ramroom@0.3.0": {
+    "commit": "a56ea9d87ecede50b0b993668eee24fe741af06b",
+    "contentHash": "9047dd03e44785ee699eaada5c00807b0d8d63267b50883c1ca5a2ca76460b7d",
+    "repoId": 1476156954,
+    "firstSeen": "2026-12-17T07:42:38.918Z"
   },
   "mculp.usage-governor@0.1.2": {
     "commit": "73089e45d4424333d24f33b598c48b5c5ecb8147",
