@@ -4868,6 +4868,12 @@
     "repository": "nurollinsiii/dorca",
     "firstSeen": "2026-12-04T15:17:42.993Z"
   },
+  "nyrest.mcp-bridge": {
+    "repoId": 1500801482,
+    "ownerId": 16686147,
+    "repository": "Nyrest/orca-mcp-plugin",
+    "firstSeen": "2026-12-17T17:10:32.736Z"
+  },
   "oddieradhie.jenkins": {
     "repoId": 1468436092,
     "ownerId": 8626156,

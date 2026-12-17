@@ -3971,6 +3971,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-17T10:11:20.389Z"
   },
+  "chaoc2624.board-pro@0.8.32": {
+    "commit": "5afbcbea649ddfdf24ab04cfbc04bc6c33c77023",
+    "contentHash": "efddad551d495b0ec46037ea8d15bac8ad90785a315b1dce6354baf1ad80afb5",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-17T17:10:32.736Z"
+  },
   "chaoc2624.board-pro@0.8.4": {
     "commit": "233b4cef8071a4c7ecf17c3dbe22220be53b6701",
     "contentHash": "11dff16d7f3a02f654d3c4804ce5aea701d953fa2ad0efb394517249f835940e",
@@ -7378,6 +7384,12 @@
     "contentHash": "6694c0b897df9a82acde98f3d804de3bb8173bfbcd99e59a7fca1724d8e4c59d",
     "repoId": 1483379500,
     "firstSeen": "2026-12-16T16:42:43.284Z"
+  },
+  "fernando24164.clippy-companion@0.3.0": {
+    "commit": "8171e92c11db7c2b92c777b423e58bdda61fabd2",
+    "contentHash": "b8c0a868adf4a17f5cfad1d284e3508f0c9032bb52ec6cad371e7579d2ba3559",
+    "repoId": 1483379500,
+    "firstSeen": "2026-12-17T17:10:32.736Z"
   },
   "fernando24164.vault-secrets@0.1.0": {
     "commit": "29514341a03e5aab66d16996944c0b1cc00352d0",
@@ -16211,6 +16223,12 @@
     "repoId": 1483639085,
     "firstSeen": "2026-12-04T23:15:41.184Z"
   },
+  "nyrest.mcp-bridge@0.5.4": {
+    "commit": "01022a90694dbf9ee4abe258d4f901b51145704a",
+    "contentHash": "b1047df30f6bb85bdc901ed10bb4c6e756f03748ac819edf22157486fdbaa741",
+    "repoId": 1500801482,
+    "firstSeen": "2026-12-17T17:10:32.736Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -22048,6 +22066,12 @@
     "contentHash": "77ce5c5e9652d36db492a20f234c3b9c55840f65c86dbf82508e74205a566cf3",
     "repoId": 1486713524,
     "firstSeen": "2026-12-14T11:10:38.053Z"
+  },
+  "wangdf-x.usage-meter@1.1.1": {
+    "commit": "5a0149c8231ddd99c5f3f150a0460237d37c32cd",
+    "contentHash": "39233426f79a4a4358814bbff2d14a800b962a6d0deabacae4f8dab16d7ab768",
+    "repoId": 1486713524,
+    "firstSeen": "2026-12-17T17:10:32.736Z"
   },
   "wds980312.dingtalk-personal-copilot@0.1.0": {
     "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
