@@ -3461,6 +3461,12 @@
     "repoId": 1458270078,
     "firstSeen": "2026-11-28T16:42:16.250Z"
   },
+  "carlosmanueldiaz.task-bridge@0.3.5": {
+    "commit": "302317d74441fbaa856c1e1e41c1ecb93453fcec",
+    "contentHash": "ad5c71899c105f79b84b57ad13e82912681c9f705a4af7302e0d2293faa508b8",
+    "repoId": 1458270078,
+    "firstSeen": "2026-12-17T22:13:12.311Z"
+  },
   "cartodb.shortcut-for-orca@0.1.0": {
     "commit": "c07a05f0da0fae4caa8e93d770f8376e5922e24b",
     "contentHash": "e2d038bceeaa5e15be384707c7d7d96ce1363a864931dce07663d2e649d4f10f",
@@ -19984,6 +19990,12 @@
     "contentHash": "83d2b5bb966798641560e4009983694c79443825634edd1a4fb2d3ad8e424b69",
     "repoId": 1452855004,
     "firstSeen": "2026-12-07T20:05:20.776Z"
+  },
+  "softosbr.better-material-darker-high-contrast@1.0.1": {
+    "commit": "14782bd4051aaa35fd0aa773eb52bedd8cb6104a",
+    "contentHash": "3a8aede2145f8282a26108063cfa3ec08ab2a03487061ffe2f6c360c4b25cea4",
+    "repoId": 1501251326,
+    "firstSeen": "2026-12-17T22:13:12.311Z"
   },
   "sokpisethnhoeun.agent-flow@0.2.2": {
     "commit": "bcb1d1983b07f67234af0a24bed4be7c5c4c9a86",
