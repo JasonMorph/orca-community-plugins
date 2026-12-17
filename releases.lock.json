@@ -1391,6 +1391,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-16T23:13:52.532Z"
   },
+  "andreeyka.openspec-pilot@1.10.1": {
+    "commit": "322ec9a4ec10cbe25478665eed6f64f564173342",
+    "contentHash": "7170467ea5d265a48c48aaad4afe7413aa07dc079230473b6429ecd8eb94c350",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T18:15:38.917Z"
+  },
   "andreeyka.openspec-pilot@1.4.1": {
     "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
     "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
@@ -11032,6 +11038,12 @@
     "contentHash": "95e58f3bbe1c8f6886dce2881008a5817582cb4bb6398ff9ef4274cac7a1890c",
     "repoId": 1491805490,
     "firstSeen": "2026-12-16T10:42:59.333Z"
+  },
+  "jvm-builds.runner@0.9.0": {
+    "commit": "62190914761c584a4aa1b978aa44f8d9e4c8f592",
+    "contentHash": "038ecd22894655bc259b4d989b3a780976da647ff007e254a3051e1fac9e3e8b",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-17T18:15:38.917Z"
   },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
