@@ -6719,6 +6719,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-16T04:16:54.688Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.8.2": {
+    "commit": "09319fc4370de8de05b647843e7bc19a7abf9f00",
+    "contentHash": "5a8eba9bd457fd332d42888ef7aec05bddb3db9c29999ef9d2bf3c82c93347f4",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-17T06:23:27.197Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -9514,6 +9520,12 @@
     "contentHash": "79b0a6e5e81fcd1fd3a213b6663d3a5f427a3a7dd225fb63f1b230846b398d2e",
     "repoId": 1498957089,
     "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
+  "injaytseng.dmind@0.1.1": {
+    "commit": "8365fa3f334734c19edbbf0bc395a9ef48548585",
+    "contentHash": "4225eb157825a537e52c2c3c9aeb737e7eb097e8042377539c29548ac2df1aa8",
+    "repoId": 1498957089,
+    "firstSeen": "2026-12-17T06:23:27.197Z"
   },
   "innerfind.weread-reader@0.2.0": {
     "commit": "e9df6f5fff9832933b4f82ae92201d628006fc67",
@@ -15251,6 +15263,12 @@
     "repoId": 1491079380,
     "firstSeen": "2026-12-10T14:24:42.013Z"
   },
+  "ngoclinh93qt.bot-factory@0.2.0": {
+    "commit": "b2a7a7544e776a13ad12f050db6b4acc3ae0c1af",
+    "contentHash": "060e58c3584dccfccb832c25c549c77da1184385d27ffe5f99d5fc60f73b887d",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-17T06:23:27.197Z"
+  },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
     "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
@@ -15286,6 +15304,12 @@
     "contentHash": "4eeb83e3d9f3e51cef2948e337873bfa56cc48c6b91a2e68a965ae015f09e95e",
     "repoId": 1477653813,
     "firstSeen": "2026-12-06T12:42:22.722Z"
+  },
+  "ngoclinh93qt.bot-metrics@0.6.0": {
+    "commit": "c7a553b93de7e8af8f851c542a88ce1fe527224b",
+    "contentHash": "39255b99d62f6ba8fd45bf2b2734c43d4de95f8673e1638fd4f392ded0da1b63",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-17T06:23:27.197Z"
   },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
@@ -22186,6 +22210,12 @@
     "contentHash": "bdf0d1b866964fa0857c010cc9feb389c9d8f9f588320a4a9420d0d3587b896f",
     "repoId": 1494955323,
     "firstSeen": "2026-12-13T12:08:08.592Z"
+  },
+  "xclas721.brewhale@0.1.10": {
+    "commit": "9313a6e42af6489b536093fcc63fe2f41ded88df",
+    "contentHash": "28e72401a196b359f1504f20fbc55070dbb1e4de02ace4e1db65fbbdefd0e0ef",
+    "repoId": 1482557811,
+    "firstSeen": "2026-12-17T06:23:27.197Z"
   },
   "xclas721.brewhale@0.1.7": {
     "commit": "d26fc47736dfb796ba4f3c19d98bd87fdf84bb2f",
