@@ -22199,6 +22199,12 @@
     "repoId": 1488134976,
     "firstSeen": "2026-12-16T19:13:12.945Z"
   },
+  "yakwu.feishu-bots@0.7.6": {
+    "commit": "a49ab77f7c76aeb85b351ad14f305ce96052db32",
+    "contentHash": "01525caef5e0e2862952594aeb235a9d1925eeb9d7d544bc08f929b679394ecc",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-17T00:32:19.048Z"
+  },
   "yekz.agent-tree@1.0.1": {
     "commit": "4fe133aad5596c6d8e9182b4aab3df58d016f7dd",
     "contentHash": "797f9e192696786c71f745fc6dfd6d5c80bd31f2054151b1bb4e468eacb8814c",
@@ -22642,6 +22648,12 @@
     "contentHash": "afcedeba72e0b23433cdbf471cdd0a619d9f0e4e20c1d3388c03e687ffc48bfd",
     "repoId": 1480050998,
     "firstSeen": "2026-12-02T07:28:38.786Z"
+  },
+  "zdraveski.dandori@0.11.0": {
+    "commit": "fe34bdd708561f04b497198d6a26c0a5302943b5",
+    "contentHash": "c33647157440c7190177856a447412ca9d437a1d27af8d25ebb94aec909ef4fe",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-17T00:32:19.048Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
