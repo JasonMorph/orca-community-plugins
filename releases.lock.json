@@ -4037,6 +4037,12 @@
     "repoId": 1500291401,
     "firstSeen": "2026-12-17T08:09:13.683Z"
   },
+  "chuccv.vietnamese@0.1.1": {
+    "commit": "451be69f47f43169d52101864447d95676d68040",
+    "contentHash": "1199cee882131e4ca7b2d1c31e86f5902f62cceb2d14244eceed8d205d524015",
+    "repoId": 1500291401,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
+  },
   "chulan-824.genui@0.1.0": {
     "commit": "9c0d615f78c208d2ee99181d68ba9b649e083ed1",
     "contentHash": "fe7e6995417e462117018983886ddc3c017ab3a1174703d044b66e4c89637752",
@@ -6299,6 +6305,12 @@
     "repoId": 1445830253,
     "firstSeen": "2026-11-16T23:39:54.749Z"
   },
+  "elio2000.annotate@1.0.0": {
+    "commit": "4bbc9f53957686016fdaf33f26279ae4bb42b900",
+    "contentHash": "6bcddbbba7ee0b8acf22f57f792f6cf446ab5ae0c6fc7df4ef10f0cd5381a83c",
+    "repoId": 1500399243,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
+  },
   "eliomelo.potiwave-theme@1.0.1": {
     "commit": "c573bbc0be20f0d599138cb929319af16d6e0d20",
     "contentHash": "c75b9db24cb4de84dad1ec9247e62ee035e545dd861cd98678d7b61d433e101d",
@@ -7192,6 +7204,12 @@
     "contentHash": "2206fb9f3d67ce78eecfe853262a8a53131a6da28e16cb38543e450c8a367c8e",
     "repoId": 1497272758,
     "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
+  "fhat-dev.openpbs-toolkit@0.1.4": {
+    "commit": "17995ce3ff168eec712bb300aab6c3ee06528f9b",
+    "contentHash": "c78bdeeb7dbf8ad33ab87eb59016000ff4411a9b153b3fd4fa1409741a9d7cdf",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
   },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
@@ -11434,6 +11452,12 @@
     "contentHash": "cdeb3e6897fd3a3f14102e52381c5df1817b5f0c8ac0639c77e93e87e31a06ff",
     "repoId": 1496075477,
     "firstSeen": "2026-12-17T02:42:25.761Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.12": {
+    "commit": "0398bccc5d1ec188f45ecdc5c765dfcb3c94ab07",
+    "contentHash": "ab6f15305b8bb62c171d6f23716c855e8973da4cdfad8d9cdd475feb37922d47",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
   },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
@@ -15700,6 +15724,12 @@
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
     "repoId": 1462308162,
     "firstSeen": "2026-11-18T05:00:47.069Z"
+  },
+  "nothingtosayyy.deliverables-radar@0.1.39": {
+    "commit": "a3a2635bf96a7a8cdb50e6cff1d0371628c646f6",
+    "contentHash": "11a66297a966794e04525e6bdc803eabd76d054ef24701ebe847faa56fad6017",
+    "repoId": 1498836328,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
   },
   "nurollinsiii.dorca@0.2.0": {
     "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",
@@ -21515,6 +21545,12 @@
     "repoId": 1500174596,
     "firstSeen": "2026-12-17T05:15:55.197Z"
   },
+  "wds980312.dingtalk-personal-copilot@0.1.2": {
+    "commit": "6ba0076d0f211081f62fe09899857d899ff28e2f",
+    "contentHash": "e332d8ee31d2aad2d66ce8736d27ef2c387d86c0573c4545a0635f8a875e9971",
+    "repoId": 1500174596,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
+  },
   "web-monster.stream-deck-control@1.0.1": {
     "commit": "26c6adf202d77254fc273ec50c8b9773c1acf4c3",
     "contentHash": "0014dbc57986e667206576c250885aa89918e57d7c16e56a8c36928867cf78ac",
@@ -23158,6 +23194,12 @@
     "contentHash": "ca898f83d29686b80e5a200b6ff89caf3f57f3e9f665bb110b0ac1789cd22f79",
     "repoId": 1480369227,
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "zengwenliang416.liuguang@0.4.0": {
+    "commit": "6a3abd9d2f595b3c2fc6f166a9f896489b360fff",
+    "contentHash": "eb80b9d1fa398f8d8361b86be12dac4511964c12c3982d282b6ae98eca53c70e",
+    "repoId": 1500372505,
+    "firstSeen": "2026-12-17T09:10:00.194Z"
   },
   "zhanxiaogao.ai-usage@0.1.0": {
     "commit": "039709ba07e39542cfa3df502635faa79576be3c",
