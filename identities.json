@@ -659,6 +659,12 @@
     "repository": "ArthurLauCS/agent-ansi-palettes",
     "firstSeen": "2026-11-06T06:24:23.168Z"
   },
+  "artyom-kouznetsov.skill-ops": {
+    "repoId": 1500492376,
+    "ownerId": 138977395,
+    "repository": "artyom-kouznetsov/skill-ops",
+    "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
   "artzeeker.opencode-go-forecast": {
     "repoId": 1498762348,
     "ownerId": 10533911,
@@ -874,6 +880,24 @@
     "ownerId": 182023099,
     "repository": "be0hhh/orca-cpp-kit",
     "firstSeen": "2026-11-03T20:39:21.020Z"
+  },
+  "bejibxeop.darcula-solid-syntax": {
+    "repoId": 1500548374,
+    "ownerId": 75308030,
+    "repository": "BEJIbXEOP/orca-darcula-solid-syntax",
+    "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "bejibxeop.darcula-solid-theme": {
+    "repoId": 1500548200,
+    "ownerId": 75308030,
+    "repository": "BEJIbXEOP/orca-darcula-solid",
+    "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "bejibxeop.koi8r-viewer": {
+    "repoId": 1500548527,
+    "ownerId": 75308030,
+    "repository": "BEJIbXEOP/orca-koi8r-viewer",
+    "firstSeen": "2026-12-17T11:11:06.178Z"
   },
   "bertrank.stryl-bot": {
     "repoId": 1499592408,
@@ -2863,6 +2887,12 @@
     "ownerId": 770080,
     "repository": "hubo1989/orca-codegraph-init",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "huhyoujung.agent-eta": {
+    "repoId": 1500515419,
+    "ownerId": 43942196,
+    "repository": "huhyoujung/agent-eta",
+    "firstSeen": "2026-12-17T11:11:06.178Z"
   },
   "husrevkorpe.turkce": {
     "repoId": 1472833723,
@@ -6937,6 +6967,12 @@
     "ownerId": 85864510,
     "repository": "yeonjin1357/orca-line-blame",
     "firstSeen": "2026-11-12T02:18:53.360Z"
+  },
+  "yhwucn12-cell.visual-canvas": {
+    "repoId": 1500499066,
+    "ownerId": 266256016,
+    "repository": "yhwucn12-cell/orca-visual-canvas",
+    "firstSeen": "2026-12-17T11:11:06.178Z"
   },
   "yiju-zhao.session-map": {
     "repoId": 1498372870,
