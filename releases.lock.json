@@ -1421,6 +1421,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T19:42:24.952Z"
   },
+  "andreeyka.openspec-pilot@1.13.1": {
+    "commit": "db0d86be7b5ff482198bc0db628cc1a5dd00d753",
+    "contentHash": "bfe81822d95a89fad41d2f58cab43b1d3bb20e886c652e7193a5f03d81120e62",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T20:15:28.530Z"
+  },
   "andreeyka.openspec-pilot@1.4.1": {
     "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
     "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
@@ -4024,6 +4030,12 @@
     "contentHash": "27e65936119dca923ea1a162ad2355b637f4f0c098b2549ef810c7a83849c0e9",
     "repoId": 1494006730,
     "firstSeen": "2026-12-17T18:42:46.635Z"
+  },
+  "chaoc2624.board-pro@0.8.35": {
+    "commit": "8cb40c1f9e0098886a79b23bf7a532d3c44b361d",
+    "contentHash": "7adfb3e39e000f14bc21fd3621dbb9de875f34bde5fbc9862d990b08481b1181",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-17T20:15:28.530Z"
   },
   "chaoc2624.board-pro@0.8.4": {
     "commit": "233b4cef8071a4c7ecf17c3dbe22220be53b6701",
@@ -13343,6 +13355,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-17T13:08:38.979Z"
   },
+  "matrix7095.owlgate@4.10.2": {
+    "commit": "f816029d71d98f084b77fe1558970aebbd41bd70",
+    "contentHash": "48bb8e2983f3629288095e9d5ad8496c099705e7d82cc45717e1fff85b437c82",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-17T20:15:28.530Z"
+  },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
@@ -21520,6 +21538,12 @@
     "contentHash": "4fb58b46c9c29c65f56c4aceb9dae6b0facb890769c04fd0712f08685909103e",
     "repoId": 1497571235,
     "firstSeen": "2026-12-17T19:42:24.952Z"
+  },
+  "tux65.token-pilot@0.1.3": {
+    "commit": "9c41a7faf51c0cda7cf24d6cc77586cd1b253e37",
+    "contentHash": "2fe2b8208031f0c165ef2493905c8ab901c81ee1bfaa7f2d7f3c895961b91867",
+    "repoId": 1497571235,
+    "firstSeen": "2026-12-17T20:15:28.530Z"
   },
   "tyrbok.http-requests@0.6.4": {
     "commit": "c532e4163469a13c977c6e20d9166ce53ab7eb5d",
