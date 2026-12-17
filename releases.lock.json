@@ -8123,6 +8123,12 @@
     "repoId": 1500130236,
     "firstSeen": "2026-12-17T06:10:11.602Z"
   },
+  "gwenmaxinestacy.magpie-hub@1.1.1": {
+    "commit": "871c9471218e4fb33c93affd1805a10d89ab53d6",
+    "contentHash": "9ce88865f8a89093ff78b9bd648430b9ab99e60702fcf3a03ef94bc4b01b72b1",
+    "repoId": 1500130236,
+    "firstSeen": "2026-12-17T06:44:29.145Z"
+  },
   "gyach.deepseek-balance@1.0.0": {
     "commit": "3dde96a2f3945fc98c48c909df169d0eebeab789",
     "contentHash": "991730a90a9c681ed162847c60d8d19cda5c83bd1b748a753e97a69898ced02a",
@@ -13481,6 +13487,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-17T02:20:04.908Z"
   },
+  "meteorpark.looknmedam@0.16.0": {
+    "commit": "6624452218807ef3c9240517d781aa9749916089",
+    "contentHash": "de2ea7659fc49af7823021335108843dd78a5ea6a499db7c940f0086dd6ed215",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-17T06:44:29.145Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -15233,6 +15245,12 @@
     "repoId": 1497379241,
     "firstSeen": "2026-12-16T06:44:24.322Z"
   },
+  "neoagentman.feishu-notify@0.4.5": {
+    "commit": "425a2af5befc32b278168b7b818d0f054ce31f91",
+    "contentHash": "e5da0983200d7c899633b78317af0fd05e5fb4e4fb3e6a511b9f07913a1c8ee1",
+    "repoId": 1497379241,
+    "firstSeen": "2026-12-17T06:44:29.145Z"
+  },
   "net-runners-com.everything-viewer@0.1.2": {
     "commit": "f6755861738d88f6c26fc03229506cc635e4a3b2",
     "contentHash": "2f1cd7b78f22c87d4ff5bbfd720582b7ba5f690856c250fa76bbc2e11dfdca41",
@@ -15310,6 +15328,12 @@
     "contentHash": "39255b99d62f6ba8fd45bf2b2734c43d4de95f8673e1638fd4f392ded0da1b63",
     "repoId": 1477653813,
     "firstSeen": "2026-12-17T06:23:27.197Z"
+  },
+  "ngoclinh93qt.bot-metrics@0.6.1": {
+    "commit": "edb769af81f70b26b46ee607075857ee73e1d664",
+    "contentHash": "88d5a937856dd47d71e879c3f69e69ce03bcd6e3192efd3c7fa8885894dfbfc8",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-17T06:44:29.145Z"
   },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
