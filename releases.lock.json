@@ -10145,6 +10145,12 @@
     "repoId": 1497409009,
     "firstSeen": "2026-12-16T16:42:43.284Z"
   },
+  "jinhaocong.sprintkit@2.5.1": {
+    "commit": "63093d424beaea0165b7864448a141b4b67c5443",
+    "contentHash": "7f7906b4bf950dd9514b84d0342ee608042b6ec5b637d0ca7682b9684d5d2130",
+    "repoId": 1497409009,
+    "firstSeen": "2026-12-17T01:16:08.274Z"
+  },
   "jinjin9876.agent-load@1.0.1": {
     "commit": "4a90828f07cef6ab77177e5084a01fe0096962bf",
     "contentHash": "4a23773a6f93528c461cc41e607eebe397c4ac67786bc99272bdd96d46bf481a",
@@ -15544,6 +15550,12 @@
     "contentHash": "0d659d58f32cedc7fb78bb357e944a8f9d116dc91e0781bb232e7a87b3d9c627",
     "repoId": 1496308183,
     "firstSeen": "2026-12-16T03:16:48.010Z"
+  },
+  "ohthanasak.thai-language-pack@0.1.8": {
+    "commit": "aacc62eff98738be79322414cdb66d78c2b64b36",
+    "contentHash": "71132de1e3315dc44c8e605ede3df02959dd2d2865397f1f45f80947fd711091",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-17T01:16:08.274Z"
   },
   "olegoliyar-cmd.oliyar-uk@1.4.278": {
     "commit": "d4cdb18595d04fd414f69391a679beb241968886",
