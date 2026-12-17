@@ -3674,6 +3674,12 @@
     "repository": "jxd-ltd/orca-hcl",
     "firstSeen": "2026-12-07T20:16:56.365Z"
   },
+  "k1haa.mimo-quota": {
+    "repoId": 1501337425,
+    "ownerId": 130697413,
+    "repository": "K1haa/orca-mimo-quota",
+    "firstSeen": "2026-12-17T23:42:43.040Z"
+  },
   "k22pr.arctic-night-theme": {
     "repoId": 201760770,
     "ownerId": 12038868,
@@ -4189,6 +4195,12 @@
     "ownerId": 197126260,
     "repository": "Maliot100X/GTA6-AutoClipper-Agent",
     "firstSeen": "2026-12-09T00:36:11.523Z"
+  },
+  "mambattu.solidity": {
+    "repoId": 1501325999,
+    "ownerId": 244844878,
+    "repository": "Mambattu/solidity-orca",
+    "firstSeen": "2026-12-17T23:42:43.040Z"
   },
   "manasbhati24.before-after": {
     "repoId": 1455952849,

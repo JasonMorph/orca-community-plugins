@@ -1427,6 +1427,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T20:15:28.530Z"
   },
+  "andreeyka.openspec-pilot@1.13.2": {
+    "commit": "75140d7d92684046ef1a5bcbf2bcfbe1edbf80b5",
+    "contentHash": "68854896fa803bde4e560d34378225fadb932cbb6d92ade7c1a25d1467090f8e",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T23:42:43.040Z"
+  },
   "andreeyka.openspec-pilot@1.4.1": {
     "commit": "7f073b9ff70ea096d19ca3d3bcc8f582c77187b2",
     "contentHash": "fb2cb3e89aa73727e25b1024cce0a7d04322a5b6a3a472606cc9bdd5a986742c",
@@ -11135,6 +11141,12 @@
     "repoId": 1487540263,
     "firstSeen": "2026-12-07T20:16:56.365Z"
   },
+  "k1haa.mimo-quota@1.1.0": {
+    "commit": "82eca9d9975aff0f7f471d7f34f999dd40e04578",
+    "contentHash": "cb95a96aee238437b92dd74263fed5bb6d812bc1c68782138ddc7574c6854879",
+    "repoId": 1501337425,
+    "firstSeen": "2026-12-17T23:42:43.040Z"
+  },
   "k22pr.arctic-night-theme@1.0.7": {
     "commit": "323feaeb9bb4caa739941e245427a37d1dadda5a",
     "contentHash": "63f8a769971124fc1d2b4cbc88e7c892543f8fe67d6896f30a9888a2cca08472",
@@ -13054,6 +13066,12 @@
     "contentHash": "f73d40820f10392c50dbf9546bc1ab285c490abf012445b0c107f129342f2203",
     "repoId": 1464925810,
     "firstSeen": "2026-12-09T00:54:30.337Z"
+  },
+  "mambattu.solidity@0.1.0": {
+    "commit": "95acc7984dc3f3d7e105a6bbf2588d3358c5dd77",
+    "contentHash": "239232c75a6125a14824f6b500632c225f5931224243999f1fdbdb87d20a5eaa",
+    "repoId": 1501325999,
+    "firstSeen": "2026-12-17T23:42:43.040Z"
   },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
