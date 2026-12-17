@@ -1988,6 +1988,12 @@
     "repository": "elonzh/orca-fafa",
     "firstSeen": "2026-12-04T16:19:58.825Z"
   },
+  "elourenco.legion": {
+    "repoId": 1497977916,
+    "ownerId": 4666004,
+    "repository": "elourenco/legion-orca-bots",
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
   "emamalet.git-log": {
     "repoId": 1444427278,
     "ownerId": 43491715,
@@ -4064,6 +4070,18 @@
     "repository": "lixeo/bots-context-hub",
     "firstSeen": "2026-12-17T10:11:20.389Z"
   },
+  "liyuhan7.phone-mirror": {
+    "repoId": 1500361939,
+    "ownerId": 179679991,
+    "repository": "liyuhan7/orca-phone-mirror",
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
+  "liyuhan7.prompt-templates": {
+    "repoId": 1500361481,
+    "ownerId": 179679991,
+    "repository": "liyuhan7/orca-prompt-templates",
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
   "lkgilgamesh.ayu": {
     "repoId": 1440935757,
     "ownerId": 6620302,
@@ -4951,6 +4969,12 @@
     "ownerId": 137323615,
     "repository": "ozzy-e/agent-headquarters",
     "firstSeen": "2026-11-28T22:14:35.168Z"
+  },
+  "pablospe.panda-theme": {
+    "repoId": 1500862751,
+    "ownerId": 727563,
+    "repository": "pablospe/orca-panda-theme",
+    "firstSeen": "2026-12-17T16:09:36.030Z"
   },
   "palulabs.office-tycoon": {
     "repoId": 1446103121,
@@ -6481,6 +6505,12 @@
     "ownerId": 250263194,
     "repository": "turingfx/omp-stats",
     "firstSeen": "2026-11-09T13:16:10.415Z"
+  },
+  "tux65.token-pilot": {
+    "repoId": 1497571235,
+    "ownerId": 366014385,
+    "repository": "tux65/orca-token-pilot",
+    "firstSeen": "2026-12-17T16:09:36.030Z"
   },
   "tyrbok.http-requests": {
     "repoId": 1471680012,

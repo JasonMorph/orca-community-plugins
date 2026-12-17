@@ -1433,6 +1433,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T13:42:28.419Z"
   },
+  "andreeyka.openspec-pilot@1.9.0": {
+    "commit": "a47d1ec6d43fde913fbd809c7dacae2b7e0a437a",
+    "contentHash": "9cd922a11c2f11e84a8bedc0e2dfa98b88cc6130482322f4ef613fe79eaf37ad",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
     "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
@@ -2848,6 +2854,12 @@
     "contentHash": "1bae8c601669fc56cc0c06a34f591c55a7abfd1db6345b5f697b73713319f96d",
     "repoId": 1499592408,
     "firstSeen": "2026-12-16T17:46:44.840Z"
+  },
+  "bertrank.stryl-bot@0.2.0": {
+    "commit": "9f0cb205994a958909d753ba9828761c6f4ace2d",
+    "contentHash": "be0db22667f5ef806a0bc0588135dd6a097c8bfebc56e60d98fcdd9787b4efa9",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
   },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
@@ -6515,6 +6527,12 @@
     "repoId": 1483714048,
     "firstSeen": "2026-12-04T16:19:58.825Z"
   },
+  "elourenco.legion@0.1.13": {
+    "commit": "d13c53f7e6b10774d08c8350a2878e84056b2c79",
+    "contentHash": "f9f76b660116b8a2e2852172c436b94208a8c069fb85b84444cd78d65eedb957",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -9473,6 +9491,12 @@
     "repoId": 1465869478,
     "firstSeen": "2026-12-07T15:17:25.780Z"
   },
+  "icaceresc.b-side@2.8.1": {
+    "commit": "8c26df9d748920495b72ba3a1e89dd36dbe8631a",
+    "contentHash": "c5b99def687c32628cf8e97a21a22512960829eccff722c4dcf535add4d8bcfe",
+    "repoId": 1465869478,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
   "icaceresc.pixtuoid-office@3.0.0": {
     "commit": "d62550a1c7ebb3f04fd4b62f34394002d02e475d",
     "contentHash": "4643d9bdc66c285475a1837ee7cf55329c007412c7698306b1af35d4d3b2c17b",
@@ -12430,6 +12454,18 @@
     "contentHash": "95877d6373d87fb4309a3aee6c6300ebb445c7534ce6ae5deb984d984b1dca9a",
     "repoId": 1500469926,
     "firstSeen": "2026-12-17T12:42:45.371Z"
+  },
+  "liyuhan7.phone-mirror@0.1.4": {
+    "commit": "9570182d03d8432ebd892f44c4825739418bad71",
+    "contentHash": "432eee9e7e1f117b27b8ede5c07ac4e82d9985234accded18fbd80a39f006aa4",
+    "repoId": 1500361939,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
+  "liyuhan7.prompt-templates@1.0.2": {
+    "commit": "137214a66c8168ad640ee1c3a82051652e9ba4aa",
+    "contentHash": "226a1d48489b528c9b4701a5c4140bb3654498d89061af83245369527cbdb08a",
+    "repoId": 1500361481,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
   },
   "lkgilgamesh.ayu@1.0.0": {
     "commit": "037c09a609184a4b3bae876abf2ce7556e833768",
@@ -16625,6 +16661,12 @@
     "repoId": 1475028507,
     "firstSeen": "2026-12-13T19:16:10.736Z"
   },
+  "pablospe.panda-theme@1.0.1": {
+    "commit": "19b1ac82ebf7ebaa08c974e21539456ef8dfe422",
+    "contentHash": "02caff5eea7377af906b5e2d70ff6ebac489919c6a875842a06595cfc0f4f4b5",
+    "repoId": 1500862751,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
+  },
   "palulabs.office-tycoon@0.2.0": {
     "commit": "83f881082b61ff024e58f807e2c433c6543d7a2f",
     "contentHash": "34d7242f010d5d7417f0f1670fbff30dbe3547d3d3aa7b43c78e16d63dc1f6e6",
@@ -18562,6 +18604,12 @@
     "contentHash": "56cd387d091bc9db06031b66c1f1ea16156f457c8e23db4c45d1b0651bbcc533",
     "repoId": 1453962022,
     "firstSeen": "2026-12-15T09:22:24.919Z"
+  },
+  "samfaina.kickoff@0.8.2": {
+    "commit": "dc191d130850acfe38a5817527ffa0c3a9a2d482",
+    "contentHash": "878011ffe585fcd6ea203ed162651a2bbb30485c5746af9d01cafecf4b5e9117",
+    "repoId": 1453962022,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
   },
   "samwei12.laurel-theme@0.1.0": {
     "commit": "c90644e9fa2a67ef3dbcca66f69e35d699e223f7",
@@ -21358,6 +21406,12 @@
     "contentHash": "9db276966e2daeab16a585625cf8b45978bf3f2ed21b752c4c66addaf6ce5507",
     "repoId": 1451354007,
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "tux65.token-pilot@0.1.0": {
+    "commit": "bb4a7bf7852dfab59d6f98b17b613757cb968624",
+    "contentHash": "e897f8f44b03448200eac5a3c5d047561abef9d224a8e446317e920cd4862eb6",
+    "repoId": 1497571235,
+    "firstSeen": "2026-12-17T16:09:36.030Z"
   },
   "tyrbok.http-requests@0.6.4": {
     "commit": "c532e4163469a13c977c6e20d9166ce53ab7eb5d",
