@@ -12191,6 +12191,12 @@
     "repoId": 1486764824,
     "firstSeen": "2026-12-15T02:48:03.579Z"
   },
+  "longnm2704.vietnamese@1.8.0": {
+    "commit": "9a10507aa01cbf33b0186003675bb87958add9ca",
+    "contentHash": "7bef33e5ac07977971ef60fed784384091b4c024c335b3463f68605f5715eb51",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-17T08:19:44.041Z"
+  },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
     "contentHash": "e28a427cf9e1fc0d6471a37faeefd5fb08eb3866f4fb673218815cbf8d9bfb67",
@@ -22336,6 +22342,12 @@
     "contentHash": "28e72401a196b359f1504f20fbc55070dbb1e4de02ace4e1db65fbbdefd0e0ef",
     "repoId": 1482557811,
     "firstSeen": "2026-12-17T06:23:27.197Z"
+  },
+  "xclas721.brewhale@0.1.11": {
+    "commit": "2a1625b4f4b4ca3f835516f217853cf5e657f7ca",
+    "contentHash": "c9fb62ecf263cce0ce5d9dc79218b20c28d21606432932748e2c05805b6ea566",
+    "repoId": 1482557811,
+    "firstSeen": "2026-12-17T08:19:44.041Z"
   },
   "xclas721.brewhale@0.1.7": {
     "commit": "d26fc47736dfb796ba4f3c19d98bd87fdf84bb2f",
