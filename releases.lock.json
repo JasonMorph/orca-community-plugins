@@ -8165,6 +8165,12 @@
     "repoId": 1500263072,
     "firstSeen": "2026-12-17T07:09:19.412Z"
   },
+  "guojiageng99.diff-guard@0.1.1": {
+    "commit": "812e3ff170cdc35286de31e2e389a359b8d2485f",
+    "contentHash": "35e6624b38268571593d0c54395fa283ca18141dd9d5048ac823ed9cebe054b6",
+    "repoId": 1500263072,
+    "firstSeen": "2026-12-17T10:42:38.926Z"
+  },
   "guraur.jira-day-report@0.6.0": {
     "commit": "a38a36801e7bb453eed89c0e139d14aac318538c",
     "contentHash": "8a101d0d419e17754e9abc921185b3632baaaecf64f98b2fbb0f4b78df218467",
@@ -9358,6 +9364,12 @@
     "contentHash": "f6aec92b8cbb1b43f6dfcc8a995e093bd9c2b09e0a16879f03db37fb187333b7",
     "repoId": 1496173157,
     "firstSeen": "2026-12-14T15:08:15.013Z"
+  },
+  "iketomo.briefcard@0.1.6": {
+    "commit": "0359b7d9b87cd8e9b02eb44dc8fd2e0855ca6065",
+    "contentHash": "9f36662848ad7fc70f239bf39b1c1824a9ea96626b99c7866f085f11b04710e4",
+    "repoId": 1496173157,
+    "firstSeen": "2026-12-17T10:42:38.926Z"
   },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
@@ -12148,6 +12160,12 @@
     "contentHash": "0440ddb924e81ac835b32c0a62a72d4f2e895e6b3fafbb34b87a63257370ed80",
     "repoId": 1500469926,
     "firstSeen": "2026-12-17T10:11:20.389Z"
+  },
+  "lixeo.bots-context-hub@0.5.1": {
+    "commit": "b5979829006e8b947d54c088afdca7980a62ec98",
+    "contentHash": "81f9b274db51d2e1bec70e045d2f620b12f38903ff639b40a76b568ec18d3ef6",
+    "repoId": 1500469926,
+    "firstSeen": "2026-12-17T10:42:38.926Z"
   },
   "lkgilgamesh.ayu@1.0.0": {
     "commit": "037c09a609184a4b3bae876abf2ce7556e833768",
@@ -15346,6 +15364,12 @@
     "contentHash": "06b4fd4336c0780cfbd36d5ed8bd06ed0135627807fdffc96ff9e967afc46def",
     "repoId": 1447300057,
     "firstSeen": "2026-11-07T19:10:58.378Z"
+  },
+  "narimanisakhanov-creator.xlsx-editor@1.1.6": {
+    "commit": "fe1813eca7733ffec7662f3196cd69e09c5a029c",
+    "contentHash": "8e8897c645c2475851ea882da41a5adb78a8e5bbbd6441b6734c5a882a48db0f",
+    "repoId": 1447300057,
+    "firstSeen": "2026-12-17T10:42:38.926Z"
   },
   "nemreaper.nem-obsidian@1.1.2": {
     "commit": "b8022129e38fbc465fa49486603f7cf205779cac",
@@ -23218,6 +23242,12 @@
     "contentHash": "36c2d9c748d01c46cd0109c27b017cee14daeb8f9b2950169720fba143c41426",
     "repoId": 1495312085,
     "firstSeen": "2026-12-17T09:20:10.463Z"
+  },
+  "zdraveski.dandori@0.13.0": {
+    "commit": "a2778c3cf272f0956ab1491fcecab1cf87a7500b",
+    "contentHash": "7d0b363fad9562da78fc238b38a8549cd5a6b804101a0c852139cd1b8c012566",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-17T10:42:38.926Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
