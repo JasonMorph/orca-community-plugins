@@ -413,6 +413,12 @@
     "repoId": 1493550831,
     "firstSeen": "2026-12-12T11:42:35.664Z"
   },
+  "activitysmithhq.activitysmith@1.0.0": {
+    "commit": "832b889cd3c55961f18de575a4cf76d5d61e059f",
+    "contentHash": "c44270375eda87513edf2522ae40bc939716f383bf214e08a1d759410acea987",
+    "repoId": 1500564642,
+    "firstSeen": "2026-12-17T11:42:14.392Z"
+  },
   "acture.bot-context-sync@0.0.1": {
     "commit": "ffe941ae13ead696478f7ce3ae29501e7a3ae22d",
     "contentHash": "2b4e1a3311c9e85564436c2bd4dcfa5b5b5ff783ab3b9b290b67dabd9ac5e5e4",
@@ -1390,6 +1396,12 @@
     "contentHash": "4cef34b7b0996e0bc60a0d8e9d5c946d7cfc1618f3b666ab39e82745390fab0b",
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "andreeyka.openspec-pilot@1.7.1": {
+    "commit": "38badd53f24bbbb1e1018c705022269462501cdb",
+    "contentHash": "a1937552fc4892169b7d42f937c593f1400261ddb1918801999ff5333366c708",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T11:42:14.392Z"
   },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
@@ -7427,6 +7439,12 @@
     "repoId": 1471124893,
     "firstSeen": "2026-12-16T05:42:45.922Z"
   },
+  "flylink-code.chat-gauge@0.4.5": {
+    "commit": "56ad34d2f98587255fa57acc4fe3a490f04d168c",
+    "contentHash": "cdd3d410c58d50671c9661a1124a3cc5545a396983c48dff419670d7b0da6ad9",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-17T11:42:14.392Z"
+  },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
     "contentHash": "19bc7420caed9bd5fa6d9b3befffeabf24db541264d57360037029f7549a6744",
@@ -10834,6 +10852,12 @@
     "contentHash": "528585c4a66066804868ec49f56266203d514e5ca0089dfe7c1dadde55e1895c",
     "repoId": 1478583828,
     "firstSeen": "2026-12-04T22:43:05.576Z"
+  },
+  "kaio3o.pixel-base@0.4.0": {
+    "commit": "c1c3023ae52276cd42652269e52c2ed65381ff2f",
+    "contentHash": "9e8bf28b2fc3f922c2a4275ddba4eb57630a1fb19fa39107082d275001d7963a",
+    "repoId": 1499507386,
+    "firstSeen": "2026-12-17T11:42:14.392Z"
   },
   "kaito4681.open-in-vscode@0.1.3": {
     "commit": "e23904752f13a568a866da69c4ff96f6f4dd2b10",

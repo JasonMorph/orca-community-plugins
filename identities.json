@@ -167,6 +167,12 @@
     "repository": "abu-ShotAI/shotai-bot-templates",
     "firstSeen": "2026-12-12T06:28:15.555Z"
   },
+  "activitysmithhq.activitysmith": {
+    "repoId": 1500564642,
+    "ownerId": 229784509,
+    "repository": "ActivitySmithHQ/activitysmith-orca",
+    "firstSeen": "2026-12-17T11:42:14.392Z"
+  },
   "acture.bot-context-sync": {
     "repoId": 1477476915,
     "ownerId": 11632382,
@@ -3619,6 +3625,12 @@
     "ownerId": 156231319,
     "repository": "KaichenQu/orca-multica",
     "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
+  "kaio3o.pixel-base": {
+    "repoId": 1499507386,
+    "ownerId": 131675584,
+    "repository": "kaio3o/pixel-base",
+    "firstSeen": "2026-12-17T11:42:14.392Z"
   },
   "kaito4681.open-in-vscode": {
     "repoId": 1496707618,
