@@ -2552,6 +2552,12 @@
     "repository": "guillebe/orca-inbox",
     "firstSeen": "2026-11-10T18:15:51.007Z"
   },
+  "guojiageng99.diff-guard": {
+    "repoId": 1500263072,
+    "ownerId": 64084645,
+    "repository": "guojiageng99/orca-diff-guard",
+    "firstSeen": "2026-12-17T07:09:19.412Z"
+  },
   "guraur.jira-day-report": {
     "repoId": 1479031801,
     "ownerId": 90138166,
@@ -6457,6 +6463,12 @@
     "ownerId": 206991736,
     "repository": "Vibers-ai/orca-dark-purple-theme",
     "firstSeen": "2026-12-02T05:48:00.512Z"
+  },
+  "vibrafu.joycraft-orca": {
+    "repoId": 1499802899,
+    "ownerId": 366446936,
+    "repository": "vibrafu/joycraft-orca-plugin",
+    "firstSeen": "2026-12-17T07:09:19.412Z"
   },
   "victorhmh18713.git-graph-diff": {
     "repoId": 1478924532,
