@@ -3767,6 +3767,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-17T04:42:44.606Z"
   },
+  "chaoc2624.board-pro@0.8.29": {
+    "commit": "ef3f9f5e88dd00e9b820b584a531eb49580a2881",
+    "contentHash": "98d307698b029b35d0388968421e92d7f2531aa5b04c0b7b369d3c03867fc02e",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-17T05:15:55.197Z"
+  },
   "chaoc2624.board-pro@0.8.3": {
     "commit": "936b1572932dc6f900488ea42c3211c439b22f26",
     "contentHash": "2f5b626792d1ea8356cb9d0654223636be52faa77d257b87c2845e0023cb783b",
@@ -13487,6 +13493,12 @@
     "repoId": 1477686131,
     "firstSeen": "2026-12-11T08:23:59.610Z"
   },
+  "mhkang25.bot-bell@0.5.2": {
+    "commit": "5c37a22c2f50024ead83513a235d182d939ed081",
+    "contentHash": "4f174c590d3aa2738215425b4b809257ead9bc25d8ed729d453ee09c8f3c793a",
+    "repoId": 1477686131,
+    "firstSeen": "2026-12-17T05:15:55.197Z"
+  },
   "michelvelzr.ork-dbclient@0.1.0": {
     "commit": "0e7ce33aea23bc4bbfd742960a7e369361ea3a12",
     "contentHash": "9a775f19962635530797f91443ee509c69909e819e6c7fc5da9e282a29a767ea",
@@ -21299,6 +21311,12 @@
     "repoId": 1486713524,
     "firstSeen": "2026-12-14T11:10:38.053Z"
   },
+  "wds980312.dingtalk-personal-copilot@0.1.0": {
+    "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
+    "contentHash": "a7074155b86d9c9c82bb289fba49c5b96056f6fa6c15407cb011e6d65e6b70f2",
+    "repoId": 1500174596,
+    "firstSeen": "2026-12-17T05:15:55.197Z"
+  },
   "web-monster.stream-deck-control@1.0.1": {
     "commit": "26c6adf202d77254fc273ec50c8b9773c1acf4c3",
     "contentHash": "0014dbc57986e667206576c250885aa89918e57d7c16e56a8c36928867cf78ac",
@@ -22072,6 +22090,12 @@
     "contentHash": "4ea9fbd76a8dd3676dfa2b6af5617331da51c669b0db9916c8e6e2b6ce747573",
     "repoId": 1475175914,
     "firstSeen": "2026-12-17T04:10:19.535Z"
+  },
+  "x-taqu.japanese@0.2.12": {
+    "commit": "dc3e95c510e909e63184f6c6cb5c1730bc3f148c",
+    "contentHash": "4fe8eb50f74a5a9a6bc724e8c1cedbe6ce923d76893878196ad8cadc8c653fe7",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-17T05:15:55.197Z"
   },
   "x-taqu.japanese@0.2.2": {
     "commit": "2c8c438b05f2263fcdd59354c8d7d56f37fb9035",
