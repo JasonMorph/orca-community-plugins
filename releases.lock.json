@@ -19001,6 +19001,12 @@
     "repoId": 1496440344,
     "firstSeen": "2026-12-17T15:14:36.981Z"
   },
+  "sebasdb2111.ia-usage-map@0.3.2": {
+    "commit": "755170dc3c902ee64726532f1ccfd6d537b150a2",
+    "contentHash": "db845275c21507e40577138816ae2751a91aa7c64d9d2fce02fceca43368fe0e",
+    "repoId": 1496440344,
+    "firstSeen": "2026-12-17T16:42:56.010Z"
+  },
   "seigann.magpie-usage@0.2.26": {
     "commit": "1ac9318880040b4bc575aea07fd8aebf597a28ee",
     "contentHash": "d65631c7581e4aa97f13a14827c71a95094a692b37fd446a38679081ea540476",
@@ -21766,6 +21772,12 @@
     "contentHash": "3e55c026d2053e87d8c16e8e7c059e651729bd4c7cd184ad45c955426ebfd275",
     "repoId": 1443550013,
     "firstSeen": "2026-12-14T17:43:45.867Z"
+  },
+  "victorstochero.agent-pool@1.0.21": {
+    "commit": "581cc6fcd33f89f74a060649a32524b374957e4f",
+    "contentHash": "f641be62bd252602af0fc82a1afb80fb45dff3f721f3e7a567ae3d76e0099e3d",
+    "repoId": 1443550013,
+    "firstSeen": "2026-12-17T16:42:56.010Z"
   },
   "vidosen.unity-tools@0.1.0": {
     "commit": "84ce35319740336e42c876fd2fe783e71e02ef51",
