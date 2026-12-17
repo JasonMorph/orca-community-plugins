@@ -1415,6 +1415,12 @@
     "repoId": 1499862484,
     "firstSeen": "2026-12-17T11:42:14.392Z"
   },
+  "andreeyka.openspec-pilot@1.7.2": {
+    "commit": "266253f64ed8349518c33df32df1e99dfa236621",
+    "contentHash": "833da021c80bcd7adb4654623c088940e8a30f35a7649a54f3c9955a2bafa373",
+    "repoId": 1499862484,
+    "firstSeen": "2026-12-17T12:42:45.371Z"
+  },
   "andypeters.changes-and-pr-sidebar@0.2.0": {
     "commit": "0c164d5f050faba526a6c86a2b29529eb8063568",
     "contentHash": "e9482f35a3a6a03f93ded368c48c5931015b20014fc532fccc91a19f24961a11",
@@ -7847,6 +7853,12 @@
     "repoId": 1458476798,
     "firstSeen": "2026-11-15T06:41:12.928Z"
   },
+  "glauberborges.agent-progress-tlc@0.1.0": {
+    "commit": "35646a360b0db343d0a211b4de202ea57c654895",
+    "contentHash": "609b346a78ba719e62cd9d5e2778257020d89743de44675209bce58d42bee1c3",
+    "repoId": 1497126709,
+    "firstSeen": "2026-12-17T12:42:45.371Z"
+  },
   "gokul-kulkarni.narada@0.1.1": {
     "commit": "a2d68999f6072ac4b1c9831c4103eb32545ddbe5",
     "contentHash": "97fe453f08978dad7b9bce806955977930a1fea44b3f72656783ef95e3f03f49",
@@ -9880,6 +9892,12 @@
     "contentHash": "5c84ebfe6aa573051ba5e97af23891d7c48392d63662202735d1a229933d371d",
     "repoId": 1493332040,
     "firstSeen": "2026-12-13T17:17:05.474Z"
+  },
+  "iret77.sftp-commander@0.8.0": {
+    "commit": "92bbf58e65204ebe536bf7e2eea537632972a299",
+    "contentHash": "0dcaa49dff37eb5300d13171db1d0b2e20fc222be83fa2168bdadbfb4586786e",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-17T12:42:45.371Z"
   },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
@@ -12292,6 +12310,12 @@
     "contentHash": "3f70798ed33daddad1d81b4f0e0acdc93121c3e37c1fb3f0fd53ca54959fedd9",
     "repoId": 1500469926,
     "firstSeen": "2026-12-17T12:09:27.168Z"
+  },
+  "lixeo.bots-context-hub@0.6.1": {
+    "commit": "9ee81cfdac8ada392db0803a287c1a253960eb48",
+    "contentHash": "95877d6373d87fb4309a3aee6c6300ebb445c7534ce6ae5deb984d984b1dca9a",
+    "repoId": 1500469926,
+    "firstSeen": "2026-12-17T12:42:45.371Z"
   },
   "lkgilgamesh.ayu@1.0.0": {
     "commit": "037c09a609184a4b3bae876abf2ce7556e833768",
