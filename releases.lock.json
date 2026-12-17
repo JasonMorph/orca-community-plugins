@@ -8807,6 +8807,12 @@
     "repoId": 1475560025,
     "firstSeen": "2026-12-17T13:18:09.784Z"
   },
+  "hds-vdomingos.github-explorer@0.8.8": {
+    "commit": "6b5142fee1fa4a29ae2f4b02d6b95f317ff87efd",
+    "contentHash": "fef9588ee3d786770f2536ec9fbecd5ab00da338f7f49fc072f88d2d0262ca87",
+    "repoId": 1475560025,
+    "firstSeen": "2026-12-17T15:14:36.981Z"
+  },
   "heartinsert.topology-dispatch@0.1.3": {
     "commit": "a1b2070ae11f3f9b7769c68b94464d4fb4ea8bd2",
     "contentHash": "b3e73b735baa049ba381a3867a35a9c8b3d40d27c53a67fec03725e700e02611",
@@ -9238,6 +9244,12 @@
     "contentHash": "fc934bf432790d028b1b36a787de1cfe56fb4299dd8ba5833a12cc1d26cc9c66",
     "repoId": 1470316484,
     "firstSeen": "2026-12-01T11:46:41.767Z"
+  },
+  "hygorfragas.sftp-bridge@0.4.0": {
+    "commit": "0867bacc2cc4a7b8ac9596701f6182034e24ab7d",
+    "contentHash": "668e366252f86bb767abc9f174ce5415048e1b542c062446148fa1a6a766d132",
+    "repoId": 1470316484,
+    "firstSeen": "2026-12-17T15:14:36.981Z"
   },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
@@ -18916,6 +18928,12 @@
     "contentHash": "8ead9d7dddd8c638319aad3a6fb5d4262d3b091e893bfcff181eda71d53f6ed2",
     "repoId": 1496440344,
     "firstSeen": "2026-12-17T14:42:56.879Z"
+  },
+  "sebasdb2111.ia-usage-map@0.3.1": {
+    "commit": "eb72cc6b0f422100e92e832262d630ab12f4188b",
+    "contentHash": "90181caab1cb5c13eb1a825e55a479e4f7acee905b4d24712b237c88b972f5df",
+    "repoId": 1496440344,
+    "firstSeen": "2026-12-17T15:14:36.981Z"
   },
   "seigann.magpie-usage@0.2.26": {
     "commit": "1ac9318880040b4bc575aea07fd8aebf597a28ee",
