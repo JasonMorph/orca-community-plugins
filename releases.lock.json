@@ -22475,6 +22475,12 @@
     "repoId": 1482557811,
     "firstSeen": "2026-12-17T08:19:44.041Z"
   },
+  "xclas721.brewhale@0.1.12": {
+    "commit": "912a5c134fadbf0a3df8abaf732af31568e3633a",
+    "contentHash": "6cd75ea256040fc0c337dbb6e76042eeebd40586d73c8fa4c5c13f6c75945f97",
+    "repoId": 1482557811,
+    "firstSeen": "2026-12-17T10:18:31.636Z"
+  },
   "xclas721.brewhale@0.1.7": {
     "commit": "d26fc47736dfb796ba4f3c19d98bd87fdf84bb2f",
     "contentHash": "ee77eb5ef26759e51c80aededf4eaf780ef5aea3dfb60926a771b50ab778474f",
