@@ -13745,6 +13745,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-16T23:13:52.532Z"
   },
+  "matteoeusebi.italiano@1.4.313": {
+    "commit": "81704db24257864a47838afaa63acd16061a01ae",
+    "contentHash": "b931a0162dceb48d2f4eb87b560b6bfe1bd02bff66492eaa3d0430d1c7b33664",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-17T23:14:22.674Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
