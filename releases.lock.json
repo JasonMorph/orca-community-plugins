@@ -6887,6 +6887,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-18T10:42:45.987Z"
   },
+  "elourenco.legion@0.1.17": {
+    "commit": "bb2f5d07e4bff437be3d2b36326b508d3fab5887",
+    "contentHash": "e3c534eb3994d7deea3be0a497e8b52b40c5a59696a89df6f2b606d0e6b03b34",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-18T11:14:26.302Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -14711,6 +14717,12 @@
     "repoId": 1501282922,
     "firstSeen": "2026-12-18T02:19:09.965Z"
   },
+  "mickmcg.git-graph-fullscreen@1.4.1": {
+    "commit": "f28bddef0b4a904058f7a985016e97604dccecb3",
+    "contentHash": "82cb5d1e0b11fe64602ae3f2a15e7c64e45437508053d8abc21adfcc44661a4e",
+    "repoId": 1501282922,
+    "firstSeen": "2026-12-18T11:14:26.302Z"
+  },
   "miinwan.vietnamese@1.5.1": {
     "commit": "cd47182f0af7d3be5d96d15c6829050b9996bb55",
     "contentHash": "9e5d30ce3002263cbf135c7a14272c7ec8a677a36b0a68f9e815a06c037d2013",
@@ -16067,6 +16079,12 @@
     "repoId": 1483546981,
     "firstSeen": "2026-12-09T08:25:29.922Z"
   },
+  "mxp-xc.clarity-chat@1.0.0": {
+    "commit": "be9af446ae74b879a17a0bfb172f5a0dd52d2ca3",
+    "contentHash": "c76afef188df8b90273608bda969cce3f32a052cf4ca46d5579253b0f58bb950",
+    "repoId": 1501911337,
+    "firstSeen": "2026-12-18T11:14:26.302Z"
+  },
   "mz-jy.dbt@0.3.2": {
     "commit": "c8c65c4668c5e02bef547d396f4c436d97a5b9fd",
     "contentHash": "40dfcaac656eb366a4fc7c32677f5df29e1bea86a6f3ac6d4bb5b139bb19f512",
@@ -16672,6 +16690,12 @@
     "contentHash": "754ea1045355b41ed70565a69e113ebfdb6d2a6beb0dd6af16b376530fc037c2",
     "repoId": 1501784109,
     "firstSeen": "2026-12-18T09:09:55.757Z"
+  },
+  "nicksungyu.uart-bridge@0.1.1": {
+    "commit": "ae40e8d7d86a3ef3f55032b8ae2150f18bc66044",
+    "contentHash": "9dff378dac3727e48eb34af2decfc92ac7ae1a50897aca1414d73cdae168e2bc",
+    "repoId": 1501784109,
+    "firstSeen": "2026-12-18T11:14:26.302Z"
   },
   "nik45114.gmail-desk@0.3.0": {
     "commit": "0c9d45467b2df8089e753b2f00d185185f150fd2",
