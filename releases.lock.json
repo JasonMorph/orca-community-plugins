@@ -5825,6 +5825,12 @@
     "repoId": 1497716514,
     "firstSeen": "2026-12-18T20:14:50.882Z"
   },
+  "dbworkx.ticket-to-pr@0.6.0": {
+    "commit": "d017474aed52889fbfaf9c51e29778c503615e7b",
+    "contentHash": "e6f39942f31f03bd9e56630bbbe5f3dc32bdaa8c979744fe07a3b9e70180b284",
+    "repoId": 1497716514,
+    "firstSeen": "2026-12-18T22:13:05.701Z"
+  },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
     "contentHash": "3aa9dec7d21f05588c3b7483ed858ac62eb170cebe4043f6ce38cead29e05eab",
