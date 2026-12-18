@@ -4391,6 +4391,12 @@
     "repoId": 1455955403,
     "firstSeen": "2026-11-13T03:16:28.833Z"
   },
+  "chuccv.agent-map@0.2.2": {
+    "commit": "fe8cf5541acdd2ff557058a153962a5165b55b72",
+    "contentHash": "1d05f7e04243107e9e9101de6ef04a4801b0e574a007945ef5ebeede65e8fdc4",
+    "repoId": 1501511666,
+    "firstSeen": "2026-12-18T06:08:25.192Z"
+  },
   "chuccv.vietnamese@0.1.0": {
     "commit": "fbcbf1b9f0686e36a10e3a9c710c602cb4e6daa6",
     "contentHash": "5d7a32429e072f09b32bd930b3f88e717e04474e97ded9904f83dd2741c0aa17",
@@ -6772,6 +6778,12 @@
     "contentHash": "8765edf5f357524a36e5447a68872b8e9521f93430f49f4f2af59090ad370afe",
     "repoId": 1497977916,
     "firstSeen": "2026-12-18T03:09:08.280Z"
+  },
+  "elourenco.legion@0.1.15": {
+    "commit": "76072741b141b98b5cb4cf3546c78f1aec8292f0",
+    "contentHash": "e3e9912d05abcc66b8f0bd016b005e33a54bf8f79b442731ee4671cbfe87e527",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-18T06:08:25.192Z"
   },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
@@ -11795,6 +11807,12 @@
     "repoId": 1501355685,
     "firstSeen": "2026-12-18T05:15:11.789Z"
   },
+  "lautioliver.agent-dashboard@0.2.0": {
+    "commit": "86e9b9bf46c3112904154e2795da6f4d8617f658",
+    "contentHash": "5ad16d3614f0bcd85f7f1a25208c3abe92bb29e9e6b9463767f0ed2293236a33",
+    "repoId": 1501355685,
+    "firstSeen": "2026-12-18T06:08:25.192Z"
+  },
   "lazy9sascha.p-999k@0.2.3": {
     "commit": "3468a8e23efe3b2c9ae0377dae9e14cdb3353da4",
     "contentHash": "2f7dac058a99bc307dd6b58e76f986e8fe6bff798519113125129d642bc4a46e",
@@ -13690,6 +13708,12 @@
     "contentHash": "8037008a4c16af7a0f8bb874cd9a435955281ac43f4bc0c0c606d22f957dc9da",
     "repoId": 1486323744,
     "firstSeen": "2026-12-18T03:09:08.280Z"
+  },
+  "matrix7095.owlgate@4.10.4": {
+    "commit": "9c155903adc36def2e34b94b3e9e788ea692db68",
+    "contentHash": "706bcb4f7b6380b511b1bb7cc49548393fae55c8916d3d77ac78875a979bdbc9",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-18T06:08:25.192Z"
   },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",

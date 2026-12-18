@@ -1325,6 +1325,12 @@
     "repository": "christinaxvg/orca-plugin-workshop",
     "firstSeen": "2026-11-13T03:16:28.833Z"
   },
+  "chuccv.agent-map": {
+    "repoId": 1501511666,
+    "ownerId": 72536167,
+    "repository": "chuccv/orca-agent-map",
+    "firstSeen": "2026-12-18T06:08:25.192Z"
+  },
   "chuccv.vietnamese": {
     "repoId": 1500291401,
     "ownerId": 72536167,
