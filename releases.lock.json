@@ -8099,6 +8099,12 @@
     "repoId": 1499910584,
     "firstSeen": "2026-12-18T16:42:46.814Z"
   },
+  "flpdorea.otel-exporter@0.2.0": {
+    "commit": "7780ef3ec8da013ad1b79cef3adc17530f95a1e4",
+    "contentHash": "4af0ec7dffe84ed642eb85f2e5ea8fe29e168f62307696cba3832e88c1f988a4",
+    "repoId": 1499910584,
+    "firstSeen": "2026-12-18T18:17:57.634Z"
+  },
   "flumpiey.log-viewer@0.2.0": {
     "commit": "9234b2edd67ed4d90af00209fce124d98962d83f",
     "contentHash": "39874a2163eb64e643f60b5c74397512edeb15fba9725ef723baa8679ede338f",
@@ -24868,6 +24874,12 @@
     "contentHash": "7fea0571529a082f9dcb945801307bb87274ef5bfd59e66e0123e2c7cfd23972",
     "repoId": 1470983035,
     "firstSeen": "2026-12-14T07:09:56.026Z"
+  },
+  "yohaneowo.pstack-orca-sync@0.1.8": {
+    "commit": "7698fa102771b3515e85b1a2b20fb2edad22d887",
+    "contentHash": "4075df09a1a1b09803023423b6ab15b2b500aa2b781a335f0100fe941a38ccb2",
+    "repoId": 1470983035,
+    "firstSeen": "2026-12-18T18:17:57.634Z"
   },
   "yohangwak.agy-quota-mirror@0.1.0": {
     "commit": "0be33160c2e210b643055e07374fc902051578ee",
