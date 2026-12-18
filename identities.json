@@ -5336,6 +5336,12 @@
     "repository": "plozmun/orca-redmine",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "plumbagoooo-commits.agent-usage": {
+    "repoId": 1481924072,
+    "ownerId": 355721078,
+    "repository": "plumbagoooo-commits/orca-agent-usage",
+    "firstSeen": "2026-12-18T13:08:48.639Z"
+  },
   "polymath-ai-labs.meadow": {
     "repoId": 1497021128,
     "ownerId": 254841996,
@@ -7159,6 +7165,12 @@
     "ownerId": 20985715,
     "repository": "wuh15/devloop-monitor",
     "firstSeen": "2026-12-14T10:33:02.915Z"
+  },
+  "wuhao-pyquant.command-code-quota": {
+    "repoId": 1502044596,
+    "ownerId": 39893257,
+    "repository": "wuhao-pyquant/command-code-quota",
+    "firstSeen": "2026-12-18T13:08:48.639Z"
   },
   "wujiahu.antigravity-swarm-hive": {
     "repoId": 1480380727,

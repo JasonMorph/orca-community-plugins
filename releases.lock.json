@@ -13061,6 +13061,12 @@
     "repoId": 1501384283,
     "firstSeen": "2026-12-18T12:42:47.983Z"
   },
+  "linhongcun.token-atlas@2.3.0": {
+    "commit": "7f462a7477af34a3bed124b7b36f5b6e04e9d99b",
+    "contentHash": "37b8ad3f2107b67d4a392b80ca3c5e653c368eca0850b2df7278d43475574102",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
+  },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
     "contentHash": "b28a961cb4771e98ce19d25b2e64f83d2820ad4ac887873c357f9001d7a16d4c",
@@ -13102,6 +13108,12 @@
     "contentHash": "95877d6373d87fb4309a3aee6c6300ebb445c7534ce6ae5deb984d984b1dca9a",
     "repoId": 1500469926,
     "firstSeen": "2026-12-17T12:42:45.371Z"
+  },
+  "lixeo.bots-context-hub@0.7.0": {
+    "commit": "1e1327cc592e57ba7d3028cd36a5d939aa36e148",
+    "contentHash": "5d819eb2afc78e4e69adefe14379a3e7f76066ccfc4a8801d07a9b80a491f1f8",
+    "repoId": 1500469926,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
   },
   "liyuhan7.phone-mirror@0.1.4": {
     "commit": "9570182d03d8432ebd892f44c4825739418bad71",
@@ -13552,6 +13564,12 @@
     "contentHash": "2e5a6921e25505516e19a46c0847e8a41f6d58114223f2e37b86b364fad4214c",
     "repoId": 1501372478,
     "firstSeen": "2026-12-18T01:42:45.225Z"
+  },
+  "m-krasikov.remote-stats@0.4.0": {
+    "commit": "b4541d88c96ba67a010635610972d127ac89ae83",
+    "contentHash": "3a253f98496fc2f97b8e10d6f39b640abcc7066e0b7d4c04d2a44c4cd527ec87",
+    "repoId": 1501372478,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
   },
   "maartennieuwelink.bitlings@0.1.1": {
     "commit": "15538016e78ab976af39157da40e83479d65db5d",
@@ -16877,6 +16895,12 @@
     "repoId": 1494217865,
     "firstSeen": "2026-12-13T14:08:28.918Z"
   },
+  "nivaldomcj.plastic-theme@0.3.0": {
+    "commit": "eef2c8ce2533bb93d4a37ec527c74f87fc9f4fd1",
+    "contentHash": "69e58b4cf7081999cea221216fd43ae018a0edcb998b03fd40b8a5fbf46f1d4a",
+    "repoId": 1494217865,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
+  },
   "nknwns.wakatime@0.2.0": {
     "commit": "3913f84dc24a61b1f42f14686c9ab4372dccc14b",
     "contentHash": "2f4d396c41b577d6186483a1869f941361a86b29fc9d463e962b21c99a25bb96",
@@ -18166,6 +18190,12 @@
     "contentHash": "e3cf129ef5dc640c86858bdc62eab3e32a8201914d1dc24fd4e56ef230f09344",
     "repoId": 1444025053,
     "firstSeen": "2026-12-04T13:17:52.589Z"
+  },
+  "plumbagoooo-commits.agent-usage@0.1.6": {
+    "commit": "0758bd3dbfa7c3321fb25baf74fafdab23beb2b3",
+    "contentHash": "fc356e6af92324fab9a60566dc4d1059490a87054b9b66b4a313bcccdfdfafe8",
+    "repoId": 1481924072,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
   },
   "polymath-ai-labs.meadow@0.1.0": {
     "commit": "8c14f73d5f0f716c9713f5b44403873234db071e",
@@ -21899,6 +21929,12 @@
     "repoId": 1494545800,
     "firstSeen": "2026-12-18T12:09:11.084Z"
   },
+  "themountaintree.agy-codex-powertools@0.4.2": {
+    "commit": "eefe5bb64f2c2b167557c4ec57c8ac25d0812bee",
+    "contentHash": "c160621e8aa7dd4af24428d6a0675ce430c643fa703afe23288226911bb88bd7",
+    "repoId": 1494545800,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
+  },
   "thephani.sf-deploy@0.1.0": {
     "commit": "fb888ed7ef70f9e114c2b220b6de4ce29125ef33",
     "contentHash": "6732f09d2f20a0f8a8680e53ee3b5fb091a386645374609b093dd4da148a8a6b",
@@ -23842,6 +23878,12 @@
     "contentHash": "1106724cb3a4611ac2c5aedc36b0c9d0dd0530595514a1d1c3ad2cf46dfdbc73",
     "repoId": 1496135031,
     "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
+  "wuhao-pyquant.command-code-quota@1.0.0": {
+    "commit": "9b177169b65718f69b237ae68cf32179c59a66db",
+    "contentHash": "b867147736c67bab3e7db91b79c782b008d75a14a54a9dc3d543baadc5b3c9a3",
+    "repoId": 1502044596,
+    "firstSeen": "2026-12-18T13:08:48.639Z"
   },
   "wujiahu.antigravity-swarm-hive@0.1.0": {
     "commit": "501b54f38c344ecc4ba2c5a2a801705be1a7c3ab",
