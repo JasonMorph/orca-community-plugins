@@ -5783,6 +5783,12 @@
     "repoId": 1497716514,
     "firstSeen": "2026-12-18T19:42:28.735Z"
   },
+  "dbworkx.ticket-to-pr@0.5.1": {
+    "commit": "00a37894a932028c349b91b5f4fd1fbf14fd2557",
+    "contentHash": "b7c52393feeaa17e540698d833c6f521b75b4747383d274a46e6b1c438f6d1de",
+    "repoId": 1497716514,
+    "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
     "contentHash": "3aa9dec7d21f05588c3b7483ed858ac62eb170cebe4043f6ce38cead29e05eab",
@@ -16181,6 +16187,12 @@
     "repoId": 1444503272,
     "firstSeen": "2026-11-19T00:35:51.572Z"
   },
+  "molanojf.json-canvas@1.1.2": {
+    "commit": "262aa349540dde8134f4703eb641e839ec2b8198",
+    "contentHash": "9380fb4830d66af36ca2e41545055d6dacbede599a5d2968530281d138d2db5f",
+    "repoId": 1444503272,
+    "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
   "momokun7.3d-viewer@1.0.2": {
     "commit": "7a86b01692663d4051a0181904fc1483a7c094d4",
     "contentHash": "4826bc595f779cf18f7a3695e3c9baecb4baab4813880fc8d2d50bef2c10bc1e",
@@ -16486,6 +16498,12 @@
     "contentHash": "9d8dc2c277108411ea977e93bbfdd53ec190d765d4f5a86f775b16b78553dbb3",
     "repoId": 1482853697,
     "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.flow-deck@0.1.0": {
+    "commit": "9c653ddf6cf2c7486883e15d439a723c03c396c4",
+    "contentHash": "cee8af72d494a680772e9863b0689715e3dc7088200e1be5f4531e4ef6139070",
+    "repoId": 1502447340,
+    "firstSeen": "2026-12-18T20:14:50.882Z"
   },
   "mwg-logan.immy-sessions@0.1.0": {
     "commit": "272c20771f8c930a8f2ba024801622744aaf6317",
@@ -17542,6 +17560,12 @@
     "contentHash": "62eb5fd00072717fa78ac78d43522ca072eec08581468b693f6a88b4511e5839",
     "repoId": 1473995815,
     "firstSeen": "2026-12-17T19:42:24.952Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.314": {
+    "commit": "22b94545ab269b19618180ca7c276c1150bc43ca",
+    "contentHash": "e4e4dee846d774a83d7ae22fe2cba84a169127803b53643c1e9b25128376908f",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-18T20:14:50.882Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
@@ -24010,6 +24034,12 @@
     "contentHash": "a6b1ca2a8c6a54554ba95beae4e76a242e9eb398cf824466b236b53dca48117b",
     "repoId": 1472358248,
     "firstSeen": "2026-12-09T14:45:11.414Z"
+  },
+  "wizhelp.voice@0.4.1": {
+    "commit": "d624d9116dba5f8ab41439ce3226e63aea578743",
+    "contentHash": "ca6ff8f13c3e6be93b04d553f1f8e388e12b30e97e184e752f48b2f8b11da31e",
+    "repoId": 1502005130,
+    "firstSeen": "2026-12-18T20:14:50.882Z"
   },
   "woodfishhhh.better-project-tree@0.1.0": {
     "commit": "c49207bb17f0c9fc3f4b8aa825dcc9947f3ccaf2",

@@ -4874,6 +4874,12 @@
     "repository": "MWG-Logan/orca-discord-presence",
     "firstSeen": "2026-12-18T19:13:34.253Z"
   },
+  "mwg-logan.flow-deck": {
+    "repoId": 1502447340,
+    "ownerId": 2997336,
+    "repository": "MWG-Logan/orca-flow-deck",
+    "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
   "mwg-logan.immy-sessions": {
     "repoId": 1502375822,
     "ownerId": 2997336,
@@ -7195,6 +7201,12 @@
     "ownerId": 86989629,
     "repository": "wizhelp/orca-proxmox",
     "firstSeen": "2026-11-25T21:42:53.465Z"
+  },
+  "wizhelp.voice": {
+    "repoId": 1502005130,
+    "ownerId": 86989629,
+    "repository": "wizhelp/orca-voice",
+    "firstSeen": "2026-12-18T20:14:50.882Z"
   },
   "woodfishhhh.better-project-tree": {
     "repoId": 1450923793,
