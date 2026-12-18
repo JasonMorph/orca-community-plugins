@@ -8237,6 +8237,12 @@
     "repoId": 1448043098,
     "firstSeen": "2026-12-16T00:08:35.484Z"
   },
+  "frehu.arbitrary-ui@0.12.0": {
+    "commit": "edfef6c208b3ed2dd061311e816a18c63515c01d",
+    "contentHash": "82d836e775f1532fda9476e2c861558f6db620529fbb1fc0c14b31b527edbd58",
+    "repoId": 1448043098,
+    "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
   "frehu.fresh-file-explorer@1.20.1": {
     "commit": "5bb4fb5d326fad15b3c6f849989a93999fa15991",
     "contentHash": "498d92b16630120d137a3f098b0a80209136eaa9262caf7f549627d86ae42b0e",
@@ -11020,6 +11026,12 @@
     "contentHash": "9c744e7a9ad80148eef53f09133552f5a0a49ff50b64be398f8bc9ca1334a288",
     "repoId": 1486173516,
     "firstSeen": "2026-12-15T21:09:15.552Z"
+  },
+  "janvier-s.agent-voice@1.4.3": {
+    "commit": "b70611fd1096d992898768499bf1f238ee1e19a7",
+    "contentHash": "1f574ebb405d1022f9956d7fc03d17ab1ca2ad2b7cf41e3eb1dd3a636dd9f4e3",
+    "repoId": 1502437950,
+    "firstSeen": "2026-12-18T19:13:34.253Z"
   },
   "jargez.docker-vm@0.1.0": {
     "commit": "10aed332baf67bd505ae3228b84b358f847b028a",
@@ -16444,6 +16456,24 @@
     "contentHash": "e062d704406529c3e426f55a78801461fa4ba9d7fbdee649ab38ec8fcb82fa6d",
     "repoId": 1483546981,
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "mwg-logan.cw-ticket-status@0.1.0": {
+    "commit": "bff2a793d39da1df2bef5735819333843b961d23",
+    "contentHash": "2e4511f9458f8f3f5ddd47c72bf0aaa376e837e34fb03455bbb6be9955976879",
+    "repoId": 1502457723,
+    "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.discord-presence@0.3.0": {
+    "commit": "545ae81e8980af185d2b730703a1bbb887d55d99",
+    "contentHash": "9d8dc2c277108411ea977e93bbfdd53ec190d765d4f5a86f775b16b78553dbb3",
+    "repoId": 1482853697,
+    "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.immy-sessions@0.1.0": {
+    "commit": "272c20771f8c930a8f2ba024801622744aaf6317",
+    "contentHash": "4df42a8272f75cdeea0c327dd7125a46a4145a12c30bd8bbf46093760e98b993",
+    "repoId": 1502375822,
+    "firstSeen": "2026-12-18T19:13:34.253Z"
   },
   "mxp-xc.clarity-chat@1.0.0": {
     "commit": "be9af446ae74b879a17a0bfb172f5a0dd52d2ca3",

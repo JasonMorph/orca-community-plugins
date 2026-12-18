@@ -3530,6 +3530,12 @@
     "repository": "janiceho96/orca-plugin-branch-map",
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "janvier-s.agent-voice": {
+    "repoId": 1502437950,
+    "ownerId": 7407427,
+    "repository": "janvier-s/agent-voice",
+    "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
   "jargez.docker-vm": {
     "repoId": 1392323464,
     "ownerId": 17633366,
@@ -4849,6 +4855,24 @@
     "ownerId": 76853281,
     "repository": "mustafakylmz/orca-git-workbench",
     "firstSeen": "2026-12-04T13:42:46.205Z"
+  },
+  "mwg-logan.cw-ticket-status": {
+    "repoId": 1502457723,
+    "ownerId": 2997336,
+    "repository": "MWG-Logan/orca-cw-ticket-status",
+    "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.discord-presence": {
+    "repoId": 1482853697,
+    "ownerId": 2997336,
+    "repository": "MWG-Logan/orca-discord-presence",
+    "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.immy-sessions": {
+    "repoId": 1502375822,
+    "ownerId": 2997336,
+    "repository": "MWG-Logan/orca-immy-sessions",
+    "firstSeen": "2026-12-18T19:13:34.253Z"
   },
   "mxp-xc.clarity-chat": {
     "repoId": 1501911337,
