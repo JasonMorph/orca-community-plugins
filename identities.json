@@ -1409,6 +1409,12 @@
     "repository": "cjqza/orca-gitee",
     "firstSeen": "2026-12-10T08:09:59.829Z"
   },
+  "claimeval.claimeval-harness-advisor": {
+    "repoId": 1502356205,
+    "ownerId": 346655046,
+    "repository": "claimeval/claimeval-orca",
+    "firstSeen": "2026-12-18T17:42:54.310Z"
+  },
   "claygao.fleet-flow": {
     "repoId": 1499593616,
     "ownerId": 48955965,
