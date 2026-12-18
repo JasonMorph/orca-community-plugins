@@ -1373,6 +1373,12 @@
     "repoId": 1452834147,
     "firstSeen": "2026-11-10T16:39:58.800Z"
   },
+  "altuzar.csv-studio@1.0.0": {
+    "commit": "b246e3589fb0c0f9c29b463c165eb4b6276a63a6",
+    "contentHash": "1c3e0f314044bbeea09a91b2c89948de0b32deeb6eebae737b4f0860e337211c",
+    "repoId": 1502415397,
+    "firstSeen": "2026-12-18T19:22:09.336Z"
+  },
   "alvarovegaromero.jinja-palettes@1.0.0": {
     "commit": "284a477022f2bb2c593ff990bc018fca66cd927b",
     "contentHash": "a3b61d00fbc9124ccb64f0b8b346080f00648a467b1ee0099a0b731423a30f80",
@@ -21274,6 +21280,12 @@
     "contentHash": "a2a49c74aa9f384d3a79f0db3ea0962c5d8b84df1b6a8a89a746d98ecb9c5604",
     "repoId": 1487137552,
     "firstSeen": "2026-12-07T17:16:13.733Z"
+  },
+  "sotamachine.roundtable@0.1.0": {
+    "commit": "7afbe5e27651513f4a1dd129b27420c5438b2791",
+    "contentHash": "aacd85b7b20e98b896717e3d9e2d1af58e545df044e8a177da2eaf9782b2ed3d",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-18T19:22:09.336Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",

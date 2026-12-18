@@ -431,6 +431,12 @@
     "repository": "alterdianne/orca-plugin",
     "firstSeen": "2026-11-13T02:39:19.367Z"
   },
+  "altuzar.csv-studio": {
+    "repoId": 1502415397,
+    "ownerId": 122941,
+    "repository": "altuzar/orca-csv-studio",
+    "firstSeen": "2026-12-18T19:22:09.336Z"
+  },
   "alvarovegaromero.jinja-palettes": {
     "repoId": 1467442106,
     "ownerId": 85191316,
@@ -6349,6 +6355,12 @@
     "ownerId": 209449977,
     "repository": "Sorasukiawa/orca-session-cockpit",
     "firstSeen": "2026-12-07T14:18:20.038Z"
+  },
+  "sotamachine.roundtable": {
+    "repoId": 1502387225,
+    "ownerId": 201366131,
+    "repository": "SOTAmachine/orca-roundtable",
+    "firstSeen": "2026-12-18T19:22:09.336Z"
   },
   "sotoru.designmd": {
     "repoId": 1469016897,
