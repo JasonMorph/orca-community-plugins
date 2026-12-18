@@ -3131,6 +3131,12 @@
     "repoId": 1500490183,
     "firstSeen": "2026-12-17T12:09:27.168Z"
   },
+  "boluwei54-code.model-manager@3.0.3": {
+    "commit": "69643dcb854f3b4dbd2f275a4424d9aaa6908543",
+    "contentHash": "2cdda29fcd266ae8d37f6e5c7e6e456caa632141293c7210b85ecbf694e6f4ab",
+    "repoId": 1500490183,
+    "firstSeen": "2026-12-18T02:42:51.193Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -16078,6 +16084,12 @@
     "contentHash": "f56843f66e09411124fc2d52c1c6481b28b3596af21a6aa9e2e6880a14b5a8f3",
     "repoId": 1477653669,
     "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
+  "ngoclinh93qt.bot-factory@0.3.0": {
+    "commit": "bba2b1a32ed3b9b2ba6becc7e2a026c983bd7bf8",
+    "contentHash": "b588fee52417b43ef43a99f624402533632e2dc924d096f8a9c23c115dcef850",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-18T02:42:51.193Z"
   },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
