@@ -3173,6 +3173,12 @@
     "repoId": 1500490183,
     "firstSeen": "2026-12-18T05:42:58.640Z"
   },
+  "boluwei54-code.model-manager@1.0.2": {
+    "commit": "8dc00aea0be95966b414749ca6910faad3dcb094",
+    "contentHash": "aee9104c66d74b5a805dd1dfab18f43c1392e0a51cfd87aa109adb5453f636be",
+    "repoId": 1500490183,
+    "firstSeen": "2026-12-18T07:07:12.911Z"
+  },
   "boluwei54-code.model-manager@3.0.2": {
     "commit": "31326b1505dee0feb74911afc42055657907d5ad",
     "contentHash": "a0df4518f96df906822b4244baf4360eede3fd386c3cd7e5ea6bd52cebe4edeb",
@@ -3226,6 +3232,12 @@
     "contentHash": "d3e9f6f72d8ff8a4aed779638b248c8acc68a87a9340aa1863d651764102ea86",
     "repoId": 1468246994,
     "firstSeen": "2026-11-23T04:20:46.997Z"
+  },
+  "boyvjpcodon.source-control@0.1.2": {
+    "commit": "fae1c9920e7bc52ec73f5212c09d56e1c480b92e",
+    "contentHash": "50e4d55d451b9286c9379524fa6077c443a13c3295c7a6ec0e366a366c2a3acb",
+    "repoId": 1492502266,
+    "firstSeen": "2026-12-18T07:07:12.911Z"
   },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
@@ -6394,6 +6406,12 @@
     "contentHash": "6a73ab56f789e7f114d21c3b37af4b787e35f85a8801e3c044d6eaf33269228c",
     "repoId": 1459957480,
     "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
+  "duegin.ensemble@0.5.26": {
+    "commit": "c36cbde8aa95edf15464eec1c602a8554c6176d5",
+    "contentHash": "6435e7f606fff0cf1e8df30acdb28f9feab01c44fb5c8bf8581b22eeed4f7238",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-18T07:07:12.911Z"
   },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
@@ -24016,6 +24034,12 @@
     "contentHash": "9b492eec3b036e0630be0cd3ffbe0c4211991a1a86890196c3edb0293d888c76",
     "repoId": 1432367082,
     "firstSeen": "2026-12-16T14:42:27.014Z"
+  },
+  "yeleup.agent-queue@0.3.11": {
+    "commit": "cf764dd1c1d6bfda8dd030e39cf457d7bec5334a",
+    "contentHash": "10a9f1507e9789dc30c06c76f41ea6087b483ebcf09c5afb256a53c954b0ed7b",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-18T07:07:12.911Z"
   },
   "yeleup.agent-queue@0.3.2": {
     "commit": "2d0db22757d38e582b7c1038160d5edf03bf62d8",
