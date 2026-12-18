@@ -5153,6 +5153,12 @@
     "repoId": 1489905854,
     "firstSeen": "2026-12-09T17:09:39.135Z"
   },
+  "dadadedahuamao.task-center@1.6.2": {
+    "commit": "774388516b2d391e35b33bb9d09f18c40a5199bb",
+    "contentHash": "09098f847e0c2749477e26f0acca23b2096de74c7728fcf8d2b68d5d225b1b62",
+    "repoId": 1497162239,
+    "firstSeen": "2026-12-18T02:19:09.965Z"
+  },
   "danielcech.jira-branch-link@1.2.0": {
     "commit": "019e421b92e55e097b8c6a6858f396fd08e31fc0",
     "contentHash": "47692561719d361223df1fca8af2da8bb8e3c4e7a4c4e7a2c97e91e9b3a5e56b",
@@ -14314,6 +14320,12 @@
     "contentHash": "e59bb7258b1b57e18a578572f060de3c3c9644697e5673068c209640aa9ad152",
     "repoId": 1501282922,
     "firstSeen": "2026-12-18T00:32:23.077Z"
+  },
+  "mickmcg.git-graph-fullscreen@1.4.0": {
+    "commit": "904b0c75234c3ed92c305b53804bcd6cb9c5bb97",
+    "contentHash": "b6b5f794330d5d15c2e0d26eb6bfced53edb11aa479734ed37c2d4db5dfcd14e",
+    "repoId": 1501282922,
+    "firstSeen": "2026-12-18T02:19:09.965Z"
   },
   "miinwan.vietnamese@1.5.1": {
     "commit": "cd47182f0af7d3be5d96d15c6829050b9996bb55",
