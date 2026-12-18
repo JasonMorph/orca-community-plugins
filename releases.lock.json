@@ -13331,6 +13331,12 @@
     "repoId": 1502329009,
     "firstSeen": "2026-12-18T17:14:42.816Z"
   },
+  "lisandropuzzolo.dev-progress@0.2.0": {
+    "commit": "aeaea13ba9ecb242b9447fe0ce3a0aa758ead8cc",
+    "contentHash": "a73ee52a5cd661d6045a917561a5c2ee8a1db37fbdeaa49d8399d6dc50b1d74d",
+    "repoId": 1502329009,
+    "firstSeen": "2026-12-18T21:19:36.134Z"
+  },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
     "contentHash": "3ca9814fd16bbb840b07ca3975a74e39ddd92935ccb72f9f911a039b5ccec6d9",
@@ -16042,6 +16048,12 @@
     "contentHash": "807bd5e13abec14b2e9d87c1686414655bbd663b7ff163bb905b5ba0c5a41c12",
     "repoId": 1472009063,
     "firstSeen": "2026-12-18T17:42:54.310Z"
+  },
+  "moilolon.notes@0.24.0": {
+    "commit": "64c396af0e9253eb5417a81455e91b52b8eefd3b",
+    "contentHash": "11bca44e70cef637610841ef1e61cc15532e1c08ba932039b1f34daa1abb7c23",
+    "repoId": 1472009063,
+    "firstSeen": "2026-12-18T21:19:36.134Z"
   },
   "moilolon.notes@0.3.0": {
     "commit": "627bb330460607cc59acfbc17d822ac36339ce1a",
@@ -25301,6 +25313,12 @@
     "repoId": 1495312085,
     "firstSeen": "2026-12-18T16:08:24.657Z"
   },
+  "zdraveski.dandori@0.14.0": {
+    "commit": "b050b851d0ea74f4032c38cd7c269951cd7d1a1a",
+    "contentHash": "cfc5fffe4eeff90aae3d6b6b7640d60370c469cb8731224106d598a73776fa73",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-18T21:19:36.134Z"
+  },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
     "contentHash": "bdd0e5f854baae58ce2f4b47bb0cf641bc1fc4e0071a32e80d05c7c618ee82ee",
@@ -25618,6 +25636,12 @@
     "contentHash": "785324e91cf38647a7f1ab7c9b18f4c811a7daea798514efeab1fb629e738a2e",
     "repoId": 1484470964,
     "firstSeen": "2026-12-13T06:08:37.631Z"
+  },
+  "zoorg314.pixel-worlds@2.3.0": {
+    "commit": "1b1d92c81cafee55e044c3f5267911e7c51465b0",
+    "contentHash": "3108c1f21925f11a11fda8c01606cdd604f3509d3c2355522a18554bb2021da1",
+    "repoId": 1502555966,
+    "firstSeen": "2026-12-18T21:19:36.134Z"
   },
   "zosea231.ai-token-monitor@1.8.0": {
     "commit": "a537c288ab8e7e9c05b000d52f8aef3e9bdfae03",
