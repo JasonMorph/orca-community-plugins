@@ -4718,6 +4718,12 @@
     "repository": "mrakofff/orca-palenight-theme-plugin",
     "firstSeen": "2026-11-03T17:40:13.866Z"
   },
+  "mrakofff.sentry": {
+    "repoId": 1501778464,
+    "ownerId": 21972136,
+    "repository": "mrakofff/orca-sentry-plugin",
+    "firstSeen": "2026-12-18T09:09:55.757Z"
+  },
   "mrksoftware.pod": {
     "repoId": 1470828399,
     "ownerId": 7292153,
@@ -4885,6 +4891,12 @@
     "ownerId": 45224614,
     "repository": "nicksungyu/orca-adb-bridge",
     "firstSeen": "2026-12-18T08:18:43.133Z"
+  },
+  "nicksungyu.uart-bridge": {
+    "repoId": 1501784109,
+    "ownerId": 45224614,
+    "repository": "nicksungyu/orca-uart-bridge",
+    "firstSeen": "2026-12-18T09:09:55.757Z"
   },
   "nik45114.gmail-desk": {
     "repoId": 1458898015,
@@ -5281,6 +5293,12 @@
     "ownerId": 88054245,
     "repository": "Plataforma-A74/workflow-levels",
     "firstSeen": "2026-12-15T03:47:38.883Z"
+  },
+  "player-muteki.oboro": {
+    "repoId": 1501774269,
+    "ownerId": 237046669,
+    "repository": "player-Muteki/oboro-orca",
+    "firstSeen": "2026-12-18T09:09:55.757Z"
   },
   "plozmun.redmine-tasks": {
     "repoId": 1444025053,
