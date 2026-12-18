@@ -1667,6 +1667,12 @@
     "repoId": 1484803086,
     "firstSeen": "2026-12-07T08:22:58.851Z"
   },
+  "anindosarker.gitlanes@2.0.1": {
+    "commit": "0fcc64250f4eed114c091e65eb4f90261d1fa0f8",
+    "contentHash": "5c4190adadd2c718539f62a94fb70adf232cd9d71ac077cd6d16df97658dd872",
+    "repoId": 1502472317,
+    "firstSeen": "2026-12-18T20:28:23.700Z"
+  },
   "anindosarker.tint@0.1.0": {
     "commit": "2de180ca4489557e8b2cdca3528537a7e59730c5",
     "contentHash": "5ce27088b0a2258149294e668931363bbee3903a440b410363b2f9a5758a3e1d",
@@ -4001,6 +4007,12 @@
     "repoId": 1477785268,
     "firstSeen": "2026-12-18T11:42:34.357Z"
   },
+  "cedarloom.cedarloom@0.10.2": {
+    "commit": "50baaca47236c8029f28b362c67420fe4f69f089",
+    "contentHash": "b7eed9c809eaa85ae6e7b6db78c82a35853f11e64fd387763caea7a9c15200c9",
+    "repoId": 1477785268,
+    "firstSeen": "2026-12-18T20:28:23.700Z"
+  },
   "cedarloom.cswap@0.2.0": {
     "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
     "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
@@ -4061,11 +4073,23 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-18T04:42:49.309Z"
   },
+  "cedarloom.cswap@0.7.0": {
+    "commit": "cdbc059543a35d0f7f7cdd4ccc7cd3ae74cfc279",
+    "contentHash": "4a0c11110941f6adc2bb34c07cb36739ca717433b65ef71ec6b85ba61988950a",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-18T20:28:23.700Z"
+  },
   "cedarloom.ponytail@0.3.4": {
     "commit": "dda1db2f59f10187e979e1845f17fae4ade90783",
     "contentHash": "70546d9316c1e6642e6b7166bf74bf65c501dfd837e2e6517193fb8553cd18cd",
     "repoId": 1477892506,
     "firstSeen": "2026-12-18T11:42:34.357Z"
+  },
+  "cedarloom.ponytail@0.3.5": {
+    "commit": "399c425191fe5a0e55a591b65224c46fbf696934",
+    "contentHash": "5c37f6a3663cc48bd468fa99ee8928440091fcd696ac80e7afe7800d1d563d26",
+    "repoId": 1477892506,
+    "firstSeen": "2026-12-18T20:28:23.700Z"
   },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
@@ -21328,6 +21352,12 @@
     "contentHash": "aacd85b7b20e98b896717e3d9e2d1af58e545df044e8a177da2eaf9782b2ed3d",
     "repoId": 1502387225,
     "firstSeen": "2026-12-18T19:22:09.336Z"
+  },
+  "sotamachine.roundtable@0.1.1": {
+    "commit": "9e9162fe42d7e7467e93171664dc881ad27d2bd5",
+    "contentHash": "32766aeb8d08ef2ccd378b006b9614c90163aecdacc7e4f9d142367fb920c413",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-18T20:28:23.700Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
