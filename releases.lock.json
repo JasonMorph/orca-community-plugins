@@ -863,6 +863,12 @@
     "repoId": 1502245813,
     "firstSeen": "2026-12-18T16:18:52.142Z"
   },
+  "agimaulana.kotlin-lsp@0.2.1": {
+    "commit": "7da962e2b91b189fbe95d61ec08e7bfd9d43a316",
+    "contentHash": "21fe5affe10ad751c148f4be230a48c94906f507adb83c53380d1be631288a92",
+    "repoId": 1502245813,
+    "firstSeen": "2026-12-18T16:42:46.814Z"
+  },
   "ahang008.review-board@0.1.0": {
     "commit": "8b6d07cb1cce472650459a00eeac7d1cd1502402",
     "contentHash": "2feb393dba7e0b0d49f907635e035b1ba48ce8439813a78c40123ace57ab788c",
@@ -3364,6 +3370,12 @@
     "contentHash": "8e14b7eab4294d040f33fcb40b51f631519dc0c461792f2a019f688b7b957ec8",
     "repoId": 1501618339,
     "firstSeen": "2026-12-18T14:42:30.158Z"
+  },
+  "boreasc.pixel-mascots@1.3.7": {
+    "commit": "74f8e633b3233887d7b01db5cd4bd93161cf6706",
+    "contentHash": "354465bd3008cd8486a3412c62439b42083475e35ccab65a483a27399777ec25",
+    "repoId": 1501618339,
+    "firstSeen": "2026-12-18T16:42:46.814Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -8057,6 +8069,12 @@
     "repoId": 1471131910,
     "firstSeen": "2026-11-25T13:42:41.954Z"
   },
+  "flpdorea.otel-exporter@0.1.0": {
+    "commit": "2207d1752f101233a006fff4296f03a8d756452f",
+    "contentHash": "73c902105f6be9cb3d82c1519253835b9aa467dad9480529a4cd4568ae0b7283",
+    "repoId": 1499910584,
+    "firstSeen": "2026-12-18T16:42:46.814Z"
+  },
   "flumpiey.log-viewer@0.2.0": {
     "commit": "9234b2edd67ed4d90af00209fce124d98962d83f",
     "contentHash": "39874a2163eb64e643f60b5c74397512edeb15fba9725ef723baa8679ede338f",
@@ -11614,6 +11632,12 @@
     "contentHash": "22e40bb0f8192f2ff72b721cc1cff0e50d3fe65d30b0dc97d74071a146f2a177",
     "repoId": 1499454762,
     "firstSeen": "2026-12-16T20:16:19.284Z"
+  },
+  "jvm-builds.runner@0.10.0": {
+    "commit": "4faa47b6a58c87e3cb2b3a091298277bc0e011b0",
+    "contentHash": "a0c10f8e8a8fd74df0ef88b46ae3174f6b56fafab5d50c9154af766dd528907e",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-18T16:42:46.814Z"
   },
   "jvm-builds.runner@0.3.0": {
     "commit": "c59cd82487ab42352d7eb35f6a6789268172116f",

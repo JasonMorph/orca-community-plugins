@@ -2444,6 +2444,12 @@
     "repository": "flpcovre/horizon-theme",
     "firstSeen": "2026-11-25T13:42:41.954Z"
   },
+  "flpdorea.otel-exporter": {
+    "repoId": 1499910584,
+    "ownerId": 47465706,
+    "repository": "flpdorea/orca-otel-exporter",
+    "firstSeen": "2026-12-18T16:42:46.814Z"
+  },
   "flumpiey.log-viewer": {
     "repoId": 1491352972,
     "ownerId": 15123171,
