@@ -3479,6 +3479,12 @@
     "repoId": 1500765387,
     "firstSeen": "2026-12-17T14:17:12.733Z"
   },
+  "bullmodel.bullmodel-gateway@1.0.1": {
+    "commit": "f4018a7e0ec4ddce441994398d33dc95d32d861d",
+    "contentHash": "976ee2c62061fe6b8c7b6d2c453b0d5f1606d8152346bd19a7fd91080409fe83",
+    "repoId": 1500765387,
+    "firstSeen": "2026-12-18T12:09:11.084Z"
+  },
   "bwrong.codepulse@1.1.6": {
     "commit": "e9950cb0e822bf0b00c3cc61e532bf54a6296450",
     "contentHash": "882700d2b8ca803d354d3ca1453ae55e0ca7eb914530d8267788c45a19cc73d1",
@@ -7414,6 +7420,12 @@
     "contentHash": "83820911fc0cb96976ef385655842a11d6bf269993d0722a08d2f718ded3a15a",
     "repoId": 1498908381,
     "firstSeen": "2026-12-17T12:09:27.168Z"
+  },
+  "evoverse-lab.podpost@0.5.0": {
+    "commit": "ccf2eba95ad01d5238b65053d9065ff17cf21b45",
+    "contentHash": "e6e41d52fe1edb8f85f72c945fd78f557fd2997a7889a591a24514f12c0f2976",
+    "repoId": 1498908381,
+    "firstSeen": "2026-12-18T12:09:11.084Z"
   },
   "fabiopbarbieri.azure-boards@0.1.1": {
     "commit": "78517b513919656074dda3c755b204aafbc91409",
@@ -13925,6 +13937,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-18T09:09:55.757Z"
   },
+  "matrix7095.owlgate@4.12.0": {
+    "commit": "053c08a8ef40b552c2850a605a1195c1ccfcfb6a",
+    "contentHash": "4deb257ac7a3d139c225da49e609ecf1b420a08cd6456889ad2cf1bb5ba94a07",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-18T12:09:11.084Z"
+  },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
@@ -18767,6 +18785,12 @@
     "repoId": 1446899420,
     "firstSeen": "2026-12-08T13:23:59.735Z"
   },
+  "rgarciade.containers@0.3.3": {
+    "commit": "da28a1b30f2810d5fe9425255662baff59e9aa53",
+    "contentHash": "2fbcfd26c99be4a46a2c5e36f56b87cc619a601c713cd05111ac28c8e7738888",
+    "repoId": 1446899420,
+    "firstSeen": "2026-12-18T12:09:11.084Z"
+  },
   "ricardo-benicio.docker-containers@0.8.0": {
     "commit": "b5f27432d7cfa7f8f687f800a3cb6b27e8ed8232",
     "contentHash": "c2bc2b76694708c3a0e041169c5fe76114c19e3ce8e7b559741f4d9e84ecbab5",
@@ -21826,6 +21850,12 @@
     "contentHash": "4626add99c3af598d9b2d3f78d290fdabc3eb2c323f39a88398c0a8a6ac7ed63",
     "repoId": 1494545800,
     "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
+  "themountaintree.agy-codex-powertools@0.4.1": {
+    "commit": "938e1f88644756b28a5f1b249c818313294cfcea",
+    "contentHash": "73964a49f14e7c5e1f6559b7795a6c9631f01ccc1b7aad85f1e60b525ccb16bd",
+    "repoId": 1494545800,
+    "firstSeen": "2026-12-18T12:09:11.084Z"
   },
   "thephani.sf-deploy@0.1.0": {
     "commit": "fb888ed7ef70f9e114c2b220b6de4ce29125ef33",
