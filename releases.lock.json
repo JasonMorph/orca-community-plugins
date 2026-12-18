@@ -15491,6 +15491,12 @@
     "repoId": 1486286266,
     "firstSeen": "2026-12-07T07:33:58.137Z"
   },
+  "mugiwarafx.iam@0.3.1": {
+    "commit": "ddcbf3aa23515f684cb57ad0ac80d6be83531d89",
+    "contentHash": "73cd1a96a54d81f64958f78ddaa7ef8355201fb410b4a34a20a9d1a82938ec9d",
+    "repoId": 1501197963,
+    "firstSeen": "2026-12-18T00:08:39.975Z"
+  },
   "mustafakylmz.git-workbench@1.0.0": {
     "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
     "contentHash": "2e7bf6ef805878c0e88fb0ecc8e3e8c0f0451fdcec796d8d5e0e0c738392aca6",
