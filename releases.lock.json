@@ -857,6 +857,12 @@
     "repoId": 1502245813,
     "firstSeen": "2026-12-18T16:08:24.657Z"
   },
+  "agimaulana.kotlin-lsp@0.2.0": {
+    "commit": "7fc840ccc636004027397c9396cd9a01f02b5b05",
+    "contentHash": "b84a98bce4049c6c02f2722ac38ea8677c60bdd866b8badf601828fbfe523e87",
+    "repoId": 1502245813,
+    "firstSeen": "2026-12-18T16:18:52.142Z"
+  },
   "ahang008.review-board@0.1.0": {
     "commit": "8b6d07cb1cce472650459a00eeac7d1cd1502402",
     "contentHash": "2feb393dba7e0b0d49f907635e035b1ba48ce8439813a78c40123ace57ab788c",
@@ -3076,6 +3082,12 @@
     "contentHash": "6d731466842e8335c1e9c4a175b1c787862c8386426d472a2d489387f18652bf",
     "repoId": 1499592408,
     "firstSeen": "2026-12-18T15:10:33.943Z"
+  },
+  "bertrank.stryl-bot@0.3.3": {
+    "commit": "0fcb455eaef76741aae92600007d387ce887dfc8",
+    "contentHash": "3128b04642765a298b5cade7865dcaa019513973da422e497d9990df0a17d738",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-18T16:18:52.142Z"
   },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
