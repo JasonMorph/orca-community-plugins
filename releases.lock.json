@@ -2939,11 +2939,23 @@
     "repoId": 1500548374,
     "firstSeen": "2026-12-17T11:11:06.178Z"
   },
+  "bejibxeop.darcula-solid-syntax@0.1.1": {
+    "commit": "7cdff0c9465aff0b950b2cf3035ceb2e03fe06c8",
+    "contentHash": "7a9a3ea02bdfc6b72805ad3a5058ff07757c9605661ed115d44357c466a0aba7",
+    "repoId": 1500548374,
+    "firstSeen": "2026-12-18T12:19:58.957Z"
+  },
   "bejibxeop.darcula-solid-theme@1.0.8": {
     "commit": "2e802cbb4718cce0ecc51afae04d35dcb8efe6d5",
     "contentHash": "45af5fd76dd617156972f81a2b7bd04126fc586ffcc0c7dc5111a79c534a27ab",
     "repoId": 1500548200,
     "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "bejibxeop.darcula-solid-theme@1.0.9": {
+    "commit": "5034c0edb9517f6ababc15291274368033c17d6d",
+    "contentHash": "59a640e93686538190455f22cf2c4d07c6e932c72e1422b84322225a314a12a2",
+    "repoId": 1500548200,
+    "firstSeen": "2026-12-18T12:19:58.957Z"
   },
   "bejibxeop.koi8r-viewer@0.2.0": {
     "commit": "cddd5179f94ef4a4077dfa23c7aa7088935a02ac",
@@ -2956,6 +2968,12 @@
     "contentHash": "34f0acfcb373257a8bc357910749b26acdd4ceebc2ac5407232ca356a77d19cf",
     "repoId": 1500548527,
     "firstSeen": "2026-12-17T14:09:22.286Z"
+  },
+  "bejibxeop.koi8r-viewer@0.2.2": {
+    "commit": "723d0112c78471a54806e242a64d39ee29bae30d",
+    "contentHash": "b50ff486a7514ac6f7e65c72d14a87e029af6385c5542c8d7ac697e61d513eae",
+    "repoId": 1500548527,
+    "firstSeen": "2026-12-18T12:19:58.957Z"
   },
   "bejibxeop.selective-stage@2.2.0": {
     "commit": "d1e09533a2970a13b2dbf94b213885a357657ee5",
@@ -2986,6 +3004,12 @@
     "contentHash": "ad6c28553d8c86c30955f543b70af6be7088376b8663df512c8955a5ce1649f2",
     "repoId": 1500548714,
     "firstSeen": "2026-12-18T11:42:34.357Z"
+  },
+  "bejibxeop.selective-stage@2.6.0": {
+    "commit": "3e9581ebefcdaf4e0a1d79dfd9eaa05f4bfafad2",
+    "contentHash": "b1fa490dfd2c67c0e7cf926bbcce00daf91427e752b020ce38891b2c89b8c320",
+    "repoId": 1500548714,
+    "firstSeen": "2026-12-18T12:19:58.957Z"
   },
   "bertrank.stryl-bot@0.1.0": {
     "commit": "3cb1b0c0ce2c97ab89e836e545cead67876e45a6",
