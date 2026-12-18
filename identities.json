@@ -3872,6 +3872,12 @@
     "repository": "klingai-developer/kling-ai-orca-plugin",
     "firstSeen": "2026-12-17T08:09:13.683Z"
   },
+  "klingai-developer.kling-ai-cn": {
+    "repoId": 1501700814,
+    "ownerId": 367336135,
+    "repository": "klingai-developer/kling-ai-orca-plugin-cn",
+    "firstSeen": "2026-12-18T07:42:32.330Z"
+  },
   "kloppers-labs.azure-devops": {
     "repoId": 1449153492,
     "ownerId": 334841805,
