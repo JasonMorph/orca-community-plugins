@@ -755,6 +755,12 @@
     "repository": "augustovicente/orca-pipeline",
     "firstSeen": "2026-11-15T16:39:37.191Z"
   },
+  "aurelienrouze.front-runner": {
+    "repoId": 1501813357,
+    "ownerId": 6598867,
+    "repository": "aurelienrouze/orca-front-runner",
+    "firstSeen": "2026-12-18T11:42:34.357Z"
+  },
   "awallsr.beads": {
     "repoId": 1431507996,
     "ownerId": 79927536,
@@ -1175,11 +1181,23 @@
     "repository": "cd3vane/jetbrains-orca",
     "firstSeen": "2026-11-03T15:13:45.643Z"
   },
+  "cedarloom.cedarloom": {
+    "repoId": 1477785268,
+    "ownerId": 352180109,
+    "repository": "CedarLoom/orca-cedarloom",
+    "firstSeen": "2026-12-18T11:42:34.357Z"
+  },
   "cedarloom.cswap": {
     "repoId": 1477892346,
     "ownerId": 352180109,
     "repository": "CedarLoom/orca-cswap",
     "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
+  "cedarloom.ponytail": {
+    "repoId": 1477892506,
+    "ownerId": 352180109,
+    "repository": "CedarLoom/orca-ponytail",
+    "firstSeen": "2026-12-18T11:42:34.357Z"
   },
   "cemalkilic.lima-recipes": {
     "repoId": 1441988944,
