@@ -317,6 +317,12 @@
     "repoId": 1502013734,
     "firstSeen": "2026-12-18T12:42:47.983Z"
   },
+  "4work40-art.model-route-doctor@0.43.2": {
+    "commit": "298c28954727a5eb97c4687e68d54693a414be49",
+    "contentHash": "1edcccaa0cf28e0903a1cae78ed71fa29707c2a40a7073a612088918a404735f",
+    "repoId": 1502013734,
+    "firstSeen": "2026-12-18T21:08:39.640Z"
+  },
   "520kurumi.agy-usage-monitor@1.0.2": {
     "commit": "c11ec7939cce1e68f020e616e5ba24921b1780ce",
     "contentHash": "ac84568f4d89cb835b15b8ba3d3a3a70fcc0d340f27e0aaf2bd9eb65bd28a4ac",
@@ -21359,6 +21365,12 @@
     "repoId": 1502387225,
     "firstSeen": "2026-12-18T20:28:23.700Z"
   },
+  "sotamachine.roundtable@0.1.2": {
+    "commit": "24e4ba9c4e7e07ccdda5d9b639c8685d69ebc27d",
+    "contentHash": "c90a58dc728b9f3ed887551ab92a1b6a034bc1b25a7e59617f41b4fbe46fa729",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-18T21:08:39.640Z"
+  },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
     "contentHash": "4a7d7316b9bceeeabc0f2d5ed248a6db1fa2f1fd279846fe60e30cbfb224decf",
@@ -22342,6 +22354,12 @@
     "contentHash": "023fcb0d7fd3be38e1f4de4499cad8bdd22b908c0a9c8bbe42a1a708d5947f43",
     "repoId": 1492517021,
     "firstSeen": "2026-12-15T23:09:01.420Z"
+  },
+  "thes1ngularity.thread-card@0.5.0": {
+    "commit": "f83e04ae620a626cbabc93a803e354be2a75999d",
+    "contentHash": "3c4cc80856023d18faff047b2c2b8117c0138bf6a8ea36eaf304dccb4208d4a6",
+    "repoId": 1492517021,
+    "firstSeen": "2026-12-18T21:08:39.640Z"
   },
   "thingweave.thingweave@0.10.0": {
     "commit": "2b24af9d3a9ce1a0330075dd231f17fd20888110",
