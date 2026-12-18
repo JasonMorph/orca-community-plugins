@@ -2957,6 +2957,12 @@
     "repoId": 1496244741,
     "firstSeen": "2026-12-14T18:07:10.578Z"
   },
+  "bdjohnson72.orbit-panel@1.1.0": {
+    "commit": "51694d7f51af577662c0dff9c730e80b2444c27d",
+    "contentHash": "4636836500d12f72c1070dacd9efb9d31c3b60290e0939174ee8ea474bd06803",
+    "repoId": 1496244741,
+    "firstSeen": "2026-12-18T17:14:42.816Z"
+  },
   "be0hhh.cpp-kit@1.0.1": {
     "commit": "ac14acefb6f5e3404706211ac08b2805690bee10",
     "contentHash": "31e4ea0991491432f71e2d9364360ba5eb1e05ec420405f1809b5e3d31d3f9d6",
@@ -11639,6 +11645,12 @@
     "repoId": 1491805490,
     "firstSeen": "2026-12-18T16:42:46.814Z"
   },
+  "jvm-builds.runner@0.10.1": {
+    "commit": "f5cfa12621e22fb24347eacb4ff2dae159e3ec3a",
+    "contentHash": "d757f438ee1de833d6795b00c00fee23f6d22a64cddeece0a4a557a156f8bacd",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-18T17:14:42.816Z"
+  },
   "jvm-builds.runner@0.3.0": {
     "commit": "c59cd82487ab42352d7eb35f6a6789268172116f",
     "contentHash": "ae0a442aa0f1cdba6e3f8dea4ffbd0ddc052691e8cda0b4078ae50850d0adcaa",
@@ -13216,6 +13228,12 @@
     "contentHash": "b28a961cb4771e98ce19d25b2e64f83d2820ad4ac887873c357f9001d7a16d4c",
     "repoId": 1454916811,
     "firstSeen": "2026-11-18T23:13:07.938Z"
+  },
+  "lisandropuzzolo.dev-progress@0.1.0": {
+    "commit": "b14e6905de96736d0a1a875ea27542375a266e44",
+    "contentHash": "90b5904280aaf5674f958de92b5d8961dd7513aa0485ee56107aefe6451c29cf",
+    "repoId": 1502329009,
+    "firstSeen": "2026-12-18T17:14:42.816Z"
   },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
@@ -16174,6 +16192,12 @@
     "contentHash": "95a5068d3732d96fa3b304b04af3b72818784d9a2f9f6551d095153a60a99651",
     "repoId": 1501778464,
     "firstSeen": "2026-12-18T15:10:33.943Z"
+  },
+  "mrakofff.sentry@1.1.1": {
+    "commit": "fd17486135603f86124867ec70ea4212b65149a1",
+    "contentHash": "77720ea6d77949ba9ca78cee05e15017340b6af80609da1008ca91dc6d80cf00",
+    "repoId": 1501778464,
+    "firstSeen": "2026-12-18T17:14:42.816Z"
   },
   "mrksoftware.pod@0.1.0": {
     "commit": "9cafa6471277913eee48ecf847be45876a3c1b46",
