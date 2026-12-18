@@ -527,6 +527,12 @@
     "repoId": 1498278202,
     "firstSeen": "2026-12-16T22:42:41.156Z"
   },
+  "adamrussak.graphify-studio@0.1.5": {
+    "commit": "95b696d3348151e74b4d3b5f04a72b32ba249b27",
+    "contentHash": "0037c23d37ac6f4321b2c16c76195c1d0a846273d2a57352d395e209cc41be61",
+    "repoId": 1498278202,
+    "firstSeen": "2026-12-18T06:45:15.411Z"
+  },
   "adamski93.whalesong@1.0.0": {
     "commit": "c1647f86a3951163113f8c296e28dbf850e9fad5",
     "contentHash": "c26239cc8f1e7cc25a4a5016dfb7af1f8783fafd0dd8817bd8ae0a9d33978ce5",
@@ -1006,6 +1012,12 @@
     "contentHash": "56d4f774aadc100dc1a5fd61a31dfa5db11dd521f402988eddc8b2b746d80b2c",
     "repoId": 1485914768,
     "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
+  "aiurartanis.texzi-origami-orca@1.2.2": {
+    "commit": "308bb1117699a0465e60740afbb7b36c444707b5",
+    "contentHash": "6355515fc52185a6505b3d761ef7f72ab71a12bf9728404724123fd67915dad8",
+    "repoId": 1485914768,
+    "firstSeen": "2026-12-18T06:45:15.411Z"
   },
   "akaganeite.pdf-annotator@0.1.0": {
     "commit": "8ac999e531c677dd72b1bb3b7ff58617b11ab81e",
@@ -3190,6 +3202,12 @@
     "contentHash": "a91cb516424052f37a52a27b330e974c9be6a8e28c6bb7d8e69536c1adb69108",
     "repoId": 1501618339,
     "firstSeen": "2026-12-18T06:22:25.277Z"
+  },
+  "boreasc.pixel-mascots@1.2.0": {
+    "commit": "b7ac33cd4dffc218b28a4226476c0e37babf44a4",
+    "contentHash": "705f401801c2ce79e54089cb52dd90fa5a983eb2daaf0691ede59b0ac80f6618",
+    "repoId": 1501618339,
+    "firstSeen": "2026-12-18T06:45:15.411Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -7690,6 +7708,12 @@
     "contentHash": "ba482113ef72c25080a16dbc61d069febbd9adaa98bd7cd3e4c1ded2245a2482",
     "repoId": 1497272758,
     "firstSeen": "2026-12-17T13:18:09.784Z"
+  },
+  "fhat-dev.openpbs-toolkit@0.1.7": {
+    "commit": "578c52cb035c10ab6e73460fe9d0ad3c7538ac3d",
+    "contentHash": "535a7c5561ebce61a265952d1b642d57c80cd209109f3c80899c4ee7754d4662",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-18T06:45:15.411Z"
   },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
@@ -18053,6 +18077,12 @@
     "repoId": 1501532247,
     "firstSeen": "2026-12-18T05:42:58.640Z"
   },
+  "qpwoei0123.orkit-pod@0.10.0": {
+    "commit": "ee149ec9c55d55538d5a36664f56f0c55bf0a3d6",
+    "contentHash": "3c327c5de7478e94beb158c297db53f989730761ecc97a39f83d676709428080",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-18T06:45:15.411Z"
+  },
   "qpwoei0123.orkit-pod@0.2.0": {
     "commit": "e73198a809c2d5e159570349933481b131187a04",
     "contentHash": "94f48b8a5b624feb85d2b5c3ce87b592ee4617981b4a160879db19f2517884d2",
@@ -21250,6 +21280,12 @@
     "contentHash": "c41a65cb3972cc89fcc5607c9f867c0459c02d604325abc6ae1848a9746fd118",
     "repoId": 1492177479,
     "firstSeen": "2026-12-11T07:21:52.072Z"
+  },
+  "tayduynguyen.task-fireworks@0.3.2": {
+    "commit": "1bc70037119fef9243d2a01cb20bd8a4a3794cf5",
+    "contentHash": "460eaed8bfd8e50ad66e97a63d322a0d130344de8599a4abd7f5d3d0e919bcdc",
+    "repoId": 1500101937,
+    "firstSeen": "2026-12-18T06:45:15.411Z"
   },
   "tazaq.jb-containers@0.7.6": {
     "commit": "381bd2b5253c26a59131c13a87691acc16c74f62",
