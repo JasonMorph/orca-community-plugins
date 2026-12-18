@@ -851,6 +851,12 @@
     "repoId": 1502213565,
     "firstSeen": "2026-12-18T15:35:08.259Z"
   },
+  "agimaulana.kotlin-lsp@0.1.1": {
+    "commit": "2c523d9ab4e381a7c705644b9fc16a316cadfb14",
+    "contentHash": "e28073c8ac62328f670fe26c714e05e5740d66e465ceb4415981e5994901cf48",
+    "repoId": 1502245813,
+    "firstSeen": "2026-12-18T16:08:24.657Z"
+  },
   "ahang008.review-board@0.1.0": {
     "commit": "8b6d07cb1cce472650459a00eeac7d1cd1502402",
     "contentHash": "2feb393dba7e0b0d49f907635e035b1ba48ce8439813a78c40123ace57ab788c",
@@ -6868,6 +6874,12 @@
     "contentHash": "0fa950ceb7779fb0715042cae8d600704062435e2e5914fb632499793a4d96bd",
     "repoId": 1448741097,
     "firstSeen": "2026-12-17T22:42:40.893Z"
+  },
+  "ebbop.italiano@1.4.314": {
+    "commit": "4cd04ec3b58e5db51da5330894fdf91e86f123dd",
+    "contentHash": "8071024eb9215123d9a93469b9842f545466f834ffe5964a058ad324af778f85",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-18T16:08:24.657Z"
   },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
@@ -13607,6 +13619,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-10T19:43:38.956Z"
   },
+  "lukkaz.autopilot@0.1.41": {
+    "commit": "f5ed30dacddc5b1cbf223a9a82599debbc3c3854",
+    "contentHash": "50ab213cccb0924829b6fb4b67997ccdaf40affbf7589266067b6ad583a70db6",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-18T16:08:24.657Z"
+  },
   "lutraden.trim-trailing-whitespace@0.1.1": {
     "commit": "29b457b906d87c80905f4a9f8e267608add3a973",
     "contentHash": "bbd32ea0bc38d3f27f1f35e4ef1862ece28a90cdc0da51a8b2c150926503c0b4",
@@ -13834,6 +13852,12 @@
     "contentHash": "ec179784101ccf10709a1033c1bbafa534a2b6693848db0cd8b3615a9ec5cb57",
     "repoId": 1499463215,
     "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
+  "marvellouspizza.bot-projects@1.4.1": {
+    "commit": "8f69bc907e9faf0e5a104fc8a02928876e16f9ba",
+    "contentHash": "9b6ccfa2c224b2c0eb11a979333c04e02dda6b1da05bb7eee3e3e5f981e0a96e",
+    "repoId": 1502225912,
+    "firstSeen": "2026-12-18T16:08:24.657Z"
   },
   "matercomus.agent-gif-proof@0.1.1": {
     "commit": "ff127403e40700e86d7f9156b6c2f2593931c94e",
@@ -17440,6 +17464,12 @@
     "contentHash": "b48698d3433e0b8cd197ab459f6f78fc83c8a0ec2c2716e1a74529a2e10dbf58",
     "repoId": 1484127774,
     "firstSeen": "2026-12-14T22:18:46.254Z"
+  },
+  "omarshahine.goals@1.2.25": {
+    "commit": "b6def93497dac0ca0a328fc5fa8e44cb89b4c6c5",
+    "contentHash": "77005bdeac98a1478fb4cf3f3d24456737525fc133e16379065ee7029791346b",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-18T16:08:24.657Z"
   },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
@@ -25000,6 +25030,12 @@
     "contentHash": "7d0b363fad9562da78fc238b38a8549cd5a6b804101a0c852139cd1b8c012566",
     "repoId": 1495312085,
     "firstSeen": "2026-12-17T10:42:38.926Z"
+  },
+  "zdraveski.dandori@0.13.1": {
+    "commit": "12dc432a81fa5bf72dcea1d4ec429caf1f61b66d",
+    "contentHash": "20882eaa81d12b660a01cf31dc69358afae2c757d70cb974a66eed25bcf9e912",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-18T16:08:24.657Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
