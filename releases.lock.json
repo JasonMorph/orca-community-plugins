@@ -2969,6 +2969,12 @@
     "repoId": 1499592408,
     "firstSeen": "2026-12-17T16:09:36.030Z"
   },
+  "bertrank.stryl-bot@0.3.0": {
+    "commit": "f81b89fb136deb4354c252da1fd72d41a1ddc001",
+    "contentHash": "0bb900fe7751c3fa7049fa934179ce5b994043b74d0130a6d0823fe2d86022cd",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
     "contentHash": "ee1ee29f34ac8401e9d4fd470cd5114e539d1d497a99cbabe1ba1b55c16610ee",
@@ -5212,6 +5218,12 @@
     "contentHash": "a027ba978252ed75d938945ee3d50a2f3c44147d71391e314622e75b5e353344",
     "repoId": 1497162239,
     "firstSeen": "2026-12-18T04:17:21.930Z"
+  },
+  "dadadedahuamao.task-center@1.6.5": {
+    "commit": "4f724c398313b0cadf98ef43693d001ecb4180c1",
+    "contentHash": "524cd92d4ce9954d3e63c59916a318bbac5345b54ce26b55fd8a9f92f5367d58",
+    "repoId": 1497162239,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
   },
   "danielcech.jira-branch-link@1.2.0": {
     "commit": "019e421b92e55e097b8c6a6858f396fd08e31fc0",
@@ -11765,6 +11777,12 @@
     "repoId": 1390260454,
     "firstSeen": "2026-11-26T02:21:37.145Z"
   },
+  "lautioliver.agent-dashboard@0.1.0": {
+    "commit": "8fe84ad700840e4d083d129f44773b5d7eae880b",
+    "contentHash": "20d6c12141a0968bedb8eae00ee82b70d9303015d90b2c56d1594089b9382575",
+    "repoId": 1501355685,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
   "lazy9sascha.p-999k@0.2.3": {
     "commit": "3468a8e23efe3b2c9ae0377dae9e14cdb3353da4",
     "contentHash": "2f7dac058a99bc307dd6b58e76f986e8fe6bff798519113125129d642bc4a46e",
@@ -12106,6 +12124,12 @@
     "contentHash": "74a8cfdf92f0995d4c6af7a28ef2d22677ea87679992192b8da3789f568106cf",
     "repoId": 1496075477,
     "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.21": {
+    "commit": "846d07d57a6057ac3548238dc0197f28c76d9284",
+    "contentHash": "9b0790851561eff52d7ea620ee6aebce2f7085b9fb6559c7f15b4e7c3fea2804",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
   },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
@@ -16247,6 +16271,12 @@
     "repoId": 1477653669,
     "firstSeen": "2026-12-18T02:42:51.193Z"
   },
+  "ngoclinh93qt.bot-factory@0.3.1": {
+    "commit": "11efca27836c502ce771f0354b3364a4525c1336",
+    "contentHash": "59671f3116d992dd044648fb6df7c31ed7d350219792be2aae7049e1b46655ca",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
     "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
@@ -16300,6 +16330,12 @@
     "contentHash": "b6a302c21f5895f6ffa31e41cade86eea43f7b05961721802d83010554ec9076",
     "repoId": 1477653813,
     "firstSeen": "2026-12-17T08:09:13.683Z"
+  },
+  "ngoclinh93qt.bot-metrics@0.8.0": {
+    "commit": "c5512eca1913e5477c77f3c7c880a0032af4c36b",
+    "contentHash": "aa40b5ddb70c4b25e5ff11680ba56a241e9e37de3407b301ff94261823c3c444",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
   },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
@@ -17956,6 +17992,24 @@
     "contentHash": "87294d114dbce0525cb6a8e2a9b9b004fa6fc0190396bdbd144708095abe78e3",
     "repoId": 1347202632,
     "firstSeen": "2026-11-23T11:15:16.323Z"
+  },
+  "qpwoei0123.orkit-marks@0.2.0": {
+    "commit": "e73198a809c2d5e159570349933481b131187a04",
+    "contentHash": "33fecba27582218d196829b3480aa3da5b15867dba4312ffc322cfbec3f5b8f1",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
+  "qpwoei0123.orkit-pod@0.2.0": {
+    "commit": "e73198a809c2d5e159570349933481b131187a04",
+    "contentHash": "94f48b8a5b624feb85d2b5c3ce87b592ee4617981b4a160879db19f2517884d2",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
+  "qpwoei0123.orkit-tide@0.2.0": {
+    "commit": "e73198a809c2d5e159570349933481b131187a04",
+    "contentHash": "87b8b7b6bb1ff2c19db5b6de35f1b64f92c56a6bacc05d91bfadfc18da61d670",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-18T05:15:11.789Z"
   },
   "qtssuisz.bot-timeline@0.1.1": {
     "commit": "dc1c5942409dc089e52221e5898b2b2b27272ce2",

@@ -3908,6 +3908,12 @@
     "repository": "lamtuanvu/cv-hub-orca-plugin",
     "firstSeen": "2026-11-23T09:22:48.769Z"
   },
+  "lautioliver.agent-dashboard": {
+    "repoId": 1501355685,
+    "ownerId": 183645086,
+    "repository": "lautioliver/orca-agent-dashboard",
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
   "lazy9sascha.p-999k": {
     "repoId": 1462856636,
     "ownerId": 9911649,
@@ -5317,6 +5323,24 @@
     "ownerId": 270818317,
     "repository": "QOBYN/s-git-extension",
     "firstSeen": "2026-11-23T10:18:13.648Z"
+  },
+  "qpwoei0123.orkit-marks": {
+    "repoId": 1501532247,
+    "ownerId": 85989215,
+    "repository": "qpwoei0123/orkit",
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
+  "qpwoei0123.orkit-pod": {
+    "repoId": 1501532247,
+    "ownerId": 85989215,
+    "repository": "qpwoei0123/orkit",
+    "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
+  "qpwoei0123.orkit-tide": {
+    "repoId": 1501532247,
+    "ownerId": 85989215,
+    "repository": "qpwoei0123/orkit",
+    "firstSeen": "2026-12-18T05:15:11.789Z"
   },
   "qtssuisz.bot-timeline": {
     "repoId": 1494858678,
