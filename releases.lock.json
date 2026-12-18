@@ -311,6 +311,12 @@
     "repoId": 1455003537,
     "firstSeen": "2026-11-12T08:19:19.885Z"
   },
+  "4work40-art.model-route-doctor@0.41.0": {
+    "commit": "f85a9db28c93db79157ac47430a5df3bde8ef2f1",
+    "contentHash": "74ea9e51edad32dcfce7897a11cf6b6679b4764c62b4143b83045ff73b85035a",
+    "repoId": 1502013734,
+    "firstSeen": "2026-12-18T12:42:47.983Z"
+  },
   "520kurumi.agy-usage-monitor@1.0.2": {
     "commit": "c11ec7939cce1e68f020e616e5ba24921b1780ce",
     "contentHash": "ac84568f4d89cb835b15b8ba3d3a3a70fcc0d340f27e0aaf2bd9eb65bd28a4ac",
@@ -7385,6 +7391,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-17T06:23:27.197Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.8.3": {
+    "commit": "0e229b1712019d0a6be4ea17140b4133e9056392",
+    "contentHash": "9cc852eac3790455b47450487854a86fc970cf6fd6a1952e0134e0ccadeb476b",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-18T12:42:47.983Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -13042,6 +13054,12 @@
     "contentHash": "4bdca0fa15e1ac1b378b254c1bafb402a8e644f242b21fa2b42286017c5c1346",
     "repoId": 1501384283,
     "firstSeen": "2026-12-18T03:42:46.512Z"
+  },
+  "linhongcun.token-atlas@2.2.0": {
+    "commit": "b5e4ab06469ff23d3fe925cbc2122b7da6e80403",
+    "contentHash": "56e5451d74e976ac091028d2127b2152533ac46cf6f196613ba93cde7ccd064a",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-18T12:42:47.983Z"
   },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
