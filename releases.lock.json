@@ -341,6 +341,12 @@
     "repoId": 1502032584,
     "firstSeen": "2026-12-18T13:16:18.937Z"
   },
+  "993695620.matrix-theme@1.2.0": {
+    "commit": "5ba50db440c2bf40c0dec3d53d8c8d7f272a3ac1",
+    "contentHash": "2a66c4fd650eec2ce547f6e0acdc90be5a6a1aa968544b12cb90e48080f369e8",
+    "repoId": 1502032584,
+    "firstSeen": "2026-12-18T23:42:38.134Z"
+  },
   "a-dangelo.lean4@0.1.0": {
     "commit": "0a3dbfe91bd4da19b70ea9fe9fa4b1ddfd101549",
     "contentHash": "fcb0b6f97a9bb729a9b1998ace427a6276512fc37c25a2b5fba6a120563deaba",
@@ -20692,6 +20698,12 @@
     "contentHash": "327c7eeab052af8162b27056b5ae4dfae3eba2cf2b8ff1e58b64430668170afb",
     "repoId": 1469873517,
     "firstSeen": "2026-11-24T08:42:52.411Z"
+  },
+  "serpiff.serpiff@0.1.0": {
+    "commit": "9a1c57f3a9bf96ce64d918ac56b8e711bb406fdb",
+    "contentHash": "67ded4949bd2344d7b180cc9d2fe327a7b2590a3087645a64422955172894cd7",
+    "repoId": 1502044948,
+    "firstSeen": "2026-12-18T23:42:38.134Z"
   },
   "sgerner.pr-rail@0.5.1": {
     "commit": "b7f259b04618e5c0d96c4a672ea370950c54f72a",

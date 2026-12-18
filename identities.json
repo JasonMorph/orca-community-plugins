@@ -6110,6 +6110,12 @@
     "repository": "SerjD1t/reverse-ssh-for-orca",
     "firstSeen": "2026-11-24T08:42:52.411Z"
   },
+  "serpiff.serpiff": {
+    "repoId": 1502044948,
+    "ownerId": 336269673,
+    "repository": "serpiff/orca-plugin",
+    "firstSeen": "2026-12-18T23:42:38.134Z"
+  },
   "sgerner.pr-rail": {
     "repoId": 1487807181,
     "ownerId": 12703463,
