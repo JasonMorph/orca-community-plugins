@@ -10055,6 +10055,12 @@
     "repoId": 1487391334,
     "firstSeen": "2026-12-17T22:42:40.893Z"
   },
+  "icaceresc.walkie@1.3.1": {
+    "commit": "e3c5ad4e79f3a7c0432e9b85f38a497e91ea548e",
+    "contentHash": "0e572ec1d54bece3df0fda03070bee0bdd742ea57a1c1ef8157845285c7868b0",
+    "repoId": 1487391334,
+    "firstSeen": "2026-12-18T13:42:33.597Z"
+  },
   "icodelifee.dither-glass@0.5.0": {
     "commit": "e13f611897567660240044d42424e1fe083695ce",
     "contentHash": "299a5b932c1ffc9ad0917955e62bfe3e7e0324e9ace97c84ca56be8db579ca4d",
@@ -10703,6 +10709,12 @@
     "repoId": 1492716355,
     "firstSeen": "2026-12-11T22:10:40.583Z"
   },
+  "j-hernandezinzunza.stacked-prs@0.3.0": {
+    "commit": "b6aaf073ad5bc29e34a12ceab7b2ec60a16bd98e",
+    "contentHash": "a16c9919c2e8e1ca95932c68c02fcfdb24dce3b942b67532de95b3603f16488a",
+    "repoId": 1492716355,
+    "firstSeen": "2026-12-18T13:42:33.597Z"
+  },
   "j-nack.needs-review@0.1.0": {
     "commit": "e68ada955b52df20ab2ac561e5afef0dd4901313",
     "contentHash": "f76903fc507eea8e97a4afb9cd085a95f8ca0615708ff623a6a54e573b655d51",
@@ -10756,6 +10768,12 @@
     "contentHash": "aead4f19fb8bb55fede3d0d63b88bc3b99c676da995e41e4a98bed053a8e7524",
     "repoId": 1490075727,
     "firstSeen": "2026-12-10T18:47:03.867Z"
+  },
+  "jaeyeopme.context-weather@0.9.0": {
+    "commit": "9f622ed26ee22d6d590a2d42b75b55feac79cdb0",
+    "contentHash": "329633fd2f3807da1d1b7bbb38311530dd2d1baac7b9232871f17907d0cc7b2b",
+    "repoId": 1490075727,
+    "firstSeen": "2026-12-18T13:42:33.597Z"
   },
   "jajaspider.usage-statusbar@0.3.0": {
     "commit": "1efbe930193ffb701cd146c21b20a2d5b8d693cd",
