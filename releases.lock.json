@@ -5777,6 +5777,12 @@
     "repoId": 1497716514,
     "firstSeen": "2026-12-15T20:19:36.041Z"
   },
+  "dbworkx.ticket-to-pr@0.4.0": {
+    "commit": "5b3eee9c7399c5c83b8ebd6c658aed2eadd2ba91",
+    "contentHash": "6ec8913e3cdbe6d93725d9afe3f70b5a8570469286db3c5d4c05f1000a956c70",
+    "repoId": 1497716514,
+    "firstSeen": "2026-12-18T19:42:28.735Z"
+  },
   "ddantran.rails-syntax@0.2.3": {
     "commit": "c65f3727affdf2434e16702488e2027c7bac65be",
     "contentHash": "3aa9dec7d21f05588c3b7483ed858ac62eb170cebe4043f6ce38cead29e05eab",
@@ -11038,6 +11044,12 @@
     "contentHash": "1f574ebb405d1022f9956d7fc03d17ab1ca2ad2b7cf41e3eb1dd3a636dd9f4e3",
     "repoId": 1502437950,
     "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "janvier-s.agent-voice@1.5.0": {
+    "commit": "76499bb512260c35cfac52e4511cbc62ce7eb163",
+    "contentHash": "9e1a1d23a820dc6a306763f5251d70d78ab75bb8e3d7feb68e567b344495bf90",
+    "repoId": 1502437950,
+    "firstSeen": "2026-12-18T19:42:28.735Z"
   },
   "jargez.docker-vm@0.1.0": {
     "commit": "10aed332baf67bd505ae3228b84b358f847b028a",
@@ -20506,6 +20518,12 @@
     "contentHash": "8e9e80c11bc48ae99569044a77936226fe3d4950f53d719b3a42d5516f4b25df",
     "repoId": 1488280387,
     "firstSeen": "2026-12-16T17:37:36.030Z"
+  },
+  "sergekruf.cache-timer@0.5.2": {
+    "commit": "84e2d7db7626717aaa47f3a103d07ef705a53bc2",
+    "contentHash": "dfe45c46d96ac6e9a7e6192974f16f5efd7b7c4b2bc352602848e45bdc995d1f",
+    "repoId": 1488280387,
+    "firstSeen": "2026-12-18T19:42:28.735Z"
   },
   "sergionius.flutter-toolkit@1.0.0": {
     "commit": "f43e905eef684aa5b66885f9e0466dbeea74b999",
