@@ -13763,6 +13763,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-18T06:08:25.192Z"
   },
+  "matrix7095.owlgate@4.11.0": {
+    "commit": "bf69bb71121891400188596c8e760cb3800e9b76",
+    "contentHash": "d0b224b912ead50941541df9fe09f16a89d42b9b9978d5864ee7b93bef683de0",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-18T07:16:58.145Z"
+  },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
@@ -21599,6 +21605,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-18T05:42:58.640Z"
   },
+  "thingweave.thingweave@0.11.0": {
+    "commit": "d06a0ad8b6d30474dda3be2f6b999a209055a6ee",
+    "contentHash": "4ed6263ed639117ae1ff7d72dd8b45fc579c1a37c7d411ef0a567cc124780bcb",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-18T07:16:58.145Z"
+  },
   "thingweave.thingweave@0.9.0": {
     "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
     "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
@@ -24262,6 +24274,12 @@
     "contentHash": "8f641825c6e4e0507ab41b3623cb6724b7709b5956d555ae16d8b6384425ac05",
     "repoId": 1490958748,
     "firstSeen": "2026-12-13T22:42:35.607Z"
+  },
+  "yohangwak.quick-prompts@1.0.5": {
+    "commit": "773af2cc50d5c1fcfa2f0faf43661c0baa779f40",
+    "contentHash": "202366f1fefb0754aa91f193338825ef252e98b78c96223e3eb144dbbb610d23",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-18T07:16:58.145Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
