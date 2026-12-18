@@ -1379,6 +1379,12 @@
     "repoId": 1452834147,
     "firstSeen": "2026-11-10T16:39:58.800Z"
   },
+  "altuzar.confetti@0.1.0": {
+    "commit": "6bf2e5a793a850584769e0740ddc9c46a593b971",
+    "contentHash": "b2fc460f549d004f66b3b5034d0913037f12fbd8fb557eea9e29c34c71702030",
+    "repoId": 1502569953,
+    "firstSeen": "2026-12-18T21:42:49.701Z"
+  },
   "altuzar.csv-studio@1.0.0": {
     "commit": "b246e3589fb0c0f9c29b463c165eb4b6276a63a6",
     "contentHash": "1c3e0f314044bbeea09a91b2c89948de0b32deeb6eebae737b4f0860e337211c",
@@ -24106,6 +24112,12 @@
     "contentHash": "6ccefcec51cd6548edf9d6d24266eb5b007e75944538ed58bb37d70037c83194",
     "repoId": 1502005130,
     "firstSeen": "2026-12-18T20:42:19.320Z"
+  },
+  "wizhelp.voice@0.5.1": {
+    "commit": "35b5581e52c33b52da924736d7e72fb1b98e348d",
+    "contentHash": "53d340f6edc14cda1a077c444b96acade22d9a243c8b5006768363d7f063ebde",
+    "repoId": 1502005130,
+    "firstSeen": "2026-12-18T21:42:49.701Z"
   },
   "woodfishhhh.better-project-tree@0.1.0": {
     "commit": "c49207bb17f0c9fc3f4b8aa825dcc9947f3ccaf2",
