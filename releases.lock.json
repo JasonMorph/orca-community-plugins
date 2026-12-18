@@ -6443,6 +6443,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-18T07:07:12.911Z"
   },
+  "duegin.ensemble@0.5.27": {
+    "commit": "e9dff605e4910ca9edd0e9b8e8163bcf5166d121",
+    "contentHash": "f7e05425b1d8b8d0b68c8d02da30bdba67ba67301dec70d2f6b35cb24d8b8740",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-18T09:17:16.202Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -21268,6 +21274,12 @@
     "contentHash": "01877c290268b9524e1a3159364b6f2460a213467124b7225735bb26d8e5f68a",
     "repoId": 1497682455,
     "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "suqihui1102-a11x.agent-todos@0.7.1": {
+    "commit": "81b66c2d0372f4f77e1c321d7c0b1dc1d718dd0c",
+    "contentHash": "b2e54522332135b6c1890243aeb21b6191a9c687c258bc76a24bdfe5a047f999",
+    "repoId": 1497682455,
+    "firstSeen": "2026-12-18T09:17:16.202Z"
   },
   "surferhalo.opencode-theme@0.1.0": {
     "commit": "1e343a16bd56813f92218265fb5f0c3344642952",
