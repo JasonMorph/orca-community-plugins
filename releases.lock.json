@@ -13601,6 +13601,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-15T13:44:48.173Z"
   },
+  "lucas-caribe.agent-kanban@0.9.0": {
+    "commit": "e4bcc125ccac82486b6c6cd7697c11478a398957",
+    "contentHash": "ea4fc13e1e71c6322d1d7b8d5235ad5f23c5f2afc233d58d9e8c54795c2481d9",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-18T23:13:04.258Z"
+  },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
     "contentHash": "7638d58125bd72623e7617edfda929d937799630034a4e6f028f66229b9330af",
@@ -14650,6 +14656,12 @@
     "contentHash": "b931a0162dceb48d2f4eb87b560b6bfe1bd02bff66492eaa3d0430d1c7b33664",
     "repoId": 1455231145,
     "firstSeen": "2026-12-17T23:14:22.674Z"
+  },
+  "matteoeusebi.italiano@1.4.314": {
+    "commit": "79fbd3680aeb1ccdeb5f00cfc1e30bd53c86eab4",
+    "contentHash": "cf0966306a0f5bf90662f7c0efabfcc764335656e897de8a166a075548fcd782",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-18T23:13:04.258Z"
   },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
