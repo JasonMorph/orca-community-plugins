@@ -2480,6 +2480,12 @@
     "repository": "galician-translators/orca-galician-language-pack",
     "firstSeen": "2026-12-13T14:18:18.780Z"
   },
+  "galiniliev.knowledge": {
+    "repoId": 1488043673,
+    "ownerId": 5711535,
+    "repository": "galiniliev/orca-knowledge-base",
+    "firstSeen": "2026-12-18T03:09:08.280Z"
+  },
   "gaoshang212.csharp": {
     "repoId": 1442699329,
     "ownerId": 7921785,
@@ -2767,6 +2773,12 @@
     "ownerId": 20701109,
     "repository": "hanyscz/orca-deepseek-credit",
     "firstSeen": "2026-11-25T12:24:35.681Z"
+  },
+  "harlan1012.milestone-timeline": {
+    "repoId": 1501377708,
+    "ownerId": 19601123,
+    "repository": "harlan1012/milestone-timeline",
+    "firstSeen": "2026-12-18T03:09:08.280Z"
   },
   "harsh97.agent-awake-display-off": {
     "repoId": 1459206358,
@@ -4525,6 +4537,12 @@
     "ownerId": 46787456,
     "repository": "miketaheny/orca-sprites-2",
     "firstSeen": "2026-12-16T23:42:50.178Z"
+  },
+  "ming-log.codebuddy-credits": {
+    "repoId": 1501476737,
+    "ownerId": 61913450,
+    "repository": "ming-log/codebuddy-credits",
+    "firstSeen": "2026-12-18T03:09:08.280Z"
   },
   "mingi6292.emulator-panel": {
     "repoId": 1476425577,
