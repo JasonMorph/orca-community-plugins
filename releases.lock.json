@@ -3029,6 +3029,12 @@
     "repoId": 1500548714,
     "firstSeen": "2026-12-18T12:19:58.957Z"
   },
+  "bejibxeop.selective-stage@2.7.0": {
+    "commit": "e9c6241a5755146c97e4dc7c13f81ac1bef48c45",
+    "contentHash": "2e884e2ba9f06a0770587501fcbbdbf6c24111c376b27ade18a794c0cc04a98f",
+    "repoId": 1500548714,
+    "firstSeen": "2026-12-18T14:42:30.158Z"
+  },
   "bertrank.stryl-bot@0.1.0": {
     "commit": "3cb1b0c0ce2c97ab89e836e545cead67876e45a6",
     "contentHash": "1bae8c601669fc56cc0c06a34f591c55a7abfd1db6345b5f697b73713319f96d",
@@ -3310,6 +3316,12 @@
     "contentHash": "45fc2ab69490c4904f4c8639e54795350984441c9fca28ebdbf795fb2557b05c",
     "repoId": 1501618339,
     "firstSeen": "2026-12-18T11:42:34.357Z"
+  },
+  "boreasc.pixel-mascots@1.3.6": {
+    "commit": "485805eaa3d3248319265352fb853e9bcf9a9830",
+    "contentHash": "8e14b7eab4294d040f33fcb40b51f631519dc0c461792f2a019f688b7b957ec8",
+    "repoId": 1501618339,
+    "firstSeen": "2026-12-18T14:42:30.158Z"
   },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
@@ -6628,6 +6640,12 @@
     "contentHash": "ccd38cebfca355a822a33d1c93bf59eca7d7b091015398cebd2bcb31a6cfb579",
     "repoId": 1495165473,
     "firstSeen": "2026-12-13T18:21:19.609Z"
+  },
+  "dureclaw.dureclaw@0.2.0": {
+    "commit": "fb515ddcac8ec73fef724ecc5f5be4bc6786a498",
+    "contentHash": "a53bd18c1d69d0ee782c9f288d0332f9d0da7e2da7b6c3114db725b211542d31",
+    "repoId": 1495165473,
+    "firstSeen": "2026-12-18T14:42:30.158Z"
   },
   "durumari-cloud.durumari-context@0.2.0": {
     "commit": "81ba47780fbf79dae12012bd0e026f5362d889ea",
@@ -15616,6 +15634,12 @@
     "contentHash": "6b6e540699174dd6361cb0002419d507fd43fa436447a06abbe4f29af5b0afbe",
     "repoId": 1446885777,
     "firstSeen": "2026-12-11T14:44:46.533Z"
+  },
+  "mironowdw.deploy-status@0.1.1": {
+    "commit": "38d55090077e67d53eee3c6014f168383cccad95",
+    "contentHash": "458a05754b80ad3596d39dedb14d4514032bc86635ba3e64fb7cf1121154f6ef",
+    "repoId": 1502071235,
+    "firstSeen": "2026-12-18T14:42:30.158Z"
   },
   "mivimcrs.magic-raw-picture@0.1.0": {
     "commit": "099fe2a95c4f13e19d4876ea4747d462e3b71893",

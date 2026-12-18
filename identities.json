@@ -4682,6 +4682,12 @@
     "repository": "Miragon/orca-plugins",
     "firstSeen": "2026-11-07T08:07:58.652Z"
   },
+  "mironowdw.deploy-status": {
+    "repoId": 1502071235,
+    "ownerId": 1997615,
+    "repository": "MironowDW/orca-deploy-status",
+    "firstSeen": "2026-12-18T14:42:30.158Z"
+  },
   "mivimcrs.magic-raw-picture": {
     "repoId": 1484293447,
     "ownerId": 40280036,
