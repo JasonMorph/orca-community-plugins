@@ -269,6 +269,12 @@
     "repository": "agentguard-run/agentguard-orca",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "agimaulana.compose-preview": {
+    "repoId": 1502213565,
+    "ownerId": 8645266,
+    "repository": "AgiMaulana/orca-compose-preview",
+    "firstSeen": "2026-12-18T15:35:08.259Z"
+  },
   "ahang008.review-board": {
     "repoId": 1485479252,
     "ownerId": 231811424,
@@ -4328,6 +4334,12 @@
     "repository": "manomilano/orca-mascots",
     "firstSeen": "2026-11-21T07:43:03.629Z"
   },
+  "manuelmeurer.takt-sidebar": {
+    "repoId": 1502206869,
+    "ownerId": 16672,
+    "repository": "manuelmeurer/orca-takt",
+    "firstSeen": "2026-12-18T15:35:08.259Z"
+  },
   "maolouis.doubao-acp": {
     "repoId": 1477402530,
     "ownerId": 150697653,
@@ -5431,6 +5443,12 @@
     "ownerId": 100129656,
     "repository": "purp1le/orca-swarm-graph",
     "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
+  "pzjyyds666.agent-inbox": {
+    "repoId": 1502062464,
+    "ownerId": 103363503,
+    "repository": "pzjyyds666/orca-agent-inbox",
+    "firstSeen": "2026-12-18T15:35:08.259Z"
   },
   "qobyn.s-git": {
     "repoId": 1347202632,

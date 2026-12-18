@@ -845,6 +845,12 @@
     "repoId": 1484884909,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "agimaulana.compose-preview@0.1.1": {
+    "commit": "699cf3c4f4328bd715ac97d16b59ed808c8caa7d",
+    "contentHash": "b640534501e7fa28a716af1289f762beb5cc97cc7b090cee7d4160aeaa00bffb",
+    "repoId": 1502213565,
+    "firstSeen": "2026-12-18T15:35:08.259Z"
+  },
   "ahang008.review-board@0.1.0": {
     "commit": "8b6d07cb1cce472650459a00eeac7d1cd1502402",
     "contentHash": "2feb393dba7e0b0d49f907635e035b1ba48ce8439813a78c40123ace57ab788c",
@@ -12473,6 +12479,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-18T11:42:34.357Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.24": {
+    "commit": "937e0fff6d5b46816f1e4a122aaf4cebb95d8fa1",
+    "contentHash": "198613532c5482c41c874a930be692684c55bfce24ecdaf41a0653eaf3b77d1e",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-18T15:35:08.259Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
@@ -13726,6 +13738,12 @@
     "contentHash": "6a33c1ddcab460f0e664436771a7220f586671c12cb3bde7b9da501a5c521b7b",
     "repoId": 1465980168,
     "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "manuelmeurer.takt-sidebar@0.1.0": {
+    "commit": "dbd787d7646cc0941a6f419c287517359a6970e5",
+    "contentHash": "a04625d4a243d77cdc6720c8fadfb47197968273056fda9fbcf9912d93a5fd1c",
+    "repoId": 1502206869,
+    "firstSeen": "2026-12-18T15:35:08.259Z"
   },
   "maolouis.doubao-acp@0.3.12": {
     "commit": "f9eedbe7b0d33e174cf4f321f5f54330a962dfa2",
@@ -18466,6 +18484,12 @@
     "contentHash": "2f8a85a8bc3496cf876163f2c628b04c094dda2ee8f4217ae72a4c04a22c8ed4",
     "repoId": 1488164624,
     "firstSeen": "2026-12-12T21:42:39.852Z"
+  },
+  "pzjyyds666.agent-inbox@0.1.0": {
+    "commit": "2e08597c2f3bc117c02f532e5cfbf3acda376cba",
+    "contentHash": "1a42bfa5175aa65b1ad14c3227c6b0d92b75c3ecf3d101d23230c6114d271227",
+    "repoId": 1502062464,
+    "firstSeen": "2026-12-18T15:35:08.259Z"
   },
   "qobyn.s-git@0.0.7": {
     "commit": "e7e00ae69c9b93a7b17d5fcaefdf71d7dfc1866b",
