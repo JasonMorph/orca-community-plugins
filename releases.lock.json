@@ -16145,6 +16145,12 @@
     "repoId": 1473108793,
     "firstSeen": "2026-12-18T18:42:52.749Z"
   },
+  "moilolon.sfcc-tools@0.13.0": {
+    "commit": "879608e8c840e428d9e40523b9aadce46c876d57",
+    "contentHash": "36966efd08d30626d7b8a3c05552a1fc6c01c3c6ec96c190e454a79dc64b366d",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-18T22:42:47.056Z"
+  },
   "moilolon.sfcc-tools@0.4.3": {
     "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
     "contentHash": "3c36636dab7bbdac7e06e94d5197b03aef7314f886a95c47458e8c851de97eae",
@@ -16547,6 +16553,12 @@
     "repoId": 1502457723,
     "firstSeen": "2026-12-18T19:13:34.253Z"
   },
+  "mwg-logan.cw-ticket-status@0.2.0": {
+    "commit": "9e091fb12f7a52757b013f53a6175642aa1b8468",
+    "contentHash": "8794d511b42e66b0e6ecc7fb983ed5885fc1cb5b6a4de0f8c1b99c148100add1",
+    "repoId": 1502457723,
+    "firstSeen": "2026-12-18T22:42:47.056Z"
+  },
   "mwg-logan.discord-presence@0.3.0": {
     "commit": "545ae81e8980af185d2b730703a1bbb887d55d99",
     "contentHash": "9d8dc2c277108411ea977e93bbfdd53ec190d765d4f5a86f775b16b78553dbb3",
@@ -16558,6 +16570,12 @@
     "contentHash": "cee8af72d494a680772e9863b0689715e3dc7088200e1be5f4531e4ef6139070",
     "repoId": 1502447340,
     "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
+  "mwg-logan.flow-deck@0.2.0": {
+    "commit": "05bb77985ab5bbf81e07801585871bdffe80b9ed",
+    "contentHash": "f286db3caeba29df6ba67e9bf150f28f64d3d55d89a686464b0b0c28b3685d46",
+    "repoId": 1502447340,
+    "firstSeen": "2026-12-18T22:42:47.056Z"
   },
   "mwg-logan.immy-sessions@0.1.0": {
     "commit": "272c20771f8c930a8f2ba024801622744aaf6317",
@@ -21394,6 +21412,12 @@
     "contentHash": "c90a58dc728b9f3ed887551ab92a1b6a034bc1b25a7e59617f41b4fbe46fa729",
     "repoId": 1502387225,
     "firstSeen": "2026-12-18T21:08:39.640Z"
+  },
+  "sotamachine.roundtable@0.1.3": {
+    "commit": "8bb52500a0a7063d72bdbb4f6158f83cc1bdbd0f",
+    "contentHash": "7b3e52f72fe064d99a75c5dc7e208560ddcf543085a4e9800aaecab7e696e4cc",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-18T22:42:47.056Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
