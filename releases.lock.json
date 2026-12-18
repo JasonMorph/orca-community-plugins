@@ -4721,6 +4721,12 @@
     "repoId": 1502356205,
     "firstSeen": "2026-12-18T17:42:54.310Z"
   },
+  "claimeval.claimeval-harness-advisor@0.3.0": {
+    "commit": "397a42ebad59d90dc0f77b179f96bd8f8e927c12",
+    "contentHash": "2a5ad03d1b6c4e201ab5589e3f67d02ee2c60654af350074d68398fca496d063",
+    "repoId": 1502356205,
+    "firstSeen": "2026-12-18T18:42:52.749Z"
+  },
   "claygao.fleet-flow@0.1.0": {
     "commit": "79afe31c7eb0a0cb12a31ec232a19f09f7bb2a69",
     "contentHash": "2c49a99dbff7bc2f071f7de45d00210ac4158bbd63727b6f4ddfc1372180672d",
@@ -16042,6 +16048,12 @@
     "contentHash": "931764861922c0ac74eabe415a1b5d7e9f733b48fd07c610c49e892f23a843d4",
     "repoId": 1473108793,
     "firstSeen": "2026-12-12T10:18:25.366Z"
+  },
+  "moilolon.sfcc-tools@0.12.0": {
+    "commit": "6d2b407f6f3860c27097d052d271901997d35f7b",
+    "contentHash": "914277ee906e6ab63c809b2cc968b224b696877951a1a838a82dab299063706c",
+    "repoId": 1473108793,
+    "firstSeen": "2026-12-18T18:42:52.749Z"
   },
   "moilolon.sfcc-tools@0.4.3": {
     "commit": "1f75063eb0c338db072560226f4c8ad46b553710",
