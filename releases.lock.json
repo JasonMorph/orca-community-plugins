@@ -3809,6 +3809,12 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-17T13:08:38.979Z"
   },
+  "cedarloom.cswap@0.6.2": {
+    "commit": "f98bed336fdc00447c9dc2bfcdb7c69313c03470",
+    "contentHash": "81a9e8352f05db0120e0e8428926e6e2c0b3e3be493971e922651affd71cd974",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
     "contentHash": "327bb2839c85c49be95523dd10cde7556dd458a96bacb19c1810e25a407f4768",
@@ -6329,6 +6335,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-18T01:17:59.668Z"
   },
+  "duegin.ensemble@0.5.25": {
+    "commit": "e3d408237c62cdcf37a61634950a769a5f50fca0",
+    "contentHash": "6a73ab56f789e7f114d21c3b37af4b787e35f85a8801e3c044d6eaf33269228c",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -7810,6 +7822,12 @@
     "contentHash": "fc28dfc97338b5eba5b8d742b6eee7b059057e90f7f996570c9beec7a9a86bcf",
     "repoId": 1492932396,
     "firstSeen": "2026-12-17T07:09:19.412Z"
+  },
+  "flymuxdotdev.moth-theme@1.2.1": {
+    "commit": "8ef54c56e0537a04c7c70c4c4f3964c638997a36",
+    "contentHash": "7102ea1a7461a946c865ea0e0a541d05b715dbe34da68f41d13fedcd2ca5ee88",
+    "repoId": 1492932396,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
   },
   "fmcardoso.pomodoro@0.3.0": {
     "commit": "a52931d0392ea8b751fc59ddc73cde11e486f123",
@@ -10295,6 +10313,12 @@
     "repoId": 1500880770,
     "firstSeen": "2026-12-18T03:42:46.512Z"
   },
+  "ismaelliang.markdown-mindmap@0.1.4": {
+    "commit": "2b799095e0bb22f654a1eac9d186112e1688a237",
+    "contentHash": "1ea39014ab8a9f87d8c79726296dbf3099785b462576f23898d108ad6b573315",
+    "repoId": 1500880770,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
   "isquyet.quota-forecast@0.2.0": {
     "commit": "2fa764aa9b2e4b6d46cd9d41a0b74eb8f7dfec6d",
     "contentHash": "448dfb90b128408d63cc01d03083b1bd073047c4516c571a8548c6fed0a34193",
@@ -12076,6 +12100,12 @@
     "contentHash": "44186d7069c818bad728f378cbe456bee585ce4aee354c50f791436b517c2a7b",
     "repoId": 1496075477,
     "firstSeen": "2026-12-18T04:17:21.930Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.18": {
+    "commit": "2f6de08bff9a5c6d7cdf870effba91ed696bf1df",
+    "contentHash": "74a8cfdf92f0995d4c6af7a28ef2d22677ea87679992192b8da3789f568106cf",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
   },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
@@ -22829,6 +22859,12 @@
     "repoId": 1500074142,
     "firstSeen": "2026-12-17T10:11:20.389Z"
   },
+  "wilsonliu123.bot-fleet@0.2.2": {
+    "commit": "d8281ec03d5a43cf501da2479ec43ba4649543d6",
+    "contentHash": "de37dfc5cb8b39486184d0e9090f522f7deb2cdadf65f9dcaa2eb7469e4fe7be",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
   "wilsonliu123.token-pulse@0.1.1": {
     "commit": "6c3938114aadbc0ffa383c19dfe5a99df0b0148d",
     "contentHash": "983e44f8bbe40b191c5f247491eeac6174b2de61964f208c070b03600e537719",
@@ -23524,6 +23560,12 @@
     "contentHash": "ae50ef93b021e3f7b41ad0699ddfb595c1023ab15458dae1a936682c857df0d8",
     "repoId": 1498617152,
     "firstSeen": "2026-12-16T09:08:42.136Z"
+  },
+  "xrchitron.berth@0.1.1": {
+    "commit": "cb3d95d9abc3d0f363da6dacdd5b3262385ac74e",
+    "contentHash": "850922f9f869cbfa602023db7c1c6fb41939f180ab7477fc4be7eb1bc5bab079",
+    "repoId": 1498617152,
+    "firstSeen": "2026-12-18T04:42:49.309Z"
   },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",
