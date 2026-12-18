@@ -4466,6 +4466,12 @@
     "repository": "maxichao/orca-feature-hub",
     "firstSeen": "2026-12-17T06:10:11.602Z"
   },
+  "maxichao.issue-investigation": {
+    "repoId": 1502114470,
+    "ownerId": 74576238,
+    "repository": "maxichao/orca-issue-investigation",
+    "firstSeen": "2026-12-18T14:15:53.143Z"
+  },
   "maximeberetvas.dbt-syntax": {
     "repoId": 1474335257,
     "ownerId": 295840340,

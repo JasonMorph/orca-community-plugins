@@ -2201,6 +2201,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-18T03:42:46.512Z"
   },
+  "aprilvkuo.kaggle-results-board@0.8.7": {
+    "commit": "a4a64684c2266a1a6e66042283ded40589d1e6a8",
+    "contentHash": "7c9ffef5e8f9671178d9f647c85dc01eb42abe3b70d8c8244bd07372774e372f",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-18T14:15:53.143Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
@@ -14495,6 +14501,12 @@
     "repoId": 1497301997,
     "firstSeen": "2026-12-17T06:10:11.602Z"
   },
+  "maxichao.issue-investigation@0.1.0": {
+    "commit": "e858251979ee63958a2d45cdeb897fa0bbdfa1e7",
+    "contentHash": "98e1b79238b290f84ae75d97a89e53171d771bc574367cf527fb4176cf8885a2",
+    "repoId": 1502114470,
+    "firstSeen": "2026-12-18T14:15:53.143Z"
+  },
   "maximeberetvas.dbt-syntax@0.1.0": {
     "commit": "0362066292e63eb6df8b3bbe99f48480b1d36bb4",
     "contentHash": "3a46d72cc092b0cc27459551150e9147381d20712a6fd544c5de20baf2ef764d",
@@ -25114,6 +25126,12 @@
     "contentHash": "f6ead2b0c26e3891c2b24b6fdbbbf51295bdd4b0b18fa93b628e069f994f6c55",
     "repoId": 1452608039,
     "firstSeen": "2026-12-09T16:09:53.692Z"
+  },
+  "ziptie-soft.local-decider@1.3.0": {
+    "commit": "be4a42dd546cf87fd1742804ae5b754e646b75be",
+    "contentHash": "2b880d751470bdb6ecb6c0d0e1675a4677bf74b1bbdfa84ef7a04deed6672de5",
+    "repoId": 1452608039,
+    "firstSeen": "2026-12-18T14:15:53.143Z"
   },
   "zjarlin.agent-wrap-up@0.1.0": {
     "commit": "2e0dd79e58dc83909e6031d5d77c2c9e28e6e364",
