@@ -11945,6 +11945,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-17T09:10:00.194Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.13": {
+    "commit": "99eaf5a1686516baf0a76ca1d1d42e7eccdc66e5",
+    "contentHash": "40b13c47635d0461b7a8d379080aee41ef1f62ffcb50e58af27f6a7b54eb94e3",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-18T01:42:45.225Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
@@ -12635,6 +12641,12 @@
     "repoId": 1500361939,
     "firstSeen": "2026-12-17T16:09:36.030Z"
   },
+  "liyuhan7.phone-mirror@0.1.5": {
+    "commit": "4ad505dd15d5c9a4b0019dc91c9cb2214504f8c0",
+    "contentHash": "11bce92b165482b4778600cc3ee3836148b76fb6518ab2c2ec5c4a2443cebfb5",
+    "repoId": 1500361939,
+    "firstSeen": "2026-12-18T01:42:45.225Z"
+  },
   "liyuhan7.prompt-templates@1.0.2": {
     "commit": "137214a66c8168ad640ee1c3a82051652e9ba4aa",
     "contentHash": "226a1d48489b528c9b4701a5c4140bb3654498d89061af83245369527cbdb08a",
@@ -13060,6 +13072,12 @@
     "contentHash": "b24e24fc3c40203bdcedffe959bfa6cf8929b24c27aaef48b3f342b32b1da7f9",
     "repoId": 1501372478,
     "firstSeen": "2026-12-18T00:32:23.077Z"
+  },
+  "m-krasikov.remote-stats@0.3.0": {
+    "commit": "c6d802bf2b0146dd9171733f6512d78f3ef58e5f",
+    "contentHash": "2e5a6921e25505516e19a46c0847e8a41f6d58114223f2e37b86b364fad4214c",
+    "repoId": 1501372478,
+    "firstSeen": "2026-12-18T01:42:45.225Z"
   },
   "maartennieuwelink.bitlings@0.1.1": {
     "commit": "15538016e78ab976af39157da40e83479d65db5d",
@@ -15545,6 +15563,12 @@
     "repoId": 1501197963,
     "firstSeen": "2026-12-18T00:08:39.975Z"
   },
+  "mugiwarafx.iam@0.3.3": {
+    "commit": "17e5a2dc2e3d4c12bdcaa6b4cb88fc93d0e3334d",
+    "contentHash": "75b09ef0869d29f24a9aa76f48cb0b2223a0e4a79a5d132bdc8a10063a69a251",
+    "repoId": 1501197963,
+    "firstSeen": "2026-12-18T01:42:45.225Z"
+  },
   "mustafakylmz.git-workbench@1.0.0": {
     "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
     "contentHash": "2e7bf6ef805878c0e88fb0ecc8e3e8c0f0451fdcec796d8d5e0e0c738392aca6",
@@ -16516,6 +16540,12 @@
     "contentHash": "71132de1e3315dc44c8e605ede3df02959dd2d2865397f1f45f80947fd711091",
     "repoId": 1496308183,
     "firstSeen": "2026-12-17T01:16:08.274Z"
+  },
+  "ohthanasak.thai-language-pack@0.1.9": {
+    "commit": "bba5a3adf594868d49f3a729ea4a282b304a7c44",
+    "contentHash": "7758dd4badb27f05174a783ee3cdf5c56e4f07faa5723b4c4ca3fb68d99cd67e",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-18T01:42:45.225Z"
   },
   "olegoliyar-cmd.oliyar-uk@1.4.278": {
     "commit": "d4cdb18595d04fd414f69391a679beb241968886",
