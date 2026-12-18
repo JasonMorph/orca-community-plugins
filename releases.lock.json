@@ -24071,6 +24071,12 @@
     "repoId": 1502005130,
     "firstSeen": "2026-12-18T20:14:50.882Z"
   },
+  "wizhelp.voice@0.5.0": {
+    "commit": "7a644fdeb8721818a3f1b8ff611d5ccf9b9eed58",
+    "contentHash": "6ccefcec51cd6548edf9d6d24266eb5b007e75944538ed58bb37d70037c83194",
+    "repoId": 1502005130,
+    "firstSeen": "2026-12-18T20:42:19.320Z"
+  },
   "woodfishhhh.better-project-tree@0.1.0": {
     "commit": "c49207bb17f0c9fc3f4b8aa825dcc9947f3ccaf2",
     "contentHash": "ba7e6d3c5fcdec541c4d315e5c13448d4f886a3b8b108ee1737c949741402995",
