@@ -4178,6 +4178,12 @@
     "repository": "lwwtl/orca-worker-model-console",
     "firstSeen": "2026-12-08T06:17:12.358Z"
   },
+  "m-krasikov.remote-stats": {
+    "repoId": 1501372478,
+    "ownerId": 33429644,
+    "repository": "m-krasikov/orca-remote-stats",
+    "firstSeen": "2026-12-18T00:32:23.077Z"
+  },
   "maartennieuwelink.bitlings": {
     "repoId": 1487462867,
     "ownerId": 42844828,

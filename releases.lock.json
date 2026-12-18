@@ -425,6 +425,12 @@
     "repoId": 1500564642,
     "firstSeen": "2026-12-17T11:42:14.392Z"
   },
+  "activitysmithhq.activitysmith@1.0.1": {
+    "commit": "9e6cf70baa9aa0b6685083befe318d96d601bdd7",
+    "contentHash": "ae2279f3f39ba347c795b57dfb73717ade980b348842e426543d9ee498128c1c",
+    "repoId": 1500564642,
+    "firstSeen": "2026-12-18T00:32:23.077Z"
+  },
   "acture.bot-context-sync@0.0.1": {
     "commit": "ffe941ae13ead696478f7ce3ae29501e7a3ae22d",
     "contentHash": "2b4e1a3311c9e85564436c2bd4dcfa5b5b5ff783ab3b9b290b67dabd9ac5e5e4",
@@ -13019,6 +13025,12 @@
     "repoId": 1483326185,
     "firstSeen": "2026-12-09T08:25:29.922Z"
   },
+  "m-krasikov.remote-stats@0.2.0": {
+    "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
+    "contentHash": "b24e24fc3c40203bdcedffe959bfa6cf8929b24c27aaef48b3f342b32b1da7f9",
+    "repoId": 1501372478,
+    "firstSeen": "2026-12-18T00:32:23.077Z"
+  },
   "maartennieuwelink.bitlings@0.1.1": {
     "commit": "15538016e78ab976af39157da40e83479d65db5d",
     "contentHash": "f5ce53612fe71ec1e8c61f52bfecf65a948b6e91de06e95f9cd234e0f899e571",
@@ -14230,6 +14242,12 @@
     "contentHash": "461a7a8350939911ce3833d2295c74ce1cf6d6e5be82cf9fbe36237760552ec1",
     "repoId": 1501282922,
     "firstSeen": "2026-12-17T22:42:40.893Z"
+  },
+  "mickmcg.git-graph-fullscreen@1.2.0": {
+    "commit": "cf612609c995fd6b611053ac2ebff02a7b0f7201",
+    "contentHash": "e59bb7258b1b57e18a578572f060de3c3c9644697e5673068c209640aa9ad152",
+    "repoId": 1501282922,
+    "firstSeen": "2026-12-18T00:32:23.077Z"
   },
   "miinwan.vietnamese@1.5.1": {
     "commit": "cd47182f0af7d3be5d96d15c6829050b9996bb55",
