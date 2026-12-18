@@ -3185,6 +3185,12 @@
     "repoId": 1501596827,
     "firstSeen": "2026-12-18T05:42:58.640Z"
   },
+  "boreasc.pixel-mascots@1.1.0": {
+    "commit": "d2f53948da10ce4decff888e81ef801a7cf825b8",
+    "contentHash": "a91cb516424052f37a52a27b330e974c9be6a8e28c6bb7d8e69536c1adb69108",
+    "repoId": 1501618339,
+    "firstSeen": "2026-12-18T06:22:25.277Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
@@ -16655,6 +16661,12 @@
     "repoId": 1498836328,
     "firstSeen": "2026-12-17T09:10:00.194Z"
   },
+  "nothingtosayyy.deliverables-radar@0.1.41": {
+    "commit": "342f083eba40dac6b8dd64881026b9c9bd205f0b",
+    "contentHash": "f5d78b170c451111afb377ef0de307e08d52361f3fe91caa2004d1b4e2f40e09",
+    "repoId": 1498836328,
+    "firstSeen": "2026-12-18T06:22:25.277Z"
+  },
   "nurollinsiii.dorca@0.2.0": {
     "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",
     "contentHash": "63c2bb284262ca7eda9911471ab012c161d7d1e252074f578f94ab5aec82042a",
@@ -18052,6 +18064,12 @@
     "contentHash": "86f807c5881f52193122f123dbb7fc37a72c064b6ab31a4ed18cb0930e4ac3c8",
     "repoId": 1501532247,
     "firstSeen": "2026-12-18T05:42:58.640Z"
+  },
+  "qpwoei0123.orkit-pod@0.7.0": {
+    "commit": "e6b8bcdb5baefc447018af947c54a4c41cb2f548",
+    "contentHash": "8f789c567556a61137c9bbe500bcb123be0ad2af73736d15c55aa4b622b52e88",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-18T06:22:25.277Z"
   },
   "qpwoei0123.orkit-tide@0.2.0": {
     "commit": "e73198a809c2d5e159570349933481b131187a04",
