@@ -4004,6 +4004,12 @@
     "repository": "klausbegnis/agent-center",
     "firstSeen": "2026-11-12T22:39:17.336Z"
   },
+  "klaycuwy.skill-loadout": {
+    "repoId": 1496325789,
+    "ownerId": 78729035,
+    "repository": "klaycuwy/skill-loadout",
+    "firstSeen": "2026-12-19T07:08:31.074Z"
+  },
   "klcd.agent-permissions": {
     "repoId": 1455781426,
     "ownerId": 26007047,
@@ -6079,6 +6085,12 @@
     "ownerId": 38458112,
     "repository": "sebasdb2111/ia-usage-map",
     "firstSeen": "2026-12-14T16:08:22.832Z"
+  },
+  "secretmood.smb-originals": {
+    "repoId": 1502943278,
+    "ownerId": 316374790,
+    "repository": "secretmood/smb-hard-drive-share",
+    "firstSeen": "2026-12-19T07:08:31.074Z"
   },
   "seigann.magpie-usage": {
     "repoId": 1484660908,
