@@ -4349,6 +4349,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T15:42:54.121Z"
   },
+  "chaoc2624.board-pro@0.10.3": {
+    "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
+    "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T16:42:53.213Z"
+  },
   "chaoc2624.board-pro@0.7.13": {
     "commit": "26de8b70e2ccd2e69cb4a034fbb129e1cc38dce6",
     "contentHash": "3f11704684dfd66dd4848332a81e42b5d4d8ac315c9af1857ef44d3314f19d51",
@@ -10955,6 +10961,12 @@
     "repoId": 1497120422,
     "firstSeen": "2026-12-17T04:10:19.535Z"
   },
+  "impinethanku.cot-panel@1.1.0": {
+    "commit": "669d6bfbc37a82ea761e5d29e44403e81cf6af95",
+    "contentHash": "0a6d5a277b42cb0fe1807e77fbe2b0d6195cd1b4a5ffbea0f46560c9b5891c03",
+    "repoId": 1497120422,
+    "firstSeen": "2026-12-19T16:42:53.213Z"
+  },
   "impinethanku.speak-to-me@1.2.0": {
     "commit": "0c140d3ac56db58f01907e14c73a7157c5e9dcf4",
     "contentHash": "b3b8920a12b3cec448c53ae836b26f9782aedce4df208aaaa936026ce877274d",
@@ -13792,6 +13804,12 @@
     "contentHash": "431d23e0796d8e68dbe1a3193f8d162412952340ec351a288d200fe4cd9d85ab",
     "repoId": 1501384283,
     "firstSeen": "2026-12-18T13:16:18.937Z"
+  },
+  "linhongcun.token-atlas@2.3.4": {
+    "commit": "48ac7f1f61d12bcccf7cef3b0d3f533ac2471613",
+    "contentHash": "47a011b9d83748e1e7b127efff1782a35a97180439402b265d38fbce3f459ce0",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-19T16:42:53.213Z"
   },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
@@ -26062,6 +26080,12 @@
     "contentHash": "7410fb6aed10a78949f2115cecf50b2b1160e0ca0aa483909a232e1546a88af4",
     "repoId": 1495312085,
     "firstSeen": "2026-12-19T03:42:18.127Z"
+  },
+  "zdraveski.dandori@1.1.0": {
+    "commit": "fb2e32c5935904d3e5b6f8ae0b6ada1106f0dfdd",
+    "contentHash": "8196f8fd665d6fcfaf34304c22afce44f3b6fa9099bee587227a26a65cb6f084",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-19T16:42:53.213Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
