@@ -7625,6 +7625,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-18T12:42:47.983Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.8.5": {
+    "commit": "26ae48a912be79884e3499b53abd5db2eac170a4",
+    "contentHash": "6666eb8cf86544a339351ef22904da8cc51e4d3cfd6d9b09c4c3871500980a0a",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-19T05:14:03.222Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -12016,6 +12022,12 @@
     "contentHash": "9b9e329e152663af049de71eba22293928cfe977b0580bfa29f0bcb40cff0e37",
     "repoId": 1456562062,
     "firstSeen": "2026-11-29T00:40:29.545Z"
+  },
+  "katsuotz.workspace-changes@0.4.0": {
+    "commit": "a9890b4be35317544319e9bf304701b8ff7423df",
+    "contentHash": "2cc21dc42a9ace6ed97275a5cef68c9f6222ff857bdb940041424b49fafca013",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-19T05:14:03.222Z"
   },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
