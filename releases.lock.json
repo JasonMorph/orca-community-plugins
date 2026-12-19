@@ -14489,6 +14489,12 @@
     "repoId": 1483326185,
     "firstSeen": "2026-12-09T08:25:29.922Z"
   },
+  "lyh20073.intelligent-ui@4.1.0": {
+    "commit": "e7e07d303f064bf505217e20889d7d5bb3e5ef7c",
+    "contentHash": "63d647adea660269f99d0baad78e2d97840bc38a5168e7bba8fe239477035bd8",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
     "contentHash": "b24e24fc3c40203bdcedffe959bfa6cf8929b24c27aaef48b3f342b32b1da7f9",
@@ -15328,6 +15334,12 @@
     "contentHash": "cf0966306a0f5bf90662f7c0efabfcc764335656e897de8a166a075548fcd782",
     "repoId": 1455231145,
     "firstSeen": "2026-12-18T23:13:04.258Z"
+  },
+  "matteoeusebi.italiano@1.4.315": {
+    "commit": "9ee9b6ae2c83257fc78369fa9c42bc1310f9380f",
+    "contentHash": "f34b4dfea5ecabc73589a342903a0339ca9a9f34bf5665abed171f148c1e5010",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-19T23:09:57.332Z"
   },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
@@ -22307,6 +22319,12 @@
     "repoId": 1464527038,
     "firstSeen": "2026-11-23T17:16:03.273Z"
   },
+  "souhhcong.context-intelligence@0.3.4": {
+    "commit": "2677b7983f5e1af23f09a9376aeac208eac090f3",
+    "contentHash": "6b29cf1a6bbf3d0cac2b4a62309cd9c1dc4f2d95b2b2f3dc895f69bea524b07d",
+    "repoId": 1503609576,
+    "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
     "contentHash": "0cbfea67c2e2dd51a7e719c135d12b08df51f60c7415bcf21b662913433d546b",
@@ -26308,6 +26326,12 @@
     "contentHash": "8196f8fd665d6fcfaf34304c22afce44f3b6fa9099bee587227a26a65cb6f084",
     "repoId": 1495312085,
     "firstSeen": "2026-12-19T16:42:53.213Z"
+  },
+  "zdraveski.dandori@1.2.0": {
+    "commit": "d3cce959ba590167fd14a243b8690ec35262cddd",
+    "contentHash": "619b8eb2317d52c0f099d3f04b9d655215d106cc9bfc7030343166bc0a2f062a",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-19T23:09:57.332Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",

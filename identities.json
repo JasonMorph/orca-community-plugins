@@ -4472,6 +4472,12 @@
     "repository": "lwwtl/orca-worker-model-console",
     "firstSeen": "2026-12-08T06:17:12.358Z"
   },
+  "lyh20073.intelligent-ui": {
+    "repoId": 1503727398,
+    "ownerId": 259022150,
+    "repository": "lyh20073/orca-intelligent-ui",
+    "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
   "m-krasikov.remote-stats": {
     "repoId": 1501372478,
     "ownerId": 33429644,
@@ -6583,6 +6589,12 @@
     "ownerId": 28980223,
     "repository": "Sotoru/versionlens",
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "souhhcong.context-intelligence": {
+    "repoId": 1503609576,
+    "ownerId": 41003815,
+    "repository": "souhhcong/orca-context-intelligence",
+    "firstSeen": "2026-12-19T23:09:57.332Z"
   },
   "spatariurares.agent-config-manager": {
     "repoId": 1471597661,
