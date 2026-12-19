@@ -4589,6 +4589,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-18T17:42:54.310Z"
   },
+  "chocologism.latex-revise-studio@0.3.1": {
+    "commit": "ef677736bc75deec70df9e540ba2d092b3b9aa08",
+    "contentHash": "0521862d26f0daaac720741bfcabf2487a4ff3395d4d8fff01197800855e894a",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T06:42:59.922Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
@@ -15208,6 +15214,12 @@
     "contentHash": "f62e98485d05893327f530ce19751f400ee229496bbb5832c00c378d8614fefd",
     "repoId": 1483065336,
     "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
+  "meteorpark.looknmedam@0.20.0": {
+    "commit": "d0ea68a39aa8dbb63054fa36dd2f93bd8ed39517",
+    "contentHash": "d4371e1625a58b0de57d57aeeddba8e4bc6ddd865424b01ab9e74a30d5b95a66",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-19T06:42:59.922Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
