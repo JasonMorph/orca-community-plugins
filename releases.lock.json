@@ -3755,6 +3755,12 @@
     "repoId": 1467889412,
     "firstSeen": "2026-12-06T14:15:22.630Z"
   },
+  "caili5104-811229.free-talk@1.0.0": {
+    "commit": "db1fd17bd3864ebbc3e4a37c5abc839ff2e52927",
+    "contentHash": "17c133f54c22a14508e295138e1a2aa3a6e4b16a8d20de03d86421ae08b243ad",
+    "repoId": 1503316181,
+    "firstSeen": "2026-12-19T15:09:31.406Z"
+  },
   "caleadfooter.system-monitor@0.1.0": {
     "commit": "069819a1b274e031069f2412afbe90c3d160bbac",
     "contentHash": "67f7318636970ede4aad3bfc4e615a15a4cafa8632b758c0f3621a5979b2d4a6",
@@ -4528,6 +4534,12 @@
     "contentHash": "6354c1015e7291ad6a8f7ac59137d5dd9e2d754194658f2cbed0236731cd280e",
     "repoId": 1494006730,
     "firstSeen": "2026-12-18T10:14:52.996Z"
+  },
+  "chaoc2624.board-pro@0.9.10": {
+    "commit": "64c3168c3fab57da81961370a15f71945d40f2b9",
+    "contentHash": "c5f97e6395bbc3d9876e1bbbdacee32cb6ec6d78d68f6c0e4b9216c026daa03c",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T15:09:31.406Z"
   },
   "chaoc2624.board-pro@0.9.2": {
     "commit": "71a584ed4793dc9f3177be63036348097b68ee4e",
@@ -6784,6 +6796,12 @@
     "contentHash": "241dbf429d9a9f33645596ea8e53b91a759738b6f50a43d412845e30e9b83c43",
     "repoId": 1471712448,
     "firstSeen": "2026-12-12T11:42:35.664Z"
+  },
+  "drecchia.telegram-bridge@0.21.0": {
+    "commit": "586d9a04f929c2165ecd9f2a97d711a28c96739a",
+    "contentHash": "9d0ed6aad4ab6253b94a7db3437561fcca35b786941e2054804e1c049b56572d",
+    "repoId": 1471712448,
+    "firstSeen": "2026-12-19T15:09:31.406Z"
   },
   "dsbugaev.slicemap@0.1.0": {
     "commit": "0f41b1cd6c4510cf74dba02249622c4951e94ad3",
@@ -9166,6 +9184,12 @@
     "contentHash": "7192ef362f6a6fd620e5f89e42fa8594eaab9ec4d053a84716ad943fb101334a",
     "repoId": 1466550558,
     "firstSeen": "2026-11-21T13:14:14.264Z"
+  },
+  "gotempsh.temps-preview@0.9.1": {
+    "commit": "2c5658e7e9bad9e55d08435cc51b4a8808ab29af",
+    "contentHash": "6fc146ac67ce041ed295bc679e7fe59f9cab51545420aa8215aa314d85f61d73",
+    "repoId": 1501793763,
+    "firstSeen": "2026-12-19T15:09:31.406Z"
   },
   "gouz.tiny-crew@0.1.5": {
     "commit": "8ed4e1c35cd0de9db4de347ed056d4e8b72366d2",
@@ -21173,6 +21197,12 @@
     "repoId": 1500770450,
     "firstSeen": "2026-12-18T10:42:45.987Z"
   },
+  "sergionius.flutter-toolkit@1.1.0": {
+    "commit": "894f5935434a9e47533cd7c2e7b81125f10fab0f",
+    "contentHash": "3217ad986200ef0ec0caa69dac87460cf13713f69d5777e0bd81d1c3910d23f4",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-19T15:09:31.406Z"
+  },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
     "contentHash": "f152094757185144424f802ac2e1b61abe627685d78db17c91c313f523468865",
@@ -24928,6 +24958,12 @@
     "contentHash": "485128a7d712d425e178db6586ee186b05c579458e3a5e36997270c3220d5c42",
     "repoId": 1494398812,
     "firstSeen": "2026-12-12T22:17:28.248Z"
+  },
+  "wuduozhi.feishu-bridge@0.5.1": {
+    "commit": "b8e55292bc246dd87d0ef867fb9d7381eb325322",
+    "contentHash": "dd7f6c249cd3c541191f573880658e19f4b5fe52035fa23a7ed90c5ad5d9fbe5",
+    "repoId": 1503376216,
+    "firstSeen": "2026-12-19T15:09:31.406Z"
   },
   "wuh15.devloop-monitor@0.1.1": {
     "commit": "7b42c4364d933f71d4755f0bbb664397b791500e",

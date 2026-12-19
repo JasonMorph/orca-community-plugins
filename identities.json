@@ -1139,6 +1139,12 @@
     "repository": "bzenky/yotei-orca",
     "firstSeen": "2026-11-22T19:13:47.671Z"
   },
+  "caili5104-811229.free-talk": {
+    "repoId": 1503316181,
+    "ownerId": 250336722,
+    "repository": "caili5104-811229/orca-free-talk",
+    "firstSeen": "2026-12-19T15:09:31.406Z"
+  },
   "caleadfooter.system-monitor": {
     "repoId": 1500675976,
     "ownerId": 19274407,
@@ -2755,6 +2761,12 @@
     "ownerId": 62019651,
     "repository": "gOps132/gray-orca",
     "firstSeen": "2026-11-21T13:14:14.264Z"
+  },
+  "gotempsh.temps-preview": {
+    "repoId": 1501793763,
+    "ownerId": 186816092,
+    "repository": "gotempsh/orca-temps-preview",
+    "firstSeen": "2026-12-19T15:09:31.406Z"
   },
   "gouz.tiny-crew": {
     "repoId": 1491729147,
@@ -7435,6 +7447,12 @@
     "ownerId": 265979588,
     "repository": "wucurtis91-del/cross-ai-handoff",
     "firstSeen": "2026-12-12T22:17:28.248Z"
+  },
+  "wuduozhi.feishu-bridge": {
+    "repoId": 1503376216,
+    "ownerId": 23717166,
+    "repository": "wuduozhi/orca-feishu-bridge",
+    "firstSeen": "2026-12-19T15:09:31.406Z"
   },
   "wuh15.devloop-monitor": {
     "repoId": 1496135031,
