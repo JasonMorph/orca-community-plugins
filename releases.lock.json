@@ -16475,6 +16475,12 @@
     "repoId": 1480025533,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "modeverv.voice-exchange@0.2.5": {
+    "commit": "ca765965cd719faa2e4ee5a23f4f497bb7155664",
+    "contentHash": "16d400b51d7b8585b73d93e293b10803bf7c1c256cc9e2210186d4ea65f5e242",
+    "repoId": 1503486126,
+    "firstSeen": "2026-12-19T16:58:45.573Z"
+  },
   "moilolon.notes@0.10.0": {
     "commit": "0be4efcab741735176f2b3402016020f773fc05b",
     "contentHash": "7d9f84d064aa707cc29c91581f71c8f5217ffe79b55b6b31235d025b858d5ad6",
@@ -24184,6 +24190,12 @@
     "contentHash": "b3695d109ace5f0bec1465d362783754c0822a9bd5a7c8abf0a90391e4ecd179",
     "repoId": 1474581033,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "vyzroh.swarm-board@0.5.0": {
+    "commit": "7b6f6d6c9fe2472bcd8498851c71a02c960ac81b",
+    "contentHash": "3d9e06d1ece5ff779215e9f64f30a159de5ff663bca13e0db2b0236448b7f60e",
+    "repoId": 1503241955,
+    "firstSeen": "2026-12-19T16:58:45.573Z"
   },
   "vzxxbacq.colab@0.3.2": {
     "commit": "d9176a8b8a6fa195b66a19814dde9fce26eb0b6d",
