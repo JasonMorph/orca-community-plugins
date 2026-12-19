@@ -4673,6 +4673,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T10:42:39.892Z"
   },
+  "chocologism.latex-revise-studio@0.3.5": {
+    "commit": "58906d1deaa6d7cf54917e5db550f10587c83341",
+    "contentHash": "e9d1c05d176fdf5f59a020716ee547fcfa8963a5872081a9f626981535d826a5",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
@@ -6971,6 +6977,12 @@
     "repoId": 1502666452,
     "firstSeen": "2026-12-19T00:08:37.221Z"
   },
+  "dzyamon.ai-account-by-project@0.6.4": {
+    "commit": "672edb9c907e25f7ef25e0bc32e220537e215329",
+    "contentHash": "0436af927bb12c81dda35cc55a5b1e278754cb171ea9388e917d62313d67276e",
+    "repoId": 1502666452,
+    "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
   "ebbop.italiano@1.4.255": {
     "commit": "76e40ef5b8749ac982fab4b74bb2f65e5f104ecf",
     "contentHash": "d8399cdfc10f16a8da74b6dc4230b04693194568fc229f73d46041cd38ecc5de",
@@ -7744,6 +7756,12 @@
     "contentHash": "6e463846a8a14cd9e6949241c4cfa511d2895a6e9cc643162e37a13f19ede22f",
     "repoId": 1479183952,
     "firstSeen": "2026-12-19T08:42:27.526Z"
+  },
+  "evanbiz08.feishu-agent-bridge@0.8.8": {
+    "commit": "029f5af01a08eaaf02c5cea7e0bb5c386ce4172e",
+    "contentHash": "0e0306163c1639d1a594d4586936dac4543f8f95121b26fb10be8740c3adee14",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-19T11:09:48.489Z"
   },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
@@ -10468,6 +10486,18 @@
     "contentHash": "0e572ec1d54bece3df0fda03070bee0bdd742ea57a1c1ef8157845285c7868b0",
     "repoId": 1487391334,
     "firstSeen": "2026-12-18T13:42:33.597Z"
+  },
+  "icacerescai.b-side@2.8.1": {
+    "commit": "8c26df9d748920495b72ba3a1e89dd36dbe8631a",
+    "contentHash": "c5b99def687c32628cf8e97a21a22512960829eccff722c4dcf535add4d8bcfe",
+    "repoId": 1465869478,
+    "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
+  "icacerescai.pixtuoid-office@3.0.1": {
+    "commit": "ade28bcf0e8c5d2de102acf068a764f3df7ddd9a",
+    "contentHash": "2beeb35c868438f8ada71822bad5e8b6a09438d8313cce67b9937712b45b7aa4",
+    "repoId": 1463948053,
+    "firstSeen": "2026-12-19T11:09:48.489Z"
   },
   "iceq-jo.tape@0.2.0": {
     "commit": "a5e0a0a6076ac85b1da8cbd290aed46ca65c5dbc",
