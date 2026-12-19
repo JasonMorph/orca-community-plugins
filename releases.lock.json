@@ -3137,6 +3137,12 @@
     "repoId": 1499592408,
     "firstSeen": "2026-12-18T16:18:52.142Z"
   },
+  "bertrank.stryl-bot@0.3.4": {
+    "commit": "036b7df71a1f9fdeab821397c893fdfbfbf4c07e",
+    "contentHash": "265b4e6df29fe44b9d670a8ebef2be02d0b032380f6722bd8487cc57a5c97117",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-19T01:16:33.782Z"
+  },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
     "contentHash": "ee1ee29f34ac8401e9d4fd470cd5114e539d1d497a99cbabe1ba1b55c16610ee",
@@ -12322,6 +12328,12 @@
     "contentHash": "1c9f8761f46d5fbc258d1d68339206046183a37b18de964d3881bd22a664c2e3",
     "repoId": 1390260454,
     "firstSeen": "2026-11-26T02:21:37.145Z"
+  },
+  "latentsmurf.frame-grab@0.4.0": {
+    "commit": "f4982f2058dadc5cdff4ca76174b06ee149573ba",
+    "contentHash": "eb6407233da46e477047f467fe10da7f111aaccc1d1616a61cb06d59dda281ac",
+    "repoId": 1502720067,
+    "firstSeen": "2026-12-19T01:16:33.782Z"
   },
   "lautioliver.agent-dashboard@0.1.0": {
     "commit": "8fe84ad700840e4d083d129f44773b5d7eae880b",
@@ -25348,6 +25360,12 @@
     "contentHash": "74cec2cb92b008c4a0c1a40d115ee19a82da50cfab5be1e150365b28d5774f59",
     "repoId": 1487485407,
     "firstSeen": "2026-12-13T02:47:25.816Z"
+  },
+  "yuipan0611.pawprint-board@0.2.2": {
+    "commit": "1375145b01d8a5706a5c6912b940eb1552cf2d20",
+    "contentHash": "93ed26a648ca5f88d52304e04f25c55c62e1d1b532cb9cfb8dc3dba3399be58b",
+    "repoId": 1487485407,
+    "firstSeen": "2026-12-19T01:16:33.782Z"
   },
   "yuipan0611.pawprint-git-graph@0.1.1": {
     "commit": "c3341f50e64c7ea42df5581771958e30c4ed7a8a",

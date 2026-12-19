@@ -4046,6 +4046,12 @@
     "repository": "lamtuanvu/cv-hub-orca-plugin",
     "firstSeen": "2026-11-23T09:22:48.769Z"
   },
+  "latentsmurf.frame-grab": {
+    "repoId": 1502720067,
+    "ownerId": 211066882,
+    "repository": "latentsmurf/orca-frame-grab",
+    "firstSeen": "2026-12-19T01:16:33.782Z"
+  },
   "lautioliver.agent-dashboard": {
     "repoId": 1501355685,
     "ownerId": 183645086,
