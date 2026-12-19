@@ -3206,6 +3206,12 @@
     "repository": "IBazylchuk/orca-plugin-openspec-board",
     "firstSeen": "2026-11-09T19:14:58.688Z"
   },
+  "ibukimatsubara.subscription-usage": {
+    "repoId": 1503121051,
+    "ownerId": 92423433,
+    "repository": "ibukimatsubara/orca-subscription-usage",
+    "firstSeen": "2026-12-19T10:42:39.892Z"
+  },
   "icaceresc.b-side": {
     "repoId": 1465869478,
     "ownerId": 103128282,
@@ -5563,6 +5569,12 @@
     "ownerId": 49933188,
     "repository": "posaune0423/pstack-orca",
     "firstSeen": "2026-12-12T13:08:51.096Z"
+  },
+  "pr1p.inky": {
+    "repoId": 1503118385,
+    "ownerId": 48266347,
+    "repository": "Pr1p/orca-inky",
+    "firstSeen": "2026-12-19T10:42:39.892Z"
   },
   "pr1p.learn-orca": {
     "repoId": 1497833582,

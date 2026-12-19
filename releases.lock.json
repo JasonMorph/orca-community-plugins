@@ -4547,6 +4547,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T09:09:18.811Z"
   },
+  "chaoc2624.board-pro@0.9.7": {
+    "commit": "20a0db23666b867ecb3c4412946fbff1625e8230",
+    "contentHash": "7eee7ff1d6d1b2f376695d7a85a50c09c98b13299b41d7c142caac38699f7e4d",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T10:42:39.892Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -4660,6 +4666,12 @@
     "contentHash": "840609f6c079583ecff164338cbd339ee8295169d50a35bbd073e9d352196de0",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T09:42:51.035Z"
+  },
+  "chocologism.latex-revise-studio@0.3.4": {
+    "commit": "1d8db8d8bfda3ec683808ca2a0f5841558c82d3a",
+    "contentHash": "d2422dc6825bc32d96f78181d39666b2091a8edbfc56bc6d1f6177569f288a02",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T10:42:39.892Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -10294,6 +10306,12 @@
     "contentHash": "63ad3bef5e1ae7e98d0b5412113f479fe2bd210e5ca6fc1e4b5c61559fb396f1",
     "repoId": 1451586319,
     "firstSeen": "2026-11-12T09:45:41.487Z"
+  },
+  "ibukimatsubara.subscription-usage@0.1.0": {
+    "commit": "62d4a95fcce26379462c3f0975ee599b6c2e3e29",
+    "contentHash": "b92f91265d110e9a8297451591692dbe243b9b41d0e64b4657dba6e3efbc7a1d",
+    "repoId": 1503121051,
+    "firstSeen": "2026-12-19T10:42:39.892Z"
   },
   "icaceresc.b-side@1.2.0": {
     "commit": "0e96fddc12ecfd6f10e505fbba6df77ff9c91192",
@@ -19030,6 +19048,12 @@
     "contentHash": "7ab6b0b50cd04d90c0b81b0a52efd6a5c576b534129f6bebe35bdb0a1439eec8",
     "repoId": 1488081547,
     "firstSeen": "2026-12-14T06:08:30.869Z"
+  },
+  "pr1p.inky@1.0.0": {
+    "commit": "83be43007d3c6eb8fdaf665ea7aa74d2625cfc76",
+    "contentHash": "347b7c8e6688a16efd97ed435de405c4c7b49522dc2f3a5b94de7238364197d0",
+    "repoId": 1503118385,
+    "firstSeen": "2026-12-19T10:42:39.892Z"
   },
   "pr1p.learn-orca@0.4.2": {
     "commit": "79af8e09fd430d7efc17f5182662e6ad2be98b48",
