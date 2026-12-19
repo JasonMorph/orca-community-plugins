@@ -2792,6 +2792,12 @@
     "repository": "gri-i/orca-obsidian-chat-export",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "grigorii-aleksandroff.git-review": {
+    "repoId": 1503134453,
+    "ownerId": 223651251,
+    "repository": "grigorii-aleksandroff/git_review",
+    "firstSeen": "2026-12-19T16:15:06.373Z"
+  },
   "ground-box.devboxes": {
     "repoId": 1496980736,
     "ownerId": 357409233,
@@ -7633,6 +7639,12 @@
     "ownerId": 266256016,
     "repository": "yhwucn12-cell/orca-visual-canvas",
     "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "yiju-zhao.group-workspace": {
+    "repoId": 1503436666,
+    "ownerId": 29761446,
+    "repository": "yiju-zhao/orca-work-space",
+    "firstSeen": "2026-12-19T16:15:06.373Z"
   },
   "yiju-zhao.session-map": {
     "repoId": 1498372870,
