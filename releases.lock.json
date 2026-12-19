@@ -467,6 +467,12 @@
     "repoId": 1472186671,
     "firstSeen": "2026-12-05T11:42:52.645Z"
   },
+  "ablause.github-pull-requests@0.2.0": {
+    "commit": "f2d14d29497c56a3f55f6b58ffd0c6bdbe850781",
+    "contentHash": "41865ce0a3b5fd9c44f8d5a333174ab2359864cee819b4f1874480e880cd3d36",
+    "repoId": 1472186671,
+    "firstSeen": "2026-12-19T12:07:48.966Z"
+  },
   "abu-shotai.shotai-bot-templates@0.1.1": {
     "commit": "2251fc771e9294f10e84115ab6b52ba0b42b028e",
     "contentHash": "56df830b59fc0079420ec806db71866550168f3242edb7f7328e479c499e67c1",
@@ -4678,6 +4684,12 @@
     "contentHash": "e9d1c05d176fdf5f59a020716ee547fcfa8963a5872081a9f626981535d826a5",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
+  "chocologism.latex-revise-studio@0.4.0": {
+    "commit": "886e787298659508a80133b633ed3ba71972288a",
+    "contentHash": "b7ac5f85646547dded159eb6e71eaf4f411f1682d1d86c1d943ab42a559860d0",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T12:07:48.966Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -10204,6 +10216,12 @@
     "contentHash": "668e366252f86bb767abc9f174ce5415048e1b542c062446148fa1a6a766d132",
     "repoId": 1470316484,
     "firstSeen": "2026-12-17T15:14:36.981Z"
+  },
+  "hyperherox.fixly@0.11.0": {
+    "commit": "1d9f57d7d6c5d92e240617371fd17eef94fb1a91",
+    "contentHash": "1072f96bf8fac9889f456fed8093b258263a6856fc2bc32b9cadf52a96d5f9b2",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-19T12:07:48.966Z"
   },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
