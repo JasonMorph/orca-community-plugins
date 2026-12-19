@@ -14687,6 +14687,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-19T04:16:01.478Z"
   },
+  "matrix7095.owlgate@4.12.2": {
+    "commit": "a809161684d00d72c89017c07d0a60a1f46efba0",
+    "contentHash": "cad5e530ff700acd4ff28c669d9513584c800e0ed0aa8122a3b3933d402d64d0",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-19T12:42:24.297Z"
+  },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
