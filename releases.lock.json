@@ -4589,6 +4589,12 @@
     "repoId": 1480439235,
     "firstSeen": "2026-12-15T06:31:00.204Z"
   },
+  "chiduk.project-canvas@1.0.4": {
+    "commit": "ed2e0769e37d797ebac0d36c3dd54b0fb34d4a67",
+    "contentHash": "170a996aa805bd1e8ed236288808c9baaa018fdf85cbb2f76a82ed30b7d156b6",
+    "repoId": 1480439235,
+    "firstSeen": "2026-12-19T10:09:00.199Z"
+  },
   "chilango74.agent-preflight@0.1.0": {
     "commit": "7317ee4f7b651a05acbea47d11960c9f69621f62",
     "contentHash": "a9e0dd9f9bd1520136cc5986be6c62ee1abb486124259738bd224c895639d32a",
@@ -12137,6 +12143,12 @@
     "repoId": 1502681044,
     "firstSeen": "2026-12-19T09:42:51.035Z"
   },
+  "kar1n1911.roundtable@1.2.0": {
+    "commit": "caf3573f4f76c6f14ffebca3a6481edffb691991",
+    "contentHash": "f6fe5214e4e3fa5bef69a10934ba5b414e4d45ba006b6082344b227d17d3a134",
+    "repoId": 1502681044,
+    "firstSeen": "2026-12-19T10:09:00.199Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -12898,6 +12910,12 @@
     "contentHash": "198613532c5482c41c874a930be692684c55bfce24ecdaf41a0653eaf3b77d1e",
     "repoId": 1496075477,
     "firstSeen": "2026-12-18T15:35:08.259Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.25": {
+    "commit": "6a15fe001d440c527b7ddcd93a71e34b1dac77fe",
+    "contentHash": "5ebaaabdb9d7a4d0d4b749dde4fede555010cdd30296afff936ffd9169375f0b",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-19T10:09:00.199Z"
   },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
@@ -24670,6 +24688,12 @@
     "contentHash": "861dd16777dd447fc46ce0047d3e3d19bd4f1e67fae7b3780456d2bd3a69aefb",
     "repoId": 1486643175,
     "firstSeen": "2026-12-19T03:09:12.412Z"
+  },
+  "woyun520.muse-browser@0.8.9": {
+    "commit": "f27d6d18b60dba9cf0d1d53d339bebc7cd8c6bb3",
+    "contentHash": "bd19b6991e766d9c6c7fbf072d35c915a170fe4d66c876ea46666a96a096cdf2",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-19T10:09:00.199Z"
   },
   "woyun520.weixin-bot@0.1.0": {
     "commit": "980266995a2e72a6932cc18f308b86a1e0c57683",
