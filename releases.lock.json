@@ -4355,6 +4355,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T16:42:53.213Z"
   },
+  "chaoc2624.board-pro@0.10.5": {
+    "commit": "b7679961af95531fd6b4d81e13f8964c86a259c8",
+    "contentHash": "d04ce272f5b27e9e67e8f103fe840aabde24f28bb826b106d4cecfb44ca269c7",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T17:12:45.971Z"
+  },
   "chaoc2624.board-pro@0.7.13": {
     "commit": "26de8b70e2ccd2e69cb4a034fbb129e1cc38dce6",
     "contentHash": "3f11704684dfd66dd4848332a81e42b5d4d8ac315c9af1857ef44d3314f19d51",
@@ -16480,6 +16486,12 @@
     "contentHash": "16d400b51d7b8585b73d93e293b10803bf7c1c256cc9e2210186d4ea65f5e242",
     "repoId": 1503486126,
     "firstSeen": "2026-12-19T16:58:45.573Z"
+  },
+  "modeverv.voice-exchange@0.2.6": {
+    "commit": "b1b69068700031ca40ffe9f0769c361d466523c6",
+    "contentHash": "c7abebe42846f8e941ce54be9d7408caa287019df8257f9743d18ccb0da98ed9",
+    "repoId": 1503486126,
+    "firstSeen": "2026-12-19T17:12:45.971Z"
   },
   "moilolon.notes@0.10.0": {
     "commit": "0be4efcab741735176f2b3402016020f773fc05b",
