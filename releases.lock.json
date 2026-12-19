@@ -6725,6 +6725,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-18T09:17:16.202Z"
   },
+  "duegin.ensemble@0.5.28": {
+    "commit": "888f45941979c442f54bccdeb6b000f2d15b7ac0",
+    "contentHash": "acd7dfe8a8732d82b0f456730176224e37de87cf9d119e2b81abc31cca1f4f19",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-19T01:42:44.774Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -10672,6 +10678,12 @@
     "contentHash": "4225eb157825a537e52c2c3c9aeb737e7eb097e8042377539c29548ac2df1aa8",
     "repoId": 1498957089,
     "firstSeen": "2026-12-17T06:23:27.197Z"
+  },
+  "innerfind.bilibili-sidebar@0.1.0": {
+    "commit": "712aee9962fe9092be261c021a2d6c823c774dbb",
+    "contentHash": "90bb479d526f8142648143c8cd520a4392f1273780efd5149c729950936be4bd",
+    "repoId": 1502746880,
+    "firstSeen": "2026-12-19T01:42:44.774Z"
   },
   "innerfind.weread-reader@0.2.0": {
     "commit": "e9df6f5fff9832933b4f82ae92201d628006fc67",
@@ -20776,6 +20788,12 @@
     "contentHash": "67ded4949bd2344d7b180cc9d2fe327a7b2590a3087645a64422955172894cd7",
     "repoId": 1502044948,
     "firstSeen": "2026-12-18T23:42:38.134Z"
+  },
+  "serpiff.serpiff@0.1.1": {
+    "commit": "3c52125875ad8d602205ea06f12388af9cd46ea9",
+    "contentHash": "1b183c630b0cba8b36fcc3ae05af2be91e070b17cef99b61c4b985b3e4634aaa",
+    "repoId": 1502044948,
+    "firstSeen": "2026-12-19T01:42:44.774Z"
   },
   "sgerner.pr-rail@0.5.1": {
     "commit": "b7f259b04618e5c0d96c4a672ea370950c54f72a",

@@ -3344,6 +3344,12 @@
     "repository": "InjayTseng/orca-dmind",
     "firstSeen": "2026-12-16T09:08:42.136Z"
   },
+  "innerfind.bilibili-sidebar": {
+    "repoId": 1502746880,
+    "ownerId": 62981381,
+    "repository": "innerfind/Orca-Bilibili",
+    "firstSeen": "2026-12-19T01:42:44.774Z"
+  },
   "innerfind.weread-reader": {
     "repoId": 1493916654,
     "ownerId": 62981381,
