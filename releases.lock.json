@@ -3437,6 +3437,12 @@
     "repoId": 1501618339,
     "firstSeen": "2026-12-18T17:42:54.310Z"
   },
+  "boreasc.pixel-mascots@1.3.9": {
+    "commit": "9b9287843b4cd678f9b575269f2e9ce90cd57080",
+    "contentHash": "773c445c1e8f25ab74b1d953a283b7d800cb0deb2cfc3dcbd67f640751f60f02",
+    "repoId": 1501618339,
+    "firstSeen": "2026-12-19T04:42:47.440Z"
+  },
   "bourras6ue.pi-token-usage@0.3.0": {
     "commit": "c92de332f91a8e06d9b27ad19afd5c8afd62c7a4",
     "contentHash": "21ead6144471ed9af1e7960f9b008b6b46b7ab66e998e35df1bea116ee834875",
