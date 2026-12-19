@@ -4523,6 +4523,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T08:16:52.502Z"
   },
+  "chaoc2624.board-pro@0.9.5": {
+    "commit": "c0378d6972047f7edf55f70f21ad0658755bca3b",
+    "contentHash": "9c584a3cd86b471f85914521fe514c372b748abd55ce6f9bb183d07eca5d3396",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T08:42:27.526Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -7684,6 +7690,12 @@
     "contentHash": "676a32980438eee06ae38d59515a428944eb0483a0ec4024a505e74576e9d7f6",
     "repoId": 1479183952,
     "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
+  "evanbiz08.feishu-agent-bridge@0.8.7": {
+    "commit": "26b2e267163cf58a9830a46b767780263dce3599",
+    "contentHash": "6e463846a8a14cd9e6949241c4cfa511d2895a6e9cc643162e37a13f19ede22f",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-19T08:42:27.526Z"
   },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
@@ -14980,6 +14992,12 @@
     "contentHash": "e07eed60cb6453ecdbbe37c8cc04c92481cb7e2af77b2a6b05a50ee92a6e3407",
     "repoId": 1497301997,
     "firstSeen": "2026-12-19T03:42:18.127Z"
+  },
+  "maxichao.feature-hub@0.2.6": {
+    "commit": "a8803377062fccd5442a7b7c88b39b1d3a89d347",
+    "contentHash": "1834f2c37cb1251e453b63173b1dd81c251c5a79586ee5f603e6c99fe6989f08",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-19T08:42:27.526Z"
   },
   "maxichao.issue-investigation@0.1.0": {
     "commit": "e858251979ee63958a2d45cdeb897fa0bbdfa1e7",
