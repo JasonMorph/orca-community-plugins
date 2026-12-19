@@ -13673,6 +13673,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-18T23:13:04.258Z"
   },
+  "lucas-caribe.agent-kanban@0.9.1": {
+    "commit": "16f7e75fd132c6feb953c4b302ec736e72fb5139",
+    "contentHash": "ae98232fdbb7893cee44db2dd8dfe63c4af8a75d29dc271d48d21487183bbd13",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-19T02:19:57.748Z"
+  },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
     "contentHash": "7638d58125bd72623e7617edfda929d937799630034a4e6f028f66229b9330af",
