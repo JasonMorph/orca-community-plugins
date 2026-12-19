@@ -22271,6 +22271,12 @@
     "repoId": 1502387225,
     "firstSeen": "2026-12-18T22:42:47.056Z"
   },
+  "sotamachine.roundtable@0.1.4": {
+    "commit": "187c15902b8600153f1a4813da622278897a9dce",
+    "contentHash": "c62865a61f21150d4a1ce3af23ebec28fb33f2a116da2609dd217c488ef7a65e",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-19T22:42:22.117Z"
+  },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
     "contentHash": "4a7d7316b9bceeeabc0f2d5ed248a6db1fa2f1fd279846fe60e30cbfb224decf",
