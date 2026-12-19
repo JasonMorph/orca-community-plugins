@@ -10415,6 +10415,12 @@
     "repoId": 1496173157,
     "firstSeen": "2026-12-19T00:31:15.730Z"
   },
+  "iketomo.briefcard@0.2.3": {
+    "commit": "d4e8ee3cf8772af21edd3e7d7ce7f81b36a7d16f",
+    "contentHash": "6e734175f5d30396b8988647bb64029e77453d2005e75f2778f3596f335309a1",
+    "repoId": 1496173157,
+    "firstSeen": "2026-12-19T03:42:18.127Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
@@ -14854,6 +14860,12 @@
     "contentHash": "372b9aca594fa5168bbd55b7ef3483e5ca8c365f511fcc99c2caea45af75ff23",
     "repoId": 1497301997,
     "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
+  "maxichao.feature-hub@0.2.5": {
+    "commit": "56e9be6bf5ed0845b60b08f5986184b9ab38d80c",
+    "contentHash": "e07eed60cb6453ecdbbe37c8cc04c92481cb7e2af77b2a6b05a50ee92a6e3407",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-19T03:42:18.127Z"
   },
   "maxichao.issue-investigation@0.1.0": {
     "commit": "e858251979ee63958a2d45cdeb897fa0bbdfa1e7",
@@ -25510,6 +25522,12 @@
     "contentHash": "cfc5fffe4eeff90aae3d6b6b7640d60370c469cb8731224106d598a73776fa73",
     "repoId": 1495312085,
     "firstSeen": "2026-12-18T21:19:36.134Z"
+  },
+  "zdraveski.dandori@1.0.0": {
+    "commit": "dd745003676ce6cc7e6be3d9a90cf01b1d3af4c6",
+    "contentHash": "7410fb6aed10a78949f2115cecf50b2b1160e0ca0aa483909a232e1546a88af4",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-19T03:42:18.127Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
