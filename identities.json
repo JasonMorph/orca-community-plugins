@@ -2636,6 +2636,12 @@
     "repository": "gek0v/orca-signature-themes",
     "firstSeen": "2026-11-06T23:12:04.996Z"
   },
+  "gengdy1545.texpane": {
+    "repoId": 1501584161,
+    "ownerId": 73980116,
+    "repository": "gengdy1545/texpane",
+    "firstSeen": "2026-12-19T03:09:12.412Z"
+  },
   "gentilfp.post-it": {
     "repoId": 1474671837,
     "ownerId": 356881,
@@ -3055,6 +3061,12 @@
     "ownerId": 1100974,
     "repository": "hongsw/orca-elixir",
     "firstSeen": "2026-12-06T16:42:55.331Z"
+  },
+  "hongweihao.wx-qq-bridge": {
+    "repoId": 1502797232,
+    "ownerId": 26875907,
+    "repository": "hongweihao/orca-wx-qq-bridge",
+    "firstSeen": "2026-12-19T03:09:12.412Z"
   },
   "hoon25.pixel-office": {
     "repoId": 1484633859,

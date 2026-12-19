@@ -8471,6 +8471,12 @@
     "repoId": 1448822326,
     "firstSeen": "2026-11-06T23:12:04.996Z"
   },
+  "gengdy1545.texpane@0.1.0": {
+    "commit": "b05bbf0fab3071d1aee2274d2c54ed3611517688",
+    "contentHash": "1483a5ac247fe3fba3f695910411d23a681c61266af510c13fd216aa954c035b",
+    "repoId": 1501584161,
+    "firstSeen": "2026-12-19T03:09:12.412Z"
+  },
   "gentilfp.post-it@0.1.0": {
     "commit": "a4c0a61e0b2a85d446141cac787e509199ca44e7",
     "contentHash": "5723d0fe04df2a08c36a6e02ce9d91a90c7e4c467a304daf810ca0c075c60b55",
@@ -9784,6 +9790,12 @@
     "contentHash": "21d6f58179d09273e8c5c7474f11ebfbc1d95958455703cfd5a98a38d0f7c440",
     "repoId": 1485980916,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "hongweihao.wx-qq-bridge@1.0.0": {
+    "commit": "5ea94dca29747c56c2596d44bff805aceac4d40c",
+    "contentHash": "a4ad466cd2fec25a72f35416cfea0c4a356e5fc9ff6191a7c2cdfe4a7a06b124",
+    "repoId": 1502797232,
+    "firstSeen": "2026-12-19T03:09:12.412Z"
   },
   "hoon25.pixel-office@1.0.0": {
     "commit": "0771ccb58641c50157107ba2d54f775d4b51b575",
@@ -24412,6 +24424,12 @@
     "contentHash": "dd4baa6fabd5eefaad910b2dbfb68bb7c7c1deae8a032c347d168ca55574e8a6",
     "repoId": 1486643175,
     "firstSeen": "2026-12-12T16:11:34.293Z"
+  },
+  "woyun520.muse-browser@0.8.8": {
+    "commit": "c11ebab20fc78ec03ab804474fdccf4e9df029fc",
+    "contentHash": "861dd16777dd447fc46ce0047d3e3d19bd4f1e67fae7b3780456d2bd3a69aefb",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-19T03:09:12.412Z"
   },
   "woyun520.weixin-bot@0.1.0": {
     "commit": "980266995a2e72a6932cc18f308b86a1e0c57683",
