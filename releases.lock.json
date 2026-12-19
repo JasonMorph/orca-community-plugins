@@ -4559,6 +4559,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T10:42:39.892Z"
   },
+  "chaoc2624.board-pro@0.9.8": {
+    "commit": "a628039a86b67961be9ba9c44502c486124ab2a7",
+    "contentHash": "a6805f26da926a49909af92015c36a908b748eae1fd2ce6b65a312b777acc292",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T12:17:45.916Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
