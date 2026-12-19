@@ -2057,6 +2057,12 @@
     "repoId": 1483824647,
     "firstSeen": "2026-12-07T07:33:58.137Z"
   },
+  "appricoder.teamwork-orca@1.1.0": {
+    "commit": "7a99d14d43df3905caa9d5162d17b2fb4c6b0efa",
+    "contentHash": "4301211e712a492eae671521ca585a900030581243522f4b2c896e50cce846ec",
+    "repoId": 1483824647,
+    "firstSeen": "2026-12-19T18:42:43.381Z"
+  },
   "aprilvkuo.bot-projects-board@0.1.0": {
     "commit": "8793f2f1ea0e45396996f4043bac1f6f3dd5c854",
     "contentHash": "bbeb072833c1b860a2cdf65d0c4c3e745d4f41e09efa1907e22c9db5652e0de9",
@@ -4367,6 +4373,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T17:42:16.355Z"
   },
+  "chaoc2624.board-pro@0.10.8": {
+    "commit": "cf6c95cdc2ca287289f8287cb75fcabe96bacb75",
+    "contentHash": "83b494d8b99b93893abb818a81d562829bc80f96299f60c5501533be1717336c",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T18:42:43.381Z"
+  },
   "chaoc2624.board-pro@0.7.13": {
     "commit": "26de8b70e2ccd2e69cb4a034fbb129e1cc38dce6",
     "contentHash": "3f11704684dfd66dd4848332a81e42b5d4d8ac315c9af1857ef44d3314f19d51",
@@ -4768,6 +4780,12 @@
     "contentHash": "309707437aa0fff9f59700abda47acd86e88b0cc857393d259694d155968b25f",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T18:15:12.256Z"
+  },
+  "chocologism.latex-revise-studio@0.4.5": {
+    "commit": "15b947fe522232a7eedb4be1cbe036bd418dada0",
+    "contentHash": "f69fe1c2fa316b7b38fc27213319acab38b9b833436b3ad179ab0767b53f6d48",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T18:42:43.381Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
