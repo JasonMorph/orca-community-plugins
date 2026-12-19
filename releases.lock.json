@@ -8201,6 +8201,12 @@
     "repoId": 1477978795,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "fawaikuangtuzhangfei.chatmark@1.1.0": {
+    "commit": "506f6930b415ad9402f9bebb23d548eeba14d428",
+    "contentHash": "3401ee830b12b0a2ca4d66decf9e08651e82050d71213e57c73285731ac70775",
+    "repoId": 1503667545,
+    "firstSeen": "2026-12-19T20:42:30.861Z"
+  },
   "fawaikuangtuzhangfei.workbench-prompts@1.0.0": {
     "commit": "eabd1395e8a8f2761bb91b3f5d90863901225d84",
     "contentHash": "af036246bc0fad88c610cc0e078ab7e7c98dc2689fa91bd5af8dca5d24d76dd1",
@@ -8212,6 +8218,12 @@
     "contentHash": "9f55223c449479b746e83ee5b725824add33cc09e70f3d2dbff30be1ceecdada",
     "repoId": 1503604866,
     "firstSeen": "2026-12-19T20:13:48.979Z"
+  },
+  "fawaikuangtuzhangfei.workbench-prompts@1.2.0": {
+    "commit": "92d1a24786b4428b2eef042844c68e69b42890d8",
+    "contentHash": "b684ceb1ba4739e4359129dd1be0c69ddeeaa6dfcb8d1fc594000c386ba99de4",
+    "repoId": 1503604866,
+    "firstSeen": "2026-12-19T20:42:30.861Z"
   },
   "fbqweasd.antigravity-usage@0.1.0": {
     "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
@@ -9364,6 +9376,12 @@
     "contentHash": "3b6394a4f5f8de11f8bfda790aa6909260deec3808c08b3ca51705e3c556fcb6",
     "repoId": 1503134453,
     "firstSeen": "2026-12-19T16:15:06.373Z"
+  },
+  "grigorii-aleksandroff.git-review@0.8.2": {
+    "commit": "d9be72bcca923b8f719b10a8b543355f7ee5f3bb",
+    "contentHash": "e062f59018c80abb9d9363d0267304a794f3d9a88f54fa250df58ace1ca4a4e3",
+    "repoId": 1503134453,
+    "firstSeen": "2026-12-19T20:42:30.861Z"
   },
   "ground-box.devboxes@0.1.0": {
     "commit": "c3b6d0dcf25b03dfca48c9154df5e57985435b41",
