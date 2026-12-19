@@ -6488,6 +6488,12 @@
     "repository": "sooyounPark/orca-logview",
     "firstSeen": "2026-12-18T02:09:37.440Z"
   },
+  "sooyounpark.mem-gauge": {
+    "repoId": 1503305250,
+    "ownerId": 31756666,
+    "repository": "sooyounPark/orca-mem-gauge",
+    "firstSeen": "2026-12-19T14:13:55.688Z"
+  },
   "sorasukiawa.claude-paper-deep": {
     "repoId": 1487137417,
     "ownerId": 209449977,
