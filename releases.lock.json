@@ -15185,6 +15185,12 @@
     "repoId": 1502114470,
     "firstSeen": "2026-12-18T14:15:53.143Z"
   },
+  "maxichao.issue-investigation@0.1.1": {
+    "commit": "6bdbac2c2dd7d3f0f24c07d1ad1f27c5b67bc333",
+    "contentHash": "a309de6db5bdda1d7f4b9091c41f4015e37bbffd4dfeae6bc2b47384c12ee200",
+    "repoId": 1502114470,
+    "firstSeen": "2026-12-19T13:42:39.708Z"
+  },
   "maximeberetvas.dbt-syntax@0.1.0": {
     "commit": "0362066292e63eb6df8b3bbe99f48480b1d36bb4",
     "contentHash": "3a46d72cc092b0cc27459551150e9147381d20712a6fd544c5de20baf2ef764d",
