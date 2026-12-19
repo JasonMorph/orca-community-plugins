@@ -4571,6 +4571,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T12:17:45.916Z"
   },
+  "chaoc2624.board-pro@0.9.9": {
+    "commit": "c8d036f6d118eb1b6c046d0153435a1a4556fb7e",
+    "contentHash": "727cf448481c7f068a02b43c60039f5c0b342dd992116c50eaede95cbb0f6c59",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T14:42:34.314Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -8392,6 +8398,12 @@
     "contentHash": "337e158c2313852d2e30cb02742515f010aa42d77380eccf757a23f43613b1fb",
     "repoId": 1502716977,
     "firstSeen": "2026-12-19T02:09:36.736Z"
+  },
+  "fluencelabs.ai-spend@0.1.2": {
+    "commit": "0cfd9c4e7d75ef23eac37c90a36eaf9d1102510c",
+    "contentHash": "ae4a909d7f5a81773ac9a4947807f2dfd983780eff4d2edab602cd4a3d7cb7b2",
+    "repoId": 1502716977,
+    "firstSeen": "2026-12-19T14:42:34.314Z"
   },
   "flumpiey.log-viewer@0.2.0": {
     "commit": "9234b2edd67ed4d90af00209fce124d98962d83f",
@@ -17890,6 +17902,12 @@
     "contentHash": "f5d78b170c451111afb377ef0de307e08d52361f3fe91caa2004d1b4e2f40e09",
     "repoId": 1498836328,
     "firstSeen": "2026-12-18T06:22:25.277Z"
+  },
+  "novarave.model-router@1.0.0": {
+    "commit": "6adb7bd48cfeed6a78ddf66961ef9386bdef58ac",
+    "contentHash": "36884e860a0937bef04ddf97e813a7e937dd9969e984757ef966d1282dad0664",
+    "repoId": 1503331634,
+    "firstSeen": "2026-12-19T14:42:34.314Z"
   },
   "nurollinsiii.dorca@0.2.0": {
     "commit": "10cd83e7096ab7fe20a6817d247da08df0e6a16c",
