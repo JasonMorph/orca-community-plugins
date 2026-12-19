@@ -1055,6 +1055,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-17T02:20:04.908Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.314": {
+    "commit": "8dedd7dd98ab767e84a6f54a848affdcfa47b1ec",
+    "contentHash": "ab4d9662ecf3788a257f0360abddde9ba2ac396ae0e0e0378cbef8cfe88052e2",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-19T21:42:45.308Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -14038,6 +14044,12 @@
     "contentHash": "4c53bf83bac9aaa95adef82ff5204ad6d7105c4d21f5af40c993db48751e993a",
     "repoId": 1440935757,
     "firstSeen": "2026-10-31T14:39:05.596Z"
+  },
+  "llima.craftar-graph@0.8.1": {
+    "commit": "ce0d25825a0194eb949eafea5146bc4ea553e58f",
+    "contentHash": "144150fa790a9643badb9c40ee7d77f9b7fa4cb413c56d522e6ff2480c71c438",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-19T21:42:45.308Z"
   },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",

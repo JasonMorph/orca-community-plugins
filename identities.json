@@ -4394,6 +4394,12 @@
     "repository": "llima/craftar-orca",
     "firstSeen": "2026-11-09T01:16:08.445Z"
   },
+  "llima.craftar-graph": {
+    "repoId": 1501338196,
+    "ownerId": 777984,
+    "repository": "llima/craftar-graph",
+    "firstSeen": "2026-12-19T21:42:45.308Z"
+  },
   "lnqdev.material-oceanic": {
     "repoId": 1484301620,
     "ownerId": 22719548,
