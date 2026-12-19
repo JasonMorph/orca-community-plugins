@@ -305,6 +305,12 @@
     "repoId": 1497431873,
     "firstSeen": "2026-12-16T14:42:27.014Z"
   },
+  "447662.wallpaper-engine-settings@1.0.3": {
+    "commit": "dc89f5d12009cabc71906fce322b60b7d35ac631",
+    "contentHash": "88a016b56c2c63adbaa58d56853b0ec596ff9e57ad7c2312ae1221a74293a854",
+    "repoId": 1497431873,
+    "firstSeen": "2026-12-19T04:16:01.478Z"
+  },
   "4bdullatif.php-syntax@0.1.0": {
     "commit": "9c2f7f378fc6ed2bef0b0a7cdc1dfba9e72708a0",
     "contentHash": "ea21a88b930705092cf5e6f2a541d006f305bd2a73abd0cdfe834c679efc1775",
@@ -14392,6 +14398,12 @@
     "contentHash": "4deb257ac7a3d139c225da49e609ecf1b420a08cd6456889ad2cf1bb5ba94a07",
     "repoId": 1486323744,
     "firstSeen": "2026-12-18T12:09:11.084Z"
+  },
+  "matrix7095.owlgate@4.12.1": {
+    "commit": "958eae18628d7a919f43c60a5ae72184db53eb9b",
+    "contentHash": "c5f95ccd6f19a58e0413a2977799c933cd9b982866a3a479f89c25e4666a4253",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-19T04:16:01.478Z"
   },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
