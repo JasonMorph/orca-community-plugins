@@ -575,6 +575,12 @@
     "repoId": 1498278202,
     "firstSeen": "2026-12-18T06:45:15.411Z"
   },
+  "adamrussak.graphify-studio@0.1.7": {
+    "commit": "00515f687a6efca5a58fcd231a4d8da504bfa255",
+    "contentHash": "a8f5c0492944d6a3189b628c4c9265bab91806a3bc0ae8ca308355f4cced77e8",
+    "repoId": 1498278202,
+    "firstSeen": "2026-12-19T09:09:18.811Z"
+  },
   "adamski93.whalesong@1.0.0": {
     "commit": "c1647f86a3951163113f8c296e28dbf850e9fad5",
     "contentHash": "c26239cc8f1e7cc25a4a5016dfb7af1f8783fafd0dd8817bd8ae0a9d33978ce5",
@@ -2476,6 +2482,12 @@
     "contentHash": "dfadca5be6d97788ba928aa8ae8b72fd8456afed88c643eaa4f94a86baf25f67",
     "repoId": 1490280102,
     "firstSeen": "2026-12-09T22:17:33.575Z"
+  },
+  "askripe.run-and-notify-block@0.6.3": {
+    "commit": "d9d48c3fae7936710c715949e05cc12b00cb3ed8",
+    "contentHash": "d5d14ed26c018c1e41452f42ec4c8d3541d8e62cb2220ca487ca39e2d1822476",
+    "repoId": 1490280102,
+    "firstSeen": "2026-12-19T09:09:18.811Z"
   },
   "asobi-kobo.zundamon-voice@0.3.5": {
     "commit": "a414c01127742cff66f521f6186b7574b438af38",
@@ -4529,6 +4541,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T08:42:27.526Z"
   },
+  "chaoc2624.board-pro@0.9.6": {
+    "commit": "a31106a2ad0d88accf766efea3095578fe8ba70b",
+    "contentHash": "91066f2ca7b778d556c3d201a1ba35e911ad9c105240dc8646bb183564bcfaca",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T09:09:18.811Z"
+  },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",
     "contentHash": "228c93df6c85366dac7fa89ed18372c57b53f371ef9d992060abfc7077ae6875",
@@ -4624,6 +4642,12 @@
     "contentHash": "0521862d26f0daaac720741bfcabf2487a4ff3395d4d8fff01197800855e894a",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T06:42:59.922Z"
+  },
+  "chocologism.latex-revise-studio@0.3.2": {
+    "commit": "3395edc537914fed7b0bbc22e0988c3e43bb0655",
+    "contentHash": "6255aca42eaf99e978ea7a11682701fd0c090c87e16448743aa8e1541cac49cc",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T09:09:18.811Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -8554,6 +8578,12 @@
     "contentHash": "9b84d106408d05cee6a78cf06179e96aedc40138e04bb68b93972a4b447dd50f",
     "repoId": 1448822326,
     "firstSeen": "2026-11-06T23:12:04.996Z"
+  },
+  "generativereality.cctabs@0.1.0": {
+    "commit": "e88a2b2f0ed0e38c92fe1597d7edf9d682774b62",
+    "contentHash": "6137db4e7f76df779eb2e8249c08df71427a04e131de8c137dbb8f0114fe6a3c",
+    "repoId": 1502980085,
+    "firstSeen": "2026-12-19T09:09:18.811Z"
   },
   "gengdy1545.texpane@0.1.0": {
     "commit": "b05bbf0fab3071d1aee2274d2c54ed3611517688",
