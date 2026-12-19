@@ -4355,6 +4355,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T15:42:54.121Z"
   },
+  "chaoc2624.board-pro@0.10.10": {
+    "commit": "d1b7f4f7598a0813a78e1a66083e6e3f130da971",
+    "contentHash": "b66d5e3dcda47b95c0b9ebb524c9460e5ee23d623d85f20fb8cd0837820b9d9b",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T19:16:12.494Z"
+  },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
     "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
@@ -8176,6 +8182,12 @@
     "contentHash": "38a8348d3ef20bbd110740fe4318cab6a4254cacdc9eaa76ad3078e40eafe44a",
     "repoId": 1477978795,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "fawaikuangtuzhangfei.workbench-prompts@1.0.0": {
+    "commit": "eabd1395e8a8f2761bb91b3f5d90863901225d84",
+    "contentHash": "af036246bc0fad88c610cc0e078ab7e7c98dc2689fa91bd5af8dca5d24d76dd1",
+    "repoId": 1503604866,
+    "firstSeen": "2026-12-19T19:16:12.494Z"
   },
   "fbqweasd.antigravity-usage@0.1.0": {
     "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
