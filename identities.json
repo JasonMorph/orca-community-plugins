@@ -1433,6 +1433,12 @@
     "repository": "claimeval/claimeval-orca",
     "firstSeen": "2026-12-18T17:42:54.310Z"
   },
+  "clawsouls.clawsouls": {
+    "repoId": 1499050948,
+    "ownerId": 261226099,
+    "repository": "clawsouls/clawsouls-orca-plugin",
+    "firstSeen": "2026-12-19T08:07:41.121Z"
+  },
   "claygao.fleet-flow": {
     "repoId": 1499593616,
     "ownerId": 48955965,
@@ -7531,6 +7537,12 @@
     "ownerId": 195412331,
     "repository": "yakwu/orca-feishu-bots",
     "firstSeen": "2026-12-08T08:42:47.993Z"
+  },
+  "yanxz526.before-after-diff": {
+    "repoId": 1503006834,
+    "ownerId": 199730860,
+    "repository": "Yanxz526/orca-before-after",
+    "firstSeen": "2026-12-19T08:07:41.121Z"
   },
   "yekz.agent-tree": {
     "repoId": 1499226125,
