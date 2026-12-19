@@ -4361,6 +4361,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T17:12:45.971Z"
   },
+  "chaoc2624.board-pro@0.10.6": {
+    "commit": "7aa558c5b98b447005a29ecdc8dece4c0a6a27c5",
+    "contentHash": "a6d4741dc615809b4e370174dbe0e1af5b1d85d0dd2db8722b71578d1d700889",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T17:42:16.355Z"
+  },
   "chaoc2624.board-pro@0.7.13": {
     "commit": "26de8b70e2ccd2e69cb4a034fbb129e1cc38dce6",
     "contentHash": "3f11704684dfd66dd4848332a81e42b5d4d8ac315c9af1857ef44d3314f19d51",
@@ -4750,6 +4756,12 @@
     "contentHash": "b7ac5f85646547dded159eb6e71eaf4f411f1682d1d86c1d943ab42a559860d0",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T12:07:48.966Z"
+  },
+  "chocologism.latex-revise-studio@0.4.1": {
+    "commit": "90b93d0b08711a059996f1d427af0db32ff27f14",
+    "contentHash": "e36a828b1fff208972b3ea398f9aced409514f1267a036552ea9836499522a0a",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T17:42:16.355Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -23740,6 +23752,12 @@
     "contentHash": "4a3ef3922a9f5578713b6c72b9c7c637d06bc67a5fc36aa07847c76cfd383237",
     "repoId": 1443018543,
     "firstSeen": "2026-11-28T07:16:10.264Z"
+  },
+  "v-jimit.linear-releases@0.2.1": {
+    "commit": "ab6e543cc4433c727cb7e5fdeb24eda7e7560c7b",
+    "contentHash": "c3fdae4e8ebef4f55c846af640231be3a67e5c4d5b794763f468dbb9baa98f3c",
+    "repoId": 1503505939,
+    "firstSeen": "2026-12-19T17:42:16.355Z"
   },
   "v1cferr.git-sync@1.0.0": {
     "commit": "009c5987b22196580cca81dac8350f16e82503a3",
