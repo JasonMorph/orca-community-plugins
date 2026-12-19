@@ -3047,6 +3047,12 @@
     "repoId": 1496244741,
     "firstSeen": "2026-12-18T17:14:42.816Z"
   },
+  "bdjohnson72.orbit-panel@1.3.1": {
+    "commit": "a320a41da0a70c0a0140599736673a78108f130e",
+    "contentHash": "379b150716f84f7b2ce8625a31a5496f3a35ba8611121fc21f42ec35703a7cde",
+    "repoId": 1496244741,
+    "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
   "be0hhh.cpp-kit@1.0.1": {
     "commit": "ac14acefb6f5e3404706211ac08b2805690bee10",
     "contentHash": "31e4ea0991491432f71e2d9364360ba5eb1e05ec420405f1809b5e3d31d3f9d6",
@@ -4361,6 +4367,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T19:16:12.494Z"
   },
+  "chaoc2624.board-pro@0.10.12": {
+    "commit": "91f6a3610207053a028f34a7dff525813d6cf7e0",
+    "contentHash": "538a30c3fccdbe21353e0241a48e526a0efca188260427c95608107d64978f24",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
     "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
@@ -4804,6 +4816,12 @@
     "contentHash": "6380ec17c8e47af7cfcdb0995e576b188160b8fc31a72bc2f263a66f97398635",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T19:08:17.623Z"
+  },
+  "chocologism.latex-revise-studio@0.4.8": {
+    "commit": "b3c23a44cbf0400ced0630bede0040bb8290b17d",
+    "contentHash": "fc46617134b90f4f205ad50b0a171560c77706e9db690d7de31b22d4cc845d6f",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T19:42:28.760Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -17597,11 +17615,23 @@
     "repoId": 1493998635,
     "firstSeen": "2026-12-16T17:12:43.318Z"
   },
+  "nemreaper.nem-obsidian@1.1.3": {
+    "commit": "f1adfc624d10fd98cd26dca5a377fab179561342",
+    "contentHash": "7f8e1e544b5708db73fa558761eb69a6275c3ee04b96888489c3f4fc044b7dbb",
+    "repoId": 1493998635,
+    "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
   "nemreaper.nem-voice@1.1.1": {
     "commit": "42bd721fd598b95c7b3a5c78519ba6df1fbaa1b1",
     "contentHash": "7391089562222df40cf6fad74bd0f290e3f8a9832aade2574431ceb70732f602",
     "repoId": 1499483357,
     "firstSeen": "2026-12-16T17:37:36.030Z"
+  },
+  "nemreaper.nem-voice@1.1.2": {
+    "commit": "aeccce0b7e06099c2eaa7b3657a8374086b3438a",
+    "contentHash": "575b89692c6e8bd9b9627e4f3ce4d237592c6165918215658b4e9eb93cc44f9e",
+    "repoId": 1499483357,
+    "firstSeen": "2026-12-19T19:42:28.760Z"
   },
   "neoagentman.feishu-notify@0.3.0": {
     "commit": "9a7db42ff9c39222a31b7c2b72864c539cea45c3",
@@ -18352,6 +18382,12 @@
     "contentHash": "e4e4dee846d774a83d7ae22fe2cba84a169127803b53643c1e9b25128376908f",
     "repoId": 1473995815,
     "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.315": {
+    "commit": "ee7c5195bf35ef624ddc857fca0a450bfe57a38c",
+    "contentHash": "c2c4c51f64788f42f2465b1d4a79c33fecafc150234f33774bd21bf8c5e18de4",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-19T19:42:28.760Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
