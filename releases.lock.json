@@ -6047,6 +6047,12 @@
     "repoId": 1466328393,
     "firstSeen": "2026-12-05T12:42:48.422Z"
   },
+  "ddochi-nyang.bot-world@1.1.1": {
+    "commit": "f82dc201262a6eb207863bd846faaf02dad839e5",
+    "contentHash": "575b428795ebf51b31d734317fa9e7db0772d186c6823d2eaf99725ece0c54e3",
+    "repoId": 1466328393,
+    "firstSeen": "2026-12-19T11:18:49.918Z"
+  },
   "ddoobyddooby.retro-98-theme@0.1.2": {
     "commit": "ebeb0fdf5357df43f9043a3fa5dd97dc1ddfd9e9",
     "contentHash": "4c97dda1488d76f6f823e5865063653cf057da050afa4e6f1353cd66545de643",
@@ -10498,6 +10504,12 @@
     "contentHash": "2beeb35c868438f8ada71822bad5e8b6a09438d8313cce67b9937712b45b7aa4",
     "repoId": 1463948053,
     "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
+  "icacerescai.walkie@1.3.1": {
+    "commit": "e3c5ad4e79f3a7c0432e9b85f38a497e91ea548e",
+    "contentHash": "0e572ec1d54bece3df0fda03070bee0bdd742ea57a1c1ef8157845285c7868b0",
+    "repoId": 1487391334,
+    "firstSeen": "2026-12-19T11:18:49.918Z"
   },
   "iceq-jo.tape@0.2.0": {
     "commit": "a5e0a0a6076ac85b1da8cbd290aed46ca65c5dbc",

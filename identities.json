@@ -3212,12 +3212,6 @@
     "repository": "ibukimatsubara/orca-subscription-usage",
     "firstSeen": "2026-12-19T10:42:39.892Z"
   },
-  "icaceresc.walkie": {
-    "repoId": 1487391334,
-    "ownerId": 103128282,
-    "repository": "icaceresc/orca-walkie-talkie",
-    "firstSeen": "2026-12-07T18:49:23.710Z"
-  },
   "icacerescai.b-side": {
     "repoId": 1465869478,
     "ownerId": 103128282,
@@ -3229,6 +3223,12 @@
     "ownerId": 103128282,
     "repository": "icacerescai/pixtuoid-orca-windows",
     "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
+  "icacerescai.walkie": {
+    "repoId": 1487391334,
+    "ownerId": 103128282,
+    "repository": "icacerescai/orca-walkie-talkie",
+    "firstSeen": "2026-12-19T11:18:49.918Z"
   },
   "iceq-jo.tape": {
     "repoId": 1502686896,
