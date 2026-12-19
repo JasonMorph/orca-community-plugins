@@ -4373,6 +4373,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T19:42:28.760Z"
   },
+  "chaoc2624.board-pro@0.10.13": {
+    "commit": "6d9801b4675bae227a86d3d0cfe77a4fce689d07",
+    "contentHash": "7949cff0fb6e4b30daa8a18f861bd70529ccdf4df63f930e07f7d1cb2da2f9d0",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T21:12:49.749Z"
+  },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
     "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
@@ -9370,6 +9376,12 @@
     "contentHash": "e3955f6eec18ef21a305ec83539a442a6a9d479cb5a1dd52e9dbbf4d22c8fbae",
     "repoId": 1485996070,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "grigorii-aleksandroff.git-review@0.10.1": {
+    "commit": "08a59c59af72ba94dfa92715e558214d7069e503",
+    "contentHash": "2e120388f3733af69868c4e707d618828487d3b37645b14abc300d1d1192c469",
+    "repoId": 1503134453,
+    "firstSeen": "2026-12-19T21:12:49.749Z"
   },
   "grigorii-aleksandroff.git-review@0.8.0": {
     "commit": "a9d6d8ccbeeb16782397ed94b0aa80d305266d09",
@@ -24718,6 +24730,12 @@
     "contentHash": "36f62457fb38ac7d1285b021de1099ddea078b6524bf75347d14af044cbf6173",
     "repoId": 1480328558,
     "firstSeen": "2026-12-17T11:11:06.178Z"
+  },
+  "williamscohen.feishu-bridge@0.8.0": {
+    "commit": "fe0de16749906bebc0cbff81714c16e370bc214e",
+    "contentHash": "992b4ea9a8bcbb7dd7d9eaefc7a4b6b39fb1de1bf5f25a629d9974d19293e576",
+    "repoId": 1480328558,
+    "firstSeen": "2026-12-19T21:12:49.749Z"
   },
   "williamwxz.bot-for-orca@0.1.4": {
     "commit": "3a9eda639bad9273e12d47d325b41d819c32fb35",
