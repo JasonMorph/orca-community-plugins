@@ -3551,6 +3551,12 @@
     "repoId": 1483496319,
     "firstSeen": "2026-12-13T10:18:39.793Z"
   },
+  "brekit.kanban-for-bot@0.4.0": {
+    "commit": "827d5c5bbae4e19c54c03b521efe45a26ae8f062",
+    "contentHash": "e177675c3c414131e530cf5a0e491eb47adc4d1f3afdf7aa451dc9b3dc2766da",
+    "repoId": 1483496319,
+    "firstSeen": "2026-12-19T23:17:24.306Z"
+  },
   "brentbin.thingweave@0.1.0": {
     "commit": "df972a9bcbbea8c5fa100a6ca2c7cc5e9141da6d",
     "contentHash": "35ee31de3727d9b773846254eb440ca55c2f6669c4997968791102f84c8c55e1",
