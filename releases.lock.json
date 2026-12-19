@@ -7631,6 +7631,12 @@
     "repoId": 1479183952,
     "firstSeen": "2026-12-19T05:14:03.222Z"
   },
+  "evanbiz08.feishu-agent-bridge@0.8.6": {
+    "commit": "5e820fa536a338f4a2ac9e0c4fe73379acbf8308",
+    "contentHash": "676a32980438eee06ae38d59515a428944eb0483a0ec4024a505e74576e9d7f6",
+    "repoId": 1479183952,
+    "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
   "eveetc.flutter-dart@0.3.0": {
     "commit": "d7872de36801c2b2d2ee46a0f843f3635f657159",
     "contentHash": "9a433bbf19d9f1878fa4a6ba2eb9223ebc66b0524a8ebafaf725d1690c10e2b1",
@@ -8980,6 +8986,12 @@
     "contentHash": "a49c3ae639835ec74fb2a5e7eb33e343db29478fc0be60f40e8d9b9addd56eb5",
     "repoId": 1491729147,
     "firstSeen": "2026-12-10T22:43:42.580Z"
+  },
+  "granken.feedbook@0.1.0": {
+    "commit": "93f61b9d07d24d63251237b1f99ae6a741ca6104",
+    "contentHash": "d05ece15dce9ccbb2e2368d99bb2e9ea22594a55f051bb786d548870a5a2ad8a",
+    "repoId": 1502893590,
+    "firstSeen": "2026-12-19T05:42:21.834Z"
   },
   "grblank.tds@0.1.0": {
     "commit": "c368716fb34231fa6a2b769348946b72b55b8159",
@@ -15185,6 +15197,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-19T00:08:37.221Z"
   },
+  "meteorpark.looknmedam@0.19.1": {
+    "commit": "03c095387c695e289cd147216d5ddfa19c8ad31a",
+    "contentHash": "f62e98485d05893327f530ce19751f400ee229496bbb5832c00c378d8614fefd",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -16690,6 +16708,12 @@
     "contentHash": "e062d704406529c3e426f55a78801461fa4ba9d7fbdee649ab38ec8fcb82fa6d",
     "repoId": 1483546981,
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "mwg-logan.change-lens@0.1.0": {
+    "commit": "0117867aea5f0676424a5595a1b0188935d3483f",
+    "contentHash": "c86240cc612a1970e374f378ad4b5f4b76391f19bdf45fc497cf36a66f2cb5d8",
+    "repoId": 1502889745,
+    "firstSeen": "2026-12-19T05:42:21.834Z"
   },
   "mwg-logan.cw-ticket-status@0.1.0": {
     "commit": "bff2a793d39da1df2bef5735819333843b961d23",
@@ -21143,6 +21167,12 @@
     "repoId": 1478945769,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "shienaz.quiver-todo@0.1.5": {
+    "commit": "851a9bd3b64f1ba24e299a7dab084ed5297ee9a1",
+    "contentHash": "bc8f686004ca8c42f2db9783323db97d837fcb15b5c7b88e0b0f1d0065a309d2",
+    "repoId": 1492253951,
+    "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
   "shimabox.orukai@0.6.1": {
     "commit": "2fd9276d751d328d151b9ba31607df292a8c01f5",
     "contentHash": "1688d26ac4f781e54f54e499fd38ea8e705334e9533b430a71f0ffabd0603a11",
@@ -23830,6 +23860,12 @@
     "contentHash": "c9ba23cee0cc4b79eb9adcca43e379ad7dacc4cca0f10a3c15a20ec70108cc57",
     "repoId": 1500174596,
     "firstSeen": "2026-12-18T08:18:43.133Z"
+  },
+  "wds980312.dingtalk-personal-copilot@0.1.5": {
+    "commit": "8739ecd771632df11fdfc790a5dd9c5ede41583f",
+    "contentHash": "378926e0c249dcbfbacbbd794834db17663013b21b4ef4ea54a2bc4fbcfcc3ac",
+    "repoId": 1500174596,
+    "firstSeen": "2026-12-19T05:42:21.834Z"
   },
   "web-monster.stream-deck-control@1.0.1": {
     "commit": "26c6adf202d77254fc273ec50c8b9773c1acf4c3",

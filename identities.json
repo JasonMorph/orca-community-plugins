@@ -2750,6 +2750,12 @@
     "repository": "gouz/tiny-crew",
     "firstSeen": "2026-12-10T22:43:42.580Z"
   },
+  "granken.feedbook": {
+    "repoId": 1502893590,
+    "ownerId": 5434467,
+    "repository": "granken/plotloop-Orca-feedbook",
+    "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
   "grblank.tds": {
     "repoId": 1488430516,
     "ownerId": 193901712,
@@ -4928,6 +4934,12 @@
     "repository": "mustafakylmz/orca-git-workbench",
     "firstSeen": "2026-12-04T13:42:46.205Z"
   },
+  "mwg-logan.change-lens": {
+    "repoId": 1502889745,
+    "ownerId": 2997336,
+    "repository": "MWG-Logan/orca-change-lens",
+    "firstSeen": "2026-12-19T05:42:21.834Z"
+  },
   "mwg-logan.cw-ticket-status": {
     "repoId": 1502457723,
     "ownerId": 2997336,
@@ -6247,6 +6259,12 @@
     "ownerId": 24503843,
     "repository": "shenkegs/orca-agent-token-monitor",
     "firstSeen": "2026-12-01T07:28:51.812Z"
+  },
+  "shienaz.quiver-todo": {
+    "repoId": 1492253951,
+    "ownerId": 61568270,
+    "repository": "Shienaz/Quiver-ToDoList",
+    "firstSeen": "2026-12-19T05:42:21.834Z"
   },
   "shimabox.orukai": {
     "repoId": 1494599257,
