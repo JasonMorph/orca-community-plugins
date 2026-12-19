@@ -3680,6 +3680,12 @@
     "repository": "JealousGx/orca-plugins",
     "firstSeen": "2026-12-11T12:25:55.931Z"
   },
+  "jecyxyf.colab-plugin": {
+    "repoId": 1500070900,
+    "ownerId": 89952284,
+    "repository": "jecyxyf/orca-colab-plugin",
+    "firstSeen": "2026-12-19T19:08:17.623Z"
+  },
   "jecyxyf.tps-plugin": {
     "repoId": 1449216058,
     "ownerId": 89952284,

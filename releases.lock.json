@@ -4379,6 +4379,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T18:42:43.381Z"
   },
+  "chaoc2624.board-pro@0.10.9": {
+    "commit": "861346f1022d32b67932b872d94457bc9c5d723f",
+    "contentHash": "9961082a1dfbc41f87a120b01eb2d055ebeecbceff2b227d64f71418ce888b4e",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-19T19:08:17.623Z"
+  },
   "chaoc2624.board-pro@0.7.13": {
     "commit": "26de8b70e2ccd2e69cb4a034fbb129e1cc38dce6",
     "contentHash": "3f11704684dfd66dd4848332a81e42b5d4d8ac315c9af1857ef44d3314f19d51",
@@ -4786,6 +4792,12 @@
     "contentHash": "f69fe1c2fa316b7b38fc27213319acab38b9b833436b3ad179ab0767b53f6d48",
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T18:42:43.381Z"
+  },
+  "chocologism.latex-revise-studio@0.4.7": {
+    "commit": "f8df1f75b2219a39fba5b307d2e643a343fa1071",
+    "contentHash": "6380ec17c8e47af7cfcdb0995e576b188160b8fc31a72bc2f263a66f97398635",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T19:08:17.623Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -7427,6 +7439,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-18T11:14:26.302Z"
   },
+  "elourenco.legion@1.0.3": {
+    "commit": "b7834c263e5902844727afd1c5fb31570ba6f9f1",
+    "contentHash": "5e48a2f5e6c1c0865dc0333ae0c5f9dee60fb71c88c888ad98eaf12f725c564a",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-19T19:08:17.623Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -9262,6 +9280,12 @@
     "contentHash": "6fc146ac67ce041ed295bc679e7fe59f9cab51545420aa8215aa314d85f61d73",
     "repoId": 1501793763,
     "firstSeen": "2026-12-19T15:09:31.406Z"
+  },
+  "gotempsh.temps-preview@0.9.2": {
+    "commit": "0a87fcebd097974c6ff7612cdc342ff3929e2399",
+    "contentHash": "446a98baa10d986a0024431498152b3ac294fd4b03e0585eca17a5a7580f5bda",
+    "repoId": 1501793763,
+    "firstSeen": "2026-12-19T19:08:17.623Z"
   },
   "gouz.tiny-crew@0.1.5": {
     "commit": "8ed4e1c35cd0de9db4de347ed056d4e8b72366d2",
@@ -11656,6 +11680,12 @@
     "contentHash": "254fe9d7c81002c291513ff3724663122ba489e295d3f5a68360d16c4e350154",
     "repoId": 1492614693,
     "firstSeen": "2026-12-11T12:25:55.931Z"
+  },
+  "jecyxyf.colab-plugin@0.0.5": {
+    "commit": "dc327754fb78e56217536b23fdc41d4128584c87",
+    "contentHash": "5e1399a84a3af85f28f8418da456dee6a5d4853d95ea8a2778a2ba01af3e85c2",
+    "repoId": 1500070900,
+    "firstSeen": "2026-12-19T19:08:17.623Z"
   },
   "jecyxyf.tps-plugin@1.6.10": {
     "commit": "05b99071cd99306da63fdd1f0f41ee8cfb461624",
