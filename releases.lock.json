@@ -13721,6 +13721,12 @@
     "repoId": 1488279032,
     "firstSeen": "2026-12-11T03:47:16.142Z"
   },
+  "lucas-caribe.agent-kanban@0.10.0": {
+    "commit": "57107fcf571a69ec2e1da4be2e21cf9429cd38e4",
+    "contentHash": "e759a3b9857aa13968c53833338908f6850393b4381f59f400a4f0002a35dfdf",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-19T07:42:19.037Z"
+  },
   "lucas-caribe.agent-kanban@0.4.0": {
     "commit": "bf07edf63f8a94f752905e232a1e57eb67553c65",
     "contentHash": "0db92eeb3f3bed5e8597e5847942a4f4b1e832d41916d08b503638384e9fbbd2",
