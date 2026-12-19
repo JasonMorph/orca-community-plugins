@@ -16613,11 +16613,23 @@
     "repoId": 1502457723,
     "firstSeen": "2026-12-18T22:42:47.056Z"
   },
+  "mwg-logan.cw-ticket-status@0.2.1": {
+    "commit": "3cd40e1d79c0137fac72e38e6d8a0f46599d27b7",
+    "contentHash": "a6028ac0373c71a3dc89079777477a3cb87ff4a23ae4d28c3079b4db3c6e3522",
+    "repoId": 1502457723,
+    "firstSeen": "2026-12-19T00:47:56.649Z"
+  },
   "mwg-logan.discord-presence@0.3.0": {
     "commit": "545ae81e8980af185d2b730703a1bbb887d55d99",
     "contentHash": "9d8dc2c277108411ea977e93bbfdd53ec190d765d4f5a86f775b16b78553dbb3",
     "repoId": 1482853697,
     "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.discord-presence@0.3.1": {
+    "commit": "5bbbc89d5ca28e64c95a55950c4be207c39d54aa",
+    "contentHash": "dcf5c8ed113e9f800bccb4d1ac88e93dbe2e2da99f894cc737573b00c3203c1c",
+    "repoId": 1482853697,
+    "firstSeen": "2026-12-19T00:47:56.649Z"
   },
   "mwg-logan.flow-deck@0.1.0": {
     "commit": "9c653ddf6cf2c7486883e15d439a723c03c396c4",
@@ -16631,11 +16643,23 @@
     "repoId": 1502447340,
     "firstSeen": "2026-12-18T22:42:47.056Z"
   },
+  "mwg-logan.flow-deck@0.2.1": {
+    "commit": "1fc6a3b25d662a4453461a1fb7f3c36134035fb8",
+    "contentHash": "c2b9233549adb66f8c0182054c4150b5aac5dcc06b4e3d3687f2b46fdf874557",
+    "repoId": 1502447340,
+    "firstSeen": "2026-12-19T00:47:56.649Z"
+  },
   "mwg-logan.immy-sessions@0.1.0": {
     "commit": "272c20771f8c930a8f2ba024801622744aaf6317",
     "contentHash": "4df42a8272f75cdeea0c327dd7125a46a4145a12c30bd8bbf46093760e98b993",
     "repoId": 1502375822,
     "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "mwg-logan.immy-sessions@0.1.1": {
+    "commit": "31472fd636cea414c5126a2dec1146010e1647cf",
+    "contentHash": "c8af88d140c80a7bfc1852e71eea7430a52264e2e230955c281675717fc3c580",
+    "repoId": 1502375822,
+    "firstSeen": "2026-12-19T00:47:56.649Z"
   },
   "mxp-xc.clarity-chat@1.0.0": {
     "commit": "be9af446ae74b879a17a0bfb172f5a0dd52d2ca3",
