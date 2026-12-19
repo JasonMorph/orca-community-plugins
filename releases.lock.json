@@ -8519,6 +8519,12 @@
     "repoId": 1144426863,
     "firstSeen": "2026-12-18T15:10:33.943Z"
   },
+  "frehu.fresh-file-explorer@1.21.0": {
+    "commit": "cf937ea93b3e18453ed07e7263b3a61158891eee",
+    "contentHash": "f3af7d7261121652cb4f89417330c1dcfbe04e19bf4562ac9e0120fd1ba84087",
+    "repoId": 1144426863,
+    "firstSeen": "2026-12-19T13:12:51.264Z"
+  },
   "fromnextworld.agent-factory-lab@0.1.0": {
     "commit": "649cc6c835237b91e6b7d3c986b6038981643f34",
     "contentHash": "b8a5128935b688d2fa6d841c68c988e8eed2c3e75d8b5f25763d0e98d5e227eb",
@@ -20098,6 +20104,12 @@
     "contentHash": "c1a21fa7c872de8e1f0e0dce43ff83a586ab21cb20461067a6024810e3f1e9e5",
     "repoId": 1448428108,
     "firstSeen": "2026-11-07T17:11:38.066Z"
+  },
+  "rohitg00.agentmemory@0.2.0": {
+    "commit": "46d8a75126af652b43ce2612a2013d1ab2befac8",
+    "contentHash": "27b0e15dbee6133a17b24deee386f5b6d459b04e51fc9eb6952d06b48745484d",
+    "repoId": 1166408297,
+    "firstSeen": "2026-12-19T13:12:51.264Z"
   },
   "rolottr.auto-collapse@1.0.0": {
     "commit": "ef486c35074d20a4d47304a8c9fac1eba5393fe5",
