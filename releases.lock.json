@@ -8201,6 +8201,12 @@
     "repoId": 1499910584,
     "firstSeen": "2026-12-18T18:17:57.634Z"
   },
+  "fluencelabs.ai-spend@0.1.1": {
+    "commit": "2792273e14c2ee0ac16e981e8e587146d4ed2162",
+    "contentHash": "337e158c2313852d2e30cb02742515f010aa42d77380eccf757a23f43613b1fb",
+    "repoId": 1502716977,
+    "firstSeen": "2026-12-19T02:09:36.736Z"
+  },
   "flumpiey.log-viewer@0.2.0": {
     "commit": "9234b2edd67ed4d90af00209fce124d98962d83f",
     "contentHash": "39874a2163eb64e643f60b5c74397512edeb15fba9725ef723baa8679ede338f",

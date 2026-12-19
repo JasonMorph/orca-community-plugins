@@ -2480,6 +2480,12 @@
     "repository": "flpdorea/orca-otel-exporter",
     "firstSeen": "2026-12-18T16:42:46.814Z"
   },
+  "fluencelabs.ai-spend": {
+    "repoId": 1502716977,
+    "ownerId": 30414417,
+    "repository": "fluencelabs/orca-ai-spend",
+    "firstSeen": "2026-12-19T02:09:36.736Z"
+  },
   "flumpiey.log-viewer": {
     "repoId": 1491352972,
     "ownerId": 15123171,
