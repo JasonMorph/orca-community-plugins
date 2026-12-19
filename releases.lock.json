@@ -6833,6 +6833,12 @@
     "repoId": 1356637323,
     "firstSeen": "2026-11-26T04:43:17.080Z"
   },
+  "dzyamon.ai-account-by-project@0.6.3": {
+    "commit": "bb1e5bcffdce7cc2c0253eab7b49058da5e94795",
+    "contentHash": "1883173cf1424d7c77da022a657dee15c1f42ed8038a1fb017d7346d66e63fac",
+    "repoId": 1502666452,
+    "firstSeen": "2026-12-19T00:08:37.221Z"
+  },
   "ebbop.italiano@1.4.255": {
     "commit": "76e40ef5b8749ac982fab4b74bb2f65e5f104ecf",
     "contentHash": "d8399cdfc10f16a8da74b6dc4230b04693194568fc229f73d46041cd38ecc5de",
@@ -10271,6 +10277,12 @@
     "repoId": 1487391334,
     "firstSeen": "2026-12-18T13:42:33.597Z"
   },
+  "iceq-jo.tape@0.2.0": {
+    "commit": "a5e0a0a6076ac85b1da8cbd290aed46ca65c5dbc",
+    "contentHash": "ff2afde862d34b858578b9131cc47cdfe881627ef58e351ac840f545f706d97e",
+    "repoId": 1502686896,
+    "firstSeen": "2026-12-19T00:08:37.221Z"
+  },
   "icodelifee.dither-glass@0.5.0": {
     "commit": "e13f611897567660240044d42424e1fe083695ce",
     "contentHash": "299a5b932c1ffc9ad0917955e62bfe3e7e0324e9ace97c84ca56be8db579ca4d",
@@ -11920,6 +11932,12 @@
     "contentHash": "eff12920e25188a1b966b18ad4454aa242a5752b3842c5093339df7e6b74885f",
     "repoId": 1492455274,
     "firstSeen": "2026-12-14T10:10:36.707Z"
+  },
+  "kar1n1911.roundtable@1.0.1": {
+    "commit": "3d8be14d19d058fa97afc1a44386bc6a60828a5c",
+    "contentHash": "c82c25e1e9084b6f29af8af70873d667ff361a6369b2dfaec50ea4c530eae4fb",
+    "repoId": 1502681044,
+    "firstSeen": "2026-12-19T00:08:37.221Z"
   },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
@@ -15058,6 +15076,12 @@
     "contentHash": "20e73705c09fc4491ff72b7d41f08349472b5b8d29b20adea2ddb42c3d7c0efc",
     "repoId": 1483065336,
     "firstSeen": "2026-12-18T17:42:54.310Z"
+  },
+  "meteorpark.looknmedam@0.18.0": {
+    "commit": "cfaf3a9af9d5026c83c5fd1faa90051b580e97b3",
+    "contentHash": "536c54a80ec0b566cb3ceb8338691e3e004bc2ae68923f181386f8c72ff07258",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-19T00:08:37.221Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
