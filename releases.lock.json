@@ -4649,6 +4649,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-19T09:09:18.811Z"
   },
+  "chocologism.latex-revise-studio@0.3.3": {
+    "commit": "bdee52facd878557bfa8077b40c68c4e12038234",
+    "contentHash": "840609f6c079583ecff164338cbd339ee8295169d50a35bbd073e9d352196de0",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-19T09:42:51.035Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
@@ -12124,6 +12130,12 @@
     "contentHash": "c82c25e1e9084b6f29af8af70873d667ff361a6369b2dfaec50ea4c530eae4fb",
     "repoId": 1502681044,
     "firstSeen": "2026-12-19T00:08:37.221Z"
+  },
+  "kar1n1911.roundtable@1.1.0": {
+    "commit": "3776e174e5c2822bcee9012103dc3e6998b46d49",
+    "contentHash": "b3a686a9791b548cc55bb729ede56ee0d3f161bd077cb0f646be25913831e19b",
+    "repoId": 1502681044,
+    "firstSeen": "2026-12-19T09:42:51.035Z"
   },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
