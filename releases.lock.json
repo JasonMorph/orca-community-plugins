@@ -6425,6 +6425,12 @@
     "repoId": 1504310009,
     "firstSeen": "2026-12-20T16:43:18.915Z"
   },
+  "deaglepc.midnight-sleigh@2.0.3": {
+    "commit": "688a7ac9e8ef41b4d52c335b2c78f88023c5736d",
+    "contentHash": "758d8021c0aaef7917e3d4bf68d07c7c02a25d5133873b83ff76d50efba0f34f",
+    "repoId": 1504310009,
+    "firstSeen": "2026-12-20T17:08:47.794Z"
+  },
   "deaglepc.pulse-monitor@1.6.3": {
     "commit": "0dccc98fe81b1a7262520c83a70d9d887dd7b88e",
     "contentHash": "c0cfedcba755cf48d060ffd25d6c8867ed7373512cb5eff1988fff8508a9b730",
@@ -18839,6 +18845,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T16:22:10.313Z"
   },
+  "octavioserpe.pr-review@0.1.1": {
+    "commit": "41078c08fe76432e6e5e9c1a336c4c5a7c346cff",
+    "contentHash": "e2cc4be177f61db50d50b1ffec4856d12438dc60fdd9b399c1fd2d915f8e6f51",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T17:08:47.794Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -22456,6 +22468,12 @@
     "contentHash": "6bf134cdebff630ae0bf503e9456a0cc4d78d0db409911e9e34b444891a3db95",
     "repoId": 1492253951,
     "firstSeen": "2026-12-20T13:16:31.396Z"
+  },
+  "shienaz.quiver-todo@0.2.1": {
+    "commit": "4c9064712b78ffacaa779353855187d58a38ca43",
+    "contentHash": "de1c9125c0e151b1cfdabbe49819a1fb47dace6333d6bdd4032c54a6ac0c310d",
+    "repoId": 1492253951,
+    "firstSeen": "2026-12-20T17:08:47.794Z"
   },
   "shimabox.orukai@0.6.1": {
     "commit": "2fd9276d751d328d151b9ba31607df292a8c01f5",
@@ -27124,6 +27142,12 @@
     "contentHash": "d06b334bd80af6f000e8f993b47c7b0ff34c9d83caa12edc657a4f79dab60f2f",
     "repoId": 1495312085,
     "firstSeen": "2026-12-20T08:08:28.528Z"
+  },
+  "zdraveski.dandori@1.4.0": {
+    "commit": "4400f2fa7520e49f0a4a0918aa272859db1613c0",
+    "contentHash": "4272dbfb0f7bbbf7709394bb133317d5d145fbdb0572764890fa865a58f943dc",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-20T17:08:47.794Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
