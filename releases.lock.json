@@ -3713,6 +3713,12 @@
     "repoId": 1503572171,
     "firstSeen": "2026-12-20T08:08:28.528Z"
   },
+  "brucecheung666.agent-trajectory@0.3.0": {
+    "commit": "9a09019a0e27f988200ff9870073ed6da1635ba1",
+    "contentHash": "9efa99699f50cfb0204df9d2f515b01e619153e126eee81ee52160e06f47f82c",
+    "repoId": 1503572171,
+    "firstSeen": "2026-12-20T10:42:35.774Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -14248,6 +14254,12 @@
     "contentHash": "d27aa04d4c52646b0a24751fd3cdfbeecf4f5b93c915049b342d98e3b339d433",
     "repoId": 1501338196,
     "firstSeen": "2026-12-19T23:42:32.770Z"
+  },
+  "llima.craftar-graph@0.9.6": {
+    "commit": "b8e2ed7bdae8c18fc20f03899b8b61addf351862",
+    "contentHash": "53d573f2b887d8e89eebb835e4e3e064822e0d02ffba51ef83ffa278b55f41db",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-20T10:42:35.774Z"
   },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",
