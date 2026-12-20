@@ -857,6 +857,12 @@
     "repoId": 1504781644,
     "firstSeen": "2026-12-20T21:08:08.153Z"
   },
+  "adminturneddevops.substrate-stats@1.0.1": {
+    "commit": "4383bba3593a1bb328cfadd75810be60b940f3d9",
+    "contentHash": "81f2a24a9ee19662cab584f4eaac8d74adffa91ccce74a7389609c3e0b4ce205",
+    "repoId": 1504781644,
+    "firstSeen": "2026-12-20T21:15:54.482Z"
+  },
   "aeldi.agent-advisor@0.1.1": {
     "commit": "02d0660d66564568fd1a6eccc28c5138d62c289b",
     "contentHash": "9dc6af83fdd2c5b6d3676ccdb5f28e7bde2f2b3781c08bd594a51daba8711482",
