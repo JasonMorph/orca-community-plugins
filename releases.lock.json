@@ -10739,6 +10739,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-20T10:14:33.160Z"
   },
+  "hyperherox.fixly@0.13.0": {
+    "commit": "cb2fab15fdbba08d537b46f78303903fa90a9b5d",
+    "contentHash": "b152ad25dc822724b330033375f59f0e23e0f8421d0bdf717f191b1fbf4d5d85",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-20T17:44:03.265Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -14986,6 +14992,12 @@
     "contentHash": "69a72fccfe779ba8ae96ab47d61d025084af5f20debf30aeb68d828c7e0ff33d",
     "repoId": 1503727398,
     "firstSeen": "2026-12-20T16:43:18.915Z"
+  },
+  "lyh20073.intelligent-ui@4.2.2": {
+    "commit": "6c5338e3acfdb38e46690c465a550e9f80daae9d",
+    "contentHash": "815e226e7f33135024aabe9ebd0e1adf5df31722cd42aa47a66ebb5a2ce6590b",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-20T17:44:03.265Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -20686,6 +20698,12 @@
     "contentHash": "98163d8ef0d735476c6a6b38bfa01413a80fa50a55ea64255bff2c7599442134",
     "repoId": 1488353164,
     "firstSeen": "2026-12-08T12:09:42.787Z"
+  },
+  "resolflow.resolflow-for-orca@0.1.0": {
+    "commit": "e071b631b8fa029e779cb18d08cb80ce2be0a743",
+    "contentHash": "377f09c04639e7bde2a0779bbad928cb71ce958b123fd5f1b3dff3f09d97b3c1",
+    "repoId": 1497461541,
+    "firstSeen": "2026-12-20T17:44:03.265Z"
   },
   "reworkio.rework-proof-and-scan@1.0.0": {
     "commit": "4a3d3503b2f398f72b16835396fe6313f614d31d",
