@@ -5933,6 +5933,12 @@
     "repoId": 1453841336,
     "firstSeen": "2026-11-11T11:13:12.346Z"
   },
+  "cwsbrian.session-worktrees@0.1.1": {
+    "commit": "8b5907d5f331a0bffb41e87141a2f02d6c128456",
+    "contentHash": "0c9bac8cc1b9fa0256345f82b3b3d97a5bb69fd1ebc79c04d6bf928f948c7033",
+    "repoId": 1503323487,
+    "firstSeen": "2026-12-20T14:09:31.655Z"
+  },
   "cynosure159.tab-auto-rename@0.1.0": {
     "commit": "fd660ec34a420eff7e0fd667cf1f9bd7b63e4186",
     "contentHash": "9858218a0aaf84a9f85d2e5a2913fe864088974b2fe39fc5e345094523a40c37",
@@ -6893,6 +6899,12 @@
     "repoId": 1444105283,
     "firstSeen": "2026-12-12T12:46:22.803Z"
   },
+  "dohaidang.vietnamese@1.5.0": {
+    "commit": "e44c8efddb6908e8c9f29b4d7ce710b250236d8a",
+    "contentHash": "c271bd17e7e620a47d16c7055ed060ba5f2f94095de556211e0e7bbfc8962f5e",
+    "repoId": 1444105283,
+    "firstSeen": "2026-12-20T14:09:31.655Z"
+  },
   "dohaidang.wallpaper-studio@1.0.2": {
     "commit": "6c254ae76114bc045fd48c9c22dad80a7f96fccc",
     "contentHash": "10c45ff8cc35a5f707a5aa52aafad5e43f96ea77a8d498e925c8bd9e3b9f624b",
@@ -7180,6 +7192,12 @@
     "contentHash": "acd7dfe8a8732d82b0f456730176224e37de87cf9d119e2b81abc31cca1f4f19",
     "repoId": 1459957480,
     "firstSeen": "2026-12-19T01:42:44.774Z"
+  },
+  "duegin.ensemble@0.5.29": {
+    "commit": "9a856b4392049d11bffe52a442db51a88df1c266",
+    "contentHash": "500b4616cf0aa6a1ca05a993b22602d9052f2c413b3286d46e349581c55533e0",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-20T14:09:31.655Z"
   },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
@@ -8578,6 +8596,12 @@
     "contentHash": "1f5f5273a5c19fc875e1b45af74a5b0a7c9c0a7a70b3eb3e912cd0a0a26b3347",
     "repoId": 1483458605,
     "firstSeen": "2026-12-17T12:09:27.168Z"
+  },
+  "fhat-dev.latex-workshop@0.2.2": {
+    "commit": "cb4783a3830be8af2dea2628792a008da3dcd833",
+    "contentHash": "f09c561bd25b2b8425904fcbb50ac2113a5d512f498e47f02c00ed10488add62",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-20T14:09:31.655Z"
   },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
@@ -11446,6 +11470,12 @@
     "contentHash": "fad685fe7f00a23b9d9ef50e1af8002bc69271e5fd529e55ef7325eaa4c6ccf3",
     "repoId": 1442493926,
     "firstSeen": "2026-11-02T05:39:32.817Z"
+  },
+  "intelmib.voice@0.1.3": {
+    "commit": "a24b9ac8d8233fba361217f1ce25b624e1cbc15e",
+    "contentHash": "12e3b2bd11eb62c0bc672c289f3aa079ed62a1d6b2eef4af38d2474b2225aa4d",
+    "repoId": 1502611157,
+    "firstSeen": "2026-12-20T14:09:31.655Z"
   },
   "io-oi-ai.inplain@0.1.1": {
     "commit": "fa9e986a3c28a882a83d9c25af19763c8cbadd96",

@@ -1643,6 +1643,12 @@
     "repository": "cuni0716/monokai-pro-orca",
     "firstSeen": "2026-11-11T11:13:12.346Z"
   },
+  "cwsbrian.session-worktrees": {
+    "repoId": 1503323487,
+    "ownerId": 40372732,
+    "repository": "cwsbrian/orca-session-worktrees",
+    "firstSeen": "2026-12-20T14:09:31.655Z"
+  },
   "cynosure159.tab-auto-rename": {
     "repoId": 1489905854,
     "ownerId": 29699738,
@@ -2503,6 +2509,12 @@
     "ownerId": 9928476,
     "repository": "fernando24164/vault-secrets",
     "firstSeen": "2026-12-04T12:23:01.782Z"
+  },
+  "fhat-dev.latex-workshop": {
+    "repoId": 1501704041,
+    "ownerId": 362932366,
+    "repository": "fhat-dev/orca-latex-workshop",
+    "firstSeen": "2026-12-20T14:09:31.655Z"
   },
   "fhat-dev.openpbs-toolkit": {
     "repoId": 1497272758,
@@ -3517,6 +3529,12 @@
     "ownerId": 198419463,
     "repository": "InsForge/orca-instabox-plugin",
     "firstSeen": "2026-11-02T05:39:32.817Z"
+  },
+  "intelmib.voice": {
+    "repoId": 1502611157,
+    "ownerId": 3740896,
+    "repository": "intelmib/plugin-orca-voice",
+    "firstSeen": "2026-12-20T14:09:31.655Z"
   },
   "io-oi-ai.inplain": {
     "repoId": 1484975528,
