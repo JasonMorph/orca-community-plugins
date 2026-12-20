@@ -6299,6 +6299,12 @@
     "repoId": 1503984198,
     "firstSeen": "2026-12-20T05:14:19.136Z"
   },
+  "deaglepc.automation-control@1.1.0": {
+    "commit": "be6863a7845affd8fbbfda0a8ffc20ff7c11a933",
+    "contentHash": "d368ad50016a04eac0cd30fe82947db874973051a96ff285ca18929270630a02",
+    "repoId": 1503984198,
+    "firstSeen": "2026-12-20T09:42:29.261Z"
+  },
   "deaglepc.grok-template-importer@1.3.2": {
     "commit": "9950f7c96476d2e3485299f6b48a710786edadb8",
     "contentHash": "b891e5c326181ed90ba9ccedefec4c4bef36b6d0b76b7870603fe48958f38a9f",
