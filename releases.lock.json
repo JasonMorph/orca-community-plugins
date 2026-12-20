@@ -27545,6 +27545,12 @@
     "repoId": 1484470964,
     "firstSeen": "2026-12-13T06:08:37.631Z"
   },
+  "zoispag.cli-auth-status@0.1.1": {
+    "commit": "1fcd70b5bb4dccbe671853b84ac35688a98361c9",
+    "contentHash": "a7219874e1d638797da05f9f0ad6bf45a3e162d38fcb6ad6e7ebe64b0f74de59",
+    "repoId": 1504704162,
+    "firstSeen": "2026-12-20T18:42:57.607Z"
+  },
   "zoorg314.pixel-worlds@2.3.0": {
     "commit": "1b1d92c81cafee55e044c3f5267911e7c51465b0",
     "contentHash": "3108c1f21925f11a11fda8c01606cdd604f3509d3c2355522a18554bb2021da1",
