@@ -15569,6 +15569,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-19T12:42:24.297Z"
   },
+  "matrix7095.owlgate@4.12.3": {
+    "commit": "36c8ef4e73e3d2c116600126fb0b011ad00db026",
+    "contentHash": "1a9a52b45660b84aa26070c9ce6c67f6babfde2d1ea471f1391cde7660423d40",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-20T20:18:50.545Z"
+  },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
@@ -19252,6 +19258,12 @@
     "contentHash": "29616a7aab7cdefbc43190d457472708847910ca9e12b40636cad48e5459deed",
     "repoId": 1484127774,
     "firstSeen": "2026-12-20T04:42:45.504Z"
+  },
+  "omarshahine.goals@1.2.28": {
+    "commit": "9a1542e337684fcd26138c86b96655deae7f92c5",
+    "contentHash": "91de1f4e72070586e0dd0c0ff53502cf68444a8b2fada43689140390ad99b9da",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-20T20:18:50.545Z"
   },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
