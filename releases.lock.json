@@ -4769,6 +4769,12 @@
     "repoId": 1473945461,
     "firstSeen": "2026-11-27T04:19:16.330Z"
   },
+  "chloebian-cyber.boxlite-cloud@0.2.0": {
+    "commit": "db54f62287184ad658f241bb35ce78773983d87e",
+    "contentHash": "6618a6f03733f40405c993e19ed8f105a6eb911eb3b7ad890d8541192d44ec64",
+    "repoId": 1503937159,
+    "firstSeen": "2026-12-20T03:42:51.697Z"
+  },
   "chocologism.latex-revise-studio@0.2.0": {
     "commit": "e589931af9dc5d1c39784ef170d978cc0e65c6d9",
     "contentHash": "f5c812e8e4ac50d29793d8dc91c39730a45d2a314bbe2fc516c2a50b392e2ec9",
@@ -13115,6 +13121,12 @@
     "repoId": 1488772597,
     "firstSeen": "2026-12-17T14:09:22.286Z"
   },
+  "lciop123.turn-metrics@1.12.0": {
+    "commit": "a8a010c3bd6cbd0afae6881744fecc985f0be34b",
+    "contentHash": "87de0c0f56653e2bfdf50dea9f3a7a75c1bb8fe708767fb44ef18293a8da5254",
+    "repoId": 1488772597,
+    "firstSeen": "2026-12-20T03:42:51.697Z"
+  },
   "lciop123.turn-metrics@1.2.0": {
     "commit": "a0849a96bf492754177fd33f65030387660e6285",
     "contentHash": "866de13c9c2140e191a83f572eacdff9598a7d66fe3a0939a8e1e78d480bd8cc",
@@ -14032,6 +14044,12 @@
     "contentHash": "ae7b63ac592587ace6eb2a0b3dbe851f376be721181848935fc1c93ea32bd409",
     "repoId": 1501384283,
     "firstSeen": "2026-12-20T03:08:26.689Z"
+  },
+  "linhongcun.token-atlas@2.7.1": {
+    "commit": "11e0df6dd5ba422d046b151e3021567c04c06762",
+    "contentHash": "0dd8a7ec0b623bab53f34279983116f212def7a40d029ef19ae48c9fb7da67c7",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-20T03:42:51.697Z"
   },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
@@ -22421,6 +22439,12 @@
     "repoId": 1502387225,
     "firstSeen": "2026-12-20T01:42:34.340Z"
   },
+  "sotamachine.roundtable@0.1.6": {
+    "commit": "8f7fbe5b9c3d215e3f30790b138d90ea4264a2cb",
+    "contentHash": "32abd5ae1ed28f8462bc454b5d1ac71239f7761634e9165b71806cff44fa99d8",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-20T03:42:51.697Z"
+  },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
     "contentHash": "4a7d7316b9bceeeabc0f2d5ed248a6db1fa2f1fd279846fe60e30cbfb224decf",
@@ -22462,6 +22486,12 @@
     "contentHash": "0e5237f8f5f68b8cf82a626c3a59966f7a7582177ff6ac1ff84884d65c3e3a79",
     "repoId": 1503915144,
     "firstSeen": "2026-12-20T03:17:29.502Z"
+  },
+  "soulbah.sbx-orca@2026.1220.2": {
+    "commit": "3d53ce3f9af50003b9ee9139c212b60ba1eea89c",
+    "contentHash": "b30e004049a9a50d4133f06f0fee09def6d4d815df75cb5f6712b71b5ebd6db8",
+    "repoId": 1503915144,
+    "firstSeen": "2026-12-20T03:42:51.697Z"
   },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
@@ -26248,6 +26278,12 @@
     "contentHash": "202366f1fefb0754aa91f193338825ef252e98b78c96223e3eb144dbbb610d23",
     "repoId": 1490958748,
     "firstSeen": "2026-12-18T07:16:58.145Z"
+  },
+  "yohangwak.quick-prompts@1.0.6": {
+    "commit": "eacc051354f6bd1c6dc9e2ba11bef15530c354a7",
+    "contentHash": "fe9f960de493f4e7e5f966a5fa033cb8d541fdbe3d536e80250e26115f0de38e",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-20T03:42:51.697Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
