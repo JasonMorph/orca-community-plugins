@@ -13973,6 +13973,12 @@
     "repoId": 1501384283,
     "firstSeen": "2026-12-20T00:33:09.973Z"
   },
+  "linhongcun.token-atlas@2.6.0": {
+    "commit": "804f0a791e0b2ebf232c841398bd9a576ff12eb3",
+    "contentHash": "50cd0ebfda75c6121cd2b8964961eae93d5547184a6d0fdd4d6787fc27be8caa",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-20T01:42:34.340Z"
+  },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
     "contentHash": "b28a961cb4771e98ce19d25b2e64f83d2820ad4ac887873c357f9001d7a16d4c",
@@ -16673,6 +16679,12 @@
     "repoId": 1480025533,
     "firstSeen": "2026-12-07T18:57:31.041Z"
   },
+  "modeverv.push-to-talk@0.1.0": {
+    "commit": "fe23f640404426bd2ef30155e78e6bda43d8f009",
+    "contentHash": "7b9f6d53fcce86db2be4152f78dabdcddf94c68e267b9e58df4597b7063907b9",
+    "repoId": 1503870488,
+    "firstSeen": "2026-12-20T01:42:34.340Z"
+  },
   "modeverv.voice-exchange@0.2.5": {
     "commit": "ca765965cd719faa2e4ee5a23f4f497bb7155664",
     "contentHash": "16d400b51d7b8585b73d93e293b10803bf7c1c256cc9e2210186d4ea65f5e242",
@@ -16690,6 +16702,12 @@
     "contentHash": "8e935d1256b36531ce412fc6deed404493a94c8f6474ef344716817d4fd798ba",
     "repoId": 1503486126,
     "firstSeen": "2026-12-19T18:15:12.256Z"
+  },
+  "modeverv.voice-exchange@0.2.8": {
+    "commit": "3f832055f00ac12b4f045a8983eb7e03b98d27db",
+    "contentHash": "4cbd14330a2f66d3aa8fca4d06e3db90d895df096abb9ad7562da7da332de7ee",
+    "repoId": 1503486126,
+    "firstSeen": "2026-12-20T01:42:34.340Z"
   },
   "moilolon.notes@0.10.0": {
     "commit": "0be4efcab741735176f2b3402016020f773fc05b",
@@ -18346,6 +18364,12 @@
     "contentHash": "3c08da0e7c2e7e479c0d840aabeef6d7e7425ef8bfab46521b7bbd85b9163721",
     "repoId": 1464028550,
     "firstSeen": "2026-11-25T04:19:40.877Z"
+  },
+  "ohthanasak.thai-language-pack@0.1.10": {
+    "commit": "61ef1a01cb571844f6175dc0562a30d11c3eddae",
+    "contentHash": "58a3443cbfa5d51b7a707435a8b52fe00fc3e7f211da5b3175820b53a63b445b",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-20T01:42:34.340Z"
   },
   "ohthanasak.thai-language-pack@0.1.2": {
     "commit": "80125c317f5ad4c1f5ab116b069f5bdd8efc40bf",
@@ -22324,6 +22348,12 @@
     "contentHash": "c62865a61f21150d4a1ce3af23ebec28fb33f2a116da2609dd217c488ef7a65e",
     "repoId": 1502387225,
     "firstSeen": "2026-12-19T22:42:22.117Z"
+  },
+  "sotamachine.roundtable@0.1.5": {
+    "commit": "1f8ff1b8e895ec05698f65508ca17709476ff697",
+    "contentHash": "43da552118e14d94fe950d14317d8dab37c572345936adf2fc4ca2e3be7d174b",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-20T01:42:34.340Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
