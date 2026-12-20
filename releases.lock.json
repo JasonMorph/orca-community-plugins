@@ -18851,6 +18851,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T17:08:47.794Z"
   },
+  "octavioserpe.pr-review@0.1.2": {
+    "commit": "bb919e9f78e91f0b15d0c549f7933b9399c59d74",
+    "contentHash": "efe8db360fbdd04afd022bc68176985e65d01a6aac3efe5e5f8947780421bc58",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T17:19:02.159Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
