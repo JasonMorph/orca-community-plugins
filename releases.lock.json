@@ -317,6 +317,12 @@
     "repoId": 1497431873,
     "firstSeen": "2026-12-19T07:08:31.074Z"
   },
+  "447662.wallpaper-engine-settings@1.0.5": {
+    "commit": "43823b9782713041b1f3a42d6e2ebac2e6ecac1f",
+    "contentHash": "cc050fc8a3640f4cf87caf8939a80fcea97376a2cc059bffb046464ae7402784",
+    "repoId": 1497431873,
+    "firstSeen": "2026-12-20T10:14:33.160Z"
+  },
   "4bdullatif.php-syntax@0.1.0": {
     "commit": "9c2f7f378fc6ed2bef0b0a7cdc1dfba9e72708a0",
     "contentHash": "ea21a88b930705092cf5e6f2a541d006f305bd2a73abd0cdfe834c679efc1775",
@@ -4888,6 +4894,12 @@
     "contentHash": "d4dae65a7e087a15483fbfdfca677e924ccfa5f35719c52a9cda7ae7e9463dec",
     "repoId": 1502226434,
     "firstSeen": "2026-12-20T09:20:18.557Z"
+  },
+  "chocologism.latex-revise-studio@0.5.4": {
+    "commit": "2073b0895c556edadad04c44d731962a2d0e7683",
+    "contentHash": "958860e65d025cd59fcd6a97bc8a7470040199c252dfaf686318c2b8a0c7c810",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-20T10:14:33.160Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -10553,6 +10565,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-19T12:07:48.966Z"
   },
+  "hyperherox.fixly@0.12.0": {
+    "commit": "3bce0ab83f2a7d9f060cf67a18119db51936b03d",
+    "contentHash": "c7dbde1d526baadc9aaa07cc294ea25137807ff4f9532a76f24f4355c0d533d9",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-20T10:14:33.160Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -12784,6 +12802,12 @@
     "contentHash": "7c70224553dba558876814e45b237ec739386f66803ae3df5d575a977fc5ae09",
     "repoId": 1488187558,
     "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
+  "kingkk469.cloud-progress@1.0.1": {
+    "commit": "c3f5f1a5bee091030a6482fc020f99c6ec5422a8",
+    "contentHash": "db0b67616e214fa99476b5736fe6640671f5610ad8a70bfac169af0a2d2ba1c0",
+    "repoId": 1495339331,
+    "firstSeen": "2026-12-20T10:14:33.160Z"
   },
   "klausbegnis.agent-center@0.1.0": {
     "commit": "c726b5c81798cf1ccc0d3a44e4dee0f1cad071c4",
