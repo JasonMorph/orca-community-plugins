@@ -3767,6 +3767,12 @@
     "repoId": 1503572171,
     "firstSeen": "2026-12-20T15:42:36.470Z"
   },
+  "brucecheung666.agent-trajectory@0.6.0": {
+    "commit": "818cb5fa00326bc0c687aa5b47b076b0fd9cee2b",
+    "contentHash": "c3170f7b3a2029637d76d19322a8ef1f5f36370acb04167b98ac97e290f9d69f",
+    "repoId": 1503572171,
+    "firstSeen": "2026-12-20T18:10:18.010Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -3868,6 +3874,12 @@
     "contentHash": "17c133f54c22a14508e295138e1a2aa3a6e4b16a8d20de03d86421ae08b243ad",
     "repoId": 1503316181,
     "firstSeen": "2026-12-19T15:09:31.406Z"
+  },
+  "caleadfooter.bot-quota-pacing@0.1.14": {
+    "commit": "67cedb6aaccc2d6467de4c0bfa4999ec5790d925",
+    "contentHash": "0dbb7e24c71343f35e4049ef5effc1a7ad43f9895f0d0e3b153366f72042c4f6",
+    "repoId": 1500640355,
+    "firstSeen": "2026-12-20T18:10:18.010Z"
   },
   "caleadfooter.system-monitor@0.1.0": {
     "commit": "069819a1b274e031069f2412afbe90c3d160bbac",
@@ -6292,6 +6304,12 @@
     "contentHash": "80f32c5216ae8273713f618632ec7c920071bd2b0f19ca4d7b2f84f3eaf64550",
     "repoId": 1443894440,
     "firstSeen": "2026-12-10T02:27:38.731Z"
+  },
+  "ddki.mobile@1.0.1": {
+    "commit": "37b464a1712fecc374777068adca17b2cbd3bb22",
+    "contentHash": "7141ec4a7b94b4895700485341e5096bff39b4b0c547b684af9b4dc75a9a1282",
+    "repoId": 1504610180,
+    "firstSeen": "2026-12-20T18:10:18.010Z"
   },
   "ddochi-nyang.bot-world@0.1.0": {
     "commit": "7239c179db6c0ec2759bdc6b9cfa60c6e311cf25",
@@ -18869,6 +18887,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T17:19:02.159Z"
   },
+  "octavioserpe.pr-review@0.2.0": {
+    "commit": "8aa6af87d11e199befecbc5f3d4287aff5e5e72d",
+    "contentHash": "713a56b85a927c75c56d09ca1f00ba712c84a68e59f760401c706b3a76bf5a8f",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T18:10:18.010Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -20704,6 +20728,12 @@
     "contentHash": "377f09c04639e7bde2a0779bbad928cb71ce958b123fd5f1b3dff3f09d97b3c1",
     "repoId": 1497461541,
     "firstSeen": "2026-12-20T17:44:03.265Z"
+  },
+  "resolflow.resolflow-for-orca@0.1.1": {
+    "commit": "4288651e4e59a73cffcc35aa2431500494b1936a",
+    "contentHash": "b67b4e90ac148e2673571ce22f2be5762ca4da2a6125023e99c10ff8ff5ec2ed",
+    "repoId": 1497461541,
+    "firstSeen": "2026-12-20T18:10:18.010Z"
   },
   "reworkio.rework-proof-and-scan@1.0.0": {
     "commit": "4a3d3503b2f398f72b16835396fe6313f614d31d",
@@ -26800,6 +26830,12 @@
     "contentHash": "a7c70af5428ea96d161134bc752f73852ed9f83139f6e3d9602f47904bb11bed",
     "repoId": 1494747069,
     "firstSeen": "2026-12-16T18:16:48.566Z"
+  },
+  "yo-goto.repo-deck@0.11.1": {
+    "commit": "cea2012aec6a40431f80f5bc66cf8d59127f192e",
+    "contentHash": "cba74f24e0263d35f956eb3480fa4a75834ce9da36112af535552ce0426ad9e5",
+    "repoId": 1484828370,
+    "firstSeen": "2026-12-20T18:10:18.010Z"
   },
   "yohaneowo.grill-me-orca-sync@0.1.0": {
     "commit": "74a1ef9f4a1152a68ecad2b2bb15c112690f6581",

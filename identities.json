@@ -1169,6 +1169,12 @@
     "repository": "caili5104-811229/orca-free-talk",
     "firstSeen": "2026-12-19T15:09:31.406Z"
   },
+  "caleadfooter.bot-quota-pacing": {
+    "repoId": 1500640355,
+    "ownerId": 19274407,
+    "repository": "caleadfooter/Quota-Pacing",
+    "firstSeen": "2026-12-20T18:10:18.010Z"
+  },
   "caleadfooter.system-monitor": {
     "repoId": 1500675976,
     "ownerId": 19274407,
@@ -1786,6 +1792,12 @@
     "ownerId": 351825985,
     "repository": "ddantran/orca-rails-syntax",
     "firstSeen": "2026-11-05T04:17:00.316Z"
+  },
+  "ddki.mobile": {
+    "repoId": 1504610180,
+    "ownerId": 15810728,
+    "repository": "ddki/orca-plugin-aihub",
+    "firstSeen": "2026-12-20T18:10:18.010Z"
   },
   "ddochi-nyang.bot-world": {
     "repoId": 1466328393,
@@ -4765,12 +4777,6 @@
     "ownerId": 11231454,
     "repository": "mattguetta/orca-theme-superset-dark",
     "firstSeen": "2026-11-20T14:16:57.417Z"
-  },
-  "maverick-mach10.bot-quota-pacing": {
-    "repoId": 1500640355,
-    "ownerId": 370309060,
-    "repository": "Maverick-Mach10/Orca-Quota-Pacing",
-    "firstSeen": "2026-12-17T14:09:22.286Z"
   },
   "maxfedorov.youtrack-for-orca": {
     "repoId": 1453789863,
@@ -7891,6 +7897,12 @@
     "ownerId": 56512874,
     "repository": "Ymriri/orca-intranet-share",
     "firstSeen": "2026-12-13T07:19:31.735Z"
+  },
+  "yo-goto.repo-deck": {
+    "repoId": 1484828370,
+    "ownerId": 50942816,
+    "repository": "yo-goto/orca-repo-deck",
+    "firstSeen": "2026-12-20T18:10:18.010Z"
   },
   "yohaneowo.grill-me-orca-sync": {
     "repoId": 1492585629,
