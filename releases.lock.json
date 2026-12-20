@@ -16067,6 +16067,12 @@
     "repoId": 1487128221,
     "firstSeen": "2026-12-08T11:29:22.716Z"
   },
+  "mel0day.env-monitor@1.1.1": {
+    "commit": "5e82a51f9e59241e6679f16b50399b4e3f0bbc5b",
+    "contentHash": "61e2555b23dcd18dcabe42a6cb6857a3141dd836df0df43b2fd4f84ee840f762",
+    "repoId": 1487128221,
+    "firstSeen": "2026-12-20T14:19:27.654Z"
+  },
   "mercs600.cezar-monitor@0.6.0": {
     "commit": "d5c606545b8fc328c8341ffbcb42b93b45fbae45",
     "contentHash": "86323d009ef89febca26eb2f72175b921f36f30eece0c13154802f61678443cd",
@@ -22882,6 +22888,12 @@
     "contentHash": "6b29cf1a6bbf3d0cac2b4a62309cd9c1dc4f2d95b2b2f3dc895f69bea524b07d",
     "repoId": 1503609576,
     "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
+  "souhhcong.context-intelligence@0.3.5": {
+    "commit": "d6d9cd165fe74a204b9465dfded2444cc39765ee",
+    "contentHash": "9d0deb62281f5d7e6546090734b3f14aad927c649fd19841178d8df6ca981b72",
+    "repoId": 1503609576,
+    "firstSeen": "2026-12-20T14:19:27.654Z"
   },
   "soulbah.sbx-orca@2026.1220.1": {
     "commit": "a16020091b58b3ae61eacc9bd8fefbeac2a8b514",
