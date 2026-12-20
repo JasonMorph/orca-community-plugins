@@ -3935,6 +3935,12 @@
     "repoId": 1456315082,
     "firstSeen": "2026-11-13T08:18:41.991Z"
   },
+  "caranicas.unreal-build-view@0.5.0": {
+    "commit": "5497d51e3148952b55c1b6862d41d400cd8c552a",
+    "contentHash": "3e671a9717c0c4ab3de94161274b71c5fda87f745de6beec14110c4453588741",
+    "repoId": 1504648936,
+    "firstSeen": "2026-12-20T18:18:13.594Z"
+  },
   "carlosmanueldiaz.agent-relay@0.1.0": {
     "commit": "bee54a399c277e44aa4996db1d3ae44c8d417c28",
     "contentHash": "51af644e920cdc9b08e59741e374af792335a64865d032156c21cad2743823d8",
@@ -14542,6 +14548,12 @@
     "contentHash": "4544fb0a4bc8a83b3cba9fa02eba422cded4ef478e899d1dcf8f865d70031399",
     "repoId": 1501338196,
     "firstSeen": "2026-12-20T16:43:18.915Z"
+  },
+  "llima.craftar-graph@1.1.0": {
+    "commit": "dc814d358d20e00a24ddfa920a22355c32a9e93f",
+    "contentHash": "2fab2c9238f43d66d5cf063f24cd1e666100687e6c9b398c534c67fae7fb28a0",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-20T18:18:13.594Z"
   },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",
@@ -26806,6 +26818,12 @@
     "contentHash": "8b8a681a41a36b09d6f0e057f8153859ec2daf03b7e8198a2ca1982fca6137a5",
     "repoId": 1503436666,
     "firstSeen": "2026-12-19T16:15:06.373Z"
+  },
+  "yiju-zhao.group-workspace@0.3.1": {
+    "commit": "5353c45ad8f22a6e4996a0d17396ffb81e338d04",
+    "contentHash": "9a1e0a378fb4186fd9f3b09a71c8dd39108ad6c2fb8e48a04d9235ceab34054c",
+    "repoId": 1503436666,
+    "firstSeen": "2026-12-20T18:18:13.594Z"
   },
   "yiju-zhao.session-map@0.2.0": {
     "commit": "c1d0f59995a5080bc81a8db8b545da1934fbe3c7",
