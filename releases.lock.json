@@ -14531,6 +14531,12 @@
     "repoId": 1482667120,
     "firstSeen": "2026-12-18T16:08:24.657Z"
   },
+  "lukkaz.autopilot@0.2.1": {
+    "commit": "cea4e065e1a69766806206e78ee4f6cb2168a319",
+    "contentHash": "69512c75f9e186e469f70a004eec724b611480394f40726f0c2629c1c204c2f3",
+    "repoId": 1482667120,
+    "firstSeen": "2026-12-20T03:17:29.502Z"
+  },
   "lutraden.trim-trailing-whitespace@0.1.1": {
     "commit": "29b457b906d87c80905f4a9f8e267608add3a973",
     "contentHash": "bbd32ea0bc38d3f27f1f35e4ef1862ece28a90cdc0da51a8b2c150926503c0b4",
@@ -22450,6 +22456,12 @@
     "contentHash": "6b29cf1a6bbf3d0cac2b4a62309cd9c1dc4f2d95b2b2f3dc895f69bea524b07d",
     "repoId": 1503609576,
     "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
+  "soulbah.sbx-orca@2026.1220.1": {
+    "commit": "a16020091b58b3ae61eacc9bd8fefbeac2a8b514",
+    "contentHash": "0e5237f8f5f68b8cf82a626c3a59966f7a7582177ff6ac1ff84884d65c3e3a79",
+    "repoId": 1503915144,
+    "firstSeen": "2026-12-20T03:17:29.502Z"
   },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
