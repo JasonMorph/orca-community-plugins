@@ -9515,6 +9515,12 @@
     "repoId": 1501793763,
     "firstSeen": "2026-12-19T19:08:17.623Z"
   },
+  "gotempsh.temps-preview@0.9.3": {
+    "commit": "df610b0ecda435fcbe82d896afd56125bbb54d19",
+    "contentHash": "80aa60c5d35f64c52bd730fa1461f810ab0f37172b16013da12dfeb61d32acd0",
+    "repoId": 1501793763,
+    "firstSeen": "2026-12-20T13:16:31.396Z"
+  },
   "gouz.tiny-crew@0.1.5": {
     "commit": "8ed4e1c35cd0de9db4de347ed056d4e8b72366d2",
     "contentHash": "a49c3ae639835ec74fb2a5e7eb33e343db29478fc0be60f40e8d9b9addd56eb5",
@@ -22241,6 +22247,12 @@
     "repoId": 1492253951,
     "firstSeen": "2026-12-19T05:42:21.834Z"
   },
+  "shienaz.quiver-todo@0.2.0": {
+    "commit": "51a78a502afd8647f912ef3e44e69884fd98ce16",
+    "contentHash": "6bf134cdebff630ae0bf503e9456a0cc4d78d0db409911e9e34b444891a3db95",
+    "repoId": 1492253951,
+    "firstSeen": "2026-12-20T13:16:31.396Z"
+  },
   "shimabox.orukai@0.6.1": {
     "commit": "2fd9276d751d328d151b9ba31607df292a8c01f5",
     "contentHash": "1688d26ac4f781e54f54e499fd38ea8e705334e9533b430a71f0ffabd0603a11",
@@ -24569,6 +24581,12 @@
     "repoId": 1467371231,
     "firstSeen": "2026-12-20T08:08:28.528Z"
   },
+  "vann-dev.indonesian@0.28.0": {
+    "commit": "5a52415682afc33bda55848c4f3aefb9596894db",
+    "contentHash": "74b05a36200d554b4d563cca72d2d54c9f1647025c0ada9c36260232c55b9545",
+    "repoId": 1467371231,
+    "firstSeen": "2026-12-20T13:16:31.396Z"
+  },
   "vann-dev.indonesian@0.3.0": {
     "commit": "b508aa6f4f072dbcf7ebe64a1e16ec8f368c9d3d",
     "contentHash": "93ff8949f5c5b0200d6fcdbef641e254e3227dadc51cc62c4e1fa3881628f4b6",
@@ -25756,6 +25774,12 @@
     "contentHash": "80a9abc1a8953e24345b21a268e88e63df7aae1441683316a20cd2f5493c101e",
     "repoId": 1504220984,
     "firstSeen": "2026-12-20T12:42:39.042Z"
+  },
+  "wsiscool.f50-pro-monitor@0.1.2": {
+    "commit": "a831de7f202f638fe63b05bdc0b40e5da2bc508b",
+    "contentHash": "2d4ea138dec39048b2efe7ba202e98534164728180aa9f88f77ce66789a8ecec",
+    "repoId": 1504220984,
+    "firstSeen": "2026-12-20T13:16:31.396Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",
