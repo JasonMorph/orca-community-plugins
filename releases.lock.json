@@ -3941,6 +3941,12 @@
     "repoId": 1504648936,
     "firstSeen": "2026-12-20T18:18:13.594Z"
   },
+  "caranicas.unreal-build-view@0.6.0": {
+    "commit": "255fc167539cc8fc4335e5237c465249fdd50f4c",
+    "contentHash": "f834f60acb910e8ef8a0df2768bb18c552041b31efe342b12dc31de605bbdec9",
+    "repoId": 1504648936,
+    "firstSeen": "2026-12-20T19:09:24.324Z"
+  },
   "carlosmanueldiaz.agent-relay@0.1.0": {
     "commit": "bee54a399c277e44aa4996db1d3ae44c8d417c28",
     "contentHash": "51af644e920cdc9b08e59741e374af792335a64865d032156c21cad2743823d8",
@@ -8980,6 +8986,12 @@
     "contentHash": "82d836e775f1532fda9476e2c861558f6db620529fbb1fc0c14b31b527edbd58",
     "repoId": 1448043098,
     "firstSeen": "2026-12-18T19:13:34.253Z"
+  },
+  "frehu.arbitrary-ui@0.13.0": {
+    "commit": "190999f0e71cc8e4ae7fa45ac094e471a37da32b",
+    "contentHash": "aef5d95bb7b132259929619c4ffb93ac3994c8a66f5a7444cca0eb571809c07c",
+    "repoId": 1448043098,
+    "firstSeen": "2026-12-20T19:09:24.324Z"
   },
   "frehu.fresh-file-explorer@1.20.1": {
     "commit": "5bb4fb5d326fad15b3c6f849989a93999fa15991",
@@ -19378,6 +19390,12 @@
     "contentHash": "d6840ef3b3cc41aca36c0658748131f6f44647676e7871eba49e865a8ce3d03d",
     "repoId": 1486091390,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "outishell.session-kanban@0.1.1": {
+    "commit": "6fdafd339241a284586650ec4fbea9a6e27a7443",
+    "contentHash": "ddc2e4a1e0312ba609c78e13df830b3826eccf16f960110e0867fda1b10fee50",
+    "repoId": 1502433189,
+    "firstSeen": "2026-12-20T19:09:24.324Z"
   },
   "oya-browser.oya-browser@0.1.0": {
     "commit": "a204ed82f647d76323507044f70fe186e6688479",
