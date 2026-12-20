@@ -5666,6 +5666,12 @@
     "repository": "piter75/orca-gruvbox-material-theme",
     "firstSeen": "2026-10-31T22:12:32.874Z"
   },
+  "pkj8282.goal-list": {
+    "repoId": 1504262637,
+    "ownerId": 148027860,
+    "repository": "pkj8282/orca-goal-list",
+    "firstSeen": "2026-12-20T11:11:36.899Z"
+  },
   "plataforma-a74.workflow-levels": {
     "repoId": 1497211196,
     "ownerId": 88054245,
@@ -7201,6 +7207,12 @@
     "ownerId": 38095267,
     "repository": "uttam-gelot/orca-todos",
     "firstSeen": "2026-11-16T06:36:40.519Z"
+  },
+  "uvien.feishu-desk": {
+    "repoId": 1504129813,
+    "ownerId": 65938818,
+    "repository": "Uvien/feishu-desk",
+    "firstSeen": "2026-12-20T11:11:36.899Z"
   },
   "v-jimit.linear-releases": {
     "repoId": 1503505939,

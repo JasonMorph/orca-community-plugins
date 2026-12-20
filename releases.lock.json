@@ -14795,6 +14795,12 @@
     "repoId": 1503915314,
     "firstSeen": "2026-12-20T06:08:59.025Z"
   },
+  "mamertofabian.session-trails@0.1.2": {
+    "commit": "9b3c28bc76d63edfc927ab313f33393b1dbec1e0",
+    "contentHash": "10334f56d21001393a58688d18d36aa0d33104c0e0d932ef1f49e903a4bdb141",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-20T11:11:36.899Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -19649,6 +19655,12 @@
     "repoId": 1441284983,
     "firstSeen": "2026-12-07T21:42:44.382Z"
   },
+  "pkj8282.goal-list@0.1.0": {
+    "commit": "1786157579db5a530b8d2f6f7cd2dcbe858ef752",
+    "contentHash": "2d499c91bab222a70d15293c1b2c74a22383e29cf3fad3610aff06bf1e16e716",
+    "repoId": 1504262637,
+    "firstSeen": "2026-12-20T11:11:36.899Z"
+  },
   "plataforma-a74.workflow-levels@0.1.0": {
     "commit": "1008e135da16a40c46807e79865e5243d4d885da",
     "contentHash": "6d92c0f3c342ff742cd3d6a22d4d08f7fd18afbc0fd373993f55490000dee6e6",
@@ -24322,6 +24334,12 @@
     "contentHash": "4a3ef3922a9f5578713b6c72b9c7c637d06bc67a5fc36aa07847c76cfd383237",
     "repoId": 1443018543,
     "firstSeen": "2026-11-28T07:16:10.264Z"
+  },
+  "uvien.feishu-desk@0.6.2": {
+    "commit": "ea16039036bc6d1797b1264edf0e96a87c3762ff",
+    "contentHash": "efda15ef8cc8b28ae42062705aceb225c5ada5b77e97f8a3627ed2a47c1c2f8f",
+    "repoId": 1504129813,
+    "firstSeen": "2026-12-20T11:11:36.899Z"
   },
   "v-jimit.linear-releases@0.2.1": {
     "commit": "ab6e543cc4433c727cb7e5fdeb24eda7e7560c7b",
