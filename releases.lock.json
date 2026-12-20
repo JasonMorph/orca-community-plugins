@@ -6365,6 +6365,12 @@
     "repoId": 1487394592,
     "firstSeen": "2026-12-16T04:16:54.688Z"
   },
+  "deaglepc.midnight-sleigh@2.0.1": {
+    "commit": "ece2d9b2bf6225bfadc855b23b93649c689fdfd5",
+    "contentHash": "b63c1e2bf4e951a057479bad9e5e59f67a66eca49c41890443bfa295283f4d6f",
+    "repoId": 1504310009,
+    "firstSeen": "2026-12-20T12:42:39.042Z"
+  },
   "deaglepc.pulse-monitor@1.6.3": {
     "commit": "0dccc98fe81b1a7262520c83a70d9d887dd7b88e",
     "contentHash": "c0cfedcba755cf48d060ffd25d6c8867ed7373512cb5eff1988fff8508a9b730",
@@ -8675,6 +8681,12 @@
     "repoId": 1460268720,
     "firstSeen": "2026-11-16T21:13:46.802Z"
   },
+  "floracat526.pm-pod@0.2.0": {
+    "commit": "9b4932bc6a3386854b9ddbd569428889d1a5cffc",
+    "contentHash": "e0d3d9f0155726cc5c087f3db004a6d1e07e93cbcba8aa7ce3fca59582e2870b",
+    "repoId": 1504056234,
+    "firstSeen": "2026-12-20T12:42:39.042Z"
+  },
   "flpcovre.blade-syntax@0.1.0": {
     "commit": "26d500fedc25276b8b90d0f247351c08829dd7a5",
     "contentHash": "d03fda1c7191c5d253873ebd1d48f201104b29377eb10cb3495debe130847ff3",
@@ -9004,6 +9016,12 @@
     "contentHash": "1483a5ac247fe3fba3f695910411d23a681c61266af510c13fd216aa954c035b",
     "repoId": 1501584161,
     "firstSeen": "2026-12-19T03:09:12.412Z"
+  },
+  "gengdy1545.texpane@0.2.0": {
+    "commit": "6dc0fc3a077e448ab5c93016f24e1ce43f51b161",
+    "contentHash": "dc5616731ace1573a6f61d4353e0c0d20d7872e2424224504cdc06b83198d8df",
+    "repoId": 1501584161,
+    "firstSeen": "2026-12-20T12:42:39.042Z"
   },
   "gentilfp.post-it@0.1.0": {
     "commit": "a4c0a61e0b2a85d446141cac787e509199ca44e7",
@@ -14308,6 +14326,12 @@
     "contentHash": "3e29aa41f0b21e86e34af4ac8e46867d6769d046ce2f874551355d7f6f059625",
     "repoId": 1501338196,
     "firstSeen": "2026-12-20T12:18:32.523Z"
+  },
+  "llima.craftar-graph@1.0.1": {
+    "commit": "a354c3bc5681bc9205c5268b4f396487fd1dcee0",
+    "contentHash": "abf2fce2b6b7456182b75b3d17688fbcb0f3313ef5de19d4b95bda430ac118c5",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-20T12:42:39.042Z"
   },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",
@@ -25726,6 +25750,12 @@
     "contentHash": "588f478f1c7650514a99b8e7d95580485d2368a978f57eca41ebdf91ad72ac40",
     "repoId": 1504220984,
     "firstSeen": "2026-12-20T12:18:32.523Z"
+  },
+  "wsiscool.f50-pro-monitor@0.1.1": {
+    "commit": "64a9f61627f73d58507b09ca1acc5a452eb362ba",
+    "contentHash": "80a9abc1a8953e24345b21a268e88e63df7aae1441683316a20cd2f5493c101e",
+    "repoId": 1504220984,
+    "firstSeen": "2026-12-20T12:42:39.042Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",

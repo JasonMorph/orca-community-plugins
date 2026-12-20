@@ -1793,6 +1793,12 @@
     "repository": "DeaglePC/orca-grok-template-importer",
     "firstSeen": "2026-12-16T04:16:54.688Z"
   },
+  "deaglepc.midnight-sleigh": {
+    "repoId": 1504310009,
+    "ownerId": 37633686,
+    "repository": "DeaglePC/orca-christmas-aurora",
+    "firstSeen": "2026-12-20T12:42:39.042Z"
+  },
   "deaglepc.pulse-monitor": {
     "repoId": 1494279682,
     "ownerId": 37633686,
@@ -2521,6 +2527,12 @@
     "ownerId": 12187126,
     "repository": "FladioArmandika/orca-gh-plugin",
     "firstSeen": "2026-11-16T21:13:46.802Z"
+  },
+  "floracat526.pm-pod": {
+    "repoId": 1504056234,
+    "ownerId": 20310955,
+    "repository": "FloraCat526/PM-Pod",
+    "firstSeen": "2026-12-20T12:42:39.042Z"
   },
   "flpcovre.blade-syntax": {
     "repoId": 1471805641,
