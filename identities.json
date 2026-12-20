@@ -1763,6 +1763,12 @@
     "repository": "Ddoobyddooby/orca-retro-theme",
     "firstSeen": "2026-11-25T01:18:31.688Z"
   },
+  "deaglepc.automation-control": {
+    "repoId": 1503984198,
+    "ownerId": 37633686,
+    "repository": "DeaglePC/orca-automation-control",
+    "firstSeen": "2026-12-20T05:14:19.136Z"
+  },
   "deaglepc.grok-template-importer": {
     "repoId": 1487394592,
     "ownerId": 37633686,
@@ -5419,6 +5425,12 @@
     "ownerId": 78882424,
     "repository": "OthmanAdi/md-audio-orca-plugin",
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "oya-browser.oya-browser": {
+    "repoId": 1503999472,
+    "ownerId": 366720847,
+    "repository": "oya-browser/orca-plugin",
+    "firstSeen": "2026-12-20T05:14:19.136Z"
   },
   "ozzy-e.agent-headquarters": {
     "repoId": 1475028507,

@@ -6257,6 +6257,12 @@
     "repoId": 1469879192,
     "firstSeen": "2026-11-30T05:43:07.956Z"
   },
+  "deaglepc.automation-control@1.0.0": {
+    "commit": "282a922c4d751737ce956d54270fbeef90f48913",
+    "contentHash": "157f7908c96ed44ea7df836b75dc6695bd48ae931fa04ada5e1ae2f381c9394b",
+    "repoId": 1503984198,
+    "firstSeen": "2026-12-20T05:14:19.136Z"
+  },
   "deaglepc.grok-template-importer@1.3.2": {
     "commit": "9950f7c96476d2e3485299f6b48a710786edadb8",
     "contentHash": "b891e5c326181ed90ba9ccedefec4c4bef36b6d0b76b7870603fe48958f38a9f",
@@ -18893,6 +18899,12 @@
     "repoId": 1486091390,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "oya-browser.oya-browser@0.1.0": {
+    "commit": "a204ed82f647d76323507044f70fe186e6688479",
+    "contentHash": "cfb54108ebbd7a1bfd0fb0848c4863ceae13793f2f26326b589447399d1de7df",
+    "repoId": 1503999472,
+    "firstSeen": "2026-12-20T05:14:19.136Z"
+  },
   "ozzy-e.agent-headquarters@0.2.10": {
     "commit": "9f7e2e1404ce45958c16982d969ba1aaf1cbf94e",
     "contentHash": "f2fd3452e544ba55d705d4d2861f5f330d3afd4f921d8921039563e5926b39ff",
@@ -22540,6 +22552,12 @@
     "contentHash": "9ef786f4551c2929c561512400d1de7e71973c62c5503c8d8116477c044fb3c2",
     "repoId": 1503915144,
     "firstSeen": "2026-12-20T04:42:45.504Z"
+  },
+  "soulbah.sbx-orca@2026.1220.6": {
+    "commit": "81faf43280d625aa392f694a28a2d0a5aff73061",
+    "contentHash": "eedcc04f6ded31c44cbc1288c75f1599d2eb6e4e25bbb9159d87ace5520a2e4e",
+    "repoId": 1503915144,
+    "firstSeen": "2026-12-20T05:14:19.136Z"
   },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
