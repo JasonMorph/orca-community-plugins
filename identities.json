@@ -6704,6 +6704,12 @@
     "repository": "spscream/orca-fairway",
     "firstSeen": "2026-11-22T00:39:20.366Z"
   },
+  "srv520.usage-monitor": {
+    "repoId": 1504300674,
+    "ownerId": 42570717,
+    "repository": "SRV520/orca-usage-monitor",
+    "firstSeen": "2026-12-20T12:18:32.523Z"
+  },
   "staixbwlb.agent-hub-companion": {
     "repoId": 1453174498,
     "ownerId": 181679803,
@@ -7585,6 +7591,12 @@
     "ownerId": 6831968,
     "repository": "wqliang/orca-wecom-bridge",
     "firstSeen": "2026-11-27T16:43:00.686Z"
+  },
+  "wsiscool.f50-pro-monitor": {
+    "repoId": 1504220984,
+    "ownerId": 39142639,
+    "repository": "wsiscool/orca-f50pro",
+    "firstSeen": "2026-12-20T12:18:32.523Z"
   },
   "wst-ki.server-status": {
     "repoId": 1473516434,
