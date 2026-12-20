@@ -5285,6 +5285,12 @@
     "repoId": 1487867384,
     "firstSeen": "2026-12-08T04:19:11.835Z"
   },
+  "codeyouzi.workbuddy-credits@0.7.14": {
+    "commit": "1f0a1fe0014dcff890b20b65d718d8f6d5d0e50a",
+    "contentHash": "d10e6aed1352dd57264f9624d98aa27d56be2672a89d0224db8d174baa76409c",
+    "repoId": 1503437187,
+    "firstSeen": "2026-12-20T03:08:26.689Z"
+  },
   "coffeepy.swampling@0.2.0": {
     "commit": "cde83e6c58d199075e161f20181a7676a62a811e",
     "contentHash": "49ecce892eadce7a0872e5182b886bd93303ec831f0d6de29967eeff36266763",
@@ -13643,6 +13649,12 @@
     "repoId": 1491643494,
     "firstSeen": "2026-12-11T22:10:40.583Z"
   },
+  "lifegood-acc.3d-modeler-precise@0.17.0": {
+    "commit": "b6ab2f179d86c9da98d3930a42cf852bd672f68f",
+    "contentHash": "34847b259f7446e153891916370ed8528e8e90027970ed2ee7645ca7191ad604",
+    "repoId": 1491643494,
+    "firstSeen": "2026-12-20T03:08:26.689Z"
+  },
   "lifegood-acc.3d-modeler@0.13.0": {
     "commit": "f3a5f845acb9c6ad5312ae72eed38aef2f11e4dd",
     "contentHash": "b0a0bbc9fa70aa647f253d10ab9bda49a2467a2fa4ee5c0cfe7e79c466c8da76",
@@ -13678,6 +13690,12 @@
     "contentHash": "2e5400f99383c7a67249c639c1f3e94ee4b56557c3954082bb6e4bf86a2dfe19",
     "repoId": 1469140011,
     "firstSeen": "2026-12-11T22:10:40.583Z"
+  },
+  "lifegood-acc.3d-modeler@0.15.0": {
+    "commit": "a1b04df303b5c442938c588c29a2b623534d8ce3",
+    "contentHash": "ffa55e13ff60e848f3a46b605f90559ecd47bf5dc3a60ddada33f670684653a6",
+    "repoId": 1469140011,
+    "firstSeen": "2026-12-20T03:08:26.689Z"
   },
   "lifegood-acc.model-viewer-3d@0.37.0": {
     "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
@@ -13715,6 +13733,12 @@
     "repoId": 1467266502,
     "firstSeen": "2026-12-12T12:09:56.067Z"
   },
+  "lifegood-acc.model-viewer-3d@0.40.0": {
+    "commit": "11fa16d7b5bf69a7781ea54ddeed0ec5719ebbd0",
+    "contentHash": "0b06c72483937c98070fc222a51786ea6efe8350ee5cc7415695da3362ac0996",
+    "repoId": 1467266502,
+    "firstSeen": "2026-12-20T03:08:26.689Z"
+  },
   "lifegood-acc.step-viewer-3d@0.35.0": {
     "commit": "049d8a35b02ab89a56c226536f06f3127ea6e156",
     "contentHash": "1c7678cc6f893e82e4821302a1c3b988ad8f5540df7aa183f24b7bb643a86620",
@@ -13744,6 +13768,12 @@
     "contentHash": "9cc7eecdf86b8dd541de9a537857d8f712176631a1ce89150a65bc556d4e60f6",
     "repoId": 1467266834,
     "firstSeen": "2026-12-11T22:10:40.583Z"
+  },
+  "lifegood-acc.step-viewer-3d@0.37.0": {
+    "commit": "9bfa7c616f9cd7b323fe5b14d1fdb9b41fe8a96d",
+    "contentHash": "cb10d81030ea352306a7f27cd7dd54e816cbb5e5be895038bd8f2661ebe253f7",
+    "repoId": 1467266834,
+    "firstSeen": "2026-12-20T03:08:26.689Z"
   },
   "lilykos.design-canvas@0.1.0": {
     "commit": "80f7f24fb08141c8cc5612ec27eb7a8ea304fc99",
@@ -13996,6 +14026,12 @@
     "contentHash": "50cd0ebfda75c6121cd2b8964961eae93d5547184a6d0fdd4d6787fc27be8caa",
     "repoId": 1501384283,
     "firstSeen": "2026-12-20T01:42:34.340Z"
+  },
+  "linhongcun.token-atlas@2.7.0": {
+    "commit": "b1ee1385afc9160d139987c5e95bce60ea8f5bf3",
+    "contentHash": "ae7b63ac592587ace6eb2a0b3dbe851f376be721181848935fc1c93ea32bd409",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-20T03:08:26.689Z"
   },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
