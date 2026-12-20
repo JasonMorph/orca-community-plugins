@@ -18569,6 +18569,12 @@
     "repoId": 1484127774,
     "firstSeen": "2026-12-18T16:08:24.657Z"
   },
+  "omarshahine.goals@1.2.26": {
+    "commit": "ab61e5a072e68faceea925582889e7e232fa5afe",
+    "contentHash": "fadb231b5e8029849d882732651a2ce24634d388f674281febdcdfc379712aee",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-20T01:15:12.999Z"
+  },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
     "contentHash": "d1ce1be96b7315f6d71961b1cf24bf692c1779aa38b19d593cefc02833fbd231",
