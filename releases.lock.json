@@ -2537,6 +2537,12 @@
     "repoId": 1504299236,
     "firstSeen": "2026-12-20T13:27:30.106Z"
   },
+  "ashm-tan.review-desk@1.10.2": {
+    "commit": "d15c980e6566885fcf304101af54ce571b7a2bbc",
+    "contentHash": "83b30f6c36ac44495818f9138d087abddf13f7038c9f815280979ee7407b172b",
+    "repoId": 1504403373,
+    "firstSeen": "2026-12-20T13:44:13.645Z"
+  },
   "askripe.run-and-notify-block@0.6.1": {
     "commit": "6d1c30f716594fac7cd81ec6a1934fb5bd34ffad",
     "contentHash": "e280e357db086a89f7a54e859d2e7495ecaad551142be260dcf1fe592deceb69",
@@ -10996,6 +11002,12 @@
     "contentHash": "c6796270b919875641d2c27a42854149bbd2f6e56adca87c999e4fe6ef4cec64",
     "repoId": 1502686896,
     "firstSeen": "2026-12-20T11:23:25.318Z"
+  },
+  "iceq-jo.tape@0.3.0": {
+    "commit": "44f2afc4dc8efc0c67830b8bf244d4572b0f00a7",
+    "contentHash": "2fe0740d92edac7c128969f13fb27d47c9e8b1653015e71d55a92718ee9ad846",
+    "repoId": 1502686896,
+    "firstSeen": "2026-12-20T13:44:13.645Z"
   },
   "icodelifee.dither-glass@0.5.0": {
     "commit": "e13f611897567660240044d42424e1fe083695ce",
@@ -22667,6 +22679,12 @@
     "repoId": 1484943026,
     "firstSeen": "2026-12-05T17:42:44.413Z"
   },
+  "sooster910.xcode-theme@0.1.1": {
+    "commit": "77e554a75890c05e92aa5447da5a016094ee8906",
+    "contentHash": "a9429cf90da7dbd17aea3652852cde33ac93ab14dbab809ee2d5f3673f290cb0",
+    "repoId": 1484943026,
+    "firstSeen": "2026-12-20T13:44:13.645Z"
+  },
   "sooyounpark.db-viewer@0.3.0": {
     "commit": "eb529c81962a37a973ecb2e35950d85c0718c7c1",
     "contentHash": "ba7dbff2fa028ddfe738d3024966310467db4993acae196a2f4dbb684e951911",
@@ -25828,6 +25846,12 @@
     "contentHash": "2d4ea138dec39048b2efe7ba202e98534164728180aa9f88f77ce66789a8ecec",
     "repoId": 1504220984,
     "firstSeen": "2026-12-20T13:16:31.396Z"
+  },
+  "wsiscool.f50-pro-monitor@0.1.3": {
+    "commit": "8cd48ff110bd8009457fe5c6a2366a7ac970d9ec",
+    "contentHash": "86722537b771031ad82e7bb6f9de8262fe5585ed897a292a745f4507a9f905b2",
+    "repoId": 1504220984,
+    "firstSeen": "2026-12-20T13:44:13.645Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",

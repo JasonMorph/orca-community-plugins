@@ -743,6 +743,12 @@
     "repository": "ashm-tan/orca-agent-tree",
     "firstSeen": "2026-12-20T13:27:30.106Z"
   },
+  "ashm-tan.review-desk": {
+    "repoId": 1504403373,
+    "ownerId": 106781371,
+    "repository": "ashm-tan/orca-review-desk",
+    "firstSeen": "2026-12-20T13:44:13.645Z"
+  },
   "askripe.run-and-notify-block": {
     "repoId": 1490280102,
     "ownerId": 99725186,
