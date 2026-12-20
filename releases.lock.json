@@ -3869,6 +3869,12 @@
     "repoId": 1467889412,
     "firstSeen": "2026-12-06T14:15:22.630Z"
   },
+  "bzenky.yotei-theme@1.4.0": {
+    "commit": "af276ef8185294f4003e7f461f7bf9057fc066d4",
+    "contentHash": "08681d941357d4eeb1376df593aa7a57b175f1447fcf807e12bbb54d953737c2",
+    "repoId": 1467889412,
+    "firstSeen": "2026-12-20T19:18:02.976Z"
+  },
   "caili5104-811229.free-talk@1.0.0": {
     "commit": "db1fd17bd3864ebbc3e4a37c5abc839ff2e52927",
     "contentHash": "17c133f54c22a14508e295138e1a2aa3a6e4b16a8d20de03d86421ae08b243ad",
@@ -14567,6 +14573,12 @@
     "repoId": 1501338196,
     "firstSeen": "2026-12-20T18:18:13.594Z"
   },
+  "llima.craftar-graph@1.1.1": {
+    "commit": "3dbba9a2cf755a57fc62f162041f3f87e4fd2b5a",
+    "contentHash": "b93ab36c672376d063345f3ddd063e93d7fbccd856693812dd5349182fd330b7",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-20T19:18:02.976Z"
+  },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",
     "contentHash": "cac70e76e163ee48745b49506d8cb550a740981ee279d8fc0638a72dbcbb5825",
@@ -15040,6 +15052,12 @@
     "contentHash": "815e226e7f33135024aabe9ebd0e1adf5df31722cd42aa47a66ebb5a2ce6590b",
     "repoId": 1503727398,
     "firstSeen": "2026-12-20T17:44:03.265Z"
+  },
+  "lyh20073.intelligent-ui@4.3.0": {
+    "commit": "8b7031f7785f35b608c262d6d024d560663d8fb2",
+    "contentHash": "9a71b6c5a7603994ed814ffaf4644b5a1bf33152d959e8226b788b5ed7245c64",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-20T19:18:02.976Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -27568,6 +27586,12 @@
     "contentHash": "a7219874e1d638797da05f9f0ad6bf45a3e162d38fcb6ad6e7ebe64b0f74de59",
     "repoId": 1504704162,
     "firstSeen": "2026-12-20T18:42:57.607Z"
+  },
+  "zoispag.cli-auth-status@0.1.2": {
+    "commit": "3fcd4f38bdee13a7c9bc7ef8e74e5489b2a8c50b",
+    "contentHash": "f6e8157607cee4cc0e6c539eac2c06935a8b851187b812a7cc7b0d38cd7cf089",
+    "repoId": 1504704162,
+    "firstSeen": "2026-12-20T19:18:02.976Z"
   },
   "zoorg314.pixel-worlds@2.3.0": {
     "commit": "1b1d92c81cafee55e044c3f5267911e7c51465b0",
