@@ -4883,6 +4883,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-20T09:09:05.147Z"
   },
+  "chocologism.latex-revise-studio@0.5.3": {
+    "commit": "f096d3c465995899177543315a784f2d68dcfc78",
+    "contentHash": "d4dae65a7e087a15483fbfdfca677e924ccfa5f35719c52a9cda7ae7e9463dec",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-20T09:20:18.557Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
