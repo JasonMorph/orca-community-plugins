@@ -14693,6 +14693,12 @@
     "repoId": 1501325999,
     "firstSeen": "2026-12-17T23:42:43.040Z"
   },
+  "mamertofabian.session-trails@0.1.1": {
+    "commit": "383d8862f8933fa002c8197a570a3b286cd05e06",
+    "contentHash": "741cddfb17ad24be64bbfb58e23f8cf89f487d605e7e57095fb8950f9bf45173",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-20T06:08:59.025Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -16810,6 +16816,12 @@
     "contentHash": "4cbd14330a2f66d3aa8fca4d06e3db90d895df096abb9ad7562da7da332de7ee",
     "repoId": 1503486126,
     "firstSeen": "2026-12-20T01:42:34.340Z"
+  },
+  "modeverv.voice-exchange@0.2.9": {
+    "commit": "383826d3c686a7c84831e5426130504bab5bee22",
+    "contentHash": "9564aaa6232cdbae2edc25f8b43fbe547a275c5ce4bfb30c8a625b50ec7fb45c",
+    "repoId": 1503486126,
+    "firstSeen": "2026-12-20T06:08:59.025Z"
   },
   "moilolon.notes@0.10.0": {
     "commit": "0be4efcab741735176f2b3402016020f773fc05b",
@@ -22492,6 +22504,12 @@
     "contentHash": "b384c71e0655198ad213da51607a4017e8bf26689c885afab55d721a71af0dd0",
     "repoId": 1502387225,
     "firstSeen": "2026-12-20T04:42:45.504Z"
+  },
+  "sotamachine.roundtable@0.1.8": {
+    "commit": "b6d7dcd0b8fa15d5ff9bfb09b73a0919601eaf88",
+    "contentHash": "d6b9f01a322b81fc2e617057467f23d435204c4042a07a3b260f510210b72fb1",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-20T06:08:59.025Z"
   },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
