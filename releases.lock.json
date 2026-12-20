@@ -17459,6 +17459,12 @@
     "repoId": 1502889745,
     "firstSeen": "2026-12-20T04:16:09.090Z"
   },
+  "mwg-logan.change-lens@0.3.0": {
+    "commit": "175686fc8153e3e39a8c9d3ed2f1ef2ef20406d0",
+    "contentHash": "fa640e31f5782908fa5259659c8f7f875db0bef35f89805b7509b7d013fd4c58",
+    "repoId": 1502889745,
+    "firstSeen": "2026-12-20T04:42:45.504Z"
+  },
   "mwg-logan.cw-ticket-status@0.1.0": {
     "commit": "bff2a793d39da1df2bef5735819333843b961d23",
     "contentHash": "2e4511f9458f8f3f5ddd47c72bf0aaa376e837e34fb03455bbb6be9955976879",
@@ -18700,6 +18706,12 @@
     "contentHash": "fadb231b5e8029849d882732651a2ce24634d388f674281febdcdfc379712aee",
     "repoId": 1484127774,
     "firstSeen": "2026-12-20T01:15:12.999Z"
+  },
+  "omarshahine.goals@1.2.27": {
+    "commit": "1594e659ba3590a2f8b4284591bbad661c67e610",
+    "contentHash": "29616a7aab7cdefbc43190d457472708847910ca9e12b40636cad48e5459deed",
+    "repoId": 1484127774,
+    "firstSeen": "2026-12-20T04:42:45.504Z"
   },
   "omarshahine.goals@1.2.7": {
     "commit": "276dbed7314240a30bf3feab4a4493c2f39bce29",
@@ -22463,6 +22475,12 @@
     "repoId": 1502387225,
     "firstSeen": "2026-12-20T03:42:51.697Z"
   },
+  "sotamachine.roundtable@0.1.7": {
+    "commit": "c214e3214363e4def77639ed0dd7a416a160b9ac",
+    "contentHash": "b384c71e0655198ad213da51607a4017e8bf26689c885afab55d721a71af0dd0",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-20T04:42:45.504Z"
+  },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
     "contentHash": "4a7d7316b9bceeeabc0f2d5ed248a6db1fa2f1fd279846fe60e30cbfb224decf",
@@ -22516,6 +22534,12 @@
     "contentHash": "c8f24f0066e946b7917de4a451d835b522b29e86597c612a02d19dfb7cde7e35",
     "repoId": 1503915144,
     "firstSeen": "2026-12-20T04:16:09.090Z"
+  },
+  "soulbah.sbx-orca@2026.1220.5": {
+    "commit": "24e50ef42230f84fe727128b9eb024e3514575d5",
+    "contentHash": "9ef786f4551c2929c561512400d1de7e71973c62c5503c8d8116477c044fb3c2",
+    "repoId": 1503915144,
+    "firstSeen": "2026-12-20T04:42:45.504Z"
   },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
