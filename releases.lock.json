@@ -8249,6 +8249,12 @@
     "repoId": 1503604866,
     "firstSeen": "2026-12-19T20:42:30.861Z"
   },
+  "fawaikuangtuzhangfei.workbench-prompts@1.3.0": {
+    "commit": "da055f3c703965313790e99b276e296e980b1dae",
+    "contentHash": "84faf556be38c3442e5b0c5f974bc61e3a456cd5912d1d3526ae782210e2d70e",
+    "repoId": 1503604866,
+    "firstSeen": "2026-12-20T02:42:25.429Z"
+  },
   "fbqweasd.antigravity-usage@0.1.0": {
     "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
     "contentHash": "7608b9ed0e4d2cca6c1ebd0fcf8d535ca47f3e220baafb82d63e288a224909bf",
