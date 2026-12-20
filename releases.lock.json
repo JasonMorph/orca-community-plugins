@@ -4877,6 +4877,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-20T08:20:46.999Z"
   },
+  "chocologism.latex-revise-studio@0.5.2": {
+    "commit": "bc36c6fe1dfb5e6c997adaaf39efbbe951ddc0e8",
+    "contentHash": "0e2cbdf3691712929462aa6339302351f268f3bc7c8c8bbfb8ba4f3ed776deca",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-20T09:09:05.147Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
@@ -12268,6 +12274,12 @@
     "contentHash": "843d261294857957a178a925663f364e01ba2ad327e9ad7d4f9e9ce70408f405",
     "repoId": 1474899615,
     "firstSeen": "2026-11-27T23:15:19.804Z"
+  },
+  "jrbaggins.orc-session-dashboard@0.1.0": {
+    "commit": "488313c5850a1ffb1bbf8140c740291c41be3cfc",
+    "contentHash": "d01dc7c147bbede9bd59449b60ea2732f85322b03d2f8805c03efa32abb58337",
+    "repoId": 1504009899,
+    "firstSeen": "2026-12-20T09:09:05.147Z"
   },
   "juancristobalmm.smart-host-session-tree@1.0.0": {
     "commit": "c93cf7c833f81714f1e1d29c1738e3bad7578f79",
@@ -21724,6 +21736,12 @@
     "contentHash": "49bc2be20375b2680613234eaa8cf38e41084a70b7fdc14ff2d2f63048465f43",
     "repoId": 1500770450,
     "firstSeen": "2026-12-20T07:16:08.263Z"
+  },
+  "sergionius.flutter-toolkit@1.3.0": {
+    "commit": "a6ddac2ca2fa388b81cdd4c3dcd3bb228b09116a",
+    "contentHash": "1d18f09833700ba12b5671048a8310a167944ef6809a78be0296cfdadd67ba51",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-20T09:09:05.147Z"
   },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
