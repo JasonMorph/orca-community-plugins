@@ -7505,6 +7505,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-19T19:08:17.623Z"
   },
+  "elourenco.legion@1.0.4": {
+    "commit": "1a334a6afe4d30087d4922fda77f4e34d4267522",
+    "contentHash": "07152aebd19e1c865e6b5d31623b1107c566230501dd528aed3e0c79a47aafc2",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-20T04:16:09.090Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -14051,6 +14057,12 @@
     "repoId": 1501384283,
     "firstSeen": "2026-12-20T03:42:51.697Z"
   },
+  "linhongcun.token-atlas@2.8.0": {
+    "commit": "09c583ab0f67c75bb21526285437c2995b08f03e",
+    "contentHash": "d46ad00ee854ed2c1c3e029066d4f7bb806a84ea33ab6fb8a128493a66f22d89",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-20T04:16:09.090Z"
+  },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
     "contentHash": "b28a961cb4771e98ce19d25b2e64f83d2820ad4ac887873c357f9001d7a16d4c",
@@ -17440,6 +17452,12 @@
     "contentHash": "83b5a8ac67c5e610eb6c3cc368e16b1758de521647998f133b7fed09a2154a97",
     "repoId": 1502889745,
     "firstSeen": "2026-12-19T07:08:31.074Z"
+  },
+  "mwg-logan.change-lens@0.2.1": {
+    "commit": "4ccf3769f72c1b352acc6288df71cdfe64d4d790",
+    "contentHash": "645f84dd06da88e02473d58c2b2ac43ba2d967da25f2ca6cabbf9a8856fc5b0a",
+    "repoId": 1502889745,
+    "firstSeen": "2026-12-20T04:16:09.090Z"
   },
   "mwg-logan.cw-ticket-status@0.1.0": {
     "commit": "bff2a793d39da1df2bef5735819333843b961d23",
@@ -22492,6 +22510,12 @@
     "contentHash": "b30e004049a9a50d4133f06f0fee09def6d4d815df75cb5f6712b71b5ebd6db8",
     "repoId": 1503915144,
     "firstSeen": "2026-12-20T03:42:51.697Z"
+  },
+  "soulbah.sbx-orca@2026.1220.3": {
+    "commit": "b7c3a88492f2caccdffc55f8c4ab526f83f38d48",
+    "contentHash": "c8f24f0066e946b7917de4a451d835b522b29e86597c612a02d19dfb7cde7e35",
+    "repoId": 1503915144,
+    "firstSeen": "2026-12-20T04:16:09.090Z"
   },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
