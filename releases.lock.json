@@ -8621,6 +8621,12 @@
     "repoId": 1501704041,
     "firstSeen": "2026-12-20T14:09:31.655Z"
   },
+  "fhat-dev.latex-workshop@0.2.3": {
+    "commit": "aff62743b5818ed0bb2346a54d88580e72bf80ab",
+    "contentHash": "69537e3f79513b0b4b037e430a0f94aace72567049e6242a99d4f86321e477c3",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-20T15:14:18.659Z"
+  },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
     "contentHash": "d938b2adfbce0164db0f4b779a97df3ea4b3dcac3ba524758ceb49e6f0ff4fa4",
@@ -13276,6 +13282,12 @@
     "contentHash": "af414896cf7074de2b36e82e18e0ece6a10811e3cf8c07abb08d082b5e9f448a",
     "repoId": 1462856636,
     "firstSeen": "2026-12-13T14:08:28.918Z"
+  },
+  "lazy9sascha.p-999k@0.3.19": {
+    "commit": "63baa4f0d93741a99df65a53e7e0b856de3221c6",
+    "contentHash": "a0c176f776ef06e92cf7671945d556bba55a331eb75b1e7d4ffbf0d0ccbb6847",
+    "repoId": 1462856636,
+    "firstSeen": "2026-12-20T15:14:18.659Z"
   },
   "lazy9sascha.p-999k@0.3.2": {
     "commit": "0cd9c3ec5f0f6b013ddb88f3f9844998aed53f23",
