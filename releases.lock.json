@@ -13967,6 +13967,12 @@
     "repoId": 1501384283,
     "firstSeen": "2026-12-19T16:42:53.213Z"
   },
+  "linhongcun.token-atlas@2.4.0": {
+    "commit": "51c74134febd0d9fa983cc3e941969268d861a27",
+    "contentHash": "7fcfee9bf77bb6835b2acc720032d9e5b3134c76db5b093b1e37a677be365231",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-20T00:33:09.973Z"
+  },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
     "contentHash": "b28a961cb4771e98ce19d25b2e64f83d2820ad4ac887873c357f9001d7a16d4c",
