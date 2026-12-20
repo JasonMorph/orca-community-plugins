@@ -8495,6 +8495,12 @@
     "repoId": 1497272758,
     "firstSeen": "2026-12-18T06:45:15.411Z"
   },
+  "fhat-dev.openpbs-toolkit@0.1.8": {
+    "commit": "82e426e3e11d907ce012e5010ae68b7c80661f01",
+    "contentHash": "c2b9b44b8b20ddc3cd464b0a4fbc66e0cecc4dfd4b4bfb368d74e84380c81f15",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-20T07:16:08.263Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
@@ -21676,6 +21682,12 @@
     "contentHash": "3217ad986200ef0ec0caa69dac87460cf13713f69d5777e0bd81d1c3910d23f4",
     "repoId": 1500770450,
     "firstSeen": "2026-12-19T15:09:31.406Z"
+  },
+  "sergionius.flutter-toolkit@1.2.0": {
+    "commit": "6b2a6eda43926d2ae329da92e7f7e3038679fa80",
+    "contentHash": "49bc2be20375b2680613234eaa8cf38e41084a70b7fdc14ff2d2f63048465f43",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-20T07:16:08.263Z"
   },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
