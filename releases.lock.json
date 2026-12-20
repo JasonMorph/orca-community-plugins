@@ -1061,6 +1061,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-19T21:42:45.308Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.315": {
+    "commit": "caa4abceb2ffbcfde99cb8ccf8e6944c25725b4c",
+    "contentHash": "d290a4fced24280862f2dbd67484ab0c99ad07a0939737152498e508df360a07",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-20T02:18:25.975Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -12515,6 +12521,12 @@
     "repoId": 1502681044,
     "firstSeen": "2026-12-19T20:13:48.979Z"
   },
+  "kar1n1911.roundtable@1.4.0": {
+    "commit": "4efe8d85cc96e5cba8b0460fe4dee3a3dbb06770",
+    "contentHash": "fd45907132ccd9c5df88aac7bf404edef1f2920c1ad7b2043b2a47305cac1c8a",
+    "repoId": 1502681044,
+    "firstSeen": "2026-12-20T02:18:25.975Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -16684,6 +16696,12 @@
     "contentHash": "7b9f6d53fcce86db2be4152f78dabdcddf94c68e267b9e58df4597b7063907b9",
     "repoId": 1503870488,
     "firstSeen": "2026-12-20T01:42:34.340Z"
+  },
+  "modeverv.push-to-talk@0.1.1": {
+    "commit": "a816815093fc876507332707a42fa5f3d0d8dafe",
+    "contentHash": "8fe8c8534b8c3cd2f71ee27b8b5138f7f678a4281460ed14391fac0ff19fd4e6",
+    "repoId": 1503870488,
+    "firstSeen": "2026-12-20T02:18:25.975Z"
   },
   "modeverv.voice-exchange@0.2.5": {
     "commit": "ca765965cd719faa2e4ee5a23f4f497bb7155664",
