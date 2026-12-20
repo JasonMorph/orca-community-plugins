@@ -3305,6 +3305,12 @@
     "repoId": 1504742534,
     "firstSeen": "2026-12-20T19:42:37.920Z"
   },
+  "bjarneo.omarchy-theme@1.1.1": {
+    "commit": "3ae8dac3dc765fa52e08f8a200150014d751867f",
+    "contentHash": "6517caa62ea497c7b0d781ec4a42784766556e44fd1ee43f8fc00ea0ac218c18",
+    "repoId": 1504742534,
+    "firstSeen": "2026-12-20T20:44:50.633Z"
+  },
   "bjorne1.project-tasks@0.1.0": {
     "commit": "e191c9eb681b781fd76cfcef67f90d285d81b909",
     "contentHash": "784c0af09a54611454cd2856c98bc90124485cf7d8f60d387453cf3243687cf0",
@@ -9022,6 +9028,12 @@
     "contentHash": "b8a5128935b688d2fa6d841c68c988e8eed2c3e75d8b5f25763d0e98d5e227eb",
     "repoId": 1499707486,
     "firstSeen": "2026-12-16T22:13:47.203Z"
+  },
+  "fromnextworld.agent-factory-lab@0.2.0": {
+    "commit": "4f3d65281739455df9151a52d5f5aaf2a4f02e9f",
+    "contentHash": "d50c9c934d4ef3d6a660fa79c429cf29f9540fa6d55e2799be8abd44c5fab82c",
+    "repoId": 1499707486,
+    "firstSeen": "2026-12-20T20:44:50.633Z"
   },
   "funnysomething.idleorca@1.1.0": {
     "commit": "644c6f053ab709fea4ed74696d75becfc129e271",
@@ -18958,6 +18970,12 @@
     "contentHash": "17c279e90627586add758cb9cb700cfa080634f8c1413df99a869c490e7a33e9",
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T19:42:37.920Z"
+  },
+  "octavioserpe.pr-review@0.2.2": {
+    "commit": "b7f58e9d04a2ae30fc3a92a24bc68dbfb1475b5f",
+    "contentHash": "ae0be1411ab4bd09c5eeff78c65b2ef01fd6cc49fe8744d8337d21e121b569b5",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T20:44:50.633Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
