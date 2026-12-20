@@ -3755,6 +3755,12 @@
     "repoId": 1503572171,
     "firstSeen": "2026-12-20T12:18:32.523Z"
   },
+  "brucecheung666.agent-trajectory@0.5.0": {
+    "commit": "ec0ddb7bb6142d7b6af4e93b9e15dc2b343b2c8f",
+    "contentHash": "8bd3fa59197c07a13e404d85643c2fe1261b88dbac3909b95a3fc36567bb9841",
+    "repoId": 1503572171,
+    "firstSeen": "2026-12-20T14:42:30.080Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -4474,6 +4480,12 @@
     "contentHash": "a014e61a19b9a9f4ff55626517c67de346681c1cf336df4acdac30f8c73308c9",
     "repoId": 1494006730,
     "firstSeen": "2026-12-20T12:18:32.523Z"
+  },
+  "chaoc2624.board-pro@0.10.16": {
+    "commit": "88afaa46d665d482c5a6efd57920866e82ac5c9c",
+    "contentHash": "2a6e5290b34f681f5b9993ddcffeba0a37b58d3fb4c6f399fb52cface0600134",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-20T14:42:30.080Z"
   },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
@@ -7660,6 +7672,12 @@
     "contentHash": "07152aebd19e1c865e6b5d31623b1107c566230501dd528aed3e0c79a47aafc2",
     "repoId": 1497977916,
     "firstSeen": "2026-12-20T04:16:09.090Z"
+  },
+  "elourenco.legion@1.0.5": {
+    "commit": "45e10030ef4bf6b6ccc5144abe037aa1dc7087aa",
+    "contentHash": "a291212c71e9eebda3aca99a54e6deee12e080809c30631034d7bdc4c8612620",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-20T14:42:30.080Z"
   },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
@@ -11476,6 +11494,12 @@
     "contentHash": "12e3b2bd11eb62c0bc672c289f3aa079ed62a1d6b2eef4af38d2474b2225aa4d",
     "repoId": 1502611157,
     "firstSeen": "2026-12-20T14:09:31.655Z"
+  },
+  "intelmib.voice@0.1.4": {
+    "commit": "0937c95d56ff2f94762deb671bb509270bca01eb",
+    "contentHash": "a14ef6df970d7fb1966fcbf4a0fe6b6278e24a451c9b3f410fe4410d5d02230a",
+    "repoId": 1502611157,
+    "firstSeen": "2026-12-20T14:42:30.080Z"
   },
   "io-oi-ai.inplain@0.1.1": {
     "commit": "fa9e986a3c28a882a83d9c25af19763c8cbadd96",
@@ -25894,6 +25918,12 @@
     "contentHash": "86722537b771031ad82e7bb6f9de8262fe5585ed897a292a745f4507a9f905b2",
     "repoId": 1504220984,
     "firstSeen": "2026-12-20T13:44:13.645Z"
+  },
+  "wsiscool.f50-pro-monitor@0.1.4": {
+    "commit": "21de8eb890f86116840fe168e238b93bcc4600f3",
+    "contentHash": "05bb28a5baebf2d896c1b340bcc3edce432c26c81faa1cea21ca2fef1fb32ae4",
+    "repoId": 1504220984,
+    "firstSeen": "2026-12-20T14:42:30.080Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",
