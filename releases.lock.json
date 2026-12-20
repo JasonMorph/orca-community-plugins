@@ -3761,6 +3761,12 @@
     "repoId": 1503572171,
     "firstSeen": "2026-12-20T14:42:30.080Z"
   },
+  "brucecheung666.agent-trajectory@0.5.1": {
+    "commit": "5e4a5ab65c688503917c67c4a67c04331d9c1be4",
+    "contentHash": "2e79a4982c511306e25dd9c0e1292731ce83a6ae0990fd0628dbe16aa3cc83b1",
+    "repoId": 1503572171,
+    "firstSeen": "2026-12-20T15:42:36.470Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -8626,6 +8632,12 @@
     "contentHash": "69537e3f79513b0b4b037e430a0f94aace72567049e6242a99d4f86321e477c3",
     "repoId": 1501704041,
     "firstSeen": "2026-12-20T15:14:18.659Z"
+  },
+  "fhat-dev.latex-workshop@0.2.4": {
+    "commit": "681a3f008a387c64783cfdd078f43711bfbaca69",
+    "contentHash": "ca98f9170052b05ed8031a6f4f5a121112b70681865c1f1f69543365e44e4012",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-20T15:42:36.470Z"
   },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
@@ -22961,6 +22973,12 @@
     "repoId": 1503915144,
     "firstSeen": "2026-12-20T05:14:19.136Z"
   },
+  "soulbah.sbx-orca@2026.1220.7": {
+    "commit": "df370459411e9c799e3fe47dfdeb4031fedaa88b",
+    "contentHash": "ef8e2c031910077791638ec0c2014417677fa3925df9cdfecc50c088b6280697",
+    "repoId": 1503915144,
+    "firstSeen": "2026-12-20T15:42:36.470Z"
+  },
   "spatariurares.agent-config-manager@0.1.0": {
     "commit": "ac31a7e579a18183c80fa2b18228582348ea23f8",
     "contentHash": "0cbfea67c2e2dd51a7e719c135d12b08df51f60c7415bcf21b662913433d546b",
@@ -23446,6 +23464,12 @@
     "contentHash": "b0ce5f43db3262773a7ddb522aa0868586605025a49ff0f0347413509fd9a9a5",
     "repoId": 1478904846,
     "firstSeen": "2026-12-01T07:02:43.165Z"
+  },
+  "svchord.doubao-acp@0.8.0": {
+    "commit": "c522d8adf7bcfe873f4113b564bcccf8c43978b5",
+    "contentHash": "b2412862fdee59fd42fdf66ebd3e139f3d25327e0c3a937446d40d1fa3037538",
+    "repoId": 1504069823,
+    "firstSeen": "2026-12-20T15:42:36.470Z"
   },
   "swak-inc.swak-markdown@1.0.0": {
     "commit": "891e4d9b70a4d409f8ad0b4aed21234536bbf4d1",
