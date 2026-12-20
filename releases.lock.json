@@ -3299,6 +3299,12 @@
     "repoId": 1449717078,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "bjarneo.omarchy-theme@1.0.0": {
+    "commit": "336defb2bee250337c1152544e4b4e2c8d520284",
+    "contentHash": "83555f72a308d8b470714595267c7f62fe52a0ba0c673a368cb3b624f2fed560",
+    "repoId": 1504742534,
+    "firstSeen": "2026-12-20T19:42:37.920Z"
+  },
   "bjorne1.project-tasks@0.1.0": {
     "commit": "e191c9eb681b781fd76cfcef67f90d285d81b909",
     "contentHash": "784c0af09a54611454cd2856c98bc90124485cf7d8f60d387453cf3243687cf0",
@@ -15059,6 +15065,12 @@
     "repoId": 1503727398,
     "firstSeen": "2026-12-20T19:18:02.976Z"
   },
+  "lyh20073.intelligent-ui@4.3.2": {
+    "commit": "2ebd8591371e80be4e49033a1eb9008fbabc4b50",
+    "contentHash": "c36920858a56cc83d0833009db38e67a1c8da597e0ad237fff04ce040e03e880",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-20T19:42:37.920Z"
+  },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
     "contentHash": "b24e24fc3c40203bdcedffe959bfa6cf8929b24c27aaef48b3f342b32b1da7f9",
@@ -18935,6 +18947,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T18:10:18.010Z"
   },
+  "octavioserpe.pr-review@0.2.1": {
+    "commit": "0b6461e15f96f615e2b220b17f071a4d7fcb4035",
+    "contentHash": "17c279e90627586add758cb9cb700cfa080634f8c1413df99a869c490e7a33e9",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T19:42:37.920Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -19132,6 +19150,12 @@
     "contentHash": "c2c4c51f64788f42f2465b1d4a79c33fecafc150234f33774bd21bf8c5e18de4",
     "repoId": 1473995815,
     "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.316": {
+    "commit": "e9a8271098d748075d05384b2e0935669891f9d0",
+    "contentHash": "32b8c901b479469ae39006bf0ee1c114bb92a35bb4fe9b4da54b8704a82f2c02",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-20T19:42:37.920Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
