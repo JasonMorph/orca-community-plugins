@@ -251,6 +251,12 @@
     "repository": "aditya11201/orca-discord-agent-presence",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "adminturneddevops.substrate-stats": {
+    "repoId": 1504781644,
+    "ownerId": 28905827,
+    "repository": "AdminTurnedDevOps/orca-agent-substrate-plugin",
+    "firstSeen": "2026-12-20T21:08:08.153Z"
+  },
   "aeldi.agent-advisor": {
     "repoId": 1473506712,
     "ownerId": 63113966,
@@ -2044,6 +2050,12 @@
     "ownerId": 208565774,
     "repository": "dr-xjx/orca-session-progress",
     "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "drecchia.http-bridge": {
+    "repoId": 1504780928,
+    "ownerId": 5439830,
+    "repository": "drecchia/orca-http-bridge",
+    "firstSeen": "2026-12-20T21:08:08.153Z"
   },
   "drecchia.telegram-bridge": {
     "repoId": 1471712448,
@@ -7135,6 +7147,12 @@
     "ownerId": 5731176,
     "repository": "TiagoDanin/orca-solarized-plus",
     "firstSeen": "2026-12-03T02:53:41.464Z"
+  },
+  "tiagogclemente.agent-ulanzi": {
+    "repoId": 1504578516,
+    "ownerId": 633820,
+    "repository": "tiagogclemente/orca-agent-ulanzi",
+    "firstSeen": "2026-12-20T21:08:08.153Z"
   },
   "tienne.git-logs": {
     "repoId": 1446153782,

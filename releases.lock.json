@@ -851,6 +851,12 @@
     "repoId": 1450509949,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "adminturneddevops.substrate-stats@1.0.0": {
+    "commit": "be146f5e27454669ac3f65258b03a6b600849176",
+    "contentHash": "8adcd00c7834f1e0806a40ed9bac8f15e9b5a9dfc4cc9c791a8ee3b8e1f743dc",
+    "repoId": 1504781644,
+    "firstSeen": "2026-12-20T21:08:08.153Z"
+  },
   "aeldi.agent-advisor@0.1.1": {
     "commit": "02d0660d66564568fd1a6eccc28c5138d62c289b",
     "contentHash": "9dc6af83fdd2c5b6d3676ccdb5f28e7bde2f2b3781c08bd594a51daba8711482",
@@ -7108,6 +7114,12 @@
     "contentHash": "eaa087f21f66b3f31e7ead180dd43a4a74c8d2d06226c61194c5930946e8fc73",
     "repoId": 1461364184,
     "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "drecchia.http-bridge@0.1.0": {
+    "commit": "f6c0626da8d9c97bb503b7059779230616ff9695",
+    "contentHash": "88e01d4a66d9953feb9871b5f2fee17a03a2a5efa731f4dbb1735f7d43cefc55",
+    "repoId": 1504780928,
+    "firstSeen": "2026-12-20T21:08:08.153Z"
   },
   "drecchia.telegram-bridge@0.15.5": {
     "commit": "4995d8f4b054c1b652fcc92208ebfaade3bef789",
@@ -24304,6 +24316,12 @@
     "contentHash": "77033b9e8b6dd6dec5d8a39dc21a33cc8c939d107d30afda2de85dd90347ac78",
     "repoId": 1481565323,
     "firstSeen": "2026-12-03T03:26:51.500Z"
+  },
+  "tiagogclemente.agent-ulanzi@1.2.0": {
+    "commit": "4edf8fd821f2537436255ec2682d69b30d0b8a90",
+    "contentHash": "197de32682bf4ae57d0d40ac4f1014b81fbd00f5a8d5a553aa4c82beef834fdc",
+    "repoId": 1504578516,
+    "firstSeen": "2026-12-20T21:08:08.153Z"
   },
   "tienne.git-logs@0.1.1": {
     "commit": "7376e52be94e0bd512906ffbc4f1f926111590c7",
