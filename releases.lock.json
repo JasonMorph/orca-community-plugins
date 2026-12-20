@@ -4427,6 +4427,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T21:12:49.749Z"
   },
+  "chaoc2624.board-pro@0.10.14": {
+    "commit": "47d9981189e515f9231807e81a2e32632e0d5bd1",
+    "contentHash": "c0f52dea0534eb5d8df1199b09e92bcd3fae14859004f6cde2fd3e400acce115",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-20T11:42:56.833Z"
+  },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
     "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
@@ -6322,6 +6328,12 @@
     "contentHash": "d368ad50016a04eac0cd30fe82947db874973051a96ff285ca18929270630a02",
     "repoId": 1503984198,
     "firstSeen": "2026-12-20T09:42:29.261Z"
+  },
+  "deaglepc.automation-control@1.1.1": {
+    "commit": "c38fe2bc48993eb3f50e56a35eaf1d5e0faf47e0",
+    "contentHash": "e3420a3cc0883f464ceaab0cb90090b0e94dbc6ae90d1940f0ab65eae4e0ca1f",
+    "repoId": 1503984198,
+    "firstSeen": "2026-12-20T11:42:56.833Z"
   },
   "deaglepc.grok-template-importer@1.3.2": {
     "commit": "9950f7c96476d2e3485299f6b48a710786edadb8",
