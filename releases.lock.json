@@ -6419,6 +6419,12 @@
     "repoId": 1504310009,
     "firstSeen": "2026-12-20T12:42:39.042Z"
   },
+  "deaglepc.midnight-sleigh@2.0.2": {
+    "commit": "ba0cbda6f76b726ecaafcbfc9942982984f80ed0",
+    "contentHash": "9131ecbbe044103cf2b4a37939e3bf5e0f82602ca4c75ce298b360a584d7400e",
+    "repoId": 1504310009,
+    "firstSeen": "2026-12-20T16:43:18.915Z"
+  },
   "deaglepc.pulse-monitor@1.6.3": {
     "commit": "0dccc98fe81b1a7262520c83a70d9d887dd7b88e",
     "contentHash": "c0cfedcba755cf48d060ffd25d6c8867ed7373512cb5eff1988fff8508a9b730",
@@ -14501,6 +14507,12 @@
     "repoId": 1501338196,
     "firstSeen": "2026-12-20T12:42:39.042Z"
   },
+  "llima.craftar-graph@1.0.2": {
+    "commit": "61f0c0e3f323314fb7a41fb17b55500bf96e6a70",
+    "contentHash": "4544fb0a4bc8a83b3cba9fa02eba422cded4ef478e899d1dcf8f865d70031399",
+    "repoId": 1501338196,
+    "firstSeen": "2026-12-20T16:43:18.915Z"
+  },
   "llima.craftar@0.2.0": {
     "commit": "aedd8f282d8999767fab373d840bcfa9585ece0d",
     "contentHash": "cac70e76e163ee48745b49506d8cb550a740981ee279d8fc0638a72dbcbb5825",
@@ -14962,6 +14974,12 @@
     "contentHash": "329d4540b9c9d39d28d3dc1fd9020c3e3b518054fd930069143c00e6606d1d24",
     "repoId": 1503727398,
     "firstSeen": "2026-12-20T16:07:02.625Z"
+  },
+  "lyh20073.intelligent-ui@4.2.1": {
+    "commit": "19bffa779f003099fd02b46a8cc3986e90957dea",
+    "contentHash": "69a72fccfe779ba8ae96ab47d61d025084af5f20debf30aeb68d828c7e0ff33d",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-20T16:43:18.915Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
