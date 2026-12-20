@@ -14783,6 +14783,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-19T07:42:19.037Z"
   },
+  "lucas-caribe.agent-kanban@0.11.0": {
+    "commit": "4f6cdd602c4e76af24e0fde2403d35ee87caefeb",
+    "contentHash": "ee413a20f0e8313da516d3e69a2d9ed74622a7c0800ad6059e0e080e181eb012",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-20T21:44:05.583Z"
+  },
   "lucas-caribe.agent-kanban@0.4.0": {
     "commit": "bf07edf63f8a94f752905e232a1e57eb67553c65",
     "contentHash": "0db92eeb3f3bed5e8597e5847942a4f4b1e832d41916d08b503638384e9fbbd2",
@@ -15100,6 +15106,12 @@
     "contentHash": "c36920858a56cc83d0833009db38e67a1c8da597e0ad237fff04ce040e03e880",
     "repoId": 1503727398,
     "firstSeen": "2026-12-20T19:42:37.920Z"
+  },
+  "lyh20073.intelligent-ui@4.4.0": {
+    "commit": "d80a6caf9ed73679f775a2729694319d500b9a6f",
+    "contentHash": "1188219a92866ab0b2feb29d22557856e7fd82ac5f230200f2a9e0688fce31f1",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-20T21:44:05.583Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -18994,6 +19006,12 @@
     "contentHash": "ae0be1411ab4bd09c5eeff78c65b2ef01fd6cc49fe8744d8337d21e121b569b5",
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T20:44:50.633Z"
+  },
+  "octavioserpe.pr-review@0.3.1": {
+    "commit": "e607ac9907a55f8ef616086db1077b0cffa6ad0d",
+    "contentHash": "e1a320692e91dcd8bf29e95e9cd43c7c7f70887aae565328c2f3b81b01de372c",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T21:44:05.583Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
@@ -27106,6 +27124,12 @@
     "contentHash": "fe9f960de493f4e7e5f966a5fa033cb8d541fdbe3d536e80250e26115f0de38e",
     "repoId": 1490958748,
     "firstSeen": "2026-12-20T03:42:51.697Z"
+  },
+  "yohangwak.quick-prompts@1.0.7": {
+    "commit": "61b5d2e0235f6dd3fd2cd3c297d45ec1598253bf",
+    "contentHash": "83e6c013c4ffa1cefd21ba81825876f9af6bf40f1c2aec573c36e30a87be3bd6",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-20T21:44:05.583Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
