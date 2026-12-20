@@ -5336,6 +5336,12 @@
     "repository": "Nyrest/orca-mcp-plugin",
     "firstSeen": "2026-12-17T17:10:32.736Z"
   },
+  "oceantokenai.oceantoken": {
+    "repoId": 1504064066,
+    "ownerId": 345114775,
+    "repository": "OceanTokenAI/oceantoken-orca-plugin",
+    "firstSeen": "2026-12-20T06:59:16.076Z"
+  },
   "oddieradhie.jenkins": {
     "repoId": 1468436092,
     "ownerId": 8626156,

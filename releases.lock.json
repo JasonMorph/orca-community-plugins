@@ -18449,6 +18449,12 @@
     "repoId": 1500801482,
     "firstSeen": "2026-12-19T07:08:31.074Z"
   },
+  "oceantokenai.oceantoken@0.1.0": {
+    "commit": "5dfcc04a21c8822a4c4a39a6fcdfa383958b07e0",
+    "contentHash": "b2361303281d4c86241bfc3b1961bceae9231619631be80087ea8ebeea0c329f",
+    "repoId": 1504064066,
+    "firstSeen": "2026-12-20T06:59:16.076Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
