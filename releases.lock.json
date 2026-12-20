@@ -359,6 +359,12 @@
     "repoId": 1502013734,
     "firstSeen": "2026-12-19T15:28:08.709Z"
   },
+  "4work40-art.model-route-doctor@0.45.0": {
+    "commit": "2cdeef2cef71e765f67a9845293f2162c42ef482",
+    "contentHash": "c188adb05d3757e6d564008e5643246550ad40feaa77b2ac898acc17228d0bb8",
+    "repoId": 1502013734,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
+  },
   "520kurumi.agy-usage-monitor@1.0.2": {
     "commit": "c11ec7939cce1e68f020e616e5ba24921b1780ce",
     "contentHash": "ac84568f4d89cb835b15b8ba3d3a3a70fcc0d340f27e0aaf2bd9eb65bd28a4ac",
@@ -1757,6 +1763,12 @@
     "repoId": 1502472317,
     "firstSeen": "2026-12-18T20:28:23.700Z"
   },
+  "anindosarker.gitlanes@2.1.0": {
+    "commit": "e32ef4d782e74ed3af611e0b63145836fcc2c630",
+    "contentHash": "351c867e5a59502f2fc1d877547da5f3db5651b1cdf29dd3b17809b34cced1d9",
+    "repoId": 1502472317,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
+  },
   "anindosarker.tint@0.1.0": {
     "commit": "2de180ca4489557e8b2cdca3528537a7e59730c5",
     "contentHash": "5ce27088b0a2258149294e668931363bbee3903a440b410363b2f9a5758a3e1d",
@@ -2518,6 +2530,12 @@
     "contentHash": "ea4334bd6053b7c3b33d6898022149b9ada751b63cdf4da1f219ce37f8a44c2d",
     "repoId": 1477986734,
     "firstSeen": "2026-12-01T01:30:49.918Z"
+  },
+  "ashm-tan.agent-tree@0.5.0": {
+    "commit": "9c715234aac5bd8962fc1530170396c4deb3a002",
+    "contentHash": "bfdcf9d3e791888e202291c88c7be41ab8b39616d454391d5e0f7ce8597b8568",
+    "repoId": 1504299236,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
   },
   "askripe.run-and-notify-block@0.6.1": {
     "commit": "6d1c30f716594fac7cd81ec6a1934fb5bd34ffad",
@@ -10031,6 +10049,12 @@
     "repoId": 1459206271,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "haryai-com.haryai@0.1.0": {
+    "commit": "6bbb082f4a386a3bf3b82367c406f67b0fe0552f",
+    "contentHash": "1abb13a8f18f91802460cf23affb3465d6fbb2762033866e626de121dd37dcbe",
+    "repoId": 1504357654,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
+  },
   "hasanalituran.toggle-light-dark-theme@0.1.1": {
     "commit": "f38133ea61981bdc9671e974316cde005ba3e4b4",
     "contentHash": "79c5016e4ee3e6a2a76a2c06847c90676142a131e55fe050b2c6111f2d2a3af3",
@@ -13835,6 +13859,12 @@
     "repoId": 1491643494,
     "firstSeen": "2026-12-20T03:08:26.689Z"
   },
+  "lifegood-acc.3d-modeler-precise@0.17.1": {
+    "commit": "13f10be1d30061abe76957c575e62ba4c3d455fc",
+    "contentHash": "f6d201a4eedcd6f83b577904c8733dcc83a50bc6289acf401c84326734e2fc83",
+    "repoId": 1491643494,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
+  },
   "lifegood-acc.3d-modeler@0.13.0": {
     "commit": "f3a5f845acb9c6ad5312ae72eed38aef2f11e4dd",
     "contentHash": "b0a0bbc9fa70aa647f253d10ab9bda49a2467a2fa4ee5c0cfe7e79c466c8da76",
@@ -13876,6 +13906,12 @@
     "contentHash": "ffa55e13ff60e848f3a46b605f90559ecd47bf5dc3a60ddada33f670684653a6",
     "repoId": 1469140011,
     "firstSeen": "2026-12-20T03:08:26.689Z"
+  },
+  "lifegood-acc.3d-modeler@0.15.1": {
+    "commit": "3375379820157057a87d03cedd8755753583b828",
+    "contentHash": "2bcf04a8f9b44d64fa422be6a098c31df87358be11d31536ea0b04cee8a88c98",
+    "repoId": 1469140011,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
   },
   "lifegood-acc.model-viewer-3d@0.37.0": {
     "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
@@ -13919,6 +13955,12 @@
     "repoId": 1467266502,
     "firstSeen": "2026-12-20T03:08:26.689Z"
   },
+  "lifegood-acc.model-viewer-3d@0.40.1": {
+    "commit": "a2f8bfc9a3906baa26bf268ce3faac5e18df0a0c",
+    "contentHash": "8c8fd3826731f8db4f59d438a6e4b811d679bc1e1812a44cd0fca9dccb94b656",
+    "repoId": 1467266502,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
+  },
   "lifegood-acc.step-viewer-3d@0.35.0": {
     "commit": "049d8a35b02ab89a56c226536f06f3127ea6e156",
     "contentHash": "1c7678cc6f893e82e4821302a1c3b988ad8f5540df7aa183f24b7bb643a86620",
@@ -13954,6 +13996,12 @@
     "contentHash": "cb10d81030ea352306a7f27cd7dd54e816cbb5e5be895038bd8f2661ebe253f7",
     "repoId": 1467266834,
     "firstSeen": "2026-12-20T03:08:26.689Z"
+  },
+  "lifegood-acc.step-viewer-3d@0.37.1": {
+    "commit": "7f8f4be6bf4f2bb3ead3c2f64c53c001551d8d35",
+    "contentHash": "742e3e77b069c91c8be92da4d7715eb5ef5ce6f712093bc2bb3d53b59924c4dd",
+    "repoId": 1467266834,
+    "firstSeen": "2026-12-20T13:27:30.106Z"
   },
   "lilykos.design-canvas@0.1.0": {
     "commit": "80f7f24fb08141c8cc5612ec27eb7a8ea304fc99",
