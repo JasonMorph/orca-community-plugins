@@ -3263,6 +3263,12 @@
     "repoId": 1449717078,
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "bjorne1.project-tasks@0.1.0": {
+    "commit": "e191c9eb681b781fd76cfcef67f90d285d81b909",
+    "contentHash": "784c0af09a54611454cd2856c98bc90124485cf7d8f60d387453cf3243687cf0",
+    "repoId": 1487088738,
+    "firstSeen": "2026-12-20T08:42:38.329Z"
+  },
   "blackfyre.blackfyre-theme@1.0.0": {
     "commit": "ed5eb0765915ff186d9ca940f7a37603dd802d17",
     "contentHash": "bc60df5537d6f5d9d6de3f167e03185cfead95edbb4cd52b34a0c54ff3974632",
@@ -18502,6 +18508,12 @@
     "contentHash": "9b170fa34fdaa8df0f5f449b7c71fd57c916b1d97c75e309d7623a05a6a47cca",
     "repoId": 1468436092,
     "firstSeen": "2026-11-30T03:22:38.103Z"
+  },
+  "oddieradhie.jenkins@1.0.5": {
+    "commit": "ff57c2917783797f6265fd7ba02ce909f8c8d095",
+    "contentHash": "546024ff5bd031ee5089ea3efd6ed9b2700882709f8320356f18fb3ac2a03f7b",
+    "repoId": 1468436092,
+    "firstSeen": "2026-12-20T08:42:38.329Z"
   },
   "oddieradhie.kerjan@1.1.0": {
     "commit": "057269649270e9d0e5d89d1ada6bd24511a5b505",
