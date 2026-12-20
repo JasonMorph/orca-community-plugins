@@ -8849,6 +8849,12 @@
     "repoId": 1488043673,
     "firstSeen": "2026-12-18T03:09:08.280Z"
   },
+  "galiniliev.knowledge@0.1.1": {
+    "commit": "16544b1ff551877daa6f8967943c29c583cc2334",
+    "contentHash": "7eb85890d2f330e492a7550fb858dcbc3db8f9c28ee85eff1c2f1f7eec0ecd8e",
+    "repoId": 1488043673,
+    "firstSeen": "2026-12-20T06:43:22.999Z"
+  },
   "gaoshang212.csharp@0.1.0": {
     "commit": "fef2711704172796084f8654569a354e48c45a4a",
     "contentHash": "c2d540ac060b2569e01505903c4ebcc55bc313af155b5c437c7eef63977ebf10",
