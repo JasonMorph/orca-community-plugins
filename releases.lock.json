@@ -3695,6 +3695,12 @@
     "repoId": 1450467772,
     "firstSeen": "2026-11-18T15:14:57.661Z"
   },
+  "brucecheung666.agent-trajectory@0.2.0": {
+    "commit": "761258a4c403fb196934a49065068502b4ed8d17",
+    "contentHash": "a46e8ca131499f67b03ab59d821644fb80359d22f3fd38ef4b2f37c1a640d3e4",
+    "repoId": 1503572171,
+    "firstSeen": "2026-12-20T08:08:28.528Z"
+  },
   "buildcontext.run-clipboard@0.2.1": {
     "commit": "81a266cfb5e632b3e411e35f12230e26c3775908",
     "contentHash": "0fde97516ab47da16023a70d0637005a86598032f24ddca65298142ff5e5300e",
@@ -4324,6 +4330,12 @@
     "contentHash": "1624700acfb43315be8f4950f23dd9cba76aa1f4e5d5a57d9a25defa3b56c56f",
     "repoId": 1486152409,
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "changyuan.orchestration-graph@0.1.0": {
+    "commit": "5e6571aec2865c78d59adbfa677d02a63e8503f0",
+    "contentHash": "ad99fc0d7283c63694ed5a40582d703f581f6e5c1f22e53abc7818f6e8e175ac",
+    "repoId": 1504121916,
+    "firstSeen": "2026-12-20T08:08:28.528Z"
   },
   "chantawat741.pixel-base@0.1.0": {
     "commit": "efc058c77259dc5c1afee38cc8b5efaaa4d908ba",
@@ -18461,6 +18473,12 @@
     "repoId": 1504064066,
     "firstSeen": "2026-12-20T06:59:16.076Z"
   },
+  "oceantokenai.oceantoken@0.1.1": {
+    "commit": "c392f486e01c21681030acc96995f6d7aa30440c",
+    "contentHash": "2a419232dde9dd8d09e9b99d657d21995df60a1afa9ac78d86419768926e65c3",
+    "repoId": 1504064066,
+    "firstSeen": "2026-12-20T08:08:28.528Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -24353,6 +24371,12 @@
     "repoId": 1467371231,
     "firstSeen": "2026-12-13T05:43:36.297Z"
   },
+  "vann-dev.indonesian@0.27.0": {
+    "commit": "94f95b7fa73e9145eab3c758bf269c09283d2db1",
+    "contentHash": "7b3be9f98dd7a9ec5b5c59defd617651ffe70efcf3c303cfeea25e59385c0b8c",
+    "repoId": 1467371231,
+    "firstSeen": "2026-12-20T08:08:28.528Z"
+  },
   "vann-dev.indonesian@0.3.0": {
     "commit": "b508aa6f4f072dbcf7ebe64a1e16ec8f368c9d3d",
     "contentHash": "93ff8949f5c5b0200d6fcdbef641e254e3227dadc51cc62c4e1fa3881628f4b6",
@@ -26626,6 +26650,12 @@
     "contentHash": "619b8eb2317d52c0f099d3f04b9d655215d106cc9bfc7030343166bc0a2f062a",
     "repoId": 1495312085,
     "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
+  "zdraveski.dandori@1.3.0": {
+    "commit": "bd61ba21913f9b92e89b028d4c82446644753564",
+    "contentHash": "d06b334bd80af6f000e8f993b47c7b0ff34c9d83caa12edc657a4f79dab60f2f",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-20T08:08:28.528Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",

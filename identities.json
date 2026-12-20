@@ -1103,6 +1103,12 @@
     "repository": "brodesigns/orca-woodpecker-status",
     "firstSeen": "2026-11-08T17:11:16.481Z"
   },
+  "brucecheung666.agent-trajectory": {
+    "repoId": 1503572171,
+    "ownerId": 13195648,
+    "repository": "BruceCheung666/orca-plugin-trajectory",
+    "firstSeen": "2026-12-20T08:08:28.528Z"
+  },
   "buildcontext.run-clipboard": {
     "repoId": 1489309943,
     "ownerId": 50466992,
@@ -1294,6 +1300,12 @@
     "ownerId": 55697153,
     "repository": "Chang-Hai/lowrefusal-integrations",
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "changyuan.orchestration-graph": {
+    "repoId": 1504121916,
+    "ownerId": 3667295,
+    "repository": "changyuan/orca-orchestration-viewer",
+    "firstSeen": "2026-12-20T08:08:28.528Z"
   },
   "chantawatthanyaphattharin.pixel-base": {
     "repoId": 1472122569,
