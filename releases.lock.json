@@ -11519,6 +11519,12 @@
     "repoId": 1502611157,
     "firstSeen": "2026-12-20T14:42:30.080Z"
   },
+  "intelmib.voice@0.1.5": {
+    "commit": "b8d68d3133bc67c8d6763a97cedcde01fcc41b64",
+    "contentHash": "12516e9185864f18d71c1aa98178564442822df6623f5cd03329a60a847b17a9",
+    "repoId": 1502611157,
+    "firstSeen": "2026-12-20T16:22:10.313Z"
+  },
   "io-oi-ai.inplain@0.1.1": {
     "commit": "fa9e986a3c28a882a83d9c25af19763c8cbadd96",
     "contentHash": "3ea7e010ba891d7265e2293585cfb6e39ed645c01407659a90099b71a4bb3213",
@@ -11609,6 +11615,12 @@
     "repoId": 1493332040,
     "firstSeen": "2026-12-17T12:42:45.371Z"
   },
+  "iret77.sftp-commander@0.8.1": {
+    "commit": "f03a71b85e7268b6d3bb85985a2c44ce9171c679",
+    "contentHash": "2b03d388efd81bbf1b76c402124c78dbe40e95b736ec24b7b1386c15c6fcad5f",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-20T16:22:10.313Z"
+  },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
     "contentHash": "378312c8197d391a834f1e925a5c23b37711d3467695844b255d6ca874cccace",
@@ -11662,6 +11674,12 @@
     "contentHash": "a579fa6a3d00617aed978950d959d7c330ec710e0d9b7ca336c691b39c926422",
     "repoId": 1498241137,
     "firstSeen": "2026-12-20T16:07:02.625Z"
+  },
+  "itamar-avitan.lumen-tex@1.2.3": {
+    "commit": "13776dec2999c3be2f814c7f532ab61a5d838197",
+    "contentHash": "e1d53aae151d61fa707c543f366eaa6af8ae3d4c9b72840cf81932353f093a2c",
+    "repoId": 1498241137,
+    "firstSeen": "2026-12-20T16:22:10.313Z"
   },
   "iteradahq.iterada@0.1.0": {
     "commit": "c5226f39ee1f148435650e8b37c5be8ee22497d0",
@@ -18796,6 +18814,12 @@
     "contentHash": "2a419232dde9dd8d09e9b99d657d21995df60a1afa9ac78d86419768926e65c3",
     "repoId": 1504064066,
     "firstSeen": "2026-12-20T08:08:28.528Z"
+  },
+  "octavioserpe.pr-review@0.1.0": {
+    "commit": "3b97683815b7b5cda8b1e1968a048adc5bd6216c",
+    "contentHash": "df7cab7009eff05d73aa0089136fe99bb60c6a9c534d0c9d942cfb2b8ca2f663",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T16:22:10.313Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",

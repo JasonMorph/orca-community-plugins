@@ -5426,6 +5426,12 @@
     "repository": "OceanTokenAI/oceantoken-orca-plugin",
     "firstSeen": "2026-12-20T06:59:16.076Z"
   },
+  "octavioserpe.pr-review": {
+    "repoId": 1504576533,
+    "ownerId": 52381091,
+    "repository": "OctavioSerpe/pr-review-plugin",
+    "firstSeen": "2026-12-20T16:22:10.313Z"
+  },
   "oddieradhie.jenkins": {
     "repoId": 1468436092,
     "ownerId": 8626156,
