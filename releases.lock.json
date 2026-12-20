@@ -11657,6 +11657,12 @@
     "repoId": 1492121279,
     "firstSeen": "2026-12-12T02:46:40.915Z"
   },
+  "itamar-avitan.lumen-tex@1.2.2": {
+    "commit": "0f8e0234bf4cb723196647738e5201472d129869",
+    "contentHash": "a579fa6a3d00617aed978950d959d7c330ec710e0d9b7ca336c691b39c926422",
+    "repoId": 1498241137,
+    "firstSeen": "2026-12-20T16:07:02.625Z"
+  },
   "iteradahq.iterada@0.1.0": {
     "commit": "c5226f39ee1f148435650e8b37c5be8ee22497d0",
     "contentHash": "3c789a16b579f624d02cb403739f8da038f788226af2eef3cd5d9aee17ae3efc",
@@ -14932,6 +14938,12 @@
     "contentHash": "63d647adea660269f99d0baad78e2d97840bc38a5168e7bba8fe239477035bd8",
     "repoId": 1503727398,
     "firstSeen": "2026-12-19T23:09:57.332Z"
+  },
+  "lyh20073.intelligent-ui@4.2.0": {
+    "commit": "3be599e0e2dc59e16ea2c219d7854917f5b134ab",
+    "contentHash": "329d4540b9c9d39d28d3dc1fd9020c3e3b518054fd930069143c00e6606d1d24",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-20T16:07:02.625Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -21262,6 +21274,12 @@
     "contentHash": "1ce73ad50746ba99e1e5dfc06bdf490f910c97405854bc5c43fbf30339ef9e5a",
     "repoId": 1469627641,
     "firstSeen": "2026-12-03T21:19:32.172Z"
+  },
+  "ruslanlap.ukrainian@0.1.0": {
+    "commit": "8447501fb4e18b2a00748e1fd918d291a64cfeea",
+    "contentHash": "8c9e3d8d089e89eef2d0901ee6a30f963536096e1f335cd8edbdb3e634da33fe",
+    "repoId": 1504408004,
+    "firstSeen": "2026-12-20T16:07:02.625Z"
   },
   "ryannnnnya.silurus-pptx@0.1.1": {
     "commit": "2ade6424b3752fc82ade90e4dd3335af6978064d",
